@@ -158034,8 +158034,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1290,
-      "lean_decl_count": 14562,
+      "lean_file_count": 1292,
+      "lean_decl_count": 14582,
       "rzk_files": [],
       "lean_files": [
         {
@@ -165317,6 +165317,36 @@
             "constant",
             "coincident",
             "change_parameter"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingAdjunctionTetrahedra.lean",
+          "decls": [
+            "Tetrahedra",
+            "map_pair",
+            "map",
+            "map_comp",
+            "generatorTetrahedra",
+            "tetrahedra",
+            "tetrahedra_post",
+            "fixedTetrahedra",
+            "familyTetrahedra",
+            "throughTriangles",
+            "throughTetrahedra",
+            "fixed_natural",
+            "throughTetrahedra_natural",
+            "throughTriangles_natural",
+            "tetrahedra_of_mem_range"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingAdjunctionTetrahedraTests.lean",
+          "decls": [
+            "words",
+            "omega_faces",
+            "tau_faces",
+            "selected",
+            "obstruction"
           ]
         },
         {
