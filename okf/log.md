@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1114](https://github.com/higher-category-formalization/lean-formalizations/pull/1114) at 37982458. Cisinski 5.1.10 proves that a weak equivalence between minimal complexes is an isomorphism. [Track 02](blueprint/02-fibrations-and-straightening.md) records the result.
+
 - 2026-12-26 - Mounted [Shared #1113](https://github.com/higher-category-formalization/lean-formalizations/pull/1113) at 9b6973d5. [The walking triangle comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4621#issuecomment-8102513044) recovers an adjunction with the prescribed unit and counit classes from each coherent adjunction. No numbered coverage changed.
 
 - 2026-12-26 - Mounted [Shared #1111](https://github.com/higher-category-formalization/lean-formalizations/pull/1111) at 051b9be6. Cisinski 5.1.9 proves that endomorphisms of minimal complexes homotopic to the identity are isomorphisms. [Track 02](blueprint/02-fibrations-and-straightening.md) records the result.
