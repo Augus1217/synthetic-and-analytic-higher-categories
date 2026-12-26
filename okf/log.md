@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1117](https://github.com/higher-category-formalization/lean-formalizations/pull/1117) at 1fc90a63. Cisinski 5.1.11 proves the five equivalent criteria for minimality of a fibrant presheaf. [Track 02](blueprint/02-fibrations-and-straightening.md) records the result.
+
 - 2026-12-26 - Mounted [Shared #1116](https://github.com/higher-category-formalization/lean-formalizations/pull/1116) at c8ba51f4. [The two marked tetrahedra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4638#issuecomment-8102794880) have a single common face over the specified triangle fillers of any coherent family. No numbered coverage changed.
 
 - 2026-12-26 - Mounted [Shared #1114](https://github.com/higher-category-formalization/lean-formalizations/pull/1114) at 37982458. Cisinski 5.1.10 proves that a weak equivalence between minimal complexes is an isomorphism. [Track 02](blueprint/02-fibrations-and-straightening.md) records the result.
