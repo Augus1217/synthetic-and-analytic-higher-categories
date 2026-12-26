@@ -331,14 +331,14 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerveKanLevels.lean::ordinalGroupoidSingular_fibration_of_quasicategoryIsofibrations
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategory.lean::HomotopyTwoCategory
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategory.lean::exists_edge
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyCategoryProducts.lean::projectionFunctor
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyCategoryProducts.lean::projectionFunctor_obj_bijective
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyCategoryProducts.lean::projectionFunctor_map_bijective
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryProducts.lean::productProjectionFunctor
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryProducts.lean::productProjectionFunctor_obj_bijective
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryProducts.lean::productProjectionFunctor_map_bijective
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryProducts.lean::terminalHomUnique
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryProducts.lean::terminalTwoCellUnique
+  - external/lean-formalizations/RiehlVerity/Quasicategories/HomotopyCategoryProducts.lean::projectionFunctor
+  - external/lean-formalizations/RiehlVerity/Quasicategories/HomotopyCategoryProducts.lean::projectionFunctor_obj_bijective
+  - external/lean-formalizations/RiehlVerity/Quasicategories/HomotopyCategoryProducts.lean::projectionFunctor_map_bijective
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/HomotopyTwoCategoryProducts.lean::productProjectionFunctor
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/HomotopyTwoCategoryProducts.lean::productProjectionFunctor_obj_bijective
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/HomotopyTwoCategoryProducts.lean::productProjectionFunctor_map_bijective
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/HomotopyTwoCategoryProducts.lean::terminalHomUnique
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/HomotopyTwoCategoryProducts.lean::terminalTwoCellUnique
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialBinaryProduct.lean::mapHom
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialBinaryProduct.lean::mapHom_comp_app
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialBinaryProduct.lean::vertex_mapHom
@@ -363,25 +363,25 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalHomotopyTwoCategory.lean::coherentNerveHomotopyTwoFunctor_isBiequivalence
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransportCore.lean::adjunctionEquiv
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransportCore.lean::mapAdjunction_reflectAdjunction
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransport.lean::rowZero_nonempty_adjunction_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransport.lean::coherentNerve_nonempty_adjunction_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionCreation.lean::createRightAdjoint
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionCreation.lean::createLeftAdjoint
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionCreation.lean::RightAdjointLift.recover
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionCreation.lean::LeftAdjointLift.recover
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalRightInverseAdjunctions.lean::createRightAdjointRightInverse
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalRightInverseAdjunctions.lean::createLeftAdjointRightInverse
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalRightInverseAdjunctions.lean::hasRightAdjointRightInverse_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalRightInverseAdjunctions.lean::hasLeftAdjointRightInverse_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CosmologicalAdjunctionTransport.lean::rowZero_nonempty_adjunction_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CosmologicalAdjunctionTransport.lean::coherentNerve_nonempty_adjunction_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CosmologicalAdjunctionCreation.lean::createRightAdjoint
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CosmologicalAdjunctionCreation.lean::createLeftAdjoint
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CosmologicalAdjunctionCreation.lean::RightAdjointLift.recover
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CosmologicalAdjunctionCreation.lean::LeftAdjointLift.recover
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CosmologicalRightInverseAdjunctions.lean::createRightAdjointRightInverse
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CosmologicalRightInverseAdjunctions.lean::createLeftAdjointRightInverse
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CosmologicalRightInverseAdjunctions.lean::hasRightAdjointRightInverse_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CosmologicalRightInverseAdjunctions.lean::hasLeftAdjointRightInverse_iff
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredCategoricalEquivalence.lean::exists_coherentIso_representing_iso
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryIsofibration.lean::quasicategoryIsofibrations.exists_liftIso
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryIsofibration.lean::exists_liftIso_of_isofibration
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/StrictRightAdjointRightInverse.lean::StrictRightAdjointRightInverse.unit_whiskerRight
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/StrictRightAdjointRightInverse.lean::exists_strictRightAdjointRightInverse
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/StrictRightAdjointRightInverse.lean::hasRightAdjointRightInverse_iff_strict_of_isofibration
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/StrictSlice.lean::StrictSlice
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/StrictSliceAdjunction.lean::forget_adjunction
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/StrictSliceAdjunction.lean::exists_strictSliceAdjunction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/HomotopyTwoCategoryIsofibration.lean::quasicategoryIsofibrations.exists_liftIso
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/HomotopyTwoCategoryIsofibration.lean::exists_liftIso_of_isofibration
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/StrictRightAdjointRightInverse.lean::StrictRightAdjointRightInverse.unit_whiskerRight
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/StrictRightAdjointRightInverse.lean::exists_strictRightAdjointRightInverse
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/StrictRightAdjointRightInverse.lean::hasRightAdjointRightInverse_iff_strict_of_isofibration
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/StrictSlice.lean::StrictSlice
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/StrictSliceAdjunction.lean::forget_adjunction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/StrictSliceAdjunction.lean::exists_strictSliceAdjunction
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InnerFibrationEdgeRepresentative.lean::exists_edge_representative_of_innerFibration
   - external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyCategoryEdges.lean::exists_edge_of_homotopyCategory_hom
   - external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyPullbackFullness.lean::exists_hom_of_isPullback_of_innerFibration
@@ -390,82 +390,82 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyPullbackComparison.lean::IsSmothering
   - external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyPullbackComparison.lean::comparison_isSmothering
   - external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyPullbackComparison.lean::pullbackComparison_hoFunctor_isSmothering
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SliceFunctorSpaces.lean::isPullback
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SliceFunctorSpaces.lean::functorSpaceQuasicategory
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SliceFunctorSpaces.lean::comparison_isSmothering
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SliceComparison.lean::IsSmotheringTwoFunctor
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SliceComparison.lean::comparisonTwoFunctor
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SliceComparison.lean::comparisonTwoFunctor_isSmothering
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SmotheringEquivalences.lean::reflectsEquivalence
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SmotheringEquivalences.lean::createsEquivalence
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SmotheringEquivalences.lean::exists_fiberedEquivalence
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/FiberedEquivalence.lean::FiberedInverse
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/FiberedEquivalence.lean::exists_fiberedInverse_of_adjunction
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/FiberedEquivalence.lean::reflectsEquivalence
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/MinimalAdjunction.lean::correctedCounit
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/MinimalAdjunction.lean::exists_adjunction_with_unit_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/MinimalAdjunction.lean::nonempty_adjunction_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SmotheringAdjunctions.lean::liftAdjunctionWithUnit
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SmotheringAdjunctions.lean::liftAdjunctionWithCounit
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SmotheringAdjunctions.lean::createsAdjunction
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SmotheringAdjunctions.lean::exists_fiberedAdjunction
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/FiberedTerminal.lean::exists_fiberedTerminal
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/FiberedTerminal.lean::hasFiberedTerminal_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/FiberedTerminal.lean::rowZero_hasFiberedTerminal_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/FiberedTerminal.lean::coherentNerve_hasFiberedTerminal_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingAdjunction.lean::isAbsoluteRightKanLift
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingAdjunction.lean::adjunctionOfAbsoluteRightLift
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingAdjunction.lean::unit_iff_isAbsoluteLeftLift
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingAdjunction.lean::counit_iff_isAbsoluteRightLift
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingRestriction.lean::isAbsKan_iff_bijective_leftFactor
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingRestriction.lean::isAbsKan_iff_bijective_rightFactor
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingRestriction.lean::restrictLeft
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingRestriction.lean::restrictRight
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingComposition.lean::pasteRight
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingComposition.lean::isAbsKan_iff_pasteRight
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingComposition.lean::pasteLeft
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingComposition.lean::isAbsKan_iff_pasteLeft
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/SliceFunctorSpaces.lean::isPullback
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/SliceFunctorSpaces.lean::functorSpaceQuasicategory
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/SliceFunctorSpaces.lean::comparison_isSmothering
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/SliceComparison.lean::IsSmotheringTwoFunctor
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/SliceComparison.lean::comparisonTwoFunctor
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/SliceComparison.lean::comparisonTwoFunctor_isSmothering
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/SmotheringEquivalences.lean::reflectsEquivalence
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/SmotheringEquivalences.lean::createsEquivalence
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/SmotheringEquivalences.lean::exists_fiberedEquivalence
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedEquivalence.lean::FiberedInverse
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedEquivalence.lean::exists_fiberedInverse_of_adjunction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedEquivalence.lean::reflectsEquivalence
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/MinimalAdjunction.lean::correctedCounit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/MinimalAdjunction.lean::exists_adjunction_with_unit_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/MinimalAdjunction.lean::nonempty_adjunction_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/SmotheringAdjunctions.lean::liftAdjunctionWithUnit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/SmotheringAdjunctions.lean::liftAdjunctionWithCounit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/SmotheringAdjunctions.lean::createsAdjunction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/SmotheringAdjunctions.lean::exists_fiberedAdjunction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedTerminal.lean::exists_fiberedTerminal
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedTerminal.lean::hasFiberedTerminal_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedTerminal.lean::rowZero_hasFiberedTerminal_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedTerminal.lean::coherentNerve_hasFiberedTerminal_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AbsoluteLiftingAdjunction.lean::isAbsoluteRightKanLift
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AbsoluteLiftingAdjunction.lean::adjunctionOfAbsoluteRightLift
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AbsoluteLiftingAdjunction.lean::unit_iff_isAbsoluteLeftLift
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AbsoluteLiftingAdjunction.lean::counit_iff_isAbsoluteRightLift
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AbsoluteLiftingRestriction.lean::isAbsKan_iff_bijective_leftFactor
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AbsoluteLiftingRestriction.lean::isAbsKan_iff_bijective_rightFactor
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AbsoluteLiftingRestriction.lean::restrictLeft
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AbsoluteLiftingRestriction.lean::restrictRight
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AbsoluteLiftingComposition.lean::pasteRight
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AbsoluteLiftingComposition.lean::isAbsKan_iff_pasteRight
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AbsoluteLiftingComposition.lean::pasteLeft
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AbsoluteLiftingComposition.lean::isAbsKan_iff_pasteLeft
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialCotensorAction.lean::enriched
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialCotensorAction.lean::action_map₂_edge
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialCotensorAction.lean::adjunction
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialCotensorAction.lean::diagonal_map₂
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialCotensorAction.lean::diagonal_unit
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialCotensorAction.lean::diagonal_counit
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/DiagramLimits.lean::IsLimit
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/DiagramLimits.lean::IsColimit
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/DiagramLimits.lean::isLimit_of_adjunction
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/DiagramLimits.lean::isColimit_of_adjunction
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/DiagramLimits.lean::hasLimitsOfShape_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/DiagramLimits.lean::hasColimitsOfShape_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionPreservesLimits.lean::mapCone_eq
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionPreservesLimits.lean::mapCocone_eq
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionPreservesLimits.lean::IsLimit.mapRightAdjoint
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionPreservesLimits.lean::IsColimit.mapLeftAdjoint
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingIso.lean::isAbsKan_transportRight_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingIso.lean::isAbsKan_transportLeft_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingIso.lean::isLimit_transport_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingIso.lean::isColimit_transport_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/EquivalenceCreatesLimits.lean::isLimit_mapCone_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/EquivalenceCreatesLimits.lean::isColimit_mapCocone_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/EquivalenceCreatesLimits.lean::createLimit
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/EquivalenceCreatesLimits.lean::createColimit
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/DiagramRestriction.lean::IsInitial
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/DiagramRestriction.lean::IsFinal
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/DiagramRestriction.lean::IsInitial.of_comp
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/DiagramRestriction.lean::IsFinal.of_comp
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CotensorWeightAction.lean::weightEnriched
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CotensorWeightAction.lean::weightAction
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CotensorWeightAction.lean::weightAction_map_diagramRestriction
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CotensorWeightAction.lean::weightAction_map₂_edge
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyOppositeAdjunction.lean::opTwoCell
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyOppositeAdjunction.lean::opAdjunction
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyOppositeAdjunction.lean::opAdjunction_unit
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyOppositeAdjunction.lean::opAdjunction_counit
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/DiagramRestrictionAdjunction.lean::restrictionAdjunction
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/DiagramRestrictionAdjunction.lean::constant_restrictionAdjunction_unit
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/DiagramRestrictionAdjunction.lean::constant_restrictionAdjunction_counit
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionInitialFinal.lean::isInitial_of_leftAdjoint
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionInitialFinal.lean::isFinal_of_rightAdjoint
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/DiagramLimits.lean::IsLimit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/DiagramLimits.lean::IsColimit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/DiagramLimits.lean::isLimit_of_adjunction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/DiagramLimits.lean::isColimit_of_adjunction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/DiagramLimits.lean::hasLimitsOfShape_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/DiagramLimits.lean::hasColimitsOfShape_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AdjunctionPreservesLimits.lean::mapCone_eq
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AdjunctionPreservesLimits.lean::mapCocone_eq
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AdjunctionPreservesLimits.lean::IsLimit.mapRightAdjoint
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AdjunctionPreservesLimits.lean::IsColimit.mapLeftAdjoint
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AbsoluteLiftingIso.lean::isAbsKan_transportRight_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AbsoluteLiftingIso.lean::isAbsKan_transportLeft_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AbsoluteLiftingIso.lean::isLimit_transport_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AbsoluteLiftingIso.lean::isColimit_transport_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/EquivalenceCreatesLimits.lean::isLimit_mapCone_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/EquivalenceCreatesLimits.lean::isColimit_mapCocone_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/EquivalenceCreatesLimits.lean::createLimit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/EquivalenceCreatesLimits.lean::createColimit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/DiagramRestriction.lean::IsInitial
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/DiagramRestriction.lean::IsFinal
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/DiagramRestriction.lean::IsInitial.of_comp
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/DiagramRestriction.lean::IsFinal.of_comp
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CotensorWeightAction.lean::weightEnriched
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CotensorWeightAction.lean::weightAction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CotensorWeightAction.lean::weightAction_map_diagramRestriction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CotensorWeightAction.lean::weightAction_map₂_edge
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/HomotopyOppositeAdjunction.lean::opTwoCell
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/HomotopyOppositeAdjunction.lean::opAdjunction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/HomotopyOppositeAdjunction.lean::opAdjunction_unit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/HomotopyOppositeAdjunction.lean::opAdjunction_counit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/DiagramRestrictionAdjunction.lean::restrictionAdjunction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/DiagramRestrictionAdjunction.lean::constant_restrictionAdjunction_unit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/DiagramRestrictionAdjunction.lean::constant_restrictionAdjunction_counit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AdjunctionInitialFinal.lean::isInitial_of_leftAdjoint
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AdjunctionInitialFinal.lean::isFinal_of_rightAdjoint
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/Cotensor.lean::SimplicialCotensor
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/Cotensor.lean::unit
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryCotensor.lean::SimplicialCotensor.quasicategory
@@ -487,22 +487,22 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryConicalLimits.lean::hasConicalLimitIsofibrationTower
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryRepresentableEquivalences.lean::categoricalEquivalences.ihom_map
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryRepresentableEquivalences.lean::QCat.categoricalEquivalences_iff_representable
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/ArrowFiberedUniqueness.lean::arrowFiberedUniqueness
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaConstruction.lean::commaHomEquiv
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/BrownFactorization.lean::representableEquivalence_iff_trivialFibration_brownProjection
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaClassification.lean::commaClassification
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/MappingSpace.lean::mappingSpace_isDiscrete
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaFiberedUniqueness.lean::commaFiberedUniqueness
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaFiberedTransport.lean::commaFiberedTransport
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/OplaxCommaEquivalence.lean::oplaxCommaMap_equivalenceOver
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/RightLiftingCommaCriterion.lean::rightLifting_isAbsKan_iff_commaSliceEquivalence_of_realization
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/LeftLiftingCommaCriterion.lean::leftLifting_isAbsKan_iff_commaSliceEquivalence_of_realization
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/FullyFaithfulComma.lean::fullyFaithfulCommaCriterion
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAbsoluteRightLifting.lean::mapRightLifting_isAbsKan
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/PullbackInvariance.lean::isRepresentableEquivalence_of_pullbackMap
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/ArrowFiberedUniqueness.lean::arrowFiberedUniqueness
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaConstruction.lean::commaHomEquiv
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/BrownFactorization.lean::representableEquivalence_iff_trivialFibration_brownProjection
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaClassification.lean::commaClassification
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/MappingSpace.lean::mappingSpace_isDiscrete
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaFiberedUniqueness.lean::commaFiberedUniqueness
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaFiberedTransport.lean::commaFiberedTransport
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/OplaxCommaEquivalence.lean::oplaxCommaMap_equivalenceOver
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RightLiftingCommaCriterion.lean::rightLifting_isAbsKan_iff_commaSliceEquivalence_of_realization
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/LeftLiftingCommaCriterion.lean::leftLifting_isAbsKan_iff_commaSliceEquivalence_of_realization
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/FullyFaithfulComma.lean::fullyFaithfulCommaCriterion
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CosmologicalAbsoluteRightLifting.lean::mapRightLifting_isAbsKan
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/PullbackInvariance.lean::isRepresentableEquivalence_of_pullbackMap
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/ArrowWeakUniversalProperty.lean::genericArrowPasting_isSmothering
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/InternalFullyFaithfulReflection.lean::isLimit_of_mapCone
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/InternalFullyFaithfulReflection.lean::isColimit_of_mapCocone
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalFullyFaithfulReflection.lean::isLimit_of_mapCone
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalFullyFaithfulReflection.lean::isColimit_of_mapCocone
   - external/lean-formalizations/LeanFormalizations/Quasicategories/BoundaryFactorization.lean::boundary_rlp_llp_eq_monomorphisms
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalTrivialFibrations.lean::categoricalFibrations_inf_categoricalEquivalences
   - external/lean-formalizations/LeanFormalizations/Quasicategories/Isofibrations.lean::coherentIso.homEquivVertices
@@ -832,6 +832,10 @@ For [Riehl–Verity, §§3.1.7–8](https://raw.githubusercontent.com/emilyriehl
 [Shared #1113](https://github.com/higher-category-formalization/lean-formalizations/pull/1113) identifies the two walking triangle fillers with the prescribed fillers of [#4292](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4292). In either direction the same two 2-simplices are retained. In any simplicially enriched ordinary category with quasicategorical homs between the two labels in both directions, these triangles exist exactly when the given arrows admit an adjunction with the prescribed unit and counit classes in the homotopy 2-category. In particular every enriched functor out of the walking adjunction induces such an adjunction, even when the two labels have the same image. Constructing a coherent extension still requires higher data.
 
 [Shared #1116](https://github.com/higher-category-formalization/lean-formalizations/pull/1116) extracts the next compatibility from any coherent family. In [the last diagram on p. 823](https://raw.githubusercontent.com/emilyriehl/emilyriehl.github.io/6465dc10f67e79a6025fd2508d0a6a3b32c830a2/files/adjunctions.pdf#page=22), the two tetrahedra ω and τ have exactly the same second face μ. Their other faces recover the two whiskered triangles, the degenerate counit and the two halves of the counit square. All choices are retained under arbitrary changes of parameter. Thus a prescribed pair of triangle fillers in the image must admit tetrahedra with a common face. The converse and the homotopy fibers remain open.
+
+[Shared #903](https://github.com/higher-category-formalization/lean-formalizations/pull/903) moved the RV-specific modules to the optional `RiehlVerity` target. Import `RiehlVerity` to access the combined library. Declaration namespaces are unchanged.
+
+[Shared #1118](https://github.com/higher-category-formalization/lean-formalizations/pull/1118) identifies compatible marked tetrahedra over two fixed triangle fillers with the vertices of [the joint extension space](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4311). The two full projections recover ω and τ, and the projection to the common face recovers μ. This bijection requires no fibrancy assumption. When the endomorphism hom carrying the counit is a quasicategory, the two horns admit compatible fillers exactly when the missing faces of any separate fillings lie in the same connected component of the space of triangles with fixed boundary. A coherent extension with the given triangles therefore forces this component test to pass. This comparison concerns vertices.
 
 [Shared #1096](https://github.com/higher-category-formalization/lean-formalizations/pull/1096) identifies the cuts of a walking arrow at internal signs and gives the unique factors at each cut. [Shared #1098](https://github.com/higher-category-formalization/lean-formalizations/pull/1098) recovers the unique preimage of a degeneracy from the omitted level. [Shared #1099](https://github.com/higher-category-formalization/lean-formalizations/pull/1099) computes each vertex by counting crossings. For consecutive subintervals, [Shared #1100](https://github.com/higher-category-formalization/lean-formalizations/pull/1100) proves that clipping the levels and keeping one copy of each run computes the actual simplicial restriction. [Shared #1102](https://github.com/higher-category-formalization/lean-formalizations/pull/1102) reconstructs a unique normal word from two compressed views exactly when their binary traces agree. To deduce the Segal comparison one still needs to relate the views to the interval cuts and check strict alternation and endpoints of the reconstructed word.
 
