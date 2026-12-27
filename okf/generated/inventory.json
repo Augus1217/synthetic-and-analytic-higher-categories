@@ -170355,8 +170355,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1452,
-      "lean_decl_count": 16213,
+      "lean_file_count": 1462,
+      "lean_decl_count": 16287,
       "rzk_files": [],
       "lean_files": [
         {
@@ -188133,6 +188133,50 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaCodomainLifting.lean",
+          "decls": [
+            "paste",
+            "square",
+            "paste_eq",
+            "component",
+            "component_factor",
+            "natural",
+            "upgrade_aux",
+            "upgrade",
+            "leg",
+            "leg_nat",
+            "leg_square",
+            "leg_name",
+            "down",
+            "proj",
+            "factor",
+            "invert",
+            "invert_aux",
+            "proj_iso",
+            "factor'",
+            "surj",
+            "endo",
+            "recover",
+            "name",
+            "lift",
+            "isIso",
+            "project",
+            "promote",
+            "named",
+            "exists_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaCodomainLiftingTests.lean",
+          "decls": [
+            "strictName",
+            "probe",
+            "obstruct",
+            "identity",
+            "cones"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaConstruction.lean",
           "decls": [
             "commaBaseMap",
@@ -189257,6 +189301,24 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean",
+          "decls": [
+            "fromTerminal",
+            "fromInitial",
+            "right_iff",
+            "left_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterionTests.lean",
+          "decls": [
+            "terminal",
+            "initial",
+            "identity",
+            "both"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedArrowRepresentativesTests.lean",
           "decls": [
             "point",
@@ -189795,6 +189857,27 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean",
+          "decls": [
+            "comp",
+            "equiv",
+            "pull",
+            "square",
+            "transposing",
+            "adjunction_iff",
+            "mapping"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunctionTests.lean",
+          "decls": [
+            "ordered",
+            "counit",
+            "identity",
+            "points"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/HomotopyCategoryAdjunction.lean",
           "decls": [
             "whiskeredAdjunction",
@@ -189977,6 +190060,22 @@
             "relative",
             "identity",
             "two"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/IdentityPullbacks.lean",
+          "decls": [
+            "pointIso",
+            "hasLimit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/IdentityPullbacksTests.lean",
+          "decls": [
+            "left",
+            "right",
+            "changeParameter",
+            "unique"
           ]
         },
         {
@@ -191527,6 +191626,31 @@
             "postcomposition_inverse_classes",
             "isRepresentableEquivalence_of_inverse",
             "isRepresentableEquivalence_iff_exists_inverse"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentationMaps.lean",
+          "decls": [
+            "right_factor",
+            "left_factor",
+            "probes",
+            "right_iff",
+            "left_iff",
+            "right",
+            "left",
+            "right_pasting",
+            "left_pasting",
+            "isIso_iff_right",
+            "isIso_iff_left"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentationMapsTests.lean",
+          "decls": [
+            "representatives",
+            "compare",
+            "identity",
+            "noninvertible"
           ]
         },
         {
