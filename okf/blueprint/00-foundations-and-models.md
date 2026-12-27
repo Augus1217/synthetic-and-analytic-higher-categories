@@ -432,6 +432,10 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/PostcompositionSpan.lean::sections
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/PostcompositionSpan.lean::span
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/PostcompositionSpan.lean::family
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/PostcompositionSpan.lean::fibered
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TensorCotensorAdjunction.lean::adjunction
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TensorCotensorAdjunction.lean::tensorMapping
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TensorCotensorAdjunction.lean::cotensorMapping
@@ -963,6 +967,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Definition 4.4.3](https://github.com/higher-category-formalization/lean-formalizations/pull/1283) uses a common zero object and chosen representatives of the point and copoint. Loops take the pullback of 0 → a ← 0 and suspension takes the pushout of 0 ← a → 0 when the corresponding family limit or colimit exists. The universal properties are equivalent to the slice criteria and restrict along every probe with the specified cells. The suspension–loops adjunction in 4.4.4 remains open.
 
 [Elements Definition 4.3.6 and Exercise 4.3.iii](https://github.com/higher-category-formalization/lean-formalizations/pull/1285) give the adjunction between tensoring and cotensoring by a simplicial weight. At elements, each operation separately identifies the relevant mapping space up to equivalence with the power of the original mapping space. Successive tensors by I and J compute the tensor by I × J, and likewise for cotensors. Both orders compare to the same chosen product solution. In particular, the composite tensor functor is left adjoint to the composite cotensor functor in the same order.
+
+[Elements Lemma 4.3.9](https://github.com/higher-category-formalization/lean-formalizations/pull/1287) realizes postcomposition by a family b ⇒ a as the composites of all sections of the left leg of a span over X × A. The left leg is a trivial fibration. The right leg is an isofibration and is trivial exactly for invertible cells. The fibered isomorphism class in the sliced cosmos agrees with the classification using both comma projections. This proof uses sliced Brown factorization. Identifying the apex with the specific triangle model in the printed proof remains separate.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 

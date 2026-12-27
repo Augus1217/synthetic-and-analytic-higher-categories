@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1530,
-      "lean_decl_count": 16824,
+      "lean_file_count": 1532,
+      "lean_decl_count": 16834,
       "rzk_files": [],
       "lean_files": [
         {
@@ -197674,6 +197674,26 @@
             "probes",
             "internalIdentity",
             "mixedIdentity"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/PostcompositionSpan.lean",
+          "decls": [
+            "sections",
+            "equivalence",
+            "span",
+            "family",
+            "sliceIso",
+            "pair_iff",
+            "changeLeg",
+            "fibered"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/PostcompositionSpanTests.lean",
+          "decls": [
+            "allRealizations",
+            "actualSection"
           ]
         },
         {
