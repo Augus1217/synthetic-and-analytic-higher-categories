@@ -158034,8 +158034,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1296,
-      "lean_decl_count": 14603,
+      "lean_file_count": 1298,
+      "lean_decl_count": 14609,
       "rzk_files": [],
       "lean_files": [
         {
@@ -176381,6 +176381,21 @@
             "i",
             "walkingArrow"
           ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FixedCounitEquivalence.lean",
+          "decls": [
+            "correctedUnit",
+            "correctedUnit_left_triangle",
+            "correctedUnit_right_triangle",
+            "exists_adjunction_with_counit_iff",
+            "adjointEquivalenceWithCounit",
+            "adjointEquivalenceWithCounit_counit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FixedCounitEquivalenceTests.lean",
+          "decls": []
         },
         {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FixedCounitFiber.lean",

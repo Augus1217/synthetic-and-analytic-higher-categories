@@ -10,7 +10,7 @@ tags:
   - complete-segal-spaces
   - infinity-cosmos
   - shott
-updated: "2026-12-26"
+updated: "2026-12-27"
 rzk_refs:
   - external/rzk-shott/src/simplicial-hott/05-segal-types.rzk.md::hom
   - external/rzk-shott/src/simplicial-hott/07-discrete.rzk.md::is-discrete
@@ -405,6 +405,10 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/MinimalAdjunction.lean::correctedCounit
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/MinimalAdjunction.lean::exists_adjunction_with_unit_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/MinimalAdjunction.lean::nonempty_adjunction_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/FixedCounitEquivalence.lean::correctedUnit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/FixedCounitEquivalence.lean::exists_adjunction_with_counit_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/FixedCounitEquivalence.lean::adjointEquivalenceWithCounit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/FixedCounitEquivalence.lean::adjointEquivalenceWithCounit_counit
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/SmotheringAdjunctions.lean::liftAdjunctionWithUnit
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/SmotheringAdjunctions.lean::liftAdjunctionWithCounit
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/SmotheringAdjunctions.lean::createsAdjunction
@@ -686,6 +690,7 @@ For covariant Yoneda, the organizational sHoTT pin `76c5b0c` retains the `09-yon
 | Lifting equivalences over a base | A smothering 2-functor between strict 2-categories, applied to h(K/B) → (hK)/B. | `IsSmotheringTwoFunctor.reflectsEquivalence`, `IsSmotheringTwoFunctor.createsEquivalence`, `Slice.exists_fiberedEquivalence` | Riehl–Verity 3.6.3 and 3.6.4(i) | An adjoint equivalence lifts with its specified image, even with the forward arrow fixed. For two strict triangles over B, the supplied invertible 2-cells lift on those same arrows without assuming the triangle identities. [Lean PR #547](https://github.com/higher-category-formalization/lean-formalizations/pull/547) |
 | Correcting an ambient inverse over B | A strict triangle between isofibrations over B, with any ambient equivalence inverse in hK. | `Slice.FiberedInverse`, `Slice.exists_fiberedInverse_of_adjunction`, `Slice.reflectsEquivalence` | Riehl–Verity 3.6.4(ii) and Exercise 3.6.i | The inverse can be replaced by an isomorphic map strictly over B. With the original forward arrow, the new inverse gives an equivalence in h(K/B) whose image is the constructed equivalence in (hK)/B. [Lean PR #548](https://github.com/higher-category-formalization/lean-formalizations/pull/548) |
 | Minimal adjunction data | Opposing 1-cells in a bicategory. | `MinimalAdjunction.correctedCounit`, `MinimalAdjunction.exists_adjunction_with_unit_iff`, `MinimalAdjunction.nonempty_adjunction_iff` | Riehl–Verity 2.1.11 | A proposed unit extends to an adjunction exactly when some candidate counit makes both triangle composites invertible. Correcting the counit preserves the unit, as needed for 3.6.7. [Lean PR #549](https://github.com/higher-category-formalization/lean-formalizations/pull/549) |
+| Prescribed counit | Opposing 1-cells in a bicategory. | `MinimalAdjunction.exists_adjunction_with_counit_iff`, `MinimalAdjunction.adjointEquivalenceWithCounit` | [Riehl–Verity 2.1.iii](https://raw.githubusercontent.com/emilyriehl/emilyriehl.github.io/6465dc10f67e79a6025fd2508d0a6a3b32c830a2/files/elements.pdf#page=61) | A fixed counit extends to an adjunction exactly when some unit makes both triangle composites invertible. When both supplied cells are invertible, correcting only the unit gives an adjoint equivalence with the original counit. [Shared #1124](https://github.com/higher-category-formalization/lean-formalizations/pull/1124) |
 | Lifting adjunctions | Smothering strict 2-functors, including the comparison h(K/B) → (hK)/B. | `IsSmotheringTwoFunctor.liftAdjunctionWithUnit`, `IsSmotheringTwoFunctor.liftAdjunctionWithCounit`, `IsSmotheringTwoFunctor.createsAdjunction`, `Slice.exists_fiberedAdjunction` | Riehl–Verity 3.6.7, Exercise 3.6.iii | Any target adjunction lifts. For fixed lifts of the arrows, either the unit or the counit may be prescribed. In particular, a slice adjunction lifts to a fibered adjunction on the same triangles. [Lean PR #552](https://github.com/higher-category-formalization/lean-formalizations/pull/552) |
 | Terminal elements over a base | An isofibration p in an ∞-cosmos, in particular a Reedy fibration of complete Segal spaces or a quasicategory isofibration. | `Slice.exists_fiberedTerminal`, `Slice.hasFiberedTerminal_iff`, `rowZero_hasFiberedTerminal_iff`, `coherentNerve_hasFiberedTerminal_iff` | Riehl–Verity 3.6.8–9 | A terminal element over the base exists exactly when p has a right adjoint with invertible counit. Zero row and coherent nerve preserve and reflect existence. [Lean PR #554](https://github.com/higher-category-formalization/lean-formalizations/pull/554) |
 | Adjunctions as absolute liftings | Opposing 1-cells in a bicategory, with a specified unit or counit. | `AbsoluteLiftingAdjunction.unit_iff_isAbsoluteLeftLift`, `AbsoluteLiftingAdjunction.counit_iff_isAbsoluteRightLift` | Riehl–Verity 2.3.7 | The specified cell extends to an adjunction exactly when it presents the corresponding absolute lifting of the identity. The universal property ranges over every parameter object and arrow. [Lean PR #555](https://github.com/higher-category-formalization/lean-formalizations/pull/555) |
