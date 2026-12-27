@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Book #2470](https://github.com/higher-category-formalization/higher-topos-theory/pull/2470) at 8e34bba9. Five handoffs add Wieland attachment results, partial straightening and local model comparisons and a pointwise obstruction for A.3.1.9. Ledger statuses are unchanged.
+
 - 2026-12-27 - Mounted [Shared #1283](https://github.com/higher-category-formalization/lean-formalizations/pull/1283) at b005f7e4e2e9. [Elements Definition 4.4.3](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4912) defines loops and suspension for pointed presentations and proves the two universal properties restrict to arbitrary parameters.
 
 - 2026-12-27 - Mounted [Shared #1282](https://github.com/higher-category-formalization/lean-formalizations/pull/1282) at 09688841ebc5. [Cisinski (3.7.7.5)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4892) proves existence of a section of the actual spine restriction and composes any such section with the long edge on arbitrary simplicial families. The component comparison (3.7.7.6) remains planned.
