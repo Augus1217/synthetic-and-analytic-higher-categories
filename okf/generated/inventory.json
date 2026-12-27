@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1544,
-      "lean_decl_count": 16915,
+      "lean_file_count": 1546,
+      "lean_decl_count": 16936,
       "rzk_files": [],
       "lean_files": [
         {
@@ -199318,6 +199318,37 @@
             "F",
             "R",
             "walking"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposePullback.lean",
+          "decls": [
+            "cospan",
+            "IsPullbackFamily",
+            "test",
+            "test_comp",
+            "criterion",
+            "stable",
+            "row",
+            "column",
+            "corner",
+            "mono",
+            "swap",
+            "swap_swap",
+            "square",
+            "twice",
+            "ff",
+            "forward",
+            "transpose"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposePullbackTests.lean",
+          "decls": [
+            "fibration",
+            "edges",
+            "probes",
+            "terminal"
           ]
         },
         {
