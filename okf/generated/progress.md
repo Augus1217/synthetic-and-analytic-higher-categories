@@ -15,7 +15,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 | Priority | Evidence | Next steps |
 | --- | --- | --- |
 | **[Synthetic mathematics](../blueprint/synthetic-proof-transfer.md)** | State the construction, hypotheses and scope of each result | Select work by its independent mathematical purpose |
-| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580)) | Book ledger, 1,517 proved · 60 reused / 1,730 · 62 refuted at [`b796a3e`](https://github.com/higher-category-formalization/higher-topos-theory/blob/b796a3e00251b97ff9a7bd0acb0d1705190ab941/docs/ledger.csv) | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
+| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580)) | Book ledger, 1,517 proved · 60 reused / 1,730 · 62 refuted at [`eeaa357`](https://github.com/higher-category-formalization/higher-topos-theory/blob/eeaa357c8275d90eaea4c638c414d7d46e9d4ec3/docs/ledger.csv) | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
 
 ## Paused tracks
 
@@ -45,7 +45,7 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 ![HTT ledger coverage over time, with and without reuse](htt.svg)
 
-1,517 proved · 60 reused · 62 refuted · [HTT ledger at `b796a3e`](https://github.com/higher-category-formalization/higher-topos-theory/blob/b796a3e00251b97ff9a7bd0acb0d1705190ab941/docs/ledger.csv)
+1,517 proved · 60 reused · 62 refuted · [HTT ledger at `eeaa357`](https://github.com/higher-category-formalization/higher-topos-theory/blob/eeaa357c8275d90eaea4c638c414d7d46e9d4ec3/docs/ledger.csv)
 
 <details>
 <summary>Coverage by chapter and appendix</summary>
