@@ -432,6 +432,15 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RestrictionCylinder.lean::ends
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RestrictionCylinder.lean::square
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RestrictionCylinder.lean::comparison
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RestrictionCylinder.lean::comparison_base
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RestrictionCylinder.lean::comparison_tip
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RestrictionCylinder.lean::comparison_prism
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RestrictionCylinder.lean::read_prism
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RestrictionCylinder.lean::named
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RestrictionCylinder.lean::project
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposePullback.lean::identityLift_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/PullbackUnit.lean::absolute_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/PullbackUnit.lean::iff_isIso
@@ -1029,6 +1038,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Exercise 4.2.i](https://github.com/higher-category-formalization/lean-formalizations/pull/1296) computes the ordered join of Δ[m] and Δ[n] as Δ[m+n+1]. In the fat join each mixed k-simplex retains two full ordinal maps and a surjection from [k] to [1]. Restriction keeps both labels until the time map becomes constant, then selects the corresponding endpoint. Retractions onto the two ordinal blocks and the join color give a section of the comparison that respects both ends. A section alone does not establish categorical equivalence.
 
 [Elements Exercise 4.3.v](https://github.com/higher-category-formalization/lean-formalizations/pull/1297) detects pullbacks by the unit of the adjunction between cospan restriction and right extension. A family d of squares is a pullback family exactly when the unit at d is invertible. Transposition turns the absolute lifting tests into postcomposition with components of the unit. The identity parameter detects invertibility by Yoneda. Given pullbacks for every family of cospans in the square formulation of 4.3.8, the identity family supplies the right adjoint.
+
+[Elements Example 3.6.15](https://github.com/higher-category-formalization/lean-formalizations/pull/1298) represents the left comma object of cotensor restriction by the cotensor with the mapping cylinder. Attaching the codomain to the source end gives the displayed pushout and the dual pullback. A single parameterized diagram encodes the given absolute right lift and its natural transformation. Projection recovers an absolute lift with that diagram’s own cell.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 

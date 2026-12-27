@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1552,
-      "lean_decl_count": 16987,
+      "lean_file_count": 1554,
+      "lean_decl_count": 17017,
       "rzk_files": [],
       "lean_files": [
         {
@@ -195769,11 +195769,11 @@
             "cylinder",
             "cylinder_bijective",
             "endpoint",
+            "cylinder_pre",
             "left_iff",
             "right_iff",
             "glue",
             "glue_bijective",
-            "cylinder_pre",
             "family",
             "family_pre",
             "comparison",
@@ -198317,6 +198317,46 @@
             "compare",
             "identity",
             "noninvertible"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RestrictionCylinder.lean",
+          "decls": [
+            "shape",
+            "base",
+            "prism",
+            "tip",
+            "ends",
+            "family_restrict",
+            "unroll",
+            "unroll_apply",
+            "cylinderIso",
+            "endpoint_eq",
+            "small",
+            "square",
+            "other",
+            "comparison",
+            "comparison_prism",
+            "comparison_base",
+            "comparison_tip",
+            "read_prism",
+            "identity_cell",
+            "transfer",
+            "back_base",
+            "back_tip",
+            "read",
+            "cell",
+            "named",
+            "projected",
+            "project"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RestrictionCylinderTests.lean",
+          "decls": [
+            "glue",
+            "encode",
+            "recover"
           ]
         },
         {

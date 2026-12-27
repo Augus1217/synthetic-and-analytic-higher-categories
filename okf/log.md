@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1298](https://github.com/higher-category-formalization/lean-formalizations/pull/1298) at a4e5ca0606fe. [Elements Example 3.6.15](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4943) identifies the mapping cylinder representation of cotensor restriction and transports absolute lifts in both directions.
+
 - 2026-12-27 - Mounted [Shared #1297](https://github.com/higher-category-formalization/lean-formalizations/pull/1297) at f8a3ff6f7f33. [Elements Exercise 4.3.v](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4941) detects pullback families by the unit and constructs the adjunction from a universal pullback square over the cospan object.
 
 - 2026-12-27 - Mounted [Shared #1296](https://github.com/higher-category-formalization/lean-formalizations/pull/1296) at c1470e9fe7aa. [Elements Exercise 4.2.i](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4939) computes both joins of standard simplices and splits the canonical comparison over the interval with both endpoints fixed.
