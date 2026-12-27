@@ -422,6 +422,16 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/SlicedCosmos.lean::sliced
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/CoherentEquivalence.lean::equivalence_criteria
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/RightCommaClassification.lean::rightCommaClassification
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentationMaps.lean::right
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentationMaps.lean::left
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/IdentityPullbacks.lean::hasLimit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaCodomainLifting.lean::exists_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaCodomainLifting.lean::named
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaCodomainLifting.lean::isIso
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::right_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCones.lean::hasLimit_iff_terminalCone
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCones.lean::hasColimit_iff_initialCocone
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCones.lean::isLimit_of_terminalCone
@@ -899,6 +909,10 @@ For [Elements 4.3.1](https://github.com/higher-category-formalization/lean-forma
 By [Elements 3.5.12 and 3.6.10](https://github.com/higher-category-formalization/lean-formalizations/pull/1241), a comma category for B → A ← C is right representable exactly when its projection to C admits a right adjoint with invertible counit. Equivalently it has a terminal element over C. The other projection of the section gives the representing functor C → B, and the restricted comma cell exhibits the absolute right lifting.
 
 For [Elements 4.3.2–3](https://github.com/higher-category-formalization/lean-formalizations/pull/1242), a diagram has a limit precisely when its category of cones has a terminal element. A colimit corresponds to an initial element in the category of cocones. Each selected point supplies its own universal cell. For a family, terminality and initiality are taken in the enriched slice over the parameter object. These criteria cover simplicial and internal diagram shapes.
+
+[Elements 3.6.14 and 4.1.3, 4.1.4 and 4.1.6](https://github.com/higher-category-formalization/lean-formalizations/pull/1253) connect these criteria to adjunctions. A functor f from B to A admits a right adjoint exactly when f ↓ A has a terminal element over A. Dually, an initial element of A ↓ f over A gives a left adjoint and conversely. An adjunction induces equivalences of comma objects over every pair of generalized elements. Specializing to points gives the forward comparison of internal mapping spaces. Detection from points alone remains open here.
+
+An absolute right lifting through f can be named as a lifting through the codomain projection of f ↓ A with identity comparison. Conversely, the comparison of any such lifting is invertible, and projection to B recovers an absolute lifting through f. For the diagonal this applies to the comma model of cones. Identifying the projection with restriction from a simplicial join is a separate step.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
