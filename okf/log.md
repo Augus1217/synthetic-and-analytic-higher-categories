@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1292](https://github.com/higher-category-formalization/lean-formalizations/pull/1292) at 840c9921be71. [Elements Exercise 4.1.ii](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4886) proves naturality of the transposing equivalence with respect to mates, with a fibered isomorphism over the product.
+
 - 2026-12-27 - Mounted [Shared #1291](https://github.com/higher-category-formalization/lean-formalizations/pull/1291) at 3b08c3695f1f. [Elements Definition 1.3.10](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4893) gives a criterion independent of the chosen terminal object for the underlying quasicategory functor to be a cosmological biequivalence.
 
 - 2026-12-27 - Mounted [Shared #1290](https://github.com/higher-category-formalization/lean-formalizations/pull/1290) at a7f7eedc6532. [Elements Exercise 4.3.iv](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4891) proves contractibility of mapping spaces into terminal elements and transports their chosen centers and coherent contractions under cosmological functors.

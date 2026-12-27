@@ -432,6 +432,11 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposeMateSquare.lean::transpose
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposeMateSquare.lean::naturality
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposeMateSquare.lean::transposing
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposeMateSquare.lean::square
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposeMateSquare.lean::exists_square
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/UnderlyingQuasicategory.lean::representableCosmological
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/UnderlyingQuasicategory.lean::IsCosmosOfInfinityOneCategories
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/UnderlyingQuasicategory.lean::representableCosmological_iff_of_iso
@@ -989,6 +994,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Exercise 4.3.iv](https://github.com/higher-category-formalization/lean-formalizations/pull/1290) shows that the mapping space from any element a to a terminal element t is contractible. For any family of sources the corresponding projection is a trivial fibration. Every chosen center supports a coherent contraction. Under a cosmological functor, the center and the path are transported by the comma and cotensor comparisons. The zero-row and coherent-nerve tests check both equations in the CSS and qCat models. This gives no strict round-trip identity.
 
 [Elements Definition 1.3.10](https://github.com/higher-category-formalization/lean-formalizations/pull/1291) tests whether an ∞-cosmos models (∞,1)-categories by asking whether the underlying quasicategory functor is a cosmological biequivalence. For any probe X, Fun(X,−) is cosmological. When X is terminal, replacing it by another terminal object preserves and reflects both local equivalence and essential surjectivity. The quasicategory cosmos satisfies both. Proposition 1.3.4 still requires both constructions on slices.
+
+[Elements Exercise 4.1.ii](https://github.com/higher-category-formalization/lean-formalizations/pull/1292) compares two specified adjunctions f ⊣ u and f′ ⊣ u′. Given α from f′ to f, precomposing by α and transposing with the second unit is naturally isomorphic over A × B to transposing with the first unit and postcomposing by the mate from u to u′. Both vertical maps are equivalences. This works even for noninvertible α and for arbitrary representatives in the prescribed classes.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
