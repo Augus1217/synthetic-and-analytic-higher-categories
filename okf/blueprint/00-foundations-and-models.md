@@ -432,6 +432,13 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalConeProjection.lean::hasLimit_iff_projection
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalConeProjection.lean::projection_isIso
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalConeProjection.lean::projection_strict
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalConeProjection.lean::limits_iff_fiberedTerminal
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalConeProjection.lean::allLimits_iff_adjoint
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalConeProjection.lean::colimits_iff_fiberedInitial
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalConeProjection.lean::allColimits_iff_adjoint
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/RestrictionCylinder.lean::ends
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/RestrictionCylinder.lean::square
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/RestrictionCylinder.lean::comparison
@@ -1040,6 +1047,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Exercise 4.3.v](https://github.com/higher-category-formalization/lean-formalizations/pull/1297) detects pullbacks by the unit of the adjunction between cospan restriction and right extension. A family d of squares is a pullback family exactly when the unit at d is invertible. Transposition turns the absolute lifting tests into postcomposition with components of the unit. The identity parameter detects invertibility by Yoneda. Given pullbacks for every family of cospans in the square formulation of 4.3.8, the identity family supplies the right adjoint.
 
 [Elements Example 3.6.15](https://github.com/higher-category-formalization/lean-formalizations/pull/1298) represents the left comma object of cotensor restriction by the cotensor with the mapping cylinder. Attaching the codomain to the source end gives the displayed pushout and the dual pullback. A single parameterized diagram encodes the given absolute right lift and its natural transformation. Projection recovers an absolute lift with that diagram’s own cell.
+
+[Elements Exercise 4.3.ii](https://github.com/higher-category-formalization/lean-formalizations/pull/1299) treats diagrams indexed by an internal ∞-category in a cartesian closed ∞-cosmos. A family admits a limit exactly when it lifts absolutely through the projection from cones. Every lifting cell is invertible and the lift can be made strict up to isomorphism of lifts. All limits and colimits of this shape correspond to fibered right and left adjoints over the internal diagram object.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
