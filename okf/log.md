@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1274](https://github.com/higher-category-formalization/lean-formalizations/pull/1274) at ee0c821b1cc1. [Elements Exercises 3.6.iv and 4.3.i](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4890) relate preservation of absolute right liftings to comma squares and construct pointwise limits in diagram objects.
+
 - 2026-12-27 - Mounted [Book #2468](https://github.com/higher-category-formalization/higher-topos-theory/pull/2468) at 3aa535c4. The 53 reviewed inputs include the native enlarged model for [HTT A.3.6.18](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3707). The printed variance in 6.3.4.10 is refuted. The 6.3.6.9 groupoid comparison remains on hold.
 
 - 2026-12-27 - Mounted [Shared #1256](https://github.com/higher-category-formalization/lean-formalizations/pull/1256) at c4d132b3. [Elements 2.2.4, 2.2.i, 4.1.i and 4.3.13](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4883) detect initial elements in all functor quasicategories and characterize initial and terminal elements by the corresponding comma projections.
