@@ -170,11 +170,11 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 27, 2026, 08:32 JST*
+*Updated Dec 27, 2026, 09:34 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub / documentation and reproducibility | [Blueprint navigation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4092) and [reproducible citation snapshot](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4106) merged. | [Keima](https://github.com/Yonoha) |
+| Hub / documentation and reproducibility | [Blueprint navigation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4092) and [reproducible citation snapshot](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4106) merged; the generated formalization dashboard and work queues refreshed after reconciliation. | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 | Shared Lean / right fibrations and section spaces | Ordinary localizations, derived slice adjunctions, proper base change, smoothness, right-cofinality and [weak-equivalence detection](https://github.com/higher-category-formalization/lean-formalizations/pull/944) mounted; [functorial strict section spaces](https://github.com/higher-category-formalization/lean-formalizations/pull/836) merged and used in the section-map criterion. | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 | Directed type theory / enriched adjunction witnesses | Walking adjunction computad and prescribed triangles mounted; [marked tetrahedra and common face](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4641) and [joint extension space vertex comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4654) mounted. Coherent extension sufficiency and full witness fibers remain open. | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 | Shared Lean / Cisinski quasicategories and slices | Relative overcategory targets, arbitrary point-overcategory identity, conservative isofibration and point-contraction rectification merged; [relative internal-Hom core pullback](https://github.com/higher-category-formalization/lean-formalizations/pull/1032) mounted. | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
