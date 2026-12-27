@@ -432,6 +432,11 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentableInitial.lean::constant
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentableInitial.lean::unique
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentableInitial.lean::iff_representably
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaPointCriterion.lean::terminal_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaPointCriterion.lean::initial_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCones.lean::hasLimit_iff_terminalCone
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCones.lean::hasColimit_iff_initialCocone
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCones.lean::isLimit_of_terminalCone
@@ -913,6 +918,8 @@ For [Elements 4.3.2–3](https://github.com/higher-category-formalization/lean-f
 [Elements 3.6.14 and 4.1.3, 4.1.4 and 4.1.6](https://github.com/higher-category-formalization/lean-formalizations/pull/1253) connect these criteria to adjunctions. A functor f from B to A admits a right adjoint exactly when f ↓ A has a terminal element over A. Dually, an initial element of A ↓ f over A gives a left adjoint and conversely. An adjunction induces equivalences of comma objects over every pair of generalized elements. Specializing to points gives the forward comparison of internal mapping spaces. Detection from points alone remains open here.
 
 An absolute right lifting through f can be named as a lifting through the codomain projection of f ↓ A with identity comparison. Conversely, the comparison of any such lifting is invertible, and projection to B recovers an absolute lifting through f. For the diagonal this applies to the comma model of cones. Identifying the projection with restriction from a simplicial join is a separate step.
+
+[Elements 2.2.4, 2.2.i, 4.1.i and 4.3.13](https://github.com/higher-category-formalization/lean-formalizations/pull/1256) give two tests for initiality in an arbitrary ∞-cosmos. A point a of A is initial precisely when the constant at a is initial in Fun(X,A) for every X. The reverse implication evaluates at the simplicial unit to recover the unique 2-cell to each generalized element. Equivalently, the codomain projection a ↓ A → A is a trivial fibration. For terminality the corresponding test uses the domain projection A ↓ a → A. The comparison with the ordinary join slice in 4.3.14 is separate.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
