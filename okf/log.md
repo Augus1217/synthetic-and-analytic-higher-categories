@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1120](https://github.com/higher-category-formalization/lean-formalizations/pull/1120) at 94f30183. Cisinski 1.3.3 lifts Eilenberg–Zilber structures and representable boundaries to categories of elements. [Track 02](blueprint/02-fibrations-and-straightening.md) records the slice prerequisite.
+
 - 2026-12-27 - Mounted [Shared #1124](https://github.com/higher-category-formalization/lean-formalizations/pull/1124) at 0849345a. Riehl–Verity Exercise 2.1.iii gives an adjoint equivalence with the prescribed counit by correcting only the unit ([#4695](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4695)).
 
 - 2026-12-26 - Mounted [Shared #1118](https://github.com/higher-category-formalization/lean-formalizations/pull/1118) at e1686764. Updated current Blueprint paths after the optional RV library split in [Shared #903](https://github.com/higher-category-formalization/lean-formalizations/pull/903). [The marked tetrahedra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4642#issuecomment-8103260360) correspond to the vertices of the joint extension space over both chosen triangles. No numbered coverage changed.

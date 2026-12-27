@@ -158034,8 +158034,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1298,
-      "lean_decl_count": 14609,
+      "lean_file_count": 1299,
+      "lean_decl_count": 14616,
       "rzk_files": [],
       "lean_files": [
         {
@@ -158407,6 +158407,18 @@
             "negative_of_not_mem_range",
             "relativeCellAttach_injective_on_complement",
             "isPushout_relativeCellAttach"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberCostructuredArrow.lean",
+          "decls": [
+            "identity_of_left_identity",
+            "sectionOfLeft",
+            "isSplitEpi_iff_left",
+            "projectFactorization",
+            "liftFactorization",
+            "factorization_eq_of_components",
+            "liftFactorization_project"
           ]
         },
         {
