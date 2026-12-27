@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1286](https://github.com/higher-category-formalization/lean-formalizations/pull/1286) at 44be0bc398dc. [Cisinski (3.7.7.6)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4895) identifies the actual long-edge map on components with chronological homotopy-category composition for every section of the fixed-vertex spine restriction.
+
 - 2026-12-27 - Mounted [Shared #1298](https://github.com/higher-category-formalization/lean-formalizations/pull/1298) at a4e5ca0606fe. [Elements Example 3.6.15](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4943) identifies the mapping cylinder representation of cotensor restriction and transports absolute lifts in both directions.
 
 - 2026-12-27 - Mounted [Shared #1297](https://github.com/higher-category-formalization/lean-formalizations/pull/1297) at f8a3ff6f7f33. [Elements Exercise 4.3.v](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4941) detects pullback families by the unit and constructs the adjunction from a universal pullback square over the cospan object.
