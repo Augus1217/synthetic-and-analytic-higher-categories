@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1240](https://github.com/higher-category-formalization/lean-formalizations/pull/1240) at 0389553f. Cisinski Corollary 3.7.6 proves the actual relative and absolute spine internal-Hom comparisons are trivial fibrations. The two relative projection equations give the original restriction and postcomposition.
+
 - 2026-12-27 - Mounted [Shared #1239](https://github.com/higher-category-formalization/lean-formalizations/pull/1239) at bd36eb98. [Elements 4.3.1](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4858) now characterizes limits and colimits of families by representability of cones and cocones, with arbitrary changes of parameter.
 
 - 2026-12-27 - Mounted [Shared #1238](https://github.com/higher-category-formalization/lean-formalizations/pull/1238) at 8300a000. Cisinski Proposition 3.7.4 proves that each actual finite-spine inclusion in dimension at least two is inner anodyne and a weak categorical equivalence. [The internal Hom comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4850) uses this inclusion.
