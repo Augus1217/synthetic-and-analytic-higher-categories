@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1528,
-      "lean_decl_count": 16810,
+      "lean_file_count": 1530,
+      "lean_decl_count": 16824,
       "rzk_files": [],
       "lean_files": [
         {
@@ -180701,6 +180701,13 @@
             "categoricalLocalizationHomEquiv_map",
             "categoricalLocalizationHomEquiv_pre",
             "categoricalLocalizationHomEquiv_post"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalPostcompositionCoreCriterion.lean",
+          "decls": [
+            "categoricalEquivalences_iff_weakHomotopyEquivalences_core_ihom",
+            "categoricalEquivalences_postcomposition_criteria"
           ]
         },
         {
@@ -189446,6 +189453,23 @@
             "allSame",
             "pair",
             "first"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialLoopSpaces.lean",
+          "decls": [
+            "loopSpace",
+            "loopBasepoint",
+            "loopBasepoint_edge",
+            "loopSpace_kan",
+            "iteratedLoop",
+            "iteratedLoop_kan",
+            "homotopyGroup",
+            "homotopyGroupEquiv",
+            "endomorphismEquivOppositeAut",
+            "homotopyGroupAut",
+            "homotopyGroupEquiv_mul",
+            "homotopyGroup_one_eq_basepoint"
           ]
         },
         {
