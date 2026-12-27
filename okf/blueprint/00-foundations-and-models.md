@@ -409,6 +409,25 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FixedCounitEquivalence.lean::exists_adjunction_with_counit_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FixedCounitEquivalence.lean::adjointEquivalenceWithCounit
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FixedCounitEquivalence.lean::adjointEquivalenceWithCounit_counit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/JointProjectionFibers.lean::unit_bijective
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/JointProjectionFibers.lean::counit_bijective
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/JointProjectionFibers.lean::fibrations
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/JointProjectionFibers.lean::atUnit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/JointProjectionFibers.lean::atCounit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/JointProjectionFibers.lean::compareUnit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/JointProjectionFibers.lean::compareCounit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/JointRepresentativeTransport.lean::joint
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/JointTransportDescent.lean::joint_components
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CoherentJointRestriction.lean::restriction_post
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/SlicedCosmos.lean::sliced
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CoherentEquivalence.lean::equivalence_criteria
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RightCommaClassification.lean::rightCommaClassification
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RightCommaClassification.lean::adjunction_iff_commaEquivalence
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/RightCommaClassification.lean::transposingEquivalence_pastedCell
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AdjunctionComponentUniversality.lean::terminal_counit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AdjunctionComponentUniversality.lean::initial_unit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/DirectLimitTransposition.lean::isLimit_mapRightAdjoint
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/DirectLimitTransposition.lean::isColimit_mapLeftAdjoint
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/SmotheringAdjunctions.lean::liftAdjunctionWithUnit
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/SmotheringAdjunctions.lean::liftAdjunctionWithCounit
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/SmotheringAdjunctions.lean::createsAdjunction
@@ -820,6 +839,12 @@ For CSS → qCat, [Shared #1018](https://github.com/higher-category-formalizatio
 
 For eligible unit and counit representatives, let W be the space of paths from the selected counit to the given one. [Shared #1070](https://github.com/higher-category-formalization/lean-formalizations/pull/1070) compares the finite restriction to the diagonal W → W × W, allowing W to be empty. The right coordinate can be chosen freely among equivalences. The left coordinate is induced. For prescribed triangles [Shared #1071](https://github.com/higher-category-formalization/lean-formalizations/pull/1071) identifies the space of extensions with a path space between the resulting two points of W up to simplicial homotopy equivalence. [Shared #1073](https://github.com/higher-category-formalization/lean-formalizations/pull/1073) compares W across models even for independently chosen sections. The coherent nerve gives equivalences and row zero gives lifts against all monomorphisms.
 
+#### Comparing fixed unit and counit representatives
+
+For a fixed pair of opposing arrows, take the space of compatible pairs of unit and counit representatives. [Both projections](https://github.com/higher-category-formalization/lean-formalizations/pull/1228) to the eligible spaces are Kan fibrations and give bijections on connected components. Fix a unit. The strict fiber is the entire matching component of the counit space. Fixing a counit gives the dual statement. Both the zero-row and coherent-nerve comparisons on these fibers admit simplicial homotopy inverses. Contractibility of the individual fibers remains a separate question.
+
+[Changing the two arrows by isomorphisms](https://github.com/higher-category-formalization/lean-formalizations/pull/1205) gives transport on the joint space. Once source transport is given, the [space of choices](https://github.com/higher-category-formalization/lean-formalizations/pull/1209) of target transport **together with** a comparison homotopy is contractible. A [coherent adjunction family restricts](https://github.com/higher-category-formalization/lean-formalizations/pull/1146) to compatible pairs. The extension problem for prescribed pairs remains open. All these results are in Lean. They supply no additional interpretation of Rzk proofs.
+
 #### Toward the walking adjunction
 
 For fixed object labels, [Shared #1074](https://github.com/higher-category-formalization/lean-formalizations/pull/1074) gives the comparison for attaching a single enriched cell while the source family and target diagram both vary. [Shared #1076](https://github.com/higher-category-formalization/lean-formalizations/pull/1076) treats simultaneous attachments, including repeated labels. [Shared #1078](https://github.com/higher-category-formalization/lean-formalizations/pull/1078) extends a prescribed bottom lift through continuous well-ordered compositions when every successor admits the required lifts.
@@ -853,6 +878,8 @@ Pulling the interval cotensor back along the ordered pair of functors constructs
 In any ∞-cosmos, the identity cospan recovers the arrow object. The induced comma map is an equivalence, isofibration or trivial fibration when the three vertical maps of a strictly commuting cospan comparison have that property ([Elements 3.4.4–5](https://github.com/higher-category-formalization/lean-formalizations/pull/648)). The weak universal property [classifies span maps](https://github.com/higher-category-formalization/lean-formalizations/pull/651) up to isomorphism over both legs by their pasted 2-cells. The comma object of two elements is [discrete](https://github.com/higher-category-formalization/lean-formalizations/pull/656) in the sense that all its representables are Kan. For isofibrations over C × B, the weak comma property gives [uniqueness up to fibered equivalence](https://github.com/higher-category-formalization/lean-formalizations/pull/657) and [transports along such equivalences](https://github.com/higher-category-formalization/lean-formalizations/pull/659).
 
 [Brown factorization](https://github.com/higher-category-formalization/lean-formalizations/pull/664) (Elements 1.2.19) uses the walking isomorphism and stability of trivial fibrations under arbitrary pullback. Every functor factors as an equivalence followed by an isofibration, which is trivial exactly when the original functor is an equivalence. This [rectifies pseudo-commuting cospans](https://github.com/higher-category-formalization/lean-formalizations/pull/670). Oplax comma maps compose up to fibered isomorphism. With three vertical equivalences and invertible comparison cells, every realization of the prescribed paste is an equivalence. The chosen comparison lies over r × q in projection order (p₁,p₀) ([Exercises 3.4.ii–iv](https://github.com/higher-category-formalization/lean-formalizations/pull/672)).
+
+[The sliced ∞-cosmos](https://github.com/higher-category-formalization/lean-formalizations/pull/1206) of isofibrations over an arbitrary base satisfies the full cosmos axioms. [Elements 3.5.8 and 4.1.1–2](https://github.com/higher-category-formalization/lean-formalizations/pull/1181) classify maps out of a right representation up to fibered isomorphism. A prescribed pair admits an adjunction exactly when the left and right comma representations are equivalent over their common base. The counit comparison acts by taking mates. The [components of the unit and counit](https://github.com/higher-category-formalization/lean-formalizations/pull/1213) are respectively initial and terminal in the corresponding comma objects. [Direct transposition](https://github.com/higher-category-formalization/lean-formalizations/pull/1145) proves preservation of limits by right adjoints and colimits by left adjoints, including internal shapes in a cartesian closed cosmos.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 

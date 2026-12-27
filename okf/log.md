@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1237](https://github.com/higher-category-formalization/lean-formalizations/pull/1237) at 33d6a54e. The [RV integration](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4844#issuecomment-8121756986) classifies adjunctions by comma representations, proves adjoint preservation of limits and colimits, and compares strict fibers of compatible unit and counit representatives in CSS and qCat.
+
 - 2026-12-27 - Mounted [Shared #1236](https://github.com/higher-category-formalization/lean-formalizations/pull/1236) at 7d8dc13e. Cisinski §§3.6.8, 3.7.1–3.7.3 and 3.7.5 cover restriction tests for categorical equivalences, fixed-endpoint mapping spaces and their components, the finite spine, and generalized inner horns. The spine's inner-anodyne inclusion (§3.7.4) remains a separate work unit.
 
 - 2026-12-27 - Mounted [Book #2463](https://github.com/higher-category-formalization/higher-topos-theory/pull/2463) at b796a3e0 with eleven reviewed follow-ups. Four shared ledger rows remain planned. [Book #2294](https://github.com/higher-category-formalization/higher-topos-theory/pull/2294#issuecomment-8120783929) awaits isolation of the competing category instance on Bool.
