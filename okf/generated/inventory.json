@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1524,
-      "lean_decl_count": 16771,
+      "lean_file_count": 1528,
+      "lean_decl_count": 16810,
       "rzk_files": [],
       "lean_files": [
         {
@@ -194275,6 +194275,43 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/AssociativePowers.lean",
+          "decls": [
+            "flat",
+            "flat_comp",
+            "flat_constant",
+            "flatten",
+            "L",
+            "R",
+            "L.paste",
+            "R.paste",
+            "L.extend",
+            "R.extend",
+            "L.unique",
+            "R.unique",
+            "diag",
+            "L.power",
+            "R.power",
+            "L.product",
+            "R.product",
+            "tensorProduct",
+            "cotensorProduct",
+            "tensors",
+            "cotensors"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/AssociativePowersTests.lean",
+          "decls": [
+            "applyL",
+            "applyR",
+            "tensorFunctors",
+            "cotensorFunctors",
+            "three",
+            "cothree"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/BasedAdjunctionTransposes.lean",
           "decls": [
             "point_image",
@@ -198965,6 +199002,28 @@
             "relative",
             "graph",
             "inhabited"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TensorCotensorAdjunction.lean",
+          "decls": [
+            "comparisons",
+            "adjunction",
+            "leg",
+            "power",
+            "tensor",
+            "cotensor",
+            "tensorMapping",
+            "cotensorMapping"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TensorCotensorAdjunctionTests.lean",
+          "decls": [
+            "left",
+            "right",
+            "pair",
+            "terminal"
           ]
         },
         {
