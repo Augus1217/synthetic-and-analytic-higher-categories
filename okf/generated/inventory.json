@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1554,
-      "lean_decl_count": 17017,
+      "lean_file_count": 1555,
+      "lean_decl_count": 17037,
       "rzk_files": [],
       "lean_files": [
         {
@@ -184029,6 +184029,31 @@
             "fixedVertexLongEdge_inclusion",
             "fixedVertexLongEdge_point",
             "fixedVertexLongEdge_cylinder"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FixedVertexSpineComponents.lean",
+          "decls": [
+            "orderedVertex",
+            "orderedEdge",
+            "orderedEdge_refl",
+            "orderedTriangle",
+            "simplexDiagram",
+            "orderedEdge_comp",
+            "orderedEdge_comp_at",
+            "unitHomEquiv_symm_comp",
+            "eval_uncurry'_vertex",
+            "finiteProductComponentsEquiv",
+            "finiteProductComponentsEquiv_apply",
+            "ambientSimplex",
+            "ambientSimplex_vertex",
+            "simplexLongEdge_yoneda",
+            "spineInclusion_yoneda",
+            "compositionOfSection_vertex",
+            "consecutiveEdge_vertex",
+            "spineComponentsEquiv",
+            "spineComponentsEquiv_apply",
+            "compositionOfSection_components"
           ]
         },
         {
