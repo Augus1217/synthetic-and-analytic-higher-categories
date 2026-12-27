@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1540,
-      "lean_decl_count": 16876,
+      "lean_file_count": 1542,
+      "lean_decl_count": 16892,
       "rzk_files": [],
       "lean_files": [
         {
@@ -199292,6 +199292,32 @@
             "A",
             "i",
             "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposeMateSquare.lean",
+          "decls": [
+            "factor",
+            "transpose",
+            "postcompose",
+            "naturality",
+            "lift",
+            "component",
+            "square",
+            "transposing",
+            "exists_square"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposeMateSquareTests.lean",
+          "decls": [
+            "noninvertible",
+            "noninvertible_mate",
+            "K",
+            "J",
+            "F",
+            "R",
+            "walking"
           ]
         },
         {
