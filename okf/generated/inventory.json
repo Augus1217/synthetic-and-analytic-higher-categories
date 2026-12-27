@@ -170260,8 +170260,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1438,
-      "lean_decl_count": 16039,
+      "lean_file_count": 1439,
+      "lean_decl_count": 16044,
       "rzk_files": [],
       "lean_files": [
         {
@@ -183730,6 +183730,16 @@
             "fiber_isGroupoid",
             "fiber_nonempty_iso",
             "fiber_isConnected"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SpineInternalHomComparison.lean",
+          "decls": [
+            "spineIhomComparison",
+            "spineIhomComparison_fst",
+            "spineIhomComparison_snd",
+            "rlp_monomorphisms_spineIhomComparison",
+            "rlp_monomorphisms_pre_spineSubcomplex"
           ]
         },
         {
