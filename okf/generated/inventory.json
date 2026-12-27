@@ -170260,8 +170260,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1441,
-      "lean_decl_count": 16072,
+      "lean_file_count": 1442,
+      "lean_decl_count": 16097,
       "rzk_files": [],
       "lean_files": [
         {
@@ -177392,6 +177392,36 @@
             "innerAnodyneExtensions_spine_sup_last_face",
             "innerAnodyneExtensions_spineSubcomplex",
             "categoricalEquivalences_spineSubcomplex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FiniteSpinePath.lean",
+          "decls": [
+            "spinePath",
+            "spinePath_vertex_coe",
+            "spinePath_arrow_coe",
+            "spinePath_arrow_source",
+            "spinePath_arrow_target",
+            "edgeFace",
+            "mkOfSucc_val",
+            "edgeFaceIso",
+            "edgeFaceIso_hom_comp_ι",
+            "path_compat_of_lt",
+            "path_compat",
+            "spineDiagram",
+            "pathLeg",
+            "pathLeg_compat",
+            "gluePath",
+            "faceToSpine",
+            "faceToSpine_gluePath",
+            "faceToSpine_yoneda",
+            "spinePath_map_gluePath",
+            "spinePath_map_injective",
+            "spinePathEquiv",
+            "spinePathEquiv_apply_vertex",
+            "spinePathEquiv_apply_arrow",
+            "spinePathEquiv_symm_edge",
+            "spinePathEquiv_natural"
           ]
         },
         {

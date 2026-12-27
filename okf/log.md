@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1234](https://github.com/higher-category-formalization/lean-formalizations/pull/1234) at fec8424e. Maps out of the actual finite spine are paths with their original edge endpoints. This supplies the shape-level gluing used in Cisinski §3.7.7. The fixed-vertex mapping spaces and composition comparison remain planned.
+
 - 2026-12-27 - Mounted [Shared #1241](https://github.com/higher-category-formalization/lean-formalizations/pull/1241) at b1524ae7. [Elements 3.5.12 and 3.6.10](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4861) characterize right representability by adjoint sections and terminal elements over the parameter.
 
 - 2026-12-27 - Mounted [Shared #1240](https://github.com/higher-category-formalization/lean-formalizations/pull/1240) at 0389553f. Cisinski Corollary 3.7.6 proves the actual relative and absolute spine internal-Hom comparisons are trivial fibrations. The two relative projection equations give the original restriction and postcomposition.
