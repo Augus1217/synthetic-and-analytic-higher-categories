@@ -175533,8 +175533,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1515,
-      "lean_decl_count": 16677,
+      "lean_file_count": 1517,
+      "lean_decl_count": 16703,
       "rzk_files": [],
       "lean_files": [
         {
@@ -183399,6 +183399,21 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FixedVertexLongEdge.lean",
+          "decls": [
+            "simplexLongEdge",
+            "simplexLongEdge_zero",
+            "simplexLongEdge_one",
+            "simplexAmbientProjection",
+            "simplexAmbientProjection_evaluation",
+            "longEdgeEndpoints",
+            "fixedVertexLongEdge",
+            "fixedVertexLongEdge_inclusion",
+            "fixedVertexLongEdge_point",
+            "fixedVertexLongEdge_cylinder"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FixedVertexSpineFamily.lean",
           "decls": [
             "FixedVertexSpineFamily",
@@ -183418,6 +183433,27 @@
             "fixedVertexSpineFamilyEquiv_edge",
             "FixedVertexSpineFamily.precomp",
             "fixedVertexSpineFamilyEquiv_precomp"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FixedVertexSpineRestriction.lean",
+          "decls": [
+            "spineRestriction",
+            "spineCoreRestriction",
+            "spineInclusion_orderedVertex",
+            "spineInclusion_surjective",
+            "isPullback_spineCoreRestriction",
+            "spineCoreRestriction_comp_orderedCoreEval",
+            "isPullback_fixedVertexCoreTotal",
+            "fixedVertexCoreRestriction",
+            "isPullback_fixedVertexCoreRestriction",
+            "fixedVertexSpineRestriction",
+            "fixedSpineProductToCore",
+            "isPullback_fixedVertexSpineRestriction",
+            "fixedVertexSpineRestriction_component",
+            "rlp_monomorphisms_spineCoreRestriction",
+            "trivialFibrations_of_rlp_monomorphisms",
+            "trivialFibrations_spineComparison"
           ]
         },
         {
