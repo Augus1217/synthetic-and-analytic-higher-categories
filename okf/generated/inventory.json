@@ -170355,8 +170355,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1448,
-      "lean_decl_count": 16192,
+      "lean_file_count": 1452,
+      "lean_decl_count": 16213,
       "rzk_files": [],
       "lean_files": [
         {
@@ -175307,6 +175307,19 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ConstantDiagramInternalHom.lean",
+          "decls": [
+            "disc",
+            "constantDiagramSection",
+            "assembleConstantDiagram",
+            "constantDiagramSection_assemble",
+            "constantDiagramSection_hom_ext",
+            "constantDiagramSection_uncurry",
+            "constDiagramIhomIsoProduct",
+            "constDiagramIhomIsoProduct_hom_π"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ContractibleLegPaths.lean",
           "decls": [
             "pt",
@@ -176858,6 +176871,15 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreProducts.lean",
+          "decls": [
+            "equivalenceCorePiIso",
+            "equivalenceCorePiIso_hom_π",
+            "equivalenceCorePiIso_inv_ι",
+            "range_piMap_equivalenceCore_ι"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCorePullbacks.lean",
           "decls": [
             "kanComplex_pullback_of_coreMap_fibration",
@@ -177859,6 +177881,13 @@
             "fixedVertexSpineFamilyEquiv_edge",
             "FixedVertexSpineFamily.precomp",
             "fixedVertexSpineFamilyEquiv_precomp"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FunctionSpaceCoreRestrictionPullback.lean",
+          "decls": [
+            "preimage_equivalenceCore_ihom_pre_of_surjective_vertices",
+            "isPullback_equivalenceCore_ihom_pre_of_surjective_vertices"
           ]
         },
         {
@@ -185674,6 +185703,18 @@
           "decls": [
             "source_face_whiskerRight",
             "exists_leftInverseTriangle_of_vertex_constant_homotopy"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/VertexDiagramRestriction.lean",
+          "decls": [
+            "vertexDiagram",
+            "vertexDiagramInclusion",
+            "vertexDiagramInclusion_app_zero",
+            "vertexDiagramInclusion_unique",
+            "vertexRestriction",
+            "innerFibration_vertexRestriction",
+            "vertexRestriction_comp_evaluation"
           ]
         },
         {
