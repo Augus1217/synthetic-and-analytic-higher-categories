@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1288](https://github.com/higher-category-formalization/lean-formalizations/pull/1288) at 3b2e5c5bcfd9. [Elements Exercise 3.3.ii](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4919) gives unique factorization of maps, lifting of compatible 2-cells and joint detection of invertibility for tower limits in any ∞-cosmos.
+
 - 2026-12-27 - Mounted [Shared #1287](https://github.com/higher-category-formalization/lean-formalizations/pull/1287) at 614c6ef45d37. [Elements 4.3.9](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4921) constructs the postcomposition span by sliced Brown factorization, characterizes its section image and detects invertibility by the right projection.
 
 - 2026-12-27 - Mounted [Shared #1280](https://github.com/higher-category-formalization/lean-formalizations/pull/1280) at 0ae60e56. The postcomposition criterion and simplicial loop spaces cover Cisinski 3.6.9 and 3.8.1. Section 3.8.2 remains open.
