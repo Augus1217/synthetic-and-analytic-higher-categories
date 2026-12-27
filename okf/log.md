@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Book #2358](https://github.com/higher-category-formalization/higher-topos-theory/pull/2358) at 216d3e0c with [113 reviewed inputs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8110199226). Six overlapping partial ledger entries remain planned.
+
 - 2026-12-27 - Mounted [Shared #1120](https://github.com/higher-category-formalization/lean-formalizations/pull/1120) at 94f30183. Cisinski 1.3.3 lifts Eilenberg–Zilber structures and representable boundaries to categories of elements. [Track 02](blueprint/02-fibrations-and-straightening.md) records the slice prerequisite.
 
 - 2026-12-27 - Mounted [Shared #1124](https://github.com/higher-category-formalization/lean-formalizations/pull/1124) at 0849345a. Riehl–Verity Exercise 2.1.iii gives an adjoint equivalence with the prescribed counit by correcting only the unit ([#4695](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4695)).
