@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1293](https://github.com/higher-category-formalization/lean-formalizations/pull/1293) at 3cc449612ece. [Elements Exercise 4.2.ii](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4906) computes strict cone fibers in qCat and exhibits a point diagram where the strict fiber and Joyal’s slice have different numbers of edges.
+
 - 2026-12-27 - Mounted [Shared #1292](https://github.com/higher-category-formalization/lean-formalizations/pull/1292) at 840c9921be71. [Elements Exercise 4.1.ii](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4886) proves naturality of the transposing equivalence with respect to mates, with a fibered isomorphism over the product.
 
 - 2026-12-27 - Mounted [Shared #1291](https://github.com/higher-category-formalization/lean-formalizations/pull/1291) at 3b08c3695f1f. [Elements Definition 1.3.10](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4893) gives a criterion independent of the chosen terminal object for the underlying quasicategory functor to be a cosmological biequivalence.
