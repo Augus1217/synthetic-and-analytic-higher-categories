@@ -170,7 +170,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 27, 2026, 10:34 JST*
+*Updated Dec 27, 2026, 11:32 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
@@ -193,7 +193,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 | Rzk Lean Core / natural marked lifts | [Indexed relative-lift criterion and parallel-pair test](https://github.com/higher-category-formalization/rzk-lean-core/pull/286) open proposal adopting prior source blocks; not a revival of C1. | [Keima](https://github.com/Yonoha) |
 | Higher Topos Theory / Book and Shared foundations | Reviewed Book batches include shape, fixed-universe and finite-action results; [seven Book contributions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4605) mounted. [Shared dependency pin after the optional RV library split](https://github.com/higher-category-formalization/higher-topos-theory/pull/2274) merged in Book main with full verification; Hub Book pin and mathematical coverage unchanged. | [Ryoji](https://github.com/kotonagusi) |
 | Higher Algebra / infrastructure | [HA dependency and citation catalog refresh](https://github.com/higher-category-formalization/higher-algebra/pull/2) merged in HA; [parallel verification and paused claims](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4577) documented. Hub HA pin remains at the prior infrastructure revision; Track 04 stays paused, with no new book result. | [Ryoji](https://github.com/kotonagusi) |
-| Shared Lean / Cisinski minimal models | Relative cellular attachment, both Zorn arguments and retractions mounted; [weak equivalences between minimal complexes are isomorphisms](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4639) and [five minimality criteria (5.1.11)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4651) mounted in addition to homotopy-to-identity rigidity. | [Keima](https://github.com/Yonoha) |
+| Shared Lean / Cisinski minimal models | Relative cellular attachment, both Zorn arguments, retractions, rigidity and [five minimality criteria (5.1.11)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4651) mounted; [Eilenberg–Zilber structure on categories of elements (1.3.3)](https://github.com/higher-category-formalization/lean-formalizations/pull/1120) restacked, with exact-head verification pending. | [Keima](https://github.com/Yonoha) |
 <!-- member-activity:end -->
 
 </details>
