@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Book #2468](https://github.com/higher-category-formalization/higher-topos-theory/pull/2468) at 3aa535c4. The 53 reviewed inputs include the native enlarged model for [HTT A.3.6.18](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3707). The printed variance in 6.3.4.10 is refuted. The 6.3.6.9 groupoid comparison remains on hold.
+
 - 2026-12-27 - Mounted [Shared #1256](https://github.com/higher-category-formalization/lean-formalizations/pull/1256) at c4d132b3. [Elements 2.2.4, 2.2.i, 4.1.i and 4.3.13](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4883) detect initial elements in all functor quasicategories and characterize initial and terminal elements by the corresponding comma projections.
 
 - 2026-12-27 - Mounted [Shared #1254](https://github.com/higher-category-formalization/lean-formalizations/pull/1254) at 62cd1558. [Cisinski (3.7.7.1)–(3.7.7.2)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4873) now gives both actual fixed-vertex Kan-core pullback diagrams and the spine product with its consecutive edge projections. The vertical comparisons and composition remain planned.

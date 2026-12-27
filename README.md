@@ -73,7 +73,7 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 <!-- formalization-progress:start -->
 | Book | Proved in Lean | Reused | Covered | Coverage |
 | --- | ---: | ---: | ---: | ---: |
-| [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/eeaa357c8275d90eaea4c638c414d7d46e9d4ec3/docs/ledger.csv) | 1,517 | 60 | 1,577 / 1,730 | 91.2% |
+| [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/3aa535c48f25fec473178ab89f591843626a7c12/docs/ledger.csv) | 1,524 | 60 | 1,584 / 1,730 | 91.6% |
 | [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/c4d132b391c57406f3e203d2dd0eefed8fcab173/docs/ledgers/rv.csv) | 161 | 55 | 216 / 1,097 | 19.7% |
 | [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/c4d132b391c57406f3e203d2dd0eefed8fcab173/docs/ledgers/cisinski.csv) | 62 | 48 | 110 / 848 | 13.0% |
 
