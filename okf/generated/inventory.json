@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1555,
-      "lean_decl_count": 17037,
+      "lean_file_count": 1557,
+      "lean_decl_count": 17049,
       "rzk_files": [],
       "lean_files": [
         {
@@ -196770,6 +196770,28 @@
             "constant_restrictionAdjunction_counit",
             "isInitial_of_leftAdjoint",
             "isFinal_of_rightAdjoint"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalConeProjection.lean",
+          "decls": [
+            "hasLimit_iff_projection",
+            "projection_isIso",
+            "projection_strict",
+            "limits_id",
+            "limits_iff_fiberedTerminal",
+            "allLimits_iff_adjoint",
+            "colimits_id",
+            "colimits_iff_fiberedInitial",
+            "allColimits_iff_adjoint"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalConeProjectionTests.lean",
+          "decls": [
+            "comparison",
+            "cones_over_diagrams",
+            "cocones_over_diagrams"
           ]
         },
         {
