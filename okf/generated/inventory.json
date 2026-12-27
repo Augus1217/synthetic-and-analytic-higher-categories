@@ -175533,8 +175533,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1522,
-      "lean_decl_count": 16751,
+      "lean_file_count": 1524,
+      "lean_decl_count": 16771,
       "rzk_files": [],
       "lean_files": [
         {
@@ -196498,6 +196498,36 @@
             "leftLiftingCommaMapComp",
             "leftLiftingCommaMapComp_pastedCell_of_realization",
             "leftLiftingCommaMapComp_pastedCell"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/LoopsSuspension.lean",
+          "decls": [
+            "Presentation",
+            "pointed_iff",
+            "endpoints",
+            "loopDiagram",
+            "suspensionDiagram",
+            "restrictions",
+            "IsLoops",
+            "IsSuspension",
+            "AdmitsLoops",
+            "AdmitsSuspensions",
+            "loops_iff",
+            "suspensions_iff",
+            "IsLoops.restrict",
+            "IsSuspension.restrict"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/LoopsSuspensionTests.lean",
+          "decls": [
+            "based",
+            "pinned",
+            "pullbacks",
+            "pushouts",
+            "loops",
+            "suspension"
           ]
         },
         {

@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1283](https://github.com/higher-category-formalization/lean-formalizations/pull/1283) at b005f7e4e2e9. [Elements Definition 4.4.3](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4912) defines loops and suspension for pointed presentations and proves the two universal properties restrict to arbitrary parameters.
+
 - 2026-12-27 - Mounted [Shared #1282](https://github.com/higher-category-formalization/lean-formalizations/pull/1282) at 09688841ebc5. [Cisinski (3.7.7.5)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4892) proves existence of a section of the actual spine restriction and composes any such section with the long edge on arbitrary simplicial families. The component comparison (3.7.7.6) remains planned.
 
 - 2026-12-27 - Mounted [Shared #1281](https://github.com/higher-category-formalization/lean-formalizations/pull/1281) at e71245178898. [Elements Exercises 4.3.vii and 2.3.i](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4914) give binary products from a terminal element and pullbacks, then nonempty finite products and the natural associativity isomorphism.

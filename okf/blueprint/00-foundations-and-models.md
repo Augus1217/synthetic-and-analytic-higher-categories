@@ -432,6 +432,11 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/LoopsSuspension.lean::pointed_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/LoopsSuspension.lean::loopDiagram
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/LoopsSuspension.lean::suspensionDiagram
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/LoopsSuspension.lean::loops_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/LoopsSuspension.lean::suspensions_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalApex.lean::section_exists
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalApex.lean::adjunction
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalApex.lean::productAdjunction
@@ -946,6 +951,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements 4.3.7, 4.4.1 and 4.4.2](https://github.com/higher-category-formalization/lean-formalizations/pull/1276) supply the diagrams for loops and suspension. For a terminal element t of A, the identity of t is zero in the comma object t ↓ A. If t is already zero, the codomain projection to A is a trivial fibration. In a pointed object the chosen point and copoint cells admit representatives in the arrow cotensor. The outer horns glue two such arrows with a common domain for a span or a common codomain for a cospan. The corresponding family colimit and limit are additional hypotheses in 4.4.3.
 
 [Elements Exercises 4.3.vii and 2.3.i](https://github.com/higher-category-formalization/lean-formalizations/pull/1281) construct nonempty finite products. In an ∞-cosmos, adjoining a terminal apex to a pair is right adjoint to keeping the two sources of a cospan. If A admits pullbacks, the composite with the cospan limit functor computes binary products. Binary products alone then give products indexed by any nonempty finite type. Both bracketings of a ternary product are right adjoint to the ternary diagonal and hence naturally isomorphic.
+
+[Elements Definition 4.4.3](https://github.com/higher-category-formalization/lean-formalizations/pull/1283) uses a common zero object and chosen representatives of the point and copoint. Loops take the pullback of 0 → a ← 0 and suspension takes the pushout of 0 ← a → 0 when the corresponding family limit or colimit exists. The universal properties are equivalent to the slice criteria and restrict along every probe with the specified cells. The suspension–loops adjunction in 4.4.4 remains open.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
