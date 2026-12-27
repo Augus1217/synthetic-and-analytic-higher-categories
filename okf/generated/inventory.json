@@ -170260,8 +170260,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1445,
-      "lean_decl_count": 16148,
+      "lean_file_count": 1446,
+      "lean_decl_count": 16165,
       "rzk_files": [],
       "lean_files": [
         {
@@ -177742,6 +177742,28 @@
             "fixedSourceArrowsHomEquiv_target",
             "isPullback_fixedSourceArrowsTarget",
             "leftFibrations_fixedSourceArrowsTarget"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FixedVertexSpineFamily.lean",
+          "decls": [
+            "FixedVertexSpineFamily",
+            "transpose",
+            "transpose_pre",
+            "delta_one_whisker",
+            "delta_zero_whisker",
+            "epi_vertex_projection",
+            "restrict_edge_endpoints",
+            "FixedEdgeFamily",
+            "restrictFixedEdges",
+            "pathOfFixedEdges",
+            "glueFixedEdges",
+            "restrictFixedEdges_glueFixedEdges",
+            "restrictFixedEdges_injective",
+            "fixedVertexSpineFamilyEquiv",
+            "fixedVertexSpineFamilyEquiv_edge",
+            "FixedVertexSpineFamily.precomp",
+            "fixedVertexSpineFamilyEquiv_precomp"
           ]
         },
         {
