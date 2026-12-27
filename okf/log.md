@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1275](https://github.com/higher-category-formalization/lean-formalizations/pull/1275) at 8e7908ba. The 33 Cisinski handoffs bring coverage to 134 of 848 items. Partial results for 2.1.11, 3.3.10, 3.5.2 and 3.5.7 remain planned.
+
 - 2026-12-27 - Mounted [Shared #1276](https://github.com/higher-category-formalization/lean-formalizations/pull/1276) at 64d37b028070. [Elements 4.3.7, 4.4.1 and 4.4.2](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4899) construct a zero element of the based comma object and identify the two outer horn cotensors as pullbacks of endpoint evaluations.
 
 - 2026-12-27 - Mounted [Shared #1274](https://github.com/higher-category-formalization/lean-formalizations/pull/1274) at ee0c821b1cc1. [Elements Exercises 3.6.iv and 4.3.i](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4890) relate preservation of absolute right liftings to comma squares and construct pointwise limits in diagram objects.
