@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1546,
-      "lean_decl_count": 16936,
+      "lean_file_count": 1548,
+      "lean_decl_count": 16959,
       "rzk_files": [],
       "lean_files": [
         {
@@ -194814,6 +194814,39 @@
           "decls": [
             "brownSection_square",
             "exists_commaRectification"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaReflection.lean",
+          "decls": [
+            "post",
+            "limit",
+            "colimit",
+            "internalLimit",
+            "internalColimit",
+            "K₀",
+            "star",
+            "pt",
+            "two",
+            "pick",
+            "e",
+            "eq_of_cell",
+            "thin",
+            "fully",
+            "ne",
+            "source",
+            "target",
+            "failure"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaReflectionTests.lean",
+          "decls": [
+            "cones",
+            "cocones",
+            "internal",
+            "cointernal",
+            "fails"
           ]
         },
         {

@@ -432,6 +432,11 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaReflection.lean::limit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaReflection.lean::colimit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaReflection.lean::internalLimit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaReflection.lean::internalColimit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaReflection.lean::failure
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposePullback.lean::cospan
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposePullback.lean::IsPullbackFamily
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposePullback.lean::twice
@@ -1007,6 +1012,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Exercise 4.2.ii](https://github.com/higher-category-formalization/lean-formalizations/pull/1293) computes the strict fiber of cone restriction in qCat. For each simplicial parameter T its families are extensions on the product of the cone with T, fixed along the whole base. In a quasicategory with freely assigned Boolean edge labels, the strict fiber over a point has 64 edges and Joyal’s slice has 32. This rules out a general simplicial isomorphism and leaves categorical equivalence open here.
 
 [Elements Exercise 4.3.vi](https://github.com/higher-category-formalization/lean-formalizations/pull/1294) proves that swapping the two coordinates of a square preserves and reflects the pullback property in every ∞-cosmos. For a family of squares the swap exchanges the legs of its restricted cospan. The two involutions preserve every factorization test for the absolute right lifting in Definition 4.3.8. This requires no general existence of pullbacks.
+
+[Elements Exercise 3.5.iii](https://github.com/higher-category-formalization/lean-formalizations/pull/1295) uses the specified comma comparisons in 3.5.3 and 3.5.6(iv) to reflect limits and colimits along fully faithful functors. This works for simplicially indexed families and, in a cartesian closed ∞-cosmos, internally indexed families. Preservation would require testing objects outside the image. In qCat a point includes fully faithfully into a discrete pair, but its image is neither terminal nor initial. The same inclusion fails both preservation tests for every empty simplicial shape.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
