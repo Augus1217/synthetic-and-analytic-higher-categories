@@ -432,6 +432,14 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TensorCotensorAdjunction.lean::adjunction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TensorCotensorAdjunction.lean::tensorMapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TensorCotensorAdjunction.lean::cotensorMapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AssociativePowers.lean::flatten
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AssociativePowers.lean::tensorProduct
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AssociativePowers.lean::cotensorProduct
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AssociativePowers.lean::tensors
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/AssociativePowers.lean::cotensors
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/LoopsSuspension.lean::pointed_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/LoopsSuspension.lean::loopDiagram
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/LoopsSuspension.lean::suspensionDiagram
@@ -953,6 +961,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Exercises 4.3.vii and 2.3.i](https://github.com/higher-category-formalization/lean-formalizations/pull/1281) construct nonempty finite products. In an ∞-cosmos, adjoining a terminal apex to a pair is right adjoint to keeping the two sources of a cospan. If A admits pullbacks, the composite with the cospan limit functor computes binary products. Binary products alone then give products indexed by any nonempty finite type. Both bracketings of a ternary product are right adjoint to the ternary diagonal and hence naturally isomorphic.
 
 [Elements Definition 4.4.3](https://github.com/higher-category-formalization/lean-formalizations/pull/1283) uses a common zero object and chosen representatives of the point and copoint. Loops take the pullback of 0 → a ← 0 and suspension takes the pushout of 0 ← a → 0 when the corresponding family limit or colimit exists. The universal properties are equivalent to the slice criteria and restrict along every probe with the specified cells. The suspension–loops adjunction in 4.4.4 remains open.
+
+[Elements Definition 4.3.6 and Exercise 4.3.iii](https://github.com/higher-category-formalization/lean-formalizations/pull/1285) give the adjunction between tensoring and cotensoring by a simplicial weight. At elements, each operation separately identifies the relevant mapping space up to equivalence with the power of the original mapping space. Successive tensors by I and J compute the tensor by I × J, and likewise for cotensors. Both orders compare to the same chosen product solution. In particular, the composite tensor functor is left adjoint to the composite cotensor functor in the same order.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
