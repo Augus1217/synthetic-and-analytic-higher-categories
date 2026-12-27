@@ -170355,8 +170355,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1462,
-      "lean_decl_count": 16287,
+      "lean_file_count": 1463,
+      "lean_decl_count": 16323,
       "rzk_files": [],
       "lean_files": [
         {
@@ -177859,6 +177859,47 @@
             "fixedSourceArrowsHomEquiv_target",
             "isPullback_fixedSourceArrowsTarget",
             "leftFibrations_fixedSourceArrowsTarget"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FixedVertexCorePullbacks.lean",
+          "decls": [
+            "orderedEval",
+            "orderedCoreEval",
+            "orderedEval_π",
+            "orderedCoreEval_π",
+            "orderedVertexCoreIso",
+            "orderedVertexCoreIso_hom_π",
+            "isPullback_orderedCoreEval",
+            "spineVertices",
+            "liftedSpineVertices",
+            "liftedSimplexVertices",
+            "liftedSpineVertices_apply",
+            "liftedSimplexVertices_apply",
+            "pointInCore",
+            "pointInCore_ι",
+            "orderedCorePoint",
+            "orderedPoint",
+            "orderedPoint_π",
+            "orderedCorePoint_π_ι",
+            "orderedCorePoint_comp",
+            "fixedCore",
+            "isPullback_fixedCore",
+            "isPullback_fixedCore_ambient",
+            "eval_uncurry",
+            "rawFixed",
+            "rawSpineHomEquiv",
+            "rawSpineHomEquiv_precomp",
+            "spineFactors",
+            "rawSpineToProduct",
+            "rawSpineToProduct_component",
+            "isIso_rawSpineToProduct",
+            "fixedSpineCoreIsoProduct",
+            "fibration_orderedCoreEval",
+            "kanComplex_fixedCore",
+            "isPullback_fixedSpineProduct",
+            "fixedSimplex_pullbackAndKan",
+            "fixedSpineCoreIsoProduct_component"
           ]
         },
         {
