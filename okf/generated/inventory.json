@@ -170260,8 +170260,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1446,
-      "lean_decl_count": 16165,
+      "lean_file_count": 1448,
+      "lean_decl_count": 16192,
       "rzk_files": [],
       "lean_files": [
         {
@@ -191572,6 +191572,43 @@
           "decls": [
             "exists_inverse_of_isPullback",
             "isRepresentableEquivalence_of_isPullback"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RightRepresentationFiber.lean",
+          "decls": [
+            "prod_square",
+            "comparison",
+            "comparison_interval",
+            "comparison_domain",
+            "isPullback",
+            "fiberIso",
+            "fiberIso_fst",
+            "fiberIso_snd",
+            "base_square",
+            "baseIso",
+            "baseIso_fst",
+            "baseIso_inv",
+            "point",
+            "point_comparison",
+            "point_projection",
+            "isoAdjunction",
+            "projection_eq",
+            "adjunction",
+            "assoc_cell",
+            "interval_cell",
+            "point_domain",
+            "point_cell",
+            "restrict_identity",
+            "terminal_point"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RightRepresentationFiberTests.lean",
+          "decls": [
+            "lift",
+            "universal",
+            "twice"
           ]
         },
         {
