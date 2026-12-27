@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1538,
-      "lean_decl_count": 16863,
+      "lean_file_count": 1540,
+      "lean_decl_count": 16876,
       "rzk_files": [],
       "lean_files": [
         {
@@ -199376,6 +199376,29 @@
             "both",
             "inverse",
             "fromLegs"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/UnderlyingQuasicategory.lean",
+          "decls": [
+            "preservesConical",
+            "preservesCotensor",
+            "representableCosmological",
+            "IsCosmosOfInfinityOneCategories",
+            "localSquare",
+            "pre_iso",
+            "changeProbe",
+            "representableCosmological_iff_of_iso",
+            "isCosmosOfInfinityOneCategories_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/UnderlyingQuasicategoryTests.lean",
+          "decls": [
+            "pt",
+            "ht",
+            "localEq",
+            "qcat"
           ]
         },
         {
