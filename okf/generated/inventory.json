@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1542,
-      "lean_decl_count": 16892,
+      "lean_file_count": 1544,
+      "lean_decl_count": 16915,
       "rzk_files": [],
       "lean_files": [
         {
@@ -200664,6 +200664,39 @@
             "composite",
             "projection",
             "strict_lift"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/StrictConeFiber.lean",
+          "decls": [
+            "fiber",
+            "restriction",
+            "quasicategory",
+            "fixed",
+            "family",
+            "family_pre",
+            "edge",
+            "colors",
+            "label",
+            "pre_label",
+            "extend",
+            "qc",
+            "freeLabels",
+            "count",
+            "pairs",
+            "small",
+            "strict_count",
+            "slice_count",
+            "counterexample"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/StrictConeFiberTests.lean",
+          "decls": [
+            "native",
+            "faces",
+            "terminal",
+            "noEdgeBijection"
           ]
         },
         {
