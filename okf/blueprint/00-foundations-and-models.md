@@ -432,6 +432,10 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposePullback.lean::cospan
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposePullback.lean::IsPullbackFamily
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposePullback.lean::twice
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposePullback.lean::transpose
   - external/lean-formalizations/RiehlVerity/Quasicategories/StrictConeFiber.lean::family
   - external/lean-formalizations/RiehlVerity/Quasicategories/StrictConeFiber.lean::family_pre
   - external/lean-formalizations/RiehlVerity/Quasicategories/StrictConeFiber.lean::counterexample
@@ -1001,6 +1005,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Exercise 4.1.ii](https://github.com/higher-category-formalization/lean-formalizations/pull/1292) compares two specified adjunctions f ⊣ u and f′ ⊣ u′. Given α from f′ to f, precomposing by α and transposing with the second unit is naturally isomorphic over A × B to transposing with the first unit and postcomposing by the mate from u to u′. Both vertical maps are equivalences. This works even for noninvertible α and for arbitrary representatives in the prescribed classes.
 
 [Elements Exercise 4.2.ii](https://github.com/higher-category-formalization/lean-formalizations/pull/1293) computes the strict fiber of cone restriction in qCat. For each simplicial parameter T its families are extensions on the product of the cone with T, fixed along the whole base. In a quasicategory with freely assigned Boolean edge labels, the strict fiber over a point has 64 edges and Joyal’s slice has 32. This rules out a general simplicial isomorphism and leaves categorical equivalence open here.
+
+[Elements Exercise 4.3.vi](https://github.com/higher-category-formalization/lean-formalizations/pull/1294) proves that swapping the two coordinates of a square preserves and reflects the pullback property in every ∞-cosmos. For a family of squares the swap exchanges the legs of its restricted cospan. The two involutions preserve every factorization test for the absolute right lifting in Definition 4.3.8. This requires no general existence of pullbacks.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
