@@ -170355,8 +170355,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1463,
-      "lean_decl_count": 16323,
+      "lean_file_count": 1467,
+      "lean_decl_count": 16344,
       "rzk_files": [],
       "lean_files": [
         {
@@ -188372,6 +188372,25 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaPointCriterion.lean",
+          "decls": [
+            "compare",
+            "over_terminal",
+            "terminal_iff",
+            "initial_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaPointCriterionTests.lean",
+          "decls": [
+            "both",
+            "L",
+            "pt",
+            "zero",
+            "one"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaRectification.lean",
           "decls": [
             "brownSection_square",
@@ -191667,6 +191686,28 @@
             "postcomposition_inverse_classes",
             "isRepresentableEquivalence_of_inverse",
             "isRepresentableEquivalence_iff_exists_inverse"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentableInitial.lean",
+          "decls": [
+            "terminal",
+            "forward",
+            "constant",
+            "point",
+            "native_unique",
+            "unitEquiv",
+            "naturality",
+            "unique",
+            "iff_representably"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentableInitialTests.lean",
+          "decls": [
+            "compare",
+            "recover",
+            "terminal"
           ]
         },
         {
