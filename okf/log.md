@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1290](https://github.com/higher-category-formalization/lean-formalizations/pull/1290) at a7f7eedc6532. [Elements Exercise 4.3.iv](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4891) proves contractibility of mapping spaces into terminal elements and transports their chosen centers and coherent contractions under cosmological functors.
+
 - 2026-12-27 - Mounted [Shared #1289](https://github.com/higher-category-formalization/lean-formalizations/pull/1289) at c8cd3a2bc9f4. [Elements Exercise 3.3.iii](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4927) shows that limits carry pointwise equivalences of towers of isofibrations to equivalences in any ∞-cosmos.
 
 - 2026-12-27 - Mounted [Shared #1288](https://github.com/higher-category-formalization/lean-formalizations/pull/1288) at 3b2e5c5bcfd9. [Elements Exercise 3.3.ii](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4919) gives unique factorization of maps, lifting of compatible 2-cells and joint detection of invertibility for tower limits in any ∞-cosmos.

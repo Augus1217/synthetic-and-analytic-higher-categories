@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1536,
-      "lean_decl_count": 16851,
+      "lean_file_count": 1538,
+      "lean_decl_count": 16863,
       "rzk_files": [],
       "lean_files": [
         {
@@ -199130,6 +199130,28 @@
             "changeBase",
             "cone",
             "cocone"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalMappingSpace.lean",
+          "decls": [
+            "family",
+            "contractible",
+            "contraction",
+            "endpoints",
+            "conjugate",
+            "transport"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalMappingSpaceTests.lean",
+          "decls": [
+            "K",
+            "z",
+            "o",
+            "noCenter",
+            "row",
+            "nerve"
           ]
         },
         {
