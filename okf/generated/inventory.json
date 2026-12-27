@@ -170260,8 +170260,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1439,
-      "lean_decl_count": 16044,
+      "lean_file_count": 1441,
+      "lean_decl_count": 16072,
       "rzk_files": [],
       "lean_files": [
         {
@@ -188095,6 +188095,44 @@
             "commaRightRepresentedBy_iff_of_fiberedEquivalence",
             "commaLeftRepresentable_iff_of_fiberedEquivalence",
             "commaRightRepresentable_iff_of_fiberedEquivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaRightSection.lean",
+          "decls": [
+            "cell",
+            "δ",
+            "paste",
+            "paste_naturality",
+            "factor",
+            "proj",
+            "over",
+            "induction_square",
+            "unique_factor",
+            "paste_eq",
+            "test",
+            "strict_cell",
+            "absolute",
+            "represents",
+            "lift_components",
+            "comp_counit",
+            "of_representation",
+            "representable_iff",
+            "isofibration_p₁",
+            "commaOver",
+            "representable_iff_fiberedTerminal",
+            "ofFibered",
+            "strict_absolute"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaRightSectionTests.lean",
+          "decls": [
+            "identity",
+            "terminal",
+            "adjoint",
+            "family",
+            "chosen"
           ]
         },
         {
