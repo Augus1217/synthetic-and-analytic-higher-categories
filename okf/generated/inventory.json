@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1550,
-      "lean_decl_count": 16976,
+      "lean_file_count": 1552,
+      "lean_decl_count": 16987,
       "rzk_files": [],
       "lean_files": [
         {
@@ -198064,6 +198064,27 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/PullbackUnit.lean",
+          "decls": [
+            "transpose_map",
+            "probes",
+            "absolute_iff",
+            "iff_isIso",
+            "all_iff",
+            "changeTarget",
+            "exists_adjunction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/PullbackUnitTests.lean",
+          "decls": [
+            "from_probes",
+            "to_probes",
+            "swap",
+            "universal"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/PullbackWeakUniversalProperty.lean",
           "decls": [
             "pullback_oneCellInduction",
@@ -199360,7 +199381,7 @@
             "IsPullbackFamily",
             "test",
             "test_comp",
-            "criterion",
+            "identityLift_iff",
             "stable",
             "row",
             "column",

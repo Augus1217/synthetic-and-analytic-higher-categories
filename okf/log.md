@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1297](https://github.com/higher-category-formalization/lean-formalizations/pull/1297) at f8a3ff6f7f33. [Elements Exercise 4.3.v](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4941) detects pullback families by the unit and constructs the adjunction from a universal pullback square over the cospan object.
+
 - 2026-12-27 - Mounted [Shared #1296](https://github.com/higher-category-formalization/lean-formalizations/pull/1296) at c1470e9fe7aa. [Elements Exercise 4.2.i](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4939) computes both joins of standard simplices and splits the canonical comparison over the interval with both endpoints fixed.
 
 - 2026-12-27 - Mounted [Shared #1295](https://github.com/higher-category-formalization/lean-formalizations/pull/1295) at 3d3ef63ae1d2. [Elements Exercise 3.5.iii](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4900) proves reflection of limits and colimits using comma comparisons. A fully faithful inclusion of one point into two discrete points witnesses failure of preservation in qCat.

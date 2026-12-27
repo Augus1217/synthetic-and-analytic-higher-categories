@@ -432,6 +432,11 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TransposePullback.lean::identityLift_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/PullbackUnit.lean::absolute_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/PullbackUnit.lean::iff_isIso
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/PullbackUnit.lean::all_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/PullbackUnit.lean::exists_adjunction
   - external/lean-formalizations/RiehlVerity/Quasicategories/StandardJoinSection.lean::degree
   - external/lean-formalizations/RiehlVerity/Quasicategories/StandardJoinSection.lean::degree_restrict
   - external/lean-formalizations/RiehlVerity/Quasicategories/StandardJoinSection.lean::split
@@ -1022,6 +1027,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Exercise 3.5.iii](https://github.com/higher-category-formalization/lean-formalizations/pull/1295) uses the specified comma comparisons in 3.5.3 and 3.5.6(iv) to reflect limits and colimits along fully faithful functors. This works for simplicially indexed families and, in a cartesian closed ∞-cosmos, internally indexed families. Preservation would require testing objects outside the image. In qCat a point includes fully faithfully into a discrete pair, but its image is neither terminal nor initial. The same inclusion fails both preservation tests for every empty simplicial shape.
 
 [Elements Exercise 4.2.i](https://github.com/higher-category-formalization/lean-formalizations/pull/1296) computes the ordered join of Δ[m] and Δ[n] as Δ[m+n+1]. In the fat join each mixed k-simplex retains two full ordinal maps and a surjection from [k] to [1]. Restriction keeps both labels until the time map becomes constant, then selects the corresponding endpoint. Retractions onto the two ordinal blocks and the join color give a section of the comparison that respects both ends. A section alone does not establish categorical equivalence.
+
+[Elements Exercise 4.3.v](https://github.com/higher-category-formalization/lean-formalizations/pull/1297) detects pullbacks by the unit of the adjunction between cospan restriction and right extension. A family d of squares is a pullback family exactly when the unit at d is invertible. Transposition turns the absolute lifting tests into postcomposition with components of the unit. The identity parameter detects invertibility by Yoneda. Given pullbacks for every family of cospans in the square formulation of 4.3.8, the identity family supplies the right adjoint.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
