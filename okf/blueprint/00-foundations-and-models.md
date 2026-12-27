@@ -432,6 +432,9 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TowerWeakUniversalProperty.lean::oneCellInduction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TowerWeakUniversalProperty.lean::twoCellInduction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TowerWeakUniversalProperty.lean::twoCellConservativity
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/PostcompositionSpan.lean::sections
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/PostcompositionSpan.lean::span
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/PostcompositionSpan.lean::family
@@ -969,6 +972,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Definition 4.3.6 and Exercise 4.3.iii](https://github.com/higher-category-formalization/lean-formalizations/pull/1285) give the adjunction between tensoring and cotensoring by a simplicial weight. At elements, each operation separately identifies the relevant mapping space up to equivalence with the power of the original mapping space. Successive tensors by I and J compute the tensor by I × J, and likewise for cotensors. Both orders compare to the same chosen product solution. In particular, the composite tensor functor is left adjoint to the composite cotensor functor in the same order.
 
 [Elements Lemma 4.3.9](https://github.com/higher-category-formalization/lean-formalizations/pull/1287) realizes postcomposition by a family b ⇒ a as the composites of all sections of the left leg of a span over X × A. The left leg is a trivial fibration. The right leg is an isofibration and is trivial exactly for invertible cells. The fibered isomorphism class in the sliced cosmos agrees with the classification using both comma projections. This proof uses sliced Brown factorization. Identifying the apex with the specific triangle model in the printed proof remains separate.
+
+[Elements Exercise 3.3.ii](https://github.com/higher-category-formalization/lean-formalizations/pull/1288) gives the weak universal property of a countable tower of isofibrations in any ∞-cosmos. From any probe, compatible maps to the stages factor uniquely through the limit. Compatible 2-cells between the projections of two given maps lift to a 2-cell between those maps. It is invertible exactly when all its projections are invertible. The result makes no uniqueness claim for the lifted 2-cell. Exercise 3.3.iii asks how these three properties control the map between limits of naturally equivalent towers.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
