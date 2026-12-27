@@ -422,6 +422,12 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/SlicedCosmos.lean::sliced
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/CoherentEquivalence.lean::equivalence_criteria
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/RightCommaClassification.lean::rightCommaClassification
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCones.lean::hasLimit_iff_terminalCone
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCones.lean::hasColimit_iff_initialCocone
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCones.lean::isLimit_of_terminalCone
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCones.lean::isColimit_of_initialCocone
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCones.lean::hasLimit_iff_fiberedTerminal
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCones.lean::hasColimit_iff_fiberedInitial
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaRightSection.lean::representable_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaRightSection.lean::representable_iff_fiberedTerminal
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaRightSection.lean::strict_absolute
@@ -891,6 +897,8 @@ In any ∞-cosmos, the identity cospan recovers the arrow object. The induced co
 For [Elements 4.3.1](https://github.com/higher-category-formalization/lean-formalizations/pull/1239), a prescribed functor from the parameter object D to A gives a limit exactly when it right represents the category of cones over D × A. The [colimit criterion](https://github.com/higher-category-formalization/lean-formalizations/pull/1191) uses left representation of cocones over A × D. Both hold for simplicial shapes and, in a cartesian closed cosmos, internal shapes. Precomposing the family and its representing functor along any map into D preserves representability.
 
 By [Elements 3.5.12 and 3.6.10](https://github.com/higher-category-formalization/lean-formalizations/pull/1241), a comma category for B → A ← C is right representable exactly when its projection to C admits a right adjoint with invertible counit. Equivalently it has a terminal element over C. The other projection of the section gives the representing functor C → B, and the restricted comma cell exhibits the absolute right lifting.
+
+For [Elements 4.3.2–3](https://github.com/higher-category-formalization/lean-formalizations/pull/1242), a diagram has a limit precisely when its category of cones has a terminal element. A colimit corresponds to an initial element in the category of cocones. Each selected point supplies its own universal cell. For a family, terminality and initiality are taken in the enriched slice over the parameter object. These criteria cover simplicial and internal diagram shapes.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
