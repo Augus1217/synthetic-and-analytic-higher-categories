@@ -422,6 +422,9 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/SlicedCosmos.lean::sliced
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/CoherentEquivalence.lean::equivalence_criteria
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/RightCommaClassification.lean::rightCommaClassification
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaRightSection.lean::representable_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaRightSection.lean::representable_iff_fiberedTerminal
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaRightSection.lean::strict_absolute
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeRepresentability.lean::limit_iff_rightRepresentedBy
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeRepresentability.lean::hasLimit_iff_rightRepresentable
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/LeftCommaClassification.lean::colimit_iff_leftRepresentedBy
@@ -886,6 +889,8 @@ In any ∞-cosmos, the identity cospan recovers the arrow object. The induced co
 [The sliced ∞-cosmos](https://github.com/higher-category-formalization/lean-formalizations/pull/1206) of isofibrations over an arbitrary base satisfies the full cosmos axioms. [Elements 3.5.8 and 4.1.1–2](https://github.com/higher-category-formalization/lean-formalizations/pull/1181) classify maps out of a right representation up to fibered isomorphism. A prescribed pair admits an adjunction exactly when the left and right comma representations are equivalent over their common base. The counit comparison acts by taking mates. The [components of the unit and counit](https://github.com/higher-category-formalization/lean-formalizations/pull/1213) are respectively initial and terminal in the corresponding comma objects. [Direct transposition](https://github.com/higher-category-formalization/lean-formalizations/pull/1145) proves preservation of limits by right adjoints and colimits by left adjoints, including internal shapes in a cartesian closed cosmos.
 
 For [Elements 4.3.1](https://github.com/higher-category-formalization/lean-formalizations/pull/1239), a prescribed functor from the parameter object D to A gives a limit exactly when it right represents the category of cones over D × A. The [colimit criterion](https://github.com/higher-category-formalization/lean-formalizations/pull/1191) uses left representation of cocones over A × D. Both hold for simplicial shapes and, in a cartesian closed cosmos, internal shapes. Precomposing the family and its representing functor along any map into D preserves representability.
+
+By [Elements 3.5.12 and 3.6.10](https://github.com/higher-category-formalization/lean-formalizations/pull/1241), a comma category for B → A ← C is right representable exactly when its projection to C admits a right adjoint with invertible counit. Equivalently it has a terminal element over C. The other projection of the section gives the representing functor C → B, and the restricted comma cell exhibits the absolute right lifting.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
