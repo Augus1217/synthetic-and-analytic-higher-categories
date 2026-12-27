@@ -175533,8 +175533,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1471,
-      "lean_decl_count": 16374,
+      "lean_file_count": 1475,
+      "lean_decl_count": 16400,
       "rzk_files": [],
       "lean_files": [
         {
@@ -193184,6 +193184,34 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/BasedElements.lean",
+          "decls": [
+            "IsZeroElement",
+            "IsPointed",
+            "terminalOfUnit",
+            "toTerminal",
+            "isoOfUnique",
+            "zero_iff",
+            "families",
+            "into",
+            "atPoint",
+            "identity",
+            "zero",
+            "based",
+            "pointed",
+            "presentation"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/BasedElementsTests.lean",
+          "decls": [
+            "endpoints",
+            "twice",
+            "terminal",
+            "walking"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/BrownFactorization.lean",
           "decls": [
             "brownHasPullback",
@@ -197596,6 +197624,24 @@
             "createsEquivalence",
             "exists_fiberedEquivalence",
             "createsFiberedEquivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/SpanGluing.lean",
+          "decls": [
+            "apply_restrict",
+            "pullback",
+            "span",
+            "cospan"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/SpanGluingTests.lean",
+          "decls": [
+            "span_unique",
+            "span_map",
+            "cospan_unique",
+            "cospan_map"
           ]
         },
         {
