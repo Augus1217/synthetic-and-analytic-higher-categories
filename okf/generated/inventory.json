@@ -170260,8 +170260,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1442,
-      "lean_decl_count": 16097,
+      "lean_file_count": 1445,
+      "lean_decl_count": 16148,
       "rzk_files": [],
       "lean_files": [
         {
@@ -188059,6 +188059,40 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaLeftSection.lean",
+          "decls": [
+            "cell",
+            "δ",
+            "paste",
+            "paste_naturality",
+            "factor",
+            "proj",
+            "over",
+            "induction_square",
+            "unique_factor",
+            "paste_eq",
+            "test",
+            "strict_cell",
+            "absolute",
+            "represents",
+            "identity_pasting",
+            "lift_square",
+            "section_iso",
+            "identity_arrow",
+            "adjoint",
+            "identity_section",
+            "lift_components",
+            "comp_unit",
+            "of_representation",
+            "representable_iff",
+            "isofibration_p₀",
+            "commaOver",
+            "representable_iff_fiberedInitial",
+            "ofFibered",
+            "strict_absolute"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaLegIso.lean",
           "decls": [
             "CommaIsoOver",
@@ -192063,6 +192097,38 @@
             "relative",
             "graph",
             "inhabited"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCones.lean",
+          "decls": [
+            "terminal",
+            "initial",
+            "right_iff",
+            "left_iff",
+            "terminal_absolute",
+            "initial_absolute",
+            "hasLimit_iff_fiberedTerminal",
+            "hasColimit_iff_fiberedInitial",
+            "hasLimit_iff_terminalCone",
+            "isLimit_of_terminalCone",
+            "hasColimit_iff_initialCocone",
+            "isColimit_of_initialCocone",
+            "hasLimit_iff_fiberedTerminal",
+            "hasColimit_iff_fiberedInitial",
+            "hasLimit_iff_terminalCone",
+            "isLimit_of_terminalCone",
+            "hasColimit_iff_initialCocone",
+            "isColimit_of_initialCocone"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalConesTests.lean",
+          "decls": [
+            "points",
+            "changeBase",
+            "cone",
+            "cocone"
           ]
         },
         {

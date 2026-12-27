@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1242](https://github.com/higher-category-formalization/lean-formalizations/pull/1242) at 616191d6. [Elements 4.3.2–3](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4864) identify limits with terminal cones and colimits with initial cocones, including families over arbitrary parameters.
+
 - 2026-12-27 - Mounted [Shared #1234](https://github.com/higher-category-formalization/lean-formalizations/pull/1234) at fec8424e. Maps out of the actual finite spine are paths with their original edge endpoints. This supplies the shape-level gluing used in Cisinski §3.7.7. The fixed-vertex mapping spaces and composition comparison remain planned.
 
 - 2026-12-27 - Mounted [Shared #1241](https://github.com/higher-category-formalization/lean-formalizations/pull/1241) at b1524ae7. [Elements 3.5.12 and 3.6.10](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4861) characterize right representability by adjoint sections and terminal elements over the parameter.
