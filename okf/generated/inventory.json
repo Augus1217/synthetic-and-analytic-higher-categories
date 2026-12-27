@@ -175533,8 +175533,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1475,
-      "lean_decl_count": 16400,
+      "lean_file_count": 1515,
+      "lean_decl_count": 16677,
       "rzk_files": [],
       "lean_files": [
         {
@@ -175942,6 +175942,13 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberMinimalFibrations.lean",
+          "decls": [
+            "map_roundtrip_iff",
+            "slicePresheaf_preserves_weakEquivalences"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberMinimalModelRetractions.lean",
           "decls": [
             "boundary_lifts_for_retraction"
@@ -176006,6 +176013,26 @@
           "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberMinimalityCriteria.lean",
           "decls": [
             "isMinimalComplex_of_mono"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberProduct.lean",
+          "decls": [
+            "productClass",
+            "productIdentity",
+            "productSplitEpi_iff",
+            "pairFactorization",
+            "fstFactorization",
+            "sndFactorization"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberSkeletalInduction.lean",
+          "decls": [
+            "skeletonSequence",
+            "skeletonCocone",
+            "iSup_relativeSkeletonLT_eq_top",
+            "skeletonCocone_isColimit"
           ]
         },
         {
@@ -176167,6 +176194,24 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/GroupoidCoreAdjunction.lean",
+          "decls": [
+            "groupoidCore",
+            "groupoidCoreHomEquiv",
+            "groupoidCoreAdjunction",
+            "groupoidCoreAdjunction_homEquiv_apply",
+            "groupoidCoreAdjunction_homEquiv_symm_apply",
+            "groupoidCoreAdjunction_counit_app",
+            "groupoidCoreAdjunction_unit_app"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/GroupoidificationLocalization.lean",
+          "decls": [
+            "groupoidificationUnit_isLocalization"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/IntegerHomEnrichment.lean",
           "decls": [
             "V",
@@ -176230,6 +176275,12 @@
             "foldOld",
             "newTarget",
             "recoverBit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/KenBrownPreservation.lean",
+          "decls": [
+            "map_weakEquivalence_of_cofibrant"
           ]
         },
         {
@@ -176308,6 +176359,53 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/OrdinaryIsofibrationGenerator.lean",
+          "decls": [
+            "Point",
+            "Interval",
+            "source",
+            "source_obj",
+            "point",
+            "pointAt",
+            "point_ext",
+            "up",
+            "down",
+            "interval_ext",
+            "fromIso_comp_of_lift",
+            "hasLiftingProperty_source_iff",
+            "generators",
+            "generators_rlp_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/OrdinaryTrivialFibrationGenerators.lean",
+          "decls": [
+            "EmptyCat",
+            "PointCat",
+            "TwoObjects",
+            "WalkingArrow",
+            "ParallelArrows",
+            "up",
+            "down",
+            "edge",
+            "addObject",
+            "addArrow",
+            "identifyArrows",
+            "discrete_ext",
+            "surjective_of_lift",
+            "homLift_of_comp_eq",
+            "full_of_lift",
+            "faithful_of_lift",
+            "lift_of_injective_objects",
+            "Generator",
+            "domain",
+            "codomain",
+            "generator",
+            "generators",
+            "generators_rlp_eq"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/PresentableExtensionSolutionSet.lean",
           "decls": [
             "Tests",
@@ -176315,6 +176413,32 @@
             "refineStage",
             "factorTest",
             "exists_smallFamily_of_extensionTests"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/PresheafClassifierCylinder.lean",
+          "decls": [
+            "point",
+            "falsity",
+            "endpoint",
+            "mono_endpoints",
+            "isExact"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/PresheafClassifierFactorization.lean",
+          "decls": [
+            "comp_characteristic_pullback",
+            "classifier_injective",
+            "power",
+            "singleton",
+            "singleton_uncurry",
+            "mono_singleton",
+            "power_injective",
+            "snd_rlp_monomorphisms_of_injective",
+            "factorization",
+            "weakFactorizationSystem",
+            "presheafWeakFactorizationSystem"
           ]
         },
         {
@@ -176336,6 +176460,21 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/PresheafCylinderHomotopyCategory.lean",
+          "decls": [
+            "homotopyRelation",
+            "CylinderHomotopyCategory",
+            "cylinderHomotopyFunctor",
+            "CylinderHomotopic",
+            "cylinderHomotopyFunctor_map_eq_iff",
+            "cylinderHomotopyFunctor_map_eq_iff_zigzag",
+            "IsCylinderHomotopyEquivalence",
+            "isCylinderHomotopyEquivalence_iff_has_inverse",
+            "isCylinderHomotopyEquivalence_iff_postcomp_bijective",
+            "isCylinderHomotopyEquivalence_iff_precomp_bijective"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/PresheafCylinderMovingBoundary.lean",
           "decls": [
             "exists_homotopy_from_endpoint",
@@ -176350,6 +176489,57 @@
             "mono_union_of_isPullback",
             "isPullback_coprod_desc",
             "mono_cylinderBoundaryUnion"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/PresheafNaiveFibrationDeformation.lean",
+          "decls": [
+            "endpointPrismInclusion",
+            "IsDualStrongDeformationRetract",
+            "isDualStrongDeformationRetract_of_monomorphisms_rlp",
+            "IsDualStrongDeformationRetract.monomorphisms_rlp",
+            "monomorphisms_rlp_iff_isDualStrongDeformationRetract"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/PresheafProductCylinder.lean",
+          "decls": [
+            "IsExactCylinder",
+            "endpoint",
+            "projection",
+            "endpoint_projection",
+            "endpoint_pullback",
+            "terminalProductIso",
+            "mono_boundary",
+            "isExact"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/PresheafQuotientGenerators.lean",
+          "decls": [
+            "IsRepresentableQuotient",
+            "quotientTargetMonomorphisms",
+            "quotientTargetMonomorphisms_iff",
+            "isRepresentableQuotient_iff",
+            "union_isPushout",
+            "PartialLift",
+            "compose_inclusions",
+            "chain_bounded",
+            "isTop_of_maximal",
+            "lift_inclusion",
+            "rlp_quotientTargetMonomorphisms",
+            "CompatibleSetoids",
+            "quotient",
+            "projection",
+            "kernel",
+            "kernelDesc",
+            "GeneratorIndex",
+            "generators",
+            "generators_le",
+            "rlp_generators",
+            "exists_small_quotientTarget_generators",
+            "generators_hasSmallObjectArgument",
+            "exists_small_quotientTarget_weakFactorization"
           ]
         },
         {
@@ -176373,6 +176563,20 @@
             "boundaryHomotopic_iff_leftHomotopyRel",
             "boundaryHomotopic_equivalence",
             "boundaryHomotopic_iff_of_cylinder"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/PresheafSliceCylinder.lean",
+          "decls": [
+            "sliceFunctor",
+            "sliceEndpoint",
+            "sliceProjection",
+            "sliceEndpoint_mono_boundary",
+            "transportedEndpoint",
+            "transportedProjection",
+            "transportedEndpoint_projection",
+            "transportedEndpoint_mono_boundary",
+            "transportedEndpoint_pullback"
           ]
         },
         {
@@ -179795,6 +179999,12 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalenceGeneration.lean",
+          "decls": [
+            "isLeast_categoricalEquivalences"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalenceOpposite.lean",
           "decls": [
             "categoricalEquivalences_op_of_quasicategory",
@@ -179836,6 +180046,12 @@
             "categoricalFibrations",
             "coherentSource_categoricalAnodyne",
             "categoricalFibrations_le_quasicategoryIsofibrations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalFibrationLeibnizCotensor.lean",
+          "decls": [
+            "categoricalFibrations.pullbackObjObjπ"
           ]
         },
         {
@@ -179925,6 +180141,37 @@
             "exists_rightCone_iff_precomp_of_categoricalEquivalence",
             "forall_exists_rightCone_iff_of_categoricalEquivalence",
             "IsKappaFiltered.extend_of_categoricallySmall"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CisinskiFreeInverse.lean",
+          "decls": [
+            "endpoint_collapse",
+            "leftHorn",
+            "rightHorn",
+            "LeftAttachment",
+            "leftInclusion",
+            "leftCell",
+            "attachment",
+            "rightInclusion",
+            "inclusion",
+            "leftTriangle",
+            "rightTriangle",
+            "left_boundary",
+            "leftTriangle_faces",
+            "rightTriangle_faces",
+            "existsUnique_extension",
+            "anodyneExtensions_inclusion",
+            "interval",
+            "intervalEdge"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CisinskiIsofibrations.lean",
+          "decls": [
+            "LiftsSeparateInverseEdges",
+            "cisinskiIsofibrations",
+            "cisinskiIsofibrations_iff_quasicategoryIsofibrations"
           ]
         },
         {
@@ -180482,6 +180729,19 @@
             "coneFiberRestrictTo_fst",
             "coneFiberRestrictTo_snd",
             "isPullback_coneFiberRestrictTo_of_isPushout"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ConservativeOneSidedFibrations.lean",
+          "decls": [
+            "EdgeHasInverses",
+            "Conservative",
+            "edgeHasInverses_of_invStruct",
+            "edgeHasInverses_iff_isIso_homMk",
+            "nonempty_invStruct_of_edgeHasInverses",
+            "conservative_iff_reflectsIsomorphisms",
+            "conservative_isofibration_of_rightFibrations",
+            "conservative_isofibration_of_leftFibrations"
           ]
         },
         {
@@ -181074,6 +181334,25 @@
             "src",
             "move",
             "leftFace"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EdgeHomotopyCategoryComparison.lean",
+          "decls": [
+            "fromEdgeHomotopyCategory",
+            "fromEdgeHomotopyCategory_map_homMk",
+            "toEdgeHomotopyCategory_map_homMk",
+            "toEdgeHomotopyCategory_comp_fromEdgeHomotopyCategory",
+            "fromEdgeHomotopyCategory_comp_toEdgeHomotopyCategory",
+            "isIso_toEdgeHomotopyCategory",
+            "edgeHomotopyClass_eq_iff",
+            "edgeHomotopyClass_comp",
+            "edgeHomotopyNerveMap",
+            "edgeHomotopyNerveMap_adjunct",
+            "truncation_nerveAdjunction_homEquiv",
+            "edgeHomotopyNerveMap_app_zero",
+            "edgeHomotopyNerveMap_app_edge",
+            "edgeHomotopyNerveMap_unique"
           ]
         },
         {
@@ -181996,6 +182275,29 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreFactorization.lean",
+          "decls": [
+            "range_le_equivalenceCore_iff_edge_mem",
+            "range_le_equivalenceCore_iff_isIso_homMk",
+            "existsUnique_equivalenceCoreLift_iff_isIso_homMk"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreHomotopyFaithful.lean",
+          "decls": [
+            "equivalenceCoreLiftSourceHomotopy",
+            "equivalenceCoreLiftSourceHomotopy_simplex",
+            "faithful_mapHomotopyCategory_equivalenceCore_ι"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreHomotopyImage.lean",
+          "decls": [
+            "bijective_obj_mapHomotopyCategory_equivalenceCore_ι",
+            "isIso_iff_exists_mapHomotopyCategory_equivalenceCore_ι"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreInnerFibration.lean",
           "decls": [
             "edge_invStruct_iff_isIso₂",
@@ -182046,6 +182348,22 @@
             "hasLiftingProperty_coherentSource_of_liftsEquivalenceEdges",
             "quasicategoryIsofibrations_iff_innerFibration_and_liftsEquivalenceEdges",
             "fibration_equivalenceCoreMap_of_quasicategoryIsofibrations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreOrdinaryPullback.lean",
+          "decls": [
+            "ordinaryCore",
+            "ordinaryCoreInclusion",
+            "ordinaryCoreInclusion_mono",
+            "mono_nerveMap_ordinaryCoreInclusion",
+            "kanComplex_ordinaryCoreNerve",
+            "unit_reflects_inverse",
+            "mem_equivalenceCore_of_unit_image",
+            "coreInclusionFunctorToOrdinaryCore",
+            "equivalenceCoreToOrdinaryCoreNerve",
+            "equivalenceCoreToOrdinaryCoreNerve_comm",
+            "isPullback_equivalenceCore_ordinaryCoreNerve"
           ]
         },
         {
@@ -183132,6 +183450,13 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FundamentalCategoryCofibrations.lean",
+          "decls": [
+            "injective_hoFunctor_map_obj_iff",
+            "injective_hoFunctor_map_obj_of_mono"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/GeneralFatPointJoinEquivalence.lean",
           "decls": [
             "ordinaryPointJoinUnder",
@@ -183441,6 +183766,12 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/InnerAnodyneFundamentalCategory.lean",
+          "decls": [
+            "hoFunctor_isIso_of_innerAnodyne"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/InnerAnodyneRestriction.lean",
           "decls": [
             "innerAnodyneExtensions.rlp_pullbackObjObjπ",
@@ -183618,6 +183949,18 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/InvertibleDiagramInternalHom.lean",
+          "decls": [
+            "internalHomTranspose",
+            "internalHomTranspose_twice",
+            "internalHomTranspose_restrict",
+            "invertibleDiagramIhom",
+            "mem_invertibleDiagramIhom_iff",
+            "mem_invertibleDiagramIhom_iff_range_le",
+            "mem_invertibleDiagramIhom_iff_pointwise_range_le"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/IsofibrationCategoricalFibration.lean",
           "decls": [
             "surjective_zero_of_rlp_monomorphisms_equivalenceCoreMap",
@@ -183639,6 +183982,29 @@
             "rlp_monomorphisms_of_innerFibration_of_fullyFaithful_of_surjective",
             "rlp_monomorphisms_of_isofibration_of_fullyFaithful_of_essSurj",
             "categoricalEquivalence_of_isofibration_of_fullyFaithful_of_essSurj"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/IsofibrationOpposite.lean",
+          "decls": [
+            "coherentIsoFromOp",
+            "coherentIsoFromOp_app_zero",
+            "coherentIsoToOp",
+            "coherentIsoToOp_app_zero",
+            "coherentIsoOpIso",
+            "coherentIsoOpSourceIso",
+            "quasicategoryIsofibrations_iff_op"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/IsofibrationTargetLifting.lean",
+          "decls": [
+            "LiftsEquivalenceEdgesAt",
+            "endpoint_of_edge",
+            "endpoint_of_inverse",
+            "homMk_inverse_eq",
+            "liftsEquivalenceEdgesAt_reverse",
+            "quasicategoryIsofibrations_iff_innerFibration_and_liftsEquivalenceEdgesAtTarget"
           ]
         },
         {
@@ -185475,6 +185841,13 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OrdinaryCoreNerveIsofibration.lean",
+          "decls": [
+            "coreInclusion_liftsIso",
+            "quasicategoryIsofibrations_nerveMap_coreInclusion"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OrdinaryExtensionRetracts.lean",
           "decls": [
             "retractBoundary",
@@ -185486,6 +185859,25 @@
             "ordinaryComparedExtensionAlongRetraction",
             "relativeCellComplex_retract_existsOrdinaryExtension",
             "relativeCellComplex_retract_existsOrdinaryExtension_of_normalized"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OrdinaryNerveIsofibrations.lean",
+          "decls": [
+            "nervePoint",
+            "nerveEdge",
+            "nervePoint_injective",
+            "nervePoint_surjective",
+            "yonedaEquiv_nervePoint",
+            "yonedaEquiv_nerveEdge",
+            "exists_nerveEdge",
+            "nerveEdge_source",
+            "nervePoint_comp",
+            "nerveEdge_comp",
+            "isHomLift_iff_nerveEdge_comp",
+            "isIso_iff_edgeMk_invStruct",
+            "isIso_iff_nerveEdge_invStruct",
+            "quasicategoryIsofibrations_nerveMap_iff"
           ]
         },
         {
@@ -186278,6 +186670,16 @@
           "decls": [
             "isPullback_equivalenceCoreMap_relativeIhom",
             "equivalenceCore_relativeIhom_eq_inf_preimage"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RelativeInternalHomCoreFibration.lean",
+          "decls": [
+            "relativeIhomCoreComparison",
+            "relativeIhomCoreComparison_fst",
+            "relativeIhomCoreComparison_snd",
+            "kanComplex_relativeIhomCoreTarget",
+            "fibration_relativeIhomCoreComparison"
           ]
         },
         {
@@ -190146,6 +190548,18 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TerminalBoundaryPrism.lean",
+          "decls": [
+            "terminalBoundaryPrismCorner",
+            "terminalBoundaryPrismCorner_val",
+            "reversePrism",
+            "reversePrism_preimage",
+            "reversePrismInclusion",
+            "reversePrismInclusion_corner",
+            "hasLift_terminalBoundaryPrism_of_invStruct"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TerminalSimplexEvaluation.lean",
           "decls": [
             "rightAnodyneExtensions_stdSimplex_lastVertex",
@@ -190209,6 +190623,42 @@
             "vertexZero_cofaces",
             "vertexTwo_cofaces",
             "exists_diagonalEdgeSection_of_leftFibrations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TriangleHornGeneration.lean",
+          "decls": [
+            "triangleHorn",
+            "sectionCoordinate",
+            "clamp",
+            "clamp_section",
+            "triangleHornSection",
+            "triangleHornRetraction",
+            "triangleHornSection_app_fst",
+            "triangleHornSection_app_snd",
+            "triangleHornRetraction_app_apply",
+            "triangleHornSection_retraction",
+            "clamp_column_of_ne",
+            "le_clamp_of_ne_zero",
+            "clamp_le_of_ne_two",
+            "range_triangleHornSection",
+            "range_triangleHornRetraction",
+            "innerHornRetractTriangleHornProduct",
+            "innerHornRetractTriangleHornProduct_i_right",
+            "innerHornRetractTriangleHornProduct_r_right",
+            "triangleHornBoundaryProducts",
+            "triangleHornBoundaryProducts_iff",
+            "mem_triangleHornBoundaryProducts",
+            "TriangleHornMonoBox",
+            "triangleHornMonoProducts",
+            "triangleHornMonoProducts_iff",
+            "mem_triangleHornMonoProducts",
+            "boundaryProducts_le_monoProducts",
+            "monoProducts_le_innerAnodyne",
+            "rlp_triangleHornBoundaryProducts_eq",
+            "rlp_triangleHornMonoProducts_eq",
+            "innerAnodyneExtensions_eq_triangleHornBoundarySaturation",
+            "innerAnodyneExtensions_eq_triangleHornMonoSaturation"
           ]
         },
         {
@@ -191525,6 +191975,14 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/PresheafClassifierFactorization.lean",
+          "decls": []
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/PresheafCylinderHomotopyCategory.lean",
+          "decls": []
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Regression/PresheafCylinderUnions.lean",
           "decls": [
             "j",
@@ -191534,6 +191992,17 @@
             "endpointPullback",
             "onSum"
           ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/PresheafNaiveFibrationDeformation.lean",
+          "decls": [
+            "mono_cof",
+            "prism_anodyne"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/PresheafProductCylinder.lean",
+          "decls": []
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations/Regression/PresheafRelativeCylinder.lean",
@@ -191565,6 +192034,10 @@
             "source",
             "target"
           ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/TriangleHornGeneration.lean",
+          "decls": []
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations/Regression/TwoSkeletonHomotopyCategory.lean",
