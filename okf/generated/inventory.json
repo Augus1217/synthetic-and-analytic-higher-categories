@@ -175533,8 +175533,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1521,
-      "lean_decl_count": 16746,
+      "lean_file_count": 1522,
+      "lean_decl_count": 16751,
       "rzk_files": [],
       "lean_files": [
         {
@@ -183411,6 +183411,16 @@
             "fixedVertexLongEdge_inclusion",
             "fixedVertexLongEdge_point",
             "fixedVertexLongEdge_cylinder"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FixedVertexSpineComposition.lean",
+          "decls": [
+            "SpineSection",
+            "nonempty_spineSection",
+            "compositionOfSection",
+            "section_recovers_input",
+            "compositionOfSection_cylinder"
           ]
         },
         {
