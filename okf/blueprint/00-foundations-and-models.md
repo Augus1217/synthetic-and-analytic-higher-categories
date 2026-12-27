@@ -422,6 +422,10 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/SlicedCosmos.lean::sliced
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/CoherentEquivalence.lean::equivalence_criteria
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/RightCommaClassification.lean::rightCommaClassification
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeRepresentability.lean::limit_iff_rightRepresentedBy
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeRepresentability.lean::hasLimit_iff_rightRepresentable
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/LeftCommaClassification.lean::colimit_iff_leftRepresentedBy
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/LeftCommaClassification.lean::hasColimit_iff_leftRepresentable
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/RightCommaClassification.lean::adjunction_iff_commaEquivalence
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/RightCommaClassification.lean::transposingEquivalence_pastedCell
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/AdjunctionComponentUniversality.lean::terminal_counit
@@ -880,6 +884,8 @@ In any ∞-cosmos, the identity cospan recovers the arrow object. The induced co
 [Brown factorization](https://github.com/higher-category-formalization/lean-formalizations/pull/664) (Elements 1.2.19) uses the walking isomorphism and stability of trivial fibrations under arbitrary pullback. Every functor factors as an equivalence followed by an isofibration, which is trivial exactly when the original functor is an equivalence. This [rectifies pseudo-commuting cospans](https://github.com/higher-category-formalization/lean-formalizations/pull/670). Oplax comma maps compose up to fibered isomorphism. With three vertical equivalences and invertible comparison cells, every realization of the prescribed paste is an equivalence. The chosen comparison lies over r × q in projection order (p₁,p₀) ([Exercises 3.4.ii–iv](https://github.com/higher-category-formalization/lean-formalizations/pull/672)).
 
 [The sliced ∞-cosmos](https://github.com/higher-category-formalization/lean-formalizations/pull/1206) of isofibrations over an arbitrary base satisfies the full cosmos axioms. [Elements 3.5.8 and 4.1.1–2](https://github.com/higher-category-formalization/lean-formalizations/pull/1181) classify maps out of a right representation up to fibered isomorphism. A prescribed pair admits an adjunction exactly when the left and right comma representations are equivalent over their common base. The counit comparison acts by taking mates. The [components of the unit and counit](https://github.com/higher-category-formalization/lean-formalizations/pull/1213) are respectively initial and terminal in the corresponding comma objects. [Direct transposition](https://github.com/higher-category-formalization/lean-formalizations/pull/1145) proves preservation of limits by right adjoints and colimits by left adjoints, including internal shapes in a cartesian closed cosmos.
+
+For [Elements 4.3.1](https://github.com/higher-category-formalization/lean-formalizations/pull/1239), a prescribed functor from the parameter object D to A gives a limit exactly when it right represents the category of cones over D × A. The [colimit criterion](https://github.com/higher-category-formalization/lean-formalizations/pull/1191) uses left representation of cocones over A × D. Both hold for simplicial shapes and, in a cartesian closed cosmos, internal shapes. Precomposing the family and its representing functor along any map into D preserves representability.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 

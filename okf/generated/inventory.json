@@ -170260,8 +170260,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1436,
-      "lean_decl_count": 16028,
+      "lean_file_count": 1438,
+      "lean_decl_count": 16039,
       "rzk_files": [],
       "lean_files": [
         {
@@ -188123,6 +188123,27 @@
             "A",
             "i",
             "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeRepresentability.lean",
+          "decls": [
+            "limit_iff_rightRepresentedBy",
+            "hasLimit_iff_rightRepresentable",
+            "limit_iff_rightRepresentedBy",
+            "hasLimit_iff_rightRepresentable",
+            "CommaRightRepresentedBy.restrict",
+            "CommaLeftRepresentedBy.restrict"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeRepresentabilityTests.lean",
+          "decls": [
+            "externalRight",
+            "externalLeft",
+            "unitWeight",
+            "internalRight",
+            "internalLeft"
           ]
         },
         {
