@@ -170260,8 +170260,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1304,
-      "lean_decl_count": 14647,
+      "lean_file_count": 1435,
+      "lean_decl_count": 16020,
       "rzk_files": [],
       "lean_files": [
         {
@@ -177194,8 +177194,6 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredRightFibrationInitialFiber.lean",
           "decls": [
-            "lastHorn_eq_iSup",
-            "lastHorn_sup_missingFace",
             "lastHornToBoundary",
             "lastHornBoundary_isPushout",
             "lastFace_firstVertex",
@@ -177937,6 +177935,18 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/HornBoundaryPushout.lean",
+          "decls": [
+            "horn_sup_face",
+            "horn_preimage_missing",
+            "missingFaceBoundary",
+            "hornBoundaryInclusion",
+            "missingFaceBoundary_comp",
+            "hornBoundaryInclusion_comp",
+            "hornBoundary_isPushout"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/HornRestrictionAndSeparateInverse.lean",
           "decls": [
             "innerHornRestrictionSurjective",
@@ -178567,6 +178577,29 @@
           "decls": [
             "isIso_toKanHomotopyCategory_map_sigmaMap",
             "isIso_toKanHomotopyCategory_map_of_isColimit_discrete"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanFiberComponents.lean",
+          "decls": [
+            "fiber_kan",
+            "trivial_iff",
+            "via_endpoint",
+            "along_edge",
+            "along_component",
+            "trivial_iff_representatives",
+            "trivial_iff_pullback"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanFiberComponentsTests.lean",
+          "decls": [
+            "one_vertex",
+            "endpoint_change",
+            "A",
+            "B",
+            "p",
+            "missing_component"
           ]
         },
         {
@@ -183458,6 +183491,22 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialSum.lean",
+          "decls": [
+            "total",
+            "incl",
+            "injective",
+            "cocone",
+            "isColimit",
+            "apex",
+            "factor",
+            "kan",
+            "selected",
+            "selectedIso",
+            "kan_selected"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialThickeningJoin.lean",
           "decls": [
             "isIso_simplicialThickening_map",
@@ -184261,6 +184310,18 @@
             "varying",
             "varying_forget",
             "pt"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/StrictSegalNerve.lean",
+          "decls": [
+            "faithful",
+            "comparison",
+            "mk₁_injective",
+            "edge_bijective",
+            "all_degrees",
+            "exists_iso",
+            "isIso_of_truncation"
           ]
         },
         {
@@ -187333,6 +187394,37 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/AdjunctionComponentUniversality.lean",
+          "decls": [
+            "cell",
+            "square",
+            "cell_natural",
+            "cell_mk",
+            "cell_pre",
+            "right_bijective",
+            "left_bijective",
+            "end_to_terminal",
+            "into_terminal",
+            "invert",
+            "terminal_of",
+            "initial_of",
+            "terminal_of_right_lift",
+            "counitAt",
+            "terminal_counit",
+            "initial_of_left_lift",
+            "unitAt",
+            "initial_unit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/AdjunctionComponentUniversalityTests.lean",
+          "decls": [
+            "exactCounit",
+            "exactUnit",
+            "joint"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/AdjunctionGammaPrism.lean",
           "decls": [
             "steps",
@@ -187548,6 +187640,29 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/AdjunctionUnderLifting.lean",
+          "decls": [
+            "pasted",
+            "of_paste",
+            "map_of_paste",
+            "right",
+            "map_right",
+            "pastedLeft",
+            "of_paste_left",
+            "map_of_paste_left",
+            "left",
+            "map_left"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/AdjunctionUnderLiftingTests.lean",
+          "decls": [
+            "factor",
+            "imageFactor",
+            "imageFactorDual"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/ArrowEndpointPair.lean",
           "decls": [
             "boundaryVertex",
@@ -187663,6 +187778,29 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/ChangeAdjointArrows.lean",
+          "decls": [
+            "byInverse",
+            "endpoint",
+            "byInterval",
+            "changePair",
+            "map_changePair",
+            "components",
+            "components_apply",
+            "components_refl",
+            "components_trans",
+            "components_natural"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/ChangeAdjointArrowsTests.lean",
+          "decls": [
+            "rowZero_square",
+            "coherentNerve_square",
+            "collapse"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CoherentEndpointPair.lean",
           "decls": [
             "coherentTargetEvaluation",
@@ -187675,6 +187813,97 @@
             "forwardEdge_app_one",
             "isofibration_coherentEndpointPair",
             "isofibration_coherentEndpointPair_of_cosmos"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CoherentEquivalence.lean",
+          "decls": [
+            "unit_comparison",
+            "coherentEvaluation_map",
+            "post_identity",
+            "cylinder_at_identity",
+            "CoherentInverse",
+            "coherentInverse_of_isos",
+            "coherentInverse_at_probe",
+            "isRepresentableEquivalence_of_coherentInverse",
+            "isRepresentableEquivalence_iff_coherentInverse",
+            "equivalence_criteria"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CoherentEquivalenceTests.lean",
+          "decls": []
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CoherentJointRestriction.lean",
+          "decls": [
+            "arrow",
+            "cylinder",
+            "cylinder_app",
+            "src",
+            "tgt",
+            "arrowPair",
+            "fixedArrows",
+            "forget",
+            "forget_pair",
+            "id_eval",
+            "composite",
+            "fix_left",
+            "fix_right",
+            "endpoint",
+            "units",
+            "counits",
+            "atVertex",
+            "arrow_vertex",
+            "read_edge",
+            "cylinder_vertex",
+            "units_cylinder",
+            "counits_cylinder",
+            "edge_vertex",
+            "boundary_ext",
+            "at_zero",
+            "vertex_prescribed",
+            "joint_vertex",
+            "exists_restriction",
+            "restriction",
+            "restriction_unit",
+            "restriction_counit",
+            "joint_ext",
+            "eq_cylinders",
+            "restriction_eq_iff",
+            "strictFiberEquiv",
+            "onFour",
+            "image_pair",
+            "push",
+            "push_forget",
+            "units_post",
+            "counits_post",
+            "restriction_post"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CoherentJointRestrictionTests.lean",
+          "decls": [
+            "both",
+            "trivialFamily",
+            "rowZero_square",
+            "coherentNerve_square"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/ColimitAdjointSquare.lean",
+          "decls": [
+            "colimitComparison",
+            "colimitComparison_conjugate",
+            "powerAdjunction",
+            "colimitComparison",
+            "colimitComparison_conjugate"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/ColimitAdjointSquareTests.lean",
+          "decls": [
+            "evaluationAdjunction"
           ]
         },
         {
@@ -187970,6 +188199,26 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CosmologicalEquivalenceCreation.lean",
+          "decls": [
+            "adjointEquivalenceEquiv",
+            "exists_adjointEquivalence_lift",
+            "representableEquivalence_iff",
+            "createRepresentableEquivalence",
+            "equivalentObjects_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CosmologicalEquivalenceCreationTests.lean",
+          "decls": [
+            "data",
+            "rowZero",
+            "coherent",
+            "negative",
+            "walking"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CosmologicalGenericArrow.lean",
           "decls": [
             "cotensorIso",
@@ -188050,6 +188299,41 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CospanCollapses.lean",
+          "decls": [
+            "Interval",
+            "tip",
+            "leg",
+            "collapse",
+            "arm",
+            "zero",
+            "point",
+            "tip_self",
+            "tip_other",
+            "keeps",
+            "collapses",
+            "section_collapse",
+            "incl",
+            "thin",
+            "collapseAdjunction",
+            "fromZero",
+            "pointAdjunction",
+            "triangles",
+            "unit_under",
+            "counit_under"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CospanCollapsesTests.lean",
+          "decls": [
+            "distinct",
+            "left",
+            "right",
+            "diagram",
+            "split"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CotensorRestrictionEquivalence.lean",
           "decls": [
             "homIso_restrict",
@@ -188087,6 +188371,58 @@
             "weightAction_map₂",
             "weightAction_map₂_edge",
             "weightAction_map_diagramRestriction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CounitComma.lean",
+          "decls": [
+            "endpoints",
+            "obj",
+            "arrow",
+            "pair",
+            "left",
+            "right",
+            "iso_pair",
+            "iso_left",
+            "quasi",
+            "classify",
+            "fixedEnds",
+            "fixedLeft",
+            "fixedArrow",
+            "fixedRight",
+            "iso_fixedRight",
+            "fixed_quasi",
+            "insert",
+            "insert_ends",
+            "insert_square",
+            "left_fiber",
+            "vertexEnds",
+            "at_right",
+            "representative",
+            "strict",
+            "right_fiber",
+            "pair_fiber",
+            "includePair",
+            "includePair_square",
+            "includePair_pair",
+            "includePair_cylinder",
+            "successive",
+            "ends_natural",
+            "map",
+            "map_arrow",
+            "map_pair",
+            "includePair_map"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CounitCommaTests.lean",
+          "decls": [
+            "identity_case",
+            "ineligible_case",
+            "R",
+            "N",
+            "row_zero",
+            "coherent_nerve"
           ]
         },
         {
@@ -188266,6 +188602,89 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/DirectLimitTransposition.lean",
+          "decls": [
+            "rightFactor_transpose",
+            "leftFactor_transpose",
+            "bijective_of_square",
+            "mapRightDirect",
+            "mapLeftDirect",
+            "IsLimit.mapRightAdjointDirect",
+            "IsColimit.mapLeftAdjointDirect",
+            "constant_vertex",
+            "constant_power_enriched",
+            "constant_power_functor",
+            "constant_power_map₂",
+            "combine_transports",
+            "isLimit_mapRightAdjoint",
+            "isColimit_mapLeftAdjoint"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/DirectLimitTranspositionTests.lean",
+          "decls": []
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/DiscreteDiagramProducts.lean",
+          "decls": [
+            "weight",
+            "vertex",
+            "proj",
+            "diagonal_proj",
+            "coords",
+            "coords_apply",
+            "fan",
+            "isLimit",
+            "evaluate",
+            "evaluate_natural",
+            "evaluate_inv_natural",
+            "objects",
+            "cells",
+            "constant_proj",
+            "evalIso",
+            "limitOfComponents",
+            "colimitOfComponents",
+            "productEquiv",
+            "productEquiv_apply",
+            "product_fac",
+            "productLimit",
+            "coproductEquiv",
+            "coproductEquiv_apply",
+            "coproduct_fac",
+            "coproductColimit",
+            "products",
+            "coproducts",
+            "mapProduct",
+            "mapCoproduct",
+            "homProducts",
+            "homCoproducts",
+            "descent"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/DiscreteDiagramProductsTests.lean",
+          "decls": [
+            "emptyProduct",
+            "emptyCoproduct",
+            "pair",
+            "atTerminal"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/DiscreteRestriction.lean",
+          "decls": [
+            "coherentForwardEdge",
+            "kanComplex_iff_coherentRestriction",
+            "coherentRestriction",
+            "isofibration_coherentRestriction",
+            "isDiscrete_iff_trivialFibration_coherentRestriction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/DiscreteRestrictionTests.lean",
+          "decls": []
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/EligibleAdjunctionRepresentativesTests.lean",
           "decls": [
             "point",
@@ -188322,6 +188741,34 @@
             "i",
             "walkingArrow",
             "strictFiber"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/EnrichedSkeletonExtension.lean",
+          "decls": [
+            "EnrichedSkeleton",
+            "Generated",
+            "hom",
+            "least",
+            "inclusion",
+            "bijective_low",
+            "extend_hom",
+            "ext_low",
+            "transport_map",
+            "existsUnique_extension",
+            "coskeletal_of_iso",
+            "nerve_extension",
+            "triangle_exists_iff",
+            "triangle_iff",
+            "edges_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/EnrichedSkeletonExtensionTests.lean",
+          "decls": [
+            "composite",
+            "thickening",
+            "wrong_diagonal"
           ]
         },
         {
@@ -188382,6 +188829,130 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/ExternalFullyFaithfulReflection.lean",
+          "decls": [
+            "emptyTerminal",
+            "mapIsofibration",
+            "post",
+            "cone",
+            "preservesConicalLimit",
+            "transpose",
+            "transpose_app",
+            "cotensorComparison_mapHom_isIso",
+            "cotensorCosmological",
+            "mapIdentity",
+            "fullyFaithful_cosmological",
+            "fullyFaithful_cosmological_iff",
+            "fullyFaithful_cotensor",
+            "isLimit_of_mapCone",
+            "isColimit_of_mapCocone"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/ExternalFullyFaithfulReflectionTests.lean",
+          "decls": [
+            "limit",
+            "colimit",
+            "rowZero",
+            "coherent",
+            "boundary"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FamilyConeCategories.lean",
+          "decls": [
+            "cones",
+            "cocones",
+            "snd_square",
+            "mapCones",
+            "mapCocones",
+            "reindex_square",
+            "cones_isPullback",
+            "cocones_isPullback",
+            "mapCones_data",
+            "mapCocones_data",
+            "from_universal",
+            "map_comp",
+            "map_id",
+            "coneCells",
+            "coconeCells",
+            "coneCells_mk",
+            "coconeCells_mk",
+            "familyConeCells",
+            "familyCoconeCells",
+            "cones",
+            "cocones",
+            "cones",
+            "cocones"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FamilyConeCategoriesTests.lean",
+          "decls": [
+            "pt",
+            "I",
+            "K",
+            "T",
+            "e",
+            "obj",
+            "coord",
+            "d",
+            "has_cone",
+            "no_cocone",
+            "external_fiber",
+            "internal_fiber"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FatJoinCones.lean",
+          "decls": [
+            "cylinder",
+            "cylinder_bijective",
+            "endpoint",
+            "left_iff",
+            "right_iff",
+            "glue",
+            "glue_bijective",
+            "cylinder_pre",
+            "family",
+            "family_pre",
+            "comparison",
+            "comparison_eval",
+            "comparison_left",
+            "comparison_right",
+            "cylinder_post",
+            "changeMap",
+            "changeMap_eval",
+            "changeMap_family",
+            "naturality",
+            "unit_change",
+            "diagonal_naturality",
+            "cone_left",
+            "cone_right",
+            "cocone_left",
+            "cocone_right",
+            "coneIso",
+            "coconeIso",
+            "coneIso_left",
+            "coneIso_right",
+            "coneIso_cylinder",
+            "coneIso_naturality",
+            "coconeIso_left",
+            "coconeIso_right",
+            "coconeIso_cylinder",
+            "coconeIso_naturality"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FatJoinConesTests.lean",
+          "decls": [
+            "cone_diagram",
+            "cocone_diagram",
+            "restrict_cone",
+            "restrict_cocone"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedArrowRepresentativesTests.lean",
           "decls": [
             "point",
@@ -188406,6 +188977,55 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedBaseChange.lean",
+          "decls": [
+            "pre_point",
+            "post_point",
+            "slide",
+            "over_base",
+            "ext_over",
+            "liftOver",
+            "liftOver_forget",
+            "projectObj",
+            "post_over",
+            "projectHom",
+            "projectHom_forget",
+            "project",
+            "project_projection",
+            "project_forget",
+            "map_point",
+            "project_left",
+            "reindexObj",
+            "reindexFst",
+            "reindex_isPullback",
+            "reindex_representable",
+            "square",
+            "reindexFamily",
+            "reindexHom",
+            "reindexHom_fst",
+            "fixed_component",
+            "first_ext",
+            "compose_squares",
+            "reindex_comp",
+            "reindex_id",
+            "reindex",
+            "reindex_forget",
+            "eval_square",
+            "reindex_left",
+            "reindexAdjunction",
+            "projectAdjunction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedBaseChangeTests.lean",
+          "decls": [
+            "pullback_cells",
+            "projection_cells",
+            "span_arrows",
+            "terminal_span"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedEquivalence.lean",
           "decls": [
             "inverseProjectionIso",
@@ -188419,6 +189039,43 @@
             "lift",
             "exists_fiberedInverse_of_adjunction",
             "reflectsEquivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedInitial.lean",
+          "decls": [
+            "StrictLeftAdjointRightInverse",
+            "StrictLeftAdjointRightInverse.counit_whiskerRight",
+            "exists_strictLeftAdjointRightInverse",
+            "HasFiberedInitial",
+            "ofInitialSection",
+            "ofInitialSection_toIdentity",
+            "initialStrictAdjunction",
+            "forget_initialStrictAdjunction",
+            "exists_fiberedInitial",
+            "ambientInitialAdjunction",
+            "ambientInitialAdjunction_unit",
+            "hasFiberedInitial_iff",
+            "rowZero_hasFiberedInitial_iff",
+            "coherentNerve_hasFiberedInitial_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedInitialTests.lean",
+          "decls": [
+            "pt",
+            "I",
+            "q",
+            "hq",
+            "positive",
+            "nerve_case",
+            "discreteKan",
+            "two",
+            "p",
+            "hp",
+            "has_section",
+            "negative",
+            "negative_roundtrip"
           ]
         },
         {
@@ -188834,6 +189491,27 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/HomotopyCategoryAdjunction.lean",
+          "decls": [
+            "whiskeredAdjunction",
+            "onHomotopyCategory",
+            "homComparisonInverse",
+            "homComparisonInversePostcompIso",
+            "homotopyCategoryAdjunction",
+            "homotopyCategoryAdjunction_unit",
+            "homotopyCategoryAdjunction_counit",
+            "homotopyCategoryEquivalence",
+            "terminalProbe",
+            "underlyingHomotopyCategory",
+            "descendAdjointEquivalence",
+            "descendAdjointEquivalence_toAdjunction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/HomotopyCategoryAdjunctionTests.lean",
+          "decls": []
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/HomotopyOppositeAdjunction.lean",
           "decls": [
             "monoidal_map_braiding",
@@ -189091,6 +189769,53 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/InitialElementCriterion.lean",
+          "decls": [
+            "IsInitialElement",
+            "IsTerminalElement",
+            "initialUnit",
+            "initialComponent",
+            "isIso_initialComponent_iff",
+            "initialAdjunctionOfComponent",
+            "initialComponent_eq_id",
+            "isInitialElement_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/InitialElementCriterionTests.lean",
+          "decls": []
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/InitialUniversalDiagrams.lean",
+          "decls": [
+            "emptyTerminal",
+            "emptyCocone",
+            "emptyColimit",
+            "initial_is_empty_colimit",
+            "identityDiagram",
+            "evaluate_identity",
+            "apex",
+            "isoAdj",
+            "evaluationAdjunction",
+            "eval_apex",
+            "identityCone",
+            "initial_is_identity_limit",
+            "comp_counit",
+            "restricted_counit",
+            "cone_counit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/InitialUniversalDiagramsTests.lean",
+          "decls": [
+            "uniqueFiber",
+            "literal",
+            "emptyFactor",
+            "identityFactor",
+            "fixedCounit"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalAdjunctionInitialFinal.lean",
           "decls": [
             "powerAction",
@@ -189177,6 +189902,30 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalHomCosmological.lean",
+          "decls": [
+            "productAdjunction",
+            "fixedExponent_cotensor",
+            "fixedExponentCosmological",
+            "terminalProduct",
+            "underlyingHomIso",
+            "underlyingHomIso_snd",
+            "pre",
+            "middle",
+            "underlyingHomIso_naturality"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalHomCosmologicalTests.lean",
+          "decls": [
+            "vertex",
+            "Q",
+            "nativeMap",
+            "nativeIdentity",
+            "exchange"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalPowerFullyFaithful.lean",
           "decls": [
             "map_postcompose",
@@ -189186,6 +189935,165 @@
             "fullyFaithful_fixedExponent",
             "isAbsKan_identityRightLift_fixedExponent",
             "isAbsKan_identityLeftLift_fixedExponent"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/InvertibleCounit.lean",
+          "decls": [
+            "prescribed",
+            "section_counit",
+            "strict",
+            "image_family",
+            "extend",
+            "extend_image",
+            "eligible_comparison",
+            "comparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/InvertibleCounitTests.lean",
+          "decls": [
+            "Erow",
+            "row",
+            "EnerveMapComparison",
+            "nerveMapComparison",
+            "A",
+            "B",
+            "p",
+            "s",
+            "hop",
+            "thin",
+            "candidate",
+            "notIso",
+            "terminalSection"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/InvertibleMates.lean",
+          "decls": [
+            "vertical",
+            "counit_of_identity",
+            "identity_of_counit",
+            "horizontal",
+            "invariant",
+            "identity_counterexample"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/InvertibleMatesTests.lean",
+          "decls": [
+            "forward",
+            "backward",
+            "reflect",
+            "sameCounit",
+            "failure"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/IsomorphicBaseChange.lean",
+          "decls": [
+            "compose_arrows",
+            "transport_leg",
+            "transport_cancel",
+            "exists_fiberedEquivalence_of_isomorphicBaseChange"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/IsomorphicBaseChangeTests.lean",
+          "decls": [
+            "I",
+            "K",
+            "l",
+            "r",
+            "distinct",
+            "changeIso",
+            "pullbacks",
+            "prescribed"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/JointFamilyProducts.lean",
+          "decls": [
+            "compare_bijective",
+            "powerProduct_isIso",
+            "pairing",
+            "homProductIso",
+            "conical",
+            "exponentialIso",
+            "vertex_post",
+            "vertices",
+            "vertices_inv",
+            "splitPair",
+            "joint_iff",
+            "joint_comparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/JointFamilyProductsTests.lean",
+          "decls": [
+            "I",
+            "diagonal",
+            "edge",
+            "rowZero_families",
+            "coherentNerve_families"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/JointProjectionFibers.lean",
+          "decls": [
+            "unit",
+            "counit",
+            "part",
+            "unit_bijective",
+            "counit_bijective",
+            "fibrations",
+            "slice",
+            "prod_ext",
+            "atUnit",
+            "atCounit",
+            "compare",
+            "natural",
+            "compareUnit",
+            "compareCounit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/JointProjectionFibersTests.lean",
+          "decls": [
+            "FixUnit",
+            "testUnit",
+            "FixCounit",
+            "testCounit",
+            "row",
+            "nerve"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/JointRepresentativeTransport.lean",
+          "decls": [
+            "evaluate",
+            "cancelCorners",
+            "rectangle",
+            "across",
+            "through",
+            "fiber",
+            "cells",
+            "restrict",
+            "onto",
+            "unit_test",
+            "counit_test",
+            "units",
+            "counits",
+            "joint"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/JointRepresentativeTransportTests.lean",
+          "decls": [
+            "compose",
+            "rowZero_after",
+            "coherentNerve_after",
+            "collapse"
           ]
         },
         {
@@ -189222,6 +190130,110 @@
             "N",
             "j",
             "missingVertex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/JointTransportDescent.lean",
+          "decls": [
+            "choices",
+            "projection",
+            "candidate",
+            "witness",
+            "endpoints",
+            "trivial",
+            "Data",
+            "assemble",
+            "assemble_spec",
+            "ext",
+            "families",
+            "families_pre",
+            "pt",
+            "start",
+            "finish",
+            "realize",
+            "realize_spec",
+            "bijective",
+            "points",
+            "points_realize",
+            "contractible",
+            "descended",
+            "homotopy_mapπ₀",
+            "joint",
+            "joint_equivalence",
+            "joint_components"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/JointTransportDescentTests.lean",
+          "decls": [
+            "relative",
+            "prescribed",
+            "rowZero",
+            "coherentNerve"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/LeftAdjointSpace.lean",
+          "decls": [
+            "fullCore",
+            "fullCore_vertex",
+            "fullCore_edge",
+            "fullCore_kan",
+            "qualifies",
+            "arrows",
+            "space",
+            "vertex_iff",
+            "edge_iff",
+            "mem_iff",
+            "kan"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/LeftAdjointSpaceTests.lean",
+          "decls": [
+            "final_vertex_excluded",
+            "identity_vertex",
+            "identity_edge",
+            "all_pairs"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/LeftCommaClassification.lean",
+          "decls": [
+            "solve_target",
+            "compare_tests",
+            "detect",
+            "restrict_injective",
+            "restrict_eq",
+            "identity_factor",
+            "evaluate",
+            "evaluate_pasting",
+            "evaluate_iff",
+            "identity_test",
+            "class_eq",
+            "leftCommaClassification",
+            "leftCommaClassification_apply",
+            "leftCommaClassification_symm_mk",
+            "leftCommaClassification_eq_mk_iff",
+            "isAbsKan_iff_leftCommaEquivalence",
+            "commaLeftRepresentedBy_iff_exists_isAbsKan",
+            "colimit_iff_leftRepresentedBy",
+            "hasColimit_iff_leftRepresentable",
+            "colimit_iff_leftRepresentedBy",
+            "hasColimit_iff_leftRepresentable"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/LeftCommaClassificationTests.lean",
+          "decls": [
+            "any_representative",
+            "adjoint",
+            "transport",
+            "Q",
+            "S",
+            "rowZero",
+            "coherent",
+            "walking"
           ]
         },
         {
@@ -189287,6 +190299,36 @@
             "terminalTwoCell_isIso",
             "mappingSpace_functorSpace_kanComplex",
             "mappingSpace_isDiscrete"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/MarkedOuterHorns.lean",
+          "decls": [
+            "Marking",
+            "Preserves",
+            "induced",
+            "admissible",
+            "natural",
+            "admissible_iff",
+            "natural_edge",
+            "natural_higher",
+            "fill_one",
+            "misses_third",
+            "preserves_extension",
+            "fill_first",
+            "fill_last",
+            "higher",
+            "fill"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/MarkedOuterHornsTests.lean",
+          "decls": [
+            "interval",
+            "arrow",
+            "missing",
+            "endpoints",
+            "triangle"
           ]
         },
         {
@@ -189400,6 +190442,45 @@
             "projection",
             "projection_not_isIso",
             "whiskerLeft_identityCompetitor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/NerveRestriction.lean",
+          "decls": [
+            "nerveEvaluation",
+            "nerveHom",
+            "nerveHom_obj",
+            "nerveEdge",
+            "nerveCell",
+            "nerveCell_id",
+            "nerveCell_comp",
+            "homMk_heq",
+            "map_heq",
+            "nerveSpace",
+            "nerveCell_left",
+            "nerveCell_right",
+            "op_eqToHom",
+            "op_conjugate",
+            "oppositeWeights",
+            "nerveQCat",
+            "nerveMapQCat",
+            "forgetCell",
+            "forgetQCat",
+            "nerveCellQCat",
+            "forget_injective",
+            "ordinaryNerve",
+            "qCatAction",
+            "catAction",
+            "qCatAction_map",
+            "catAction_map",
+            "catAction_map₂",
+            "inducedAdjunction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/NerveRestrictionTests.lean",
+          "decls": [
+            "collapse"
           ]
         },
         {
@@ -189579,6 +190660,115 @@
             "A",
             "i",
             "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/OrdinaryNerveSpheres.lean",
+          "decls": [
+            "Rigid",
+            "UniqueInner",
+            "same_triangle",
+            "same_edge",
+            "mono_of_rigid",
+            "covers",
+            "truncate",
+            "unit_truncated",
+            "comparison",
+            "vertex",
+            "edge",
+            "isIso_comparison",
+            "rigid_of_unique",
+            "quasi_of_unique",
+            "nerveIso",
+            "nerveIso_hom",
+            "unique_of_nerve",
+            "at_most_one",
+            "face",
+            "triangle",
+            "sphere",
+            "SpineComposite",
+            "spine",
+            "ordinal"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/OrdinaryNerveSpheresTests.lean",
+          "decls": [
+            "C",
+            "bad",
+            "label",
+            "negative",
+            "square",
+            "recover",
+            "higher"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/PoweredTetrahedra.lean",
+          "decls": [
+            "poweredDiagram",
+            "constant_eval",
+            "poweredDiagram_face",
+            "poweredDiagram_pre",
+            "poweredDiagram_const",
+            "point_family",
+            "face_eq",
+            "constant_map",
+            "constantLabels",
+            "constantLabels_eq",
+            "constant_face",
+            "horn_constant",
+            "mapped_faces",
+            "poweredPair",
+            "poweredPair_injective",
+            "powered_range",
+            "powered_mem",
+            "poweredTetrahedraEquiv",
+            "unpack_poweredTetrahedraEquiv",
+            "powered_middle",
+            "powered_pre",
+            "powered_constant",
+            "joint_of_family"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/PoweredTetrahedraTests.lean",
+          "decls": [
+            "A",
+            "i"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/PrecompositionAdjunction.lean",
+          "decls": [
+            "into",
+            "pre",
+            "uncurry_comp",
+            "enriched",
+            "action",
+            "action_map",
+            "preCell",
+            "pre_id",
+            "pre_comp",
+            "onFun",
+            "onFun_unit",
+            "onFun_counit",
+            "onHom",
+            "preHo",
+            "back",
+            "preIso",
+            "onHFun",
+            "onHFun_unit",
+            "onHFun_counit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/PrecompositionAdjunctionTests.lean",
+          "decls": [
+            "vertical",
+            "walking",
+            "weight",
+            "internal"
           ]
         },
         {
@@ -189983,6 +191173,49 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentableAdjointCriterion.lean",
+          "decls": [
+            "mate_app",
+            "identity_square",
+            "recover",
+            "counit_formula",
+            "exists_leftAdjoint_iff",
+            "strict_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentableAdjointCriterionTests.lean",
+          "decls": [
+            "changes",
+            "component",
+            "bothCells"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentableAdjunction.lean",
+          "decls": [
+            "functorQCat",
+            "enrichedRepresentable",
+            "postcomposeQCat",
+            "enrichedRepresentable_map",
+            "representableAdjunction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentableAdjunctionTests.lean",
+          "decls": []
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentableEquivalenceClosure.lean",
+          "decls": [
+            "representableEquivalences"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentableEquivalenceClosureTests.lean",
+          "decls": []
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentableEquivalenceOfInverse.lean",
           "decls": [
             "postcomposition_vertex",
@@ -190029,6 +191262,75 @@
             "i",
             "walkingArrow",
             "order"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RightCommaClassification.lean",
+          "decls": [
+            "solve_square",
+            "compare_tests",
+            "detect",
+            "restrict_injective",
+            "paste_arrow",
+            "restrict_eq",
+            "identity_factor",
+            "evaluate",
+            "evaluate_pasting",
+            "evaluate_iff",
+            "identity_test",
+            "class_eq",
+            "rightCommaClassification",
+            "rightCommaClassification_apply",
+            "rightCommaClassification_symm_mk",
+            "rightCommaClassification_eq_mk_iff",
+            "isAbsKan_iff_rightCommaEquivalence",
+            "commaRightRepresentedBy_iff_exists_isAbsKan",
+            "adjunction_iff_commaEquivalence",
+            "exists_transposingEquivalence",
+            "transposingEquivalence_pastedCell"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RightCommaClassificationTests.lean",
+          "decls": [
+            "any_representative",
+            "every_cell",
+            "Q",
+            "S",
+            "rowZero",
+            "coherent",
+            "walking"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RightExactLifts.lean",
+          "decls": [
+            "image",
+            "comparison",
+            "IsRightExact",
+            "comparison_eq_iff",
+            "exact_iff_preserves",
+            "comparison_counit",
+            "mate_iff_exact",
+            "commuting_square"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RightExactLiftsTests.lean",
+          "decls": [
+            "P",
+            "I",
+            "p",
+            "i",
+            "start",
+            "thin",
+            "a",
+            "b",
+            "e",
+            "selfSquare",
+            "preserved",
+            "fails",
+            "notPreserved"
           ]
         },
         {
@@ -190102,6 +191404,36 @@
           "decls": [
             "exists_inverse_of_isPullback",
             "isRepresentableEquivalence_of_isPullback"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RightRepresentationSection.lean",
+          "decls": [
+            "right_triangle",
+            "strict_section",
+            "unit_section",
+            "identity_pasting",
+            "lift_square",
+            "section_iso",
+            "identity_arrow",
+            "isofibration_rightRepresentationP1",
+            "exists_rightRepresentationIdentity",
+            "lift_unit",
+            "Slice.exists_fiberedAdjunctionOfStrictSection",
+            "rightRepresentationOver",
+            "rightRepresentationAdjunction",
+            "exists_rightRepresentationFiberedAdjunction",
+            "exists_terminalIdentityOfRightRepresentation"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RightRepresentationSectionTests.lean",
+          "decls": [
+            "recovered_unit",
+            "fibered",
+            "point",
+            "nerve",
+            "row"
           ]
         },
         {
@@ -190220,6 +191552,37 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/SimplicialPresentations.lean",
+          "decls": [
+            "Diagram",
+            "Map",
+            "enrichedCategory",
+            "degrees",
+            "unpack",
+            "Diagram.hom",
+            "enrich",
+            "pack",
+            "equivalence",
+            "level",
+            "diagram",
+            "realize",
+            "arrows",
+            "identity",
+            "vertices",
+            "zeroIso"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/SimplicialPresentationsTests.lean",
+          "decls": [
+            "functors",
+            "roundtrip",
+            "forward",
+            "restrict",
+            "endpoints"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/SimultaneousPrescribedExtensionsTests.lean",
           "decls": [
             "dim",
@@ -190238,6 +191601,35 @@
             "compareEdgeAndTriangle",
             "emptyProjection",
             "compareEmpty"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/SkeletonCoskeleton.lean",
+          "decls": [
+            "extensions",
+            "left",
+            "right",
+            "comparison",
+            "invertible",
+            "square",
+            "restricted",
+            "Skeletal",
+            "simplicialTriple",
+            "adjunction",
+            "comonad",
+            "monad",
+            "skeletal_iff",
+            "coskeletal_iff",
+            "via_original"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/SkeletonCoskeletonTests.lean",
+          "decls": [
+            "square_on_truncations",
+            "transpose",
+            "nerve_unit",
+            "sharp"
           ]
         },
         {
@@ -190294,6 +191686,103 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/SlicedCosmos.lean",
+          "decls": [
+            "leibnizBaseChange",
+            "leibnizLimit",
+            "leibnizFibration",
+            "sliced",
+            "isofibration_iff",
+            "equivalence_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/SlicedCosmosTests.lean",
+          "decls": [
+            "power",
+            "empty",
+            "projection",
+            "iterated",
+            "css",
+            "qcat"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/SlicedCotensors.lean",
+          "decls": [
+            "powerMap",
+            "emptyPower",
+            "powerFibration",
+            "powerLimit",
+            "power",
+            "inclusion",
+            "powerSquare",
+            "evalConst",
+            "evaluationSquare",
+            "evaluation",
+            "evaluation_forget",
+            "comparePost",
+            "compareConst",
+            "compareEvaluation",
+            "compareIso",
+            "cotensor",
+            "naturalRight",
+            "homEquiv_forget",
+            "homRestrict",
+            "homPost",
+            "restrict_inclusion",
+            "postcompose_inclusion",
+            "postSquare",
+            "postFibration"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/SlicedLimits.lean",
+          "decls": [
+            "domain",
+            "fibrations",
+            "natural",
+            "map_forget",
+            "forget_ext",
+            "createConnected",
+            "actionPullback",
+            "representable",
+            "ambientCone",
+            "sliceLimit",
+            "conical",
+            "ambientPullback",
+            "createsPullback",
+            "conicalPullback",
+            "baseChange",
+            "ambientTower",
+            "legZero",
+            "createsTower",
+            "conicalTower",
+            "towerProjection"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/SlicedProducts.lean",
+          "decls": [
+            "left_ext",
+            "terminalIdentity",
+            "toTerminal",
+            "productMap",
+            "diagonal",
+            "productFibration",
+            "family",
+            "leg",
+            "assemble",
+            "assemble_leg",
+            "familyLimit",
+            "mappedFamily",
+            "conicalProduct",
+            "conicalProducts",
+            "productPullback",
+            "productClosure"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/SmotheringAdjunctions.lean",
           "decls": [
             "unit_eq_of_counit_eq",
@@ -190333,6 +191822,22 @@
             "exists_fiberedEquivalence",
             "createsFiberedEquivalence"
           ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/SplitTrivialFibration.lean",
+          "decls": [
+            "SplitFiberHomotopy",
+            "vertex_post",
+            "exists_section_of_trivialFibration",
+            "splitFiberHomotopy_of_section",
+            "SplitFiberHomotopy.inverseIso",
+            "isRepresentableEquivalence_of_splitFiberHomotopy",
+            "trivialFibration_iff_splitFiberHomotopy"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/SplitTrivialFibrationTests.lean",
+          "decls": []
         },
         {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/StrictCommaComparison.lean",
@@ -190414,6 +191919,21 @@
             "sliceProjection",
             "sliceRight",
             "exists_strictSliceAdjunction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/StrictSliceReflection.lean",
+          "decls": [
+            "rectifyInverse",
+            "reflectsEquivalence",
+            "equivalence_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/StrictSliceReflectionTests.lean",
+          "decls": [
+            "homotopy",
+            "moving"
           ]
         },
         {
@@ -190590,6 +192110,34 @@
           "decls": [
             "representable_rlp_monomorphisms_of_trivialFibration",
             "trivialFibration_of_isPullback"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TwoMates.lean",
+          "decls": [
+            "conjugate",
+            "isIso_iff",
+            "conjugate_iso",
+            "comma_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TwoMatesTests.lean",
+          "decls": [
+            "P",
+            "I",
+            "p",
+            "e",
+            "thin",
+            "up",
+            "start",
+            "terminal",
+            "initial",
+            "square",
+            "notIso",
+            "both",
+            "inverse",
+            "fromLegs"
           ]
         },
         {
@@ -191011,6 +192559,55 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/WalkingHomNerve.lean",
+          "decls": [
+            "project_pair",
+            "project_id",
+            "project_last",
+            "encodeL",
+            "encodeR",
+            "splitAt",
+            "joinAt",
+            "join_split",
+            "split_join",
+            "views",
+            "recover",
+            "decodeL",
+            "decodeR",
+            "side",
+            "traces",
+            "splice",
+            "unique",
+            "Turns",
+            "see_step",
+            "strict",
+            "endpoint",
+            "start",
+            "finish",
+            "arrow",
+            "ext",
+            "hom_ext_subinterval",
+            "hom_splice",
+            "first_edge",
+            "tail_face",
+            "hom_prepend",
+            "homStrictSegal",
+            "homNerveIso",
+            "homNerveIso_truncation",
+            "homNerveIso_vertex",
+            "homNerveIso_edge"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/WalkingHomNerveTests.lean",
+          "decls": [
+            "marked_edges",
+            "marked_arrows",
+            "double_triangle",
+            "supplied_comparison"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/WalkingIntervalRepresentation.lean",
           "decls": [
             "cut",
@@ -191079,6 +192676,47 @@
             "interior",
             "collapse",
             "arbitrary"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/WalkingPlusParent.lean",
+          "decls": [
+            "Nondegenerate",
+            "Fillable",
+            "depth",
+            "nondegenerate_iff",
+            "left",
+            "left_generator",
+            "parentLevel",
+            "doubled_tail",
+            "gap_absent",
+            "doubled_nonempty",
+            "plusParent",
+            "plusParent_fillable",
+            "cut_face",
+            "plusParent_face",
+            "plusParent_width",
+            "plusParent_depth",
+            "step_sublist",
+            "reduced_sublist",
+            "before_end",
+            "reduce_tail",
+            "face_tail",
+            "plus_face_index",
+            "last_fiber",
+            "first_turn",
+            "plusParent_unique",
+            "existsUnique_plusParent",
+            "fillable_parent_over_plus"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/WalkingPlusParentTests.lean",
+          "decls": [
+            "counit_fillable",
+            "triangle_fillable",
+            "parent_right",
+            "parent_unit"
           ]
         },
         {
@@ -191334,6 +192972,128 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/ArrowComparisonCounterexample.lean",
+          "decls": [
+            "tagged",
+            "vertex",
+            "loop",
+            "contraction",
+            "arrows",
+            "name",
+            "eval_name",
+            "image_name",
+            "not_injective",
+            "label",
+            "tetra",
+            "flux",
+            "prism_flux",
+            "diagram",
+            "square",
+            "nonzero",
+            "parallel",
+            "horizontal",
+            "endo",
+            "flat",
+            "no_prism",
+            "nonidempotent",
+            "constant",
+            "endpoint",
+            "not_faithful",
+            "counterexample"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/ArrowComparisonCounterexampleTests.lean",
+          "decls": [
+            "simultaneous",
+            "different_objects",
+            "different_maps"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/ArrowComparisonShapes.lean",
+          "decls": [
+            "Data",
+            "Data.reindex",
+            "Q",
+            "retract",
+            "faceData",
+            "pairs"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/CellularLeibniz.lean",
+          "decls": [
+            "isofibrationTestCells",
+            "isofibrationTestCells_le_llp",
+            "hasLiftingProperty_pushoutProduct_coherentSource",
+            "rlp_monomorphisms_leibnizCotensor_of_cells",
+            "rlp_monomorphisms_leibnizCotensor_of_trivial_or_cells"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/CellularLeibnizTests.lean",
+          "decls": [
+            "single"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/CommaHomotopyComparison.lean",
+          "decls": [
+            "pair",
+            "pair_equiv",
+            "comma",
+            "natural",
+            "src",
+            "tgt",
+            "left_square",
+            "right_square",
+            "comparison",
+            "comparison_fst",
+            "comparison_snd",
+            "comparison_hom",
+            "obj_ext",
+            "comparison_surjective",
+            "base_lift",
+            "untransport",
+            "cancel_cast",
+            "path_lift",
+            "evaluate",
+            "base_fst",
+            "path_fst",
+            "base_snd",
+            "path_snd",
+            "vertex",
+            "joint",
+            "compatible",
+            "product_qcat",
+            "comparison_full",
+            "iso_middle",
+            "comparison_reflectsIsomorphisms",
+            "comma_quasicategory",
+            "comparison_isSmothering"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/CommaHomotopyComparisonTests.lean",
+          "decls": [
+            "I",
+            "x",
+            "y",
+            "l",
+            "r",
+            "u",
+            "no_reverse",
+            "forward",
+            "backward",
+            "F",
+            "a",
+            "b",
+            "square",
+            "lift_square"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/Quasicategories/CylinderMappingComponentsTests.lean",
           "decls": [
             "C",
@@ -191360,6 +193120,37 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/FatJoinNormalForm.lean",
+          "decls": [
+            "isPullback_fatJoin_endpoints",
+            "isPullback_simplicialJoin_endpoints",
+            "isPushout_fatJoin",
+            "Pieces",
+            "assemble",
+            "classify",
+            "classify_zero",
+            "classify_one",
+            "assemble_classify",
+            "assemble_bijective",
+            "fatJoinDegreeEquiv",
+            "fatJoinDegreeEquiv_inl",
+            "fatJoinDegreeEquiv_inr",
+            "fatJoinDegreeEquiv_mixed",
+            "fatJoinDegreeEquiv_cylinder",
+            "fatJoinDegreeEquiv_map"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/FatJoinNormalFormTests.lean",
+          "decls": [
+            "I",
+            "edge",
+            "mixed_injective",
+            "faces",
+            "empty_left"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/Quasicategories/HomotopyCategoryProducts.lean",
           "decls": [
             "projectionFunctor",
@@ -191369,6 +193160,123 @@
             "projectionFunctor_obj_bijective",
             "compStruct_id_of_homMk_eq",
             "projectionFunctor_map_bijective"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/IconParameters.lean",
+          "decls": [
+            "Maps",
+            "restrict",
+            "restrict_id",
+            "restrict_comp",
+            "icon",
+            "compare",
+            "labels",
+            "compare_labels",
+            "atDegree",
+            "degree_map",
+            "includeLabel",
+            "compare_represent",
+            "fixed_iff",
+            "unique_lift",
+            "ext",
+            "Labelled",
+            "record",
+            "record_bijective",
+            "classification",
+            "classification_obj",
+            "classification_map",
+            "compare_natural",
+            "bijective",
+            "choosePoint",
+            "varying",
+            "varying_label",
+            "connected_of_surjective",
+            "bijective_iff_connected"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/IconParametersTests.lean",
+          "decls": [
+            "C",
+            "D",
+            "Z",
+            "B",
+            "empty_no_equiv",
+            "disconnected_misses",
+            "both_labels",
+            "obj_injective",
+            "disconnected_no_equiv",
+            "simplex_case"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/JoinDependentProduct.lean",
+          "decls": [
+            "endpoints",
+            "endpointSum",
+            "summandPullbacks",
+            "sum_bijective",
+            "fiberIso",
+            "fiberIso_fst",
+            "pb_fst",
+            "fibersSumIso",
+            "fibersSumIso_fst",
+            "transpose",
+            "transpose_apply",
+            "transpose_pre",
+            "transpose_post",
+            "comparison",
+            "comp_comparison",
+            "comparison_isIso",
+            "joinDependentProductIso",
+            "joinChosenDependentProductIso",
+            "joinDependentProductIso_transpose"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/JoinDependentProductTests.lean",
+          "decls": [
+            "pt",
+            "source",
+            "target",
+            "labels",
+            "piLabels",
+            "no_source",
+            "has_target",
+            "recover"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/MappingTransportNaturality.lean",
+          "decls": [
+            "evaluate",
+            "evaluation_square",
+            "evaluation_rlp",
+            "atVertex",
+            "evaluations",
+            "atVertex_rlp",
+            "start_rlp",
+            "finish_rlp",
+            "cancelEndpoint",
+            "section_exists",
+            "transport",
+            "naturality",
+            "naturalTransport",
+            "restrictHomotopy",
+            "pair",
+            "jointHomotopy"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/MappingTransportNaturalityTests.lean",
+          "decls": [
+            "fiber",
+            "Compatible",
+            "compatible",
+            "collapse",
+            "row",
+            "nerve"
           ]
         },
         {
@@ -191399,6 +193307,117 @@
             "splitCofan",
             "splitColim",
             "colour"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/RelativeTerminalLift.lean",
+          "decls": [
+            "relative_final_lift",
+            "relative_terminal_lift"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/RelativeTerminalLiftTests.lean",
+          "decls": [
+            "dimension_one",
+            "pullback_final",
+            "first_outer"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/SimplicialSplitFibration.lean",
+          "decls": [
+            "exists_splitCylinder_of_section",
+            "coherentInverse_of_splitCylinder",
+            "trivialFibration_iff_splitCylinder"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/SimplicialSplitFibrationTests.lean",
+          "decls": []
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/SmotheringCalculus.lean",
+          "decls": [
+            "up",
+            "down",
+            "test",
+            "test_iff",
+            "point",
+            "init",
+            "ends",
+            "forward",
+            "init_iff",
+            "ends_iff",
+            "forward_iff",
+            "via_tests",
+            "of_retract",
+            "of_isPullback",
+            "pi",
+            "transfinite",
+            "tower",
+            "comp",
+            "of_surjective_equivalence",
+            "iso_eq",
+            "lift_walkingIso",
+            "surjective_mapArrow",
+            "cancel_of_surjective",
+            "cancel",
+            "hasLiftingProperty_source"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/SmotheringCalculusTests.lean",
+          "decls": [
+            "F",
+            "P",
+            "objects",
+            "arrows",
+            "not_full",
+            "composite",
+            "projection",
+            "strict_lift"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/TowerHomotopyComparison.lean",
+          "decls": [
+            "step",
+            "ext_types",
+            "ext_cat",
+            "target",
+            "comparison",
+            "comparison_π",
+            "obj_fac",
+            "comparison_bijective",
+            "sequence",
+            "assemble",
+            "assemble_edges",
+            "endpoint",
+            "LiftFamily",
+            "lift_family",
+            "comparison_full",
+            "j",
+            "extend_over",
+            "extend",
+            "isIso_iff",
+            "comparison_reflectsIsomorphisms",
+            "comparison_isSmothering",
+            "limit_post_isSmothering"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/TowerHomotopyComparisonTests.lean",
+          "decls": [
+            "I",
+            "stage",
+            "transition",
+            "F",
+            "hq",
+            "hp",
+            "cone",
+            "tower",
+            "later_stage"
           ]
         },
         {
