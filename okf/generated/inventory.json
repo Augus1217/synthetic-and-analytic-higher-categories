@@ -175533,8 +175533,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1517,
-      "lean_decl_count": 16703,
+      "lean_file_count": 1521,
+      "lean_decl_count": 16746,
       "rzk_files": [],
       "lean_files": [
         {
@@ -196684,6 +196684,39 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/NonemptyProducts.lean",
+          "decls": [
+            "Universal",
+            "component",
+            "split",
+            "universal_iff",
+            "Two",
+            "pair",
+            "pair_proj",
+            "mul",
+            "twoEquiv",
+            "binary",
+            "reindex",
+            "single",
+            "cons",
+            "existsProduct",
+            "finite",
+            "Three",
+            "ternary",
+            "left",
+            "right",
+            "comparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/NonemptyProductsTests.lean",
+          "decls": [
+            "point",
+            "projections",
+            "family"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/NormalizedAdjunctionPrism.lean",
           "decls": [
             "firstCell",
@@ -198281,6 +198314,36 @@
             "relative",
             "graph",
             "inhabited"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalApex.lean",
+          "decls": [
+            "sources",
+            "sources_proj",
+            "diagonal",
+            "unique",
+            "leg",
+            "section_exists",
+            "liftLeg",
+            "apex",
+            "source_component",
+            "source_eq",
+            "liftPair",
+            "sourcesIso",
+            "terminalIso",
+            "pairIso",
+            "adjunction",
+            "productAdjunction",
+            "binaryProducts"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalApexTests.lean",
+          "decls": [
+            "section_edges",
+            "components",
+            "onHoms"
           ]
         },
         {

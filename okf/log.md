@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1281](https://github.com/higher-category-formalization/lean-formalizations/pull/1281) at e71245178898. [Elements Exercises 4.3.vii and 2.3.i](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4914) give binary products from a terminal element and pullbacks, then nonempty finite products and the natural associativity isomorphism.
+
 - 2026-12-27 - Mounted [Shared #1278](https://github.com/higher-category-formalization/lean-formalizations/pull/1278) at 759552edb5ce. [Cisinski (3.7.7.3)–(3.7.7.4)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4887) now identifies the three actual Kan–Quillen trivial fibrations and the literal long-edge restriction preserving the original tuple point and extreme vertices. Composition in (3.7.7.5)–(3.7.7.6) stays planned.
 
 - 2026-12-27 - Mounted [Shared #1275](https://github.com/higher-category-formalization/lean-formalizations/pull/1275) at 8e7908ba. The 33 Cisinski handoffs bring coverage to 134 of 848 items. Partial results for 2.1.11, 3.3.10, 3.5.2 and 3.5.7 remain planned.

@@ -432,6 +432,14 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalApex.lean::section_exists
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalApex.lean::adjunction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalApex.lean::productAdjunction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalApex.lean::binaryProducts
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/NonemptyProducts.lean::finite
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/NonemptyProducts.lean::left
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/NonemptyProducts.lean::right
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/NonemptyProducts.lean::comparison
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/SpanGluing.lean::span
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/SpanGluing.lean::cospan
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/BasedElements.lean::IsZeroElement
@@ -936,6 +944,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Exercises 3.6.iv and 4.3.i](https://github.com/higher-category-formalization/lean-formalizations/pull/1274) provide two ingredients of Theorem 4.4.12. Passing between a lift and its comma description preserves and reflects the condition that a square preserves that lift. A parameterized limit in A gives a pointwise limit in a diagram object of A. The cone is the powered cone followed by interchange. Both the diagram index and the limit shape may be simplicial or internal, with cartesian closure for internal powers. Theorem 4.4.12 remains open.
 
 [Elements 4.3.7, 4.4.1 and 4.4.2](https://github.com/higher-category-formalization/lean-formalizations/pull/1276) supply the diagrams for loops and suspension. For a terminal element t of A, the identity of t is zero in the comma object t ↓ A. If t is already zero, the codomain projection to A is a trivial fibration. In a pointed object the chosen point and copoint cells admit representatives in the arrow cotensor. The outer horns glue two such arrows with a common domain for a span or a common codomain for a cospan. The corresponding family colimit and limit are additional hypotheses in 4.4.3.
+
+[Elements Exercises 4.3.vii and 2.3.i](https://github.com/higher-category-formalization/lean-formalizations/pull/1281) construct nonempty finite products. In an ∞-cosmos, adjoining a terminal apex to a pair is right adjoint to keeping the two sources of a cospan. If A admits pullbacks, the composite with the cospan limit functor computes binary products. Binary products alone then give products indexed by any nonempty finite type. Both bracketings of a ternary product are right adjoint to the ternary diagonal and hence naturally isomorphic.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
