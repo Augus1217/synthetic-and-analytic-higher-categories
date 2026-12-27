@@ -432,6 +432,10 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalMappingSpace.lean::family
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalMappingSpace.lean::contractible
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalMappingSpace.lean::contraction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalMappingSpace.lean::transport
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TowerInvariance.lean::isRepresentableEquivalence_map
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TowerWeakUniversalProperty.lean::oneCellInduction
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TowerWeakUniversalProperty.lean::twoCellInduction
@@ -977,6 +981,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Exercise 3.3.ii](https://github.com/higher-category-formalization/lean-formalizations/pull/1288) gives the weak universal property of a countable tower of isofibrations in any ∞-cosmos. From any probe, compatible maps to the stages factor uniquely through the limit. Compatible 2-cells between the projections of two given maps lift to a 2-cell between those maps. It is invertible exactly when all its projections are invertible. The result makes no uniqueness claim for the lifted 2-cell.
 
 [Elements Exercise 3.3.iii](https://github.com/higher-category-formalization/lean-formalizations/pull/1289) shows that a natural transformation between towers of isofibrations that is an equivalence at each stage induces an equivalence between their limits. At each new stage one lifts a correction isomorphism along the bonding isofibration. This makes the chosen inverse images strictly compatible and allows the preceding lifting and detection results to supply both inverse constraints. The conclusion applies to the induced map for any choice of limiting cones.
+
+[Elements Exercise 4.3.iv](https://github.com/higher-category-formalization/lean-formalizations/pull/1290) shows that the mapping space from any element a to a terminal element t is contractible. For any family of sources the corresponding projection is a trivial fibration. Every chosen center supports a coherent contraction. Under a cosmological functor, the center and the path are transported by the comma and cotensor comparisons. The zero-row and coherent-nerve tests check both equations in the CSS and qCat models. This gives no strict round-trip identity.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
