@@ -70,8 +70,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 9130,
-      "lean_decl_count": 126631,
+      "lean_file_count": 9136,
+      "lean_decl_count": 126699,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2034,11 +2034,25 @@
             "adjJ",
             "adjR",
             "fiberCounitWithMate",
+            "gaussMap_eq_gaussPoint",
             "wholeGaussFiberHomeo",
             "gaussFiberCounitMoving",
             "gaussMapProper_noninvertibleFiberCounit",
+            "gaussGeneric_specializes",
             "gaussFiberTrivialShape",
-            "gaussFiber_fullyFaithfulAndMovingCounit"
+            "gaussFiber_fullyFaithfulAndMovingCounit",
+            "rawChart",
+            "setChartSheaf",
+            "gaussChart_wideReadback_moving",
+            "gaussChart_rationalReadback_moving",
+            "GaussTarget",
+            "gaussCorestriction",
+            "q",
+            "gaussTargetSheaf",
+            "gaussChart_readback_contrasts",
+            "gaussChart_sectionsUnique",
+            "gaussChart_localReadback_moving",
+            "gaussChart_traceRationalReadback_moving"
           ]
         },
         {
@@ -141427,6 +141441,33 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/CalibratedRationalOverconvergence.lean",
+          "decls": [
+            "rankOneSection",
+            "point_rankOneSection",
+            "rankOneSection_specializes",
+            "rationalOpen",
+            "rationalDomains_isBasis",
+            "image_rationalDomain",
+            "denominator_ne_zero_of_weak",
+            "admits_widened",
+            "rationalWidening",
+            "enlargementValue",
+            "isWideNeighborhood_rationalWidening",
+            "eventually_violates",
+            "exists_rationalWidening_le",
+            "RationalWidenings",
+            "rationalWideningInclusion",
+            "rationalWideningReadback",
+            "rationalWideningInclusion_final",
+            "rationalWideningReadbackEquiv",
+            "overconvergent_of_rationalWideningReadback",
+            "overconvergent_iff_rationalWideningReadback",
+            "isIso_pointMap_setCounit_iff_rationalWideningReadback",
+            "pointMap_setPullback_mem_essImage_iff_rationalWideningReadback"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/CalibratedValuationCellLike.lean",
           "decls": [
             "pointMap_fiber_generic",
@@ -155056,6 +155097,28 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RationalChartSheafRestriction.lean",
+          "decls": [
+            "openChartMap",
+            "openChartGeneric",
+            "openChartGeneric_specializes",
+            "openChartMap_generic",
+            "openChartRestriction",
+            "overconvergent_chartPullback_iff",
+            "overconvergent_chartRestriction_iff",
+            "chartWideReadback_iff",
+            "isWideNeighborhood_trace",
+            "wideNeighborhoodTrace",
+            "wideNeighborhoodTrace_final",
+            "restrictedWideNeighborhoodReadback",
+            "restrictedWideNeighborhoodReadbackEquiv",
+            "rationalWideningTraceReadback",
+            "rationalWideningTraceReadbackEquiv",
+            "rational_open_basis_in_chart",
+            "rationalChartTraceReadback_iff"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RationalFractionRelations.lean",
           "decls": [
             "relationIdeal",
@@ -160222,6 +160285,26 @@
             "existsUnique_genericPattern",
             "genericPatternOrderIso",
             "greatest_irreducibleClosed_chain_length"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/WideNeighborhoodSheafReadback.lean",
+          "decls": [
+            "IsWideNeighborhood",
+            "IsWideNeighborhood.le",
+            "WideNeighborhoods",
+            "wideNeighborhoodDiagram",
+            "wideNeighborhoodReadback",
+            "isWideNeighborhood_iff_exists_preimage",
+            "isWideNeighborhood_iff_compact_cover",
+            "overconvergent_of_wideNeighborhoodReadback",
+            "germAgreement",
+            "mem_germAgreement",
+            "germ_eq_of_same_generic",
+            "wideReadback_injective",
+            "exists_local_readback",
+            "exists_wide_extension",
+            "wideNeighborhoodReadback_of_overconvergent"
           ]
         },
         {
@@ -167979,6 +168062,10 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/CalibratedRationalOverconvergence.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/CalibratedValuationCellLike.lean",
           "decls": []
         },
@@ -168687,6 +168774,10 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RationalChartSheafRestriction.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RationalSpectrumComparison.lean",
           "decls": []
         },
@@ -168888,6 +168979,10 @@
         },
         {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/VerdierSphereCoordinates.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/WideNeighborhoodSheafReadback.lean",
           "decls": []
         },
         {

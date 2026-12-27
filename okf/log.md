@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Book #2464](https://github.com/higher-category-formalization/higher-topos-theory/pull/2464) at eeaa357c. [HTT 7.3.6.12](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4676) now has the calibrated rational comparison and its restriction to a smaller chart. The whole-affinoid identification remains open.
+
 - 2026-12-27 - Mounted [Shared #1244](https://github.com/higher-category-formalization/lean-formalizations/pull/1244) at d00696f3. [Elements 3.6.12](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4868) identifies the pullback of the identity section over each point with the terminal identity in the right representation of the composite.
 
 - 2026-12-27 - Mounted [Shared #1243](https://github.com/higher-category-formalization/lean-formalizations/pull/1243) at 8bfa8099. For an arbitrary simplicial parameter, fixed-vertex spine maps identify naturally with the families of consecutive fixed-endpoint arrow maps. This advances Cisinski (3.7.7.2); the Kan-core comparisons and composition remain planned.
