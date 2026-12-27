@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1557,
-      "lean_decl_count": 17049,
+      "lean_file_count": 1561,
+      "lean_decl_count": 17110,
       "rzk_files": [],
       "lean_files": [
         {
@@ -194977,6 +194977,16 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeAdjunction.lean",
+          "decls": [
+            "right",
+            "left",
+            "transfer",
+            "cone",
+            "cocone"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeRepresentability.lean",
           "decls": [
             "limit_iff_rightRepresentedBy",
@@ -198142,6 +198152,54 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/PushoutCounit.lean",
+          "decls": [
+            "coneIso",
+            "coconeIso",
+            "span",
+            "ends",
+            "cone_faces",
+            "cocone_faces",
+            "cone_01",
+            "cone_10",
+            "cocone_01",
+            "cocone_10",
+            "cone_restriction",
+            "cocone_restriction",
+            "span_first",
+            "span_second",
+            "cone_apex",
+            "cocone_apex",
+            "identityLeft_iff",
+            "transpose_map",
+            "probes",
+            "absolute_iff",
+            "IsPushoutCocone",
+            "IsPullbackCone",
+            "HasPushout",
+            "HasPullback",
+            "IsPushoutFamily",
+            "iff_isIso",
+            "all_iff",
+            "changeSource",
+            "exists_adjunction",
+            "changeRight",
+            "pushouts",
+            "pullbacks",
+            "counit_test",
+            "unit_test"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/PushoutCounitTests.lean",
+          "decls": [
+            "boundary",
+            "left_factors",
+            "right_factors",
+            "criteria"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/QuasicategoryPullbackInvariance.lean",
           "decls": [
             "map_comparison_square",
@@ -200576,6 +200634,29 @@
             "collapsedComponents",
             "noIsoOverIdentities",
             "pathFromTriangles"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/FatConeComparison.lean",
+          "decls": [
+            "pt",
+            "ptIso",
+            "turn",
+            "zero",
+            "one",
+            "front",
+            "front_one",
+            "front_square",
+            "back",
+            "back_zero",
+            "back_square",
+            "point_square",
+            "reversed_square",
+            "point_end",
+            "joinReverse",
+            "joinReverse_end",
+            "cone",
+            "cocone"
           ]
         },
         {

@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1300](https://github.com/higher-category-formalization/lean-formalizations/pull/1300) at 34d02afd8ec0. [Elements Definition 4.3.8](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4951) identifies both square shapes and derives the two component tests from diagonal adjunctions. Corollary 4.3.5 retains partial status.
+
 - 2026-12-27 - Mounted [Shared #1299](https://github.com/higher-category-formalization/lean-formalizations/pull/1299) at a61a01f7f335. [Elements Exercise 4.3.ii](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4947) characterizes internally indexed limits by the cone projection and both limits and colimits by adjunctions in the enriched slice.
 
 - 2026-12-27 - Mounted [Shared #1286](https://github.com/higher-category-formalization/lean-formalizations/pull/1286) at 44be0bc398dc. [Cisinski (3.7.7.6)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4895) identifies the actual long-edge map on components with chronological homotopy-category composition for every section of the fixed-vertex spine restriction.

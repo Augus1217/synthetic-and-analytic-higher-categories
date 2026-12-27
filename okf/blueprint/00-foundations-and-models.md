@@ -432,6 +432,16 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/PushoutCounit.lean::coneIso
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/PushoutCounit.lean::coconeIso
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/PushoutCounit.lean::cone_restriction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/PushoutCounit.lean::cocone_restriction
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/PushoutCounit.lean::pushouts
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/PushoutCounit.lean::pullbacks
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/PushoutCounit.lean::counit_test
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/PushoutCounit.lean::unit_test
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeAdjunction.lean::cone
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeAdjunction.lean::cocone
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalConeProjection.lean::hasLimit_iff_projection
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalConeProjection.lean::projection_isIso
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/InternalConeProjection.lean::projection_strict
@@ -1049,6 +1059,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Example 3.6.15](https://github.com/higher-category-formalization/lean-formalizations/pull/1298) represents the left comma object of cotensor restriction by the cotensor with the mapping cylinder. Attaching the codomain to the source end gives the displayed pushout and the dual pullback. A single parameterized diagram encodes the given absolute right lift and its natural transformation. Projection recovers an absolute lift with that diagram’s own cell.
 
 [Elements Exercise 4.3.ii](https://github.com/higher-category-formalization/lean-formalizations/pull/1299) treats diagrams indexed by an internal ∞-category in a cartesian closed ∞-cosmos. A family admits a limit exactly when it lifts absolutely through the projection from cones. Every lifting cell is invertible and the lift can be made strict up to isomorphism of lifts. All limits and colimits of this shape correspond to fibered right and left adjoints over the internal diagram object.
+
+[Elements Definition 4.3.8](https://github.com/higher-category-formalization/lean-formalizations/pull/1300) identifies both joins with the product square, including the two horn restrictions and both apices. Starting with adjoints to the diagonal, the construction gives pushout and pullback squares over arbitrary families. Invertibility of the counit detects pushout squares and invertibility of the unit detects pullback squares. For the needed cone comparisons one join factor is a point.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
