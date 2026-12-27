@@ -175533,8 +175533,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1467,
-      "lean_decl_count": 16344,
+      "lean_file_count": 1471,
+      "lean_decl_count": 16374,
       "rzk_files": [],
       "lean_files": [
         {
@@ -193396,6 +193396,28 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaCodomainPreservation.lean",
+          "decls": [
+            "mk_eq",
+            "cell",
+            "image_project",
+            "preserves_project_iff",
+            "preserves_named_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaCodomainPreservationTests.lean",
+          "decls": [
+            "act",
+            "cones",
+            "L",
+            "t",
+            "k",
+            "e",
+            "fails"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaConstruction.lean",
           "decls": [
             "commaBaseMap",
@@ -196342,6 +196364,34 @@
             "square",
             "recover",
             "higher"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/PointwiseDiagramLimits.lean",
+          "decls": [
+            "compareCone",
+            "cotensor",
+            "exponential",
+            "mixed",
+            "uncurry",
+            "switch",
+            "natural",
+            "exchange",
+            "exchange_eval",
+            "twice",
+            "constant_exchange",
+            "internalPower",
+            "internalCotensor",
+            "internalExponential"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/PointwiseDiagramLimitsTests.lean",
+          "decls": [
+            "compareLimits",
+            "probes",
+            "internalIdentity",
+            "mixedIdentity"
           ]
         },
         {
