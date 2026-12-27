@@ -432,6 +432,12 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/Quasicategories/StandardJoinSection.lean::degree
+  - external/lean-formalizations/RiehlVerity/Quasicategories/StandardJoinSection.lean::degree_restrict
+  - external/lean-formalizations/RiehlVerity/Quasicategories/StandardJoinSection.lean::split
+  - external/lean-formalizations/RiehlVerity/Quasicategories/StandardJoinSection.lean::left
+  - external/lean-formalizations/RiehlVerity/Quasicategories/StandardJoinSection.lean::right
+  - external/lean-formalizations/RiehlVerity/Quasicategories/StandardJoinSection.lean::split_comp
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaReflection.lean::limit
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaReflection.lean::colimit
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaReflection.lean::internalLimit
@@ -1014,6 +1020,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Exercise 4.3.vi](https://github.com/higher-category-formalization/lean-formalizations/pull/1294) proves that swapping the two coordinates of a square preserves and reflects the pullback property in every ∞-cosmos. For a family of squares the swap exchanges the legs of its restricted cospan. The two involutions preserve every factorization test for the absolute right lifting in Definition 4.3.8. This requires no general existence of pullbacks.
 
 [Elements Exercise 3.5.iii](https://github.com/higher-category-formalization/lean-formalizations/pull/1295) uses the specified comma comparisons in 3.5.3 and 3.5.6(iv) to reflect limits and colimits along fully faithful functors. This works for simplicially indexed families and, in a cartesian closed ∞-cosmos, internally indexed families. Preservation would require testing objects outside the image. In qCat a point includes fully faithfully into a discrete pair, but its image is neither terminal nor initial. The same inclusion fails both preservation tests for every empty simplicial shape.
+
+[Elements Exercise 4.2.i](https://github.com/higher-category-formalization/lean-formalizations/pull/1296) computes the ordered join of Δ[m] and Δ[n] as Δ[m+n+1]. In the fat join each mixed k-simplex retains two full ordinal maps and a surjection from [k] to [1]. Restriction keeps both labels until the time map becomes constant, then selects the corresponding endpoint. Retractions onto the two ordinal blocks and the join color give a section of the comparison that respects both ends. A section alone does not establish categorical equivalence.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
