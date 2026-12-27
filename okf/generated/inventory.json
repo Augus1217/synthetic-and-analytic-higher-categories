@@ -170260,8 +170260,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1435,
-      "lean_decl_count": 16020,
+      "lean_file_count": 1436,
+      "lean_decl_count": 16028,
       "rzk_files": [],
       "lean_files": [
         {
@@ -177379,6 +177379,19 @@
             "mem_finalVertices_iff_isFinalInContravariantModels",
             "kanComplex_botSubcomplex",
             "finalVertices_kanComplex_and_eq_bot_or_categoricalEquivalence_point"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FiniteSpineInnerAnodyne.lean",
+          "decls": [
+            "generalizedHorn_two_endpoint_faces",
+            "innerAnodyneExtensions_two_endpoint_faces",
+            "spine_le_two_endpoint_faces",
+            "spine_two_eq_endpoint_faces",
+            "innerAnodyneExtensions_of_preimage_and_sup",
+            "innerAnodyneExtensions_spine_sup_last_face",
+            "innerAnodyneExtensions_spineSubcomplex",
+            "categoricalEquivalences_spineSubcomplex"
           ]
         },
         {
