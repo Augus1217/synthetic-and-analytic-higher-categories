@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1301](https://github.com/higher-category-formalization/lean-formalizations/pull/1301) at d943b1cb80f7. [Elements Corollary 4.3.5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4954) completes both directions of the fibered adjunction criteria for all limits and colimits of a given simplicial shape.
+
 - 2026-12-27 - Mounted [Shared #1300](https://github.com/higher-category-formalization/lean-formalizations/pull/1300) at 34d02afd8ec0. [Elements Definition 4.3.8](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4951) identifies both square shapes and derives the two component tests from diagonal adjunctions. Corollary 4.3.5 retains partial status.
 
 - 2026-12-27 - Mounted [Shared #1299](https://github.com/higher-category-formalization/lean-formalizations/pull/1299) at a61a01f7f335. [Elements Exercise 4.3.ii](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4947) characterizes internally indexed limits by the cone projection and both limits and colimits by adjunctions in the enriched slice.
