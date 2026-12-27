@@ -9,6 +9,8 @@ updated: "2026-12-27"
 
 # Change Log
 
+- 2026-12-27 - Mounted [Shared #1295](https://github.com/higher-category-formalization/lean-formalizations/pull/1295) at 3d3ef63ae1d2. [Elements Exercise 3.5.iii](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4900) proves reflection of limits and colimits using comma comparisons. A fully faithful inclusion of one point into two discrete points witnesses failure of preservation in qCat.
+
 - 2026-12-27 - Mounted [Shared #1294](https://github.com/higher-category-formalization/lean-formalizations/pull/1294) at c4ceef509d15. [Elements Exercise 4.3.vi](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4905) proves that the coordinate swap preserves and reflects pullbacks for arbitrary families of squares in any ∞-cosmos.
 
 - 2026-12-27 - Mounted [Shared #1293](https://github.com/higher-category-formalization/lean-formalizations/pull/1293) at 3cc449612ece. [Elements Exercise 4.2.ii](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4906) computes strict cone fibers in qCat and exhibits a point diagram where the strict fiber and Joyal’s slice have different numbers of edges.
