@@ -170260,8 +170260,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1299,
-      "lean_decl_count": 14616,
+      "lean_file_count": 1304,
+      "lean_decl_count": 14647,
       "rzk_files": [],
       "lean_files": [
         {
@@ -174627,6 +174627,13 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalRestrictionCoreCriterion.lean",
+          "decls": [
+            "categoricalEquivalences_iff_weakHomotopyEquivalences_core_pre",
+            "categoricalEquivalences_restriction_criteria"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalRestrictionEquivalences.lean",
           "decls": [
             "pre_ihomCurryFirst",
@@ -175620,6 +175627,35 @@
             "vertexEdge_edge_eq",
             "cylinderMappingFiberVertexEquiv_naturality",
             "cylinderMappingFiberComponentsEquiv_naturality"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingComponentsNerveUnit.lean",
+          "decls": [
+            "cylinderMappingFiberComponentsEquiv_nerveUnit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingCore.lean",
+          "decls": [
+            "arrowEndpointsCore",
+            "arrowEndpointsCore_comp_inclusions",
+            "mono_tensor_coreInclusions",
+            "isPullback_arrowEndpointsCore",
+            "coreTensorSquareComparison",
+            "coreTensorSquareComparison_comp_inclusions",
+            "isIso_coreTensorSquareComparison",
+            "fibration_arrowEndpointsCore",
+            "pointInCore",
+            "cylinderCoreEndpointPoint",
+            "cylinderCoreEndpointPoint_comp_inclusions",
+            "cylinderEndpointProjection",
+            "isPullback_cylinderEndpoints",
+            "isPullback_cylinderEndpoints_composite",
+            "cylinderMappingFiberToArrowCore",
+            "cylinderMappingFiberToArrowCore_ι",
+            "isPullback_cylinderMappingFiberToArrowCore",
+            "fibration_cylinderEndpointProjection"
           ]
         },
         {
@@ -177699,6 +177735,17 @@
             "skeletonInclusion",
             "comparison_skeleton",
             "categoricalEquivalences_pointFatJoinComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/GeneralizedInnerHorns.lean",
+          "decls": [
+            "generalizedHorn",
+            "generalizedHorn_singleton",
+            "generalizedHorn_erase",
+            "generalizedHorn_preimage_delta",
+            "innerAnodyneExtensions_adjoin_range",
+            "innerAnodyneExtensions_generalizedHorn"
           ]
         },
         {
@@ -183738,6 +183785,15 @@
             "initialEdgeFaceComparison_inl",
             "initialEdgeFaceComparison_inr",
             "innerAnodyneExtensions_initialEdgeFaceComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/StandardSimplexSpineCofaces.lean",
+          "decls": [
+            "spine_succ_eq_iSup_edge_ranges",
+            "mem_spineSubcomplex_succ_iff",
+            "spineSubcomplex_preimage_delta_zero",
+            "spineSubcomplex_preimage_delta_last"
           ]
         },
         {
