@@ -432,6 +432,12 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/SpanGluing.lean::span
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/SpanGluing.lean::cospan
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/BasedElements.lean::IsZeroElement
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/BasedElements.lean::families
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/BasedElements.lean::based
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/BasedElements.lean::presentation
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaCodomainPreservation.lean::preserves_project_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/CommaCodomainPreservation.lean::preserves_named_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/PointwiseDiagramLimits.lean::cotensor
@@ -928,6 +934,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements 2.2.4, 2.2.i, 4.1.i and 4.3.13](https://github.com/higher-category-formalization/lean-formalizations/pull/1256) give two tests for initiality in an arbitrary ∞-cosmos. A point a of A is initial precisely when the constant at a is initial in Fun(X,A) for every X. The reverse implication evaluates at the simplicial unit to recover the unique 2-cell to each generalized element. Equivalently, the codomain projection a ↓ A → A is a trivial fibration. For terminality the corresponding test uses the domain projection A ↓ a → A. The comparison with the ordinary join slice in 4.3.14 is separate.
 
 [Elements Exercises 3.6.iv and 4.3.i](https://github.com/higher-category-formalization/lean-formalizations/pull/1274) provide two ingredients of Theorem 4.4.12. Passing between a lift and its comma description preserves and reflects the condition that a square preserves that lift. A parameterized limit in A gives a pointwise limit in a diagram object of A. The cone is the powered cone followed by interchange. Both the diagram index and the limit shape may be simplicial or internal, with cartesian closure for internal powers. Theorem 4.4.12 remains open.
+
+[Elements 4.3.7, 4.4.1 and 4.4.2](https://github.com/higher-category-formalization/lean-formalizations/pull/1276) supply the diagrams for loops and suspension. For a terminal element t of A, the identity of t is zero in the comma object t ↓ A. If t is already zero, the codomain projection to A is a trivial fibration. In a pointed object the chosen point and copoint cells admit representatives in the arrow cotensor. The outer horns glue two such arrows with a common domain for a span or a common codomain for a cospan. The corresponding family colimit and limit are additional hypotheses in 4.4.3.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
