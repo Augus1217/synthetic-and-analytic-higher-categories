@@ -16,11 +16,14 @@ Start with [AGENTS.md](../../AGENTS.md), the current goals and the matching [pol
 | Assignment | Entry | Required result and reason |
 |---|---|---|
 | Choose work | [Assignments and claims](workflows/parallel-workflow.md#choosing-the-next-assignment) | Check live ownership to avoid duplicating an active effort. |
+| Classify or distribute source work | [Provisional readings and ownership](workflows/work.md#distributing-source-work) | Record evidence separately from readiness and coverage. |
+| Reconstruct a statement | [Coordinator procedure](workflows/adversarial-review.md#early-reading-and-repeat-review) · [blind reader](prompts/blind-reader.txt) | Give the reader only the neutral packet. Keep the independent source verdict separate. |
 | Implement §1 | [Worker](prompts/worker.txt) · [procedure](workflows/work.md) · [claims](workflows/parallel-workflow.md#github-claims) · [gates](policies/verification-gates.md) | One outcome, verified head and missing premises. Reuse shared providers. |
 | Review §4 | [Independent reviewer](prompts/reviewer.txt) · [procedure](workflows/adversarial-review.md) | Two judgments on one head so a successful build cannot mask a source mismatch. |
 | Stage §5 | [Staging](prompts/staging.txt) · [procedure](workflows/staging.md) | Freeze reviewed heads and list exclusions to prevent drift. |
 | Merge and mount §5 | [Integration](prompts/integration.txt) · [procedure](workflows/integration.md) · [reconciliation](workflows/integration.md#reconciling-open-work-units) | Verify the tree and remote pin before closing any unit. |
 | Human request §6 | [Intake](prompts/intake.txt) · [procedure](workflows/issue-planning.md) | Reuse an Issue or propose one bounded outcome. |
+| Human observation about project policy | [Standing register](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5002) | On explicit request, record the concern and separate the agent's assessment from any decision. |
 | Literature §7 | [On-demand discovery](prompts/literature.txt) · [procedure](workflows/issue-planning.md) | Propose a new research direction without starting it. |
 | Request a Book build or publish | [Shared thread](workflows/builds.md#one-shared-book-thread) · [results](workflows/builds.md#from-request-to-result) | One request per revision, one incident per cause. Link results back to the owning Issue. |
 | Revisit mathematics | [Evidence](policies/evidence.md) | Preserve dated findings and trace affected consumers. |

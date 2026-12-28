@@ -15,6 +15,22 @@ A tracker describes a goal. One work Issue owns an independently acceptable outc
 
 Keep one Issue open through verification and mounting. Record corrections, all PR heads and remaining conditions there. Closing one PR never completes a larger Issue automatically.
 
+## Distributing source work
+
+Use a stable source edition and identifiers. For provisional triage, seed each item from its printed kind, then read the passage before relying on the classification. Keep the kind, provisional classification, basis (kind or source), page and short rationale separate from truth, corrections, proof status and claims. In particular, a remark can contain an assertion and a definition can include an existence claim. Split mixed passages into their obligations when planning. A printed question need not still be open. Check the original text even for an unflagged item.
+
+Divide inspection by disjoint sections. Start with milestone inputs, disputed sources, cycles and suspect citations. A contributor may revise a reading with a page and reason under the project's path and review rules. Keep prior evidence in version history and preserve source readings on regeneration. Reconcile changed editions explicitly. Neither a provisional label nor a complete catalog grants eligibility. Continue independent eligible work while other sections await inspection.
+
+For a CSV catalog with unique `ref` and `kind` columns, the [standalone classifier and instructions](https://github.com/higher-category-formalization/higher-algebra/blob/9a0257cb54873a3ba825fbb73deadbce3a306ff8/docs/triage.md#reuse-in-other-projects) support separate output directories for other projects. Use a scratch directory for a preview. Leave generated catalogs and existing verdicts untouched.
+
+For implementation, identify one owner of each shared interface, its public names, pinned providers and consumers. Reserve overlapping paths once and distribute unrelated statements, proofs and reviews under existing leases. Prefer a separate consuming module for extensions to stable definitions. Keep local helpers private when useful. Coordinate consolidation when duplication or a specific consumer warrants it. For an incorrect or inadequate foundation, fix the owning definition, identify affected consumers and plan their checks before a coordinated update. Keep the accepted dependency lock stable until a concrete need justifies a tested replacement. Protect the working baseline and its cache while verifying the candidate.
+
+## Measuring integration time
+
+Run `python scripts/integration_latency.py --repo OWNER/REPO --base main --limit 30` from the Hub with read access. It reports the median and nearest-rank p90 in hours from the first listed commit's author date, PR opening and latest ready-for-review event to merge. A PR opened for review without a draft transition uses its opening time. Use `--raw` to save the response and `--input FILE` to replay it. Compare like branches and batch sizes. Inspect the sample size and omitted observations.
+
+The sample takes recently opened PRs that already merged. Check outstanding PRs separately. A long interval can include author work, review, CI or a queue. Offer review, integration assistance or consolidation when delays rise. Avoid global stops based on these timings. Hold only the affected work when prerequisites or resources are unavailable.
+
 ## Partial results
 
 Apply these rules across projects. Preserve project-specific pauses, ownership, review requirements and verification gates. For a non-code deliverable, identify the downstream use and check the cited evidence against the original claim.
