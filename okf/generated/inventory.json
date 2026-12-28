@@ -183494,8 +183494,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1609,
-      "lean_decl_count": 17484,
+      "lean_file_count": 1615,
+      "lean_decl_count": 17511,
       "rzk_files": [],
       "lean_files": [
         {
@@ -200466,6 +200466,10 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/SimplicialHomologyGluing.lean",
+          "decls": []
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Regression/TriangleHornGeneration.lean",
           "decls": []
         },
@@ -201011,6 +201015,14 @@
             "square",
             "movingEdge",
             "movingEdge_moves"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Topology/OpenCoverSimplyConnected.lean",
+          "decls": [
+            "exists_homotopic_range_subset_of_isOpen_union",
+            "loop_homotopic_refl_of_range_subset",
+            "of_isOpen_union"
           ]
         },
         {
@@ -201646,6 +201658,49 @@
             "quasiIso_pairProjection",
             "Homotopy.congr_singularHomologyMap"
           ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Topology/SimplicialHomologyGluing.lean",
+          "decls": [
+            "mono_homologyMap_τ₂",
+            "epi_homologyMap_τ₂",
+            "isIso_homologyMap_τ₂",
+            "quasiIso_τ₂",
+            "preservesPushouts_chainComplexFunctorObj",
+            "isIso_sSetPair_chainComplexMap_of_isPushout",
+            "quasiIso_chainComplexMap_of_isPushout_map",
+            "quasiIso_chainComplexMap_pushoutMap",
+            "chainComplexMap_pushoutMap_eq_desc",
+            "quasiIso_chainComplexMap_of_isPushout_map_module",
+            "quasiIso_chainComplexMap_pushoutMap_module"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Topology/SimplicialHomologyGluingTests.lean",
+          "decls": [
+            "cylinderRetractHomotopy",
+            "quasiIso_chainComplexMap_fst_interval",
+            "intervalBoundaryInclusion",
+            "intervalCircleAttach",
+            "intervalAttachmentCrossedPushoutMap",
+            "intervalAttachment_pushoutMap_quasiIso"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Topology/TwoSphereSimplyConnected.lean",
+          "decls": [
+            "S2",
+            "ne_neg",
+            "isSimplyConnected_compl_singleton",
+            "stereographic'_neg_apply",
+            "isPathConnected_compl_pair",
+            "compl_union_compl",
+            "simplyConnectedSpace_sphere"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Topology/TwoSphereSimplyConnectedTests.lean",
+          "decls": []
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations.lean",
