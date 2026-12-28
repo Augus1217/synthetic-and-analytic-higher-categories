@@ -9,6 +9,8 @@ updated: "2026-12-28"
 
 # Change Log
 
+- 2026-12-28 - Mounted [Shared #1315](https://github.com/higher-category-formalization/lean-formalizations/pull/1315) at 3e62f107a435. [Elements F.1.2](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5001) reuses the relative lift to glue terminal points in native pullbacks and fibers.
+
 - 2026-12-28 - Mounted [Shared #1314](https://github.com/higher-category-formalization/lean-formalizations/pull/1314) at fce34f26192e. [Elements F.1.1](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4997) proves the six terminal element criteria in the native quasicategory cosmos.
 
 - 2026-12-28 - Mounted [Shared #1313](https://github.com/higher-category-formalization/lean-formalizations/pull/1313) at 8357ecff5b04. [Cisinski (3.8.8.2)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4993) identifies the wedge with the actual two axes in the cartesian product and constructs the pointed pushout collapsing them.
