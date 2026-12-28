@@ -176142,8 +176142,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1582,
-      "lean_decl_count": 17299,
+      "lean_file_count": 1583,
+      "lean_decl_count": 17328,
       "rzk_files": [],
       "lean_files": [
         {
@@ -187132,6 +187132,40 @@
             "underPointCofan_inj_coproductMap",
             "mono_from_point",
             "categoricalEquivalences_underPointCoproductMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointedSimplicialSmash.lean",
+          "decls": [
+            "pointedWedgeSubcomplex",
+            "pointRangeIso",
+            "pointRangeIso_hom_ι",
+            "pointRangeTerminal",
+            "pointRangesIso",
+            "leftAxisIso",
+            "rightAxisIso",
+            "pointedWedgeInl",
+            "pointedWedgeInr",
+            "pointedWedgeInl_ι",
+            "pointedWedgeInr_ι",
+            "pointedWedge_isPushout",
+            "pointedWedge_point_eq",
+            "pointedWedge",
+            "pointedWedgeLeft",
+            "pointedWedgeRight",
+            "pointedWedgeFamily",
+            "pointedWedgeCofan",
+            "pointedWedgeCofanIsColimit",
+            "pointedWedgeIsoCoproduct",
+            "pointedWedgeLeft_isoCoproduct",
+            "pointedWedgeRight_isoCoproduct",
+            "pointedSmash",
+            "pointedSmashQuot",
+            "pointedSmash_isPushout",
+            "pointedSmashInl_collapse",
+            "pointedSmashInr_collapse",
+            "pointedSmashHomEquiv",
+            "pointedSmashHomEquiv_apply_val"
           ]
         },
         {
