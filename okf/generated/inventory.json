@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1561,
-      "lean_decl_count": 17110,
+      "lean_file_count": 1563,
+      "lean_decl_count": 17125,
       "rzk_files": [],
       "lean_files": [
         {
@@ -194982,7 +194982,9 @@
             "right",
             "left",
             "transfer",
+            "coneComparison",
             "cone",
+            "coconeComparison",
             "cocone"
           ]
         },
@@ -195936,6 +195938,29 @@
             "projection_cells",
             "span_arrows",
             "terminal_span"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedConeAdjunction.lean",
+          "decls": [
+            "lift",
+            "over",
+            "terminal",
+            "initial",
+            "conesOver",
+            "coconesOver",
+            "coneSlice",
+            "coconeSlice",
+            "limits_iff",
+            "colimits_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedConeAdjunctionTests.lean",
+          "decls": [
+            "restrictions",
+            "all_limits",
+            "all_colimits"
           ]
         },
         {
