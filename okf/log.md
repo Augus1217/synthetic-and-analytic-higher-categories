@@ -9,6 +9,8 @@ updated: "2026-12-28"
 
 # Change Log
 
+- 2026-12-28 - Mounted [Shared #1320](https://github.com/higher-category-formalization/lean-formalizations/pull/1320) at b95a0b17 for the unbounded K-injective resolution provider (#4003). Book and HA retain their independent dependency locks.
+
 - 2026-12-28 - Mounted [Book #2517](https://github.com/higher-category-formalization/higher-topos-theory/pull/2517) at 147ec2ad. Thirteen fork contributions include the represented Hilbert-cube exchange and calibrated chart counits. The wider descent and affinoid claims remain open.
 
 - 2026-12-28 - Mounted [HA #21](https://github.com/higher-category-formalization/higher-algebra/pull/21) at 2d78d46e. The reviewed statement for 1.1.1.4 compares fiber and cofiber sequences on the same square. Its proof remains open.

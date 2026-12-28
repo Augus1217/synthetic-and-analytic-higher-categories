@@ -181156,8 +181156,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1593,
-      "lean_decl_count": 17415,
+      "lean_file_count": 1609,
+      "lean_decl_count": 17484,
       "rzk_files": [],
       "lean_files": [
         {
@@ -181833,6 +181833,153 @@
           "decls": [
             "groupoidificationUnit_isLocalization"
           ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/HomologicalAlgebra/AcyclicMonomorphismColimits.lean",
+          "decls": [
+            "acyclicMonomorphisms",
+            "acyclicMonomorphisms_iff",
+            "cochainShortComplex_preservesColimits",
+            "acyclicMonomorphisms_stable_exactColimits"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/HomologicalAlgebra/AcyclicMonomorphismFactorization.lean",
+          "decls": [
+            "small_generating_family",
+            "hasSmallObjectArgument_of_bounded_mono",
+            "acyclicMonomorphisms_hasFunctorialFactorization"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/HomologicalAlgebra/AcyclicMonomorphismFiltration.lean",
+          "decls": [
+            "boundedAcyclicMonomorphisms",
+            "iterateSup",
+            "iterateSup_bot",
+            "iterateSup_succ",
+            "iterateSup_limit",
+            "iterateSup_monotone",
+            "iterateSup_reachesTop",
+            "cell",
+            "enlarge",
+            "lt_enlarge",
+            "le_enlarge",
+            "cell_le_acyclicMonomorphisms",
+            "cell_ofLE_eq",
+            "cell_enlarge",
+            "cell_transition",
+            "diagramOver",
+            "diagram",
+            "arrowAt_quasiIso",
+            "compositeFromBot",
+            "transfiniteComposition_of_enlargement"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/HomologicalAlgebra/AcyclicQuotientStep.lean",
+          "decls": [
+            "quasiIso_of_shortExact_of_acyclic",
+            "quasiIso_iff_acyclic_cokernel",
+            "quasiIso_of_isPushout",
+            "exists_bounded_acyclic_quotient_step"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/HomologicalAlgebra/BoundedAcyclicChain.lean",
+          "decls": [
+            "Term",
+            "Incoming",
+            "exactAt_succ_iff",
+            "exists_next",
+            "edges",
+            "edges_exact",
+            "exists_acyclic_chain"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/HomologicalAlgebra/BoundedExactRestriction.lean",
+          "decls": [
+            "exists_bounded_exact_restriction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/HomologicalAlgebra/ExactColimitHomology.lean",
+          "decls": [
+            "evaluationToColim",
+            "shortComplexColimitCocone",
+            "shortComplexColimitCoconeIsColimit",
+            "pointwiseHomologyIso",
+            "shortComplexHomologyColimit",
+            "shortComplexHomology_preservesExactColimits"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/HomologicalAlgebra/ExactColimitHomologyTest.lean",
+          "decls": []
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/HomologicalAlgebra/GrothendieckDegreewiseInjective.lean",
+          "decls": [
+            "identityConeMap",
+            "inl_identityConeMap",
+            "identityConeMap_mono",
+            "acyclic_identityCone",
+            "injective_X_of_acyclicMonomorphisms_rlp",
+            "exists_functorial_kInjective_replacement",
+            "exists_mono_quasiIso_isKInjective_injective_terms"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/HomologicalAlgebra/GrothendieckKInjectiveResolution.lean",
+          "decls": [
+            "isKInjective_of_acyclicMonomorphisms_rlp",
+            "exists_mono_quasiIso_isKInjective"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/HomologicalAlgebra/KInjectiveResolutionInterface.lean",
+          "decls": [
+            "HasKInjectiveResolutions",
+            "hasKInjectiveResolutions_iff_isoCover",
+            "isLeftAdjoint_of_KInjective_models"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/HomologicalAlgebra/SmallAcyclicSubcomplex.lean",
+          "decls": [
+            "isIso_ιTruncLE_f_before_boundary",
+            "exists_small_acyclic_subcomplex_through",
+            "exists_small_acyclic_coproduct_epi",
+            "exists_small_nonzero_acyclic_subcomplex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/HomologicalAlgebra/SmallEpiSource.lean",
+          "decls": [
+            "hasCardinalLT_subobject_of_epi",
+            "exists_epi_coproduct_comp",
+            "exists_bounded_subobject_epi"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/HomologicalAlgebra/SmallQuotientFamily.lean",
+          "decls": [
+            "subobjectInDegree",
+            "subobjectInDegree_le",
+            "exists_bound_subobjects_of_cochainComplex",
+            "exists_bounded_quotient_family"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/HomologicalAlgebra/UnboundedKInjectiveResolutions.lean",
+          "decls": [
+            "hasKInjectiveResolutions_of_grothendieckAbelian"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/HomologicalAlgebra/UnboundedKInjectiveResolutionsTests.lean",
+          "decls": []
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/IntegerHomEnrichment.lean",
