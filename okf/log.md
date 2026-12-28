@@ -9,6 +9,8 @@ updated: "2026-12-28"
 
 # Change Log
 
+- 2026-12-28 - Mounted [Book #2630](https://github.com/higher-category-formalization/higher-topos-theory/pull/2630) at 190ef22d. Theorem 7.2.2.26 is proved. The fixed-band and section comparisons leave 7.2.2.25 and 7.2.2.28 planned. The binary tensor construction is a step toward 5.5.3.9.
+
 - 2026-12-28 - Mounted [HA #107](https://github.com/higher-category-formalization/higher-algebra/pull/107) at 6161ea7e (#29). The integration verified seven items (1.1.1.1–4 and 1.1.2.1–3) and retains 225 reviewed statements without proof credit.
 
 - 2026-12-28 - Mounted [Shared #1320](https://github.com/higher-category-formalization/lean-formalizations/pull/1320) at b95a0b17 for the unbounded K-injective resolution provider (#4003). Book and HA retain their independent dependency locks.
