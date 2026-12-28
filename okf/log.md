@@ -9,6 +9,8 @@ updated: "2026-12-28"
 
 # Change Log
 
+- 2026-12-28 - Mounted [HA #21](https://github.com/higher-category-formalization/higher-algebra/pull/21) at 2d78d46e. The reviewed statement for 1.1.1.4 compares fiber and cofiber sequences on the same square. Its proof remains open.
+
 - 2026-12-28 - Mounted [Book #2502](https://github.com/higher-category-formalization/higher-topos-theory/pull/2502) at 271b8bd5. The relative homotopy sequence and the degree-zero actions now cover HTT Remark 6.5.1.5 (#3245).
 
 - 2026-12-28 - Mounted [HA #12](https://github.com/higher-category-formalization/higher-algebra/pull/12) at ecacbb96. Remark 1.1.1.3 has a reviewed statement on zero morphisms. Its proof remains open.
