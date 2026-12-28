@@ -10,7 +10,7 @@ tags:
   - complete-segal-spaces
   - infinity-cosmos
   - shott
-updated: "2026-12-27"
+updated: "2026-12-28"
 rzk_refs:
   - external/rzk-shott/src/simplicial-hott/05-segal-types.rzk.md::hom
   - external/rzk-shott/src/simplicial-hott/07-discrete.rzk.md::is-discrete
@@ -432,6 +432,9 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeProjectionLifting.lean::hasLimit_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeProjectionLifting.lean::isIso
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeProjectionLifting.lean::strictify
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeAdjunction.lean::coneComparison
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeAdjunction.lean::coconeComparison
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedConeAdjunction.lean::coneSlice
@@ -1069,6 +1072,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Definition 4.3.8](https://github.com/higher-category-formalization/lean-formalizations/pull/1300) identifies both joins with the product square, including the two horn restrictions and both apices. Starting with adjoints to the diagonal, the construction gives pushout and pullback squares over arbitrary families. Invertibility of the counit detects pushout squares and invertibility of the unit detects pullback squares. For the needed cone comparisons one join factor is a point.
 
 [Elements Corollary 4.3.5](https://github.com/higher-category-formalization/lean-formalizations/pull/1301) characterizes the existence of all limits of a given shape by a right adjoint to ordinary cone restriction in the enriched slice over the diagram object. The corresponding left adjoint for cocones characterizes all colimits. The equivalences with the two comma objects in that slice transport adjunctions in both directions.
+
+[Elements Proposition 4.3.4](https://github.com/higher-category-formalization/lean-formalizations/pull/1303) tests a family of diagrams for a limit by lifting the family absolutely on the right through ordinary cone restriction. The comparison cell is always invertible. Lifting that isomorphism along restriction gives a strict representative over the same family and an isomorphism recovering the original cell.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
