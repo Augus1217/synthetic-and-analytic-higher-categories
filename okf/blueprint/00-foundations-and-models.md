@@ -432,6 +432,9 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/InitialCriteria.lean::comparison
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/InitialCriteria.lean::tfae
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/InitialCriteria.lean::initial_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/RelativeTerminalFiber.lean::lift
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/RelativeTerminalFiber.lean::glue
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/RelativeTerminalFiber.lean::fiber
@@ -1117,6 +1120,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Proposition F.1.1](https://github.com/higher-category-formalization/lean-formalizations/pull/1314) gives six equivalent tests at a fixed vertex t of a quasicategory A. The right adjunction to the unique functor is equivalent to existence of a unit invertible at t, triviality of the comma domain projection, contractibility of every internal mapping space into t, triviality of A/t → A, and filling all positive-dimensional boundaries ending at t. The unit can be kept unchanged. The underlying internal mapping space is isomorphic to the cylinder fiber with both endpoints fixed.
 
 [Elements Lemma F.1.2](https://github.com/higher-category-formalization/lean-formalizations/pull/1315) reuses the relative boundary lift from #4739. In a pullback of quasicategories, compatible terminal points give a terminal point when one leg is a terminal-preserving isofibration. Fill the second component first, then prescribe its image exactly for the lift along the first leg. In particular a terminal point is terminal in the strict fiber over its image.
+
+[Elements Exercise F.1.ii](https://github.com/higher-category-formalization/lean-formalizations/pull/1317) gives six equivalent criteria for an initial vertex t of any quasicategory A. The point is left adjoint to the unique functor precisely when there is a counit invertible at t, the native comma target projection is trivial, every internal mapping space out of t is contractible, the join undercategory t/A → A is a trivial fibration, or every positive-dimensional boundary starting at t has a filler. The comparison from the undercategory to the native comma preserves the target.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 

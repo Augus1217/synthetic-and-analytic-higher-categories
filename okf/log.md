@@ -9,6 +9,8 @@ updated: "2026-12-28"
 
 # Change Log
 
+- 2026-12-28 - Mounted [Shared #1317](https://github.com/higher-category-formalization/lean-formalizations/pull/1317) at 234053e91616. [Elements F.1.ii](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5004) identifies initial elements in the native quasicategory cosmos with initial vertices via six equivalent tests.
+
 - 2026-12-28 - Mounted [Shared #1316](https://github.com/higher-category-formalization/lean-formalizations/pull/1316) at 228912330561. [Cisinski (3.8.8.3)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4999) gives the actual pointed smash quotient its bifunctor maps and natural symmetry.
 
 - 2026-12-28 - Mounted [Shared #1315](https://github.com/higher-category-formalization/lean-formalizations/pull/1315) at 3e62f107a435. [Elements F.1.2](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5001) reuses the relative lift to glue terminal points in native pullbacks and fibers.
