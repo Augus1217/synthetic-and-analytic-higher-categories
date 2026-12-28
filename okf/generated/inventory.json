@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1573,
-      "lean_decl_count": 17227,
+      "lean_file_count": 1574,
+      "lean_decl_count": 17237,
       "rzk_files": [],
       "lean_files": [
         {
@@ -183072,6 +183072,21 @@
             "innerHorn",
             "includeHorn",
             "noInitialFiller"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ExInfinityHomotopyGroups.lean",
+          "decls": [
+            "trivialCofibration_exInfinityUnit",
+            "exInfinityVertexEquiv",
+            "exInfinityVertexEquiv_apply",
+            "exInfinityVertexEquiv_naturality",
+            "categoricalEquivalences_of_kanInverted",
+            "categoricalEquivalences_exInfinity_map_of_weakHomotopyEquivalences",
+            "exInfinityHomotopyGroup",
+            "categoricalEquivalences_exInfinityUnit",
+            "homotopyGroupExInfinityIso",
+            "homotopyGroupExInfinityIso_apply"
           ]
         },
         {
