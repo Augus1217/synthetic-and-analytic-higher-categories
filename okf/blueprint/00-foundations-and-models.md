@@ -432,6 +432,9 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCriteria.lean::fiber
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCriteria.lean::withUnit
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCriteria.lean::tfae
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalSlice.lean::point
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalSlice.lean::pt
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalSlice.lean::pick
@@ -1107,6 +1110,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Exercise D.6.i](https://github.com/higher-category-formalization/lean-formalizations/pull/1310) compares the two mapping spaces of HTT §1.2.2 with the comma object of the same pair of points. For x and y in a quasicategory X, the fiber of X/y at x and the fiber of x/X at y are Kan complexes. Their maps to the common comma object admit simplicial homotopy inverses and preserve the underlying arrows.
 
 [Elements Digression 4.3.14](https://github.com/higher-category-formalization/lean-formalizations/pull/1312) identifies terminal elements of a quasicategory A with final vertices in the sense of Joyal. The map selecting t is right adjoint to the unique map to the point precisely when the slice projection A/t → A lifts against all monomorphisms. Equivalently every positive-dimensional boundary ending at t has a filler. The proof compares the ordinary slice to the chosen enriched comma over A by keeping the free source.
+
+[Elements Proposition F.1.1](https://github.com/higher-category-formalization/lean-formalizations/pull/1314) gives six equivalent tests at a fixed vertex t of a quasicategory A. The right adjunction to the unique functor is equivalent to existence of a unit invertible at t, triviality of the comma domain projection, contractibility of every internal mapping space into t, triviality of A/t → A, and filling all positive-dimensional boundaries ending at t. The unit can be kept unchanged. The underlying internal mapping space is isomorphic to the cylinder fiber with both endpoints fixed.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
