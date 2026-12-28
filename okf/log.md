@@ -9,6 +9,8 @@ updated: "2026-12-28"
 
 # Change Log
 
+- 2026-12-28 - Mounted [HA #2](https://github.com/higher-category-formalization/higher-algebra/pull/2) and [HA #3](https://github.com/higher-category-formalization/higher-algebra/pull/3) at 133ee945. HA pins HTT 4d9f02a3 and adds provisional source readings and review guidance. [Track 04](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29) remains paused with no change to proof coverage.
+
 - 2026-12-28 - Mounted [Shared #1317](https://github.com/higher-category-formalization/lean-formalizations/pull/1317) at 234053e91616. [Elements F.1.ii](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5004) identifies initial elements in the native quasicategory cosmos with initial vertices via six equivalent tests.
 
 - 2026-12-28 - Mounted [Shared #1316](https://github.com/higher-category-formalization/lean-formalizations/pull/1316) at 228912330561. [Cisinski (3.8.8.3)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4999) gives the actual pointed smash quotient its bifunctor maps and natural symmetry.
