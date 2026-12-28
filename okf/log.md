@@ -9,6 +9,8 @@ updated: "2026-12-28"
 
 # Change Log
 
+- 2026-12-28 - Mounted [Shared #1314](https://github.com/higher-category-formalization/lean-formalizations/pull/1314) at fce34f26192e. [Elements F.1.1](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4997) proves the six terminal element criteria in the native quasicategory cosmos.
+
 - 2026-12-28 - Mounted [Shared #1313](https://github.com/higher-category-formalization/lean-formalizations/pull/1313) at 8357ecff5b04. [Cisinski (3.8.8.2)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4993) identifies the wedge with the actual two axes in the cartesian product and constructs the pointed pushout collapsing them.
 
 - 2026-12-28 - Mounted [Shared #1312](https://github.com/higher-category-formalization/lean-formalizations/pull/1312) at 6c0362570671. [Elements 4.3.14](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4990) relates terminal elements of a quasicategory to trivial slice projections and Joyal final vertices.

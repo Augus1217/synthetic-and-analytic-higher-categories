@@ -176142,8 +176142,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1583,
-      "lean_decl_count": 17328,
+      "lean_file_count": 1585,
+      "lean_decl_count": 17340,
       "rzk_files": [],
       "lean_files": [
         {
@@ -199572,6 +199572,28 @@
             "changeBase",
             "cone",
             "cocone"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCriteria.lean",
+          "decls": [
+            "pair",
+            "fiber",
+            "weak",
+            "withUnit",
+            "component",
+            "tfae"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCriteriaTests.lean",
+          "decls": [
+            "I",
+            "x",
+            "y",
+            "last",
+            "first",
+            "incoming"
           ]
         },
         {
