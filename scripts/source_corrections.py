@@ -3,6 +3,8 @@
 
 Reads committed files only, at the revisions fixed in REVISIONS, from local
 clones. Nothing is fetched from live Issues, so a rerun gives the same bytes.
+Repair evidence that no passage report names is read from the pinned records
+in `source_corrections_evidence.json` and checked against the Book pin.
 
   python3 scripts/source_corrections.py --profile ../.github
   python3 scripts/source_corrections.py --profile ../.github --check
@@ -40,15 +42,17 @@ HUB = BASE + "synthetic-and-analytic-higher-categories"
 
 # Revisions checked. Update deliberately and rerun.
 REVISIONS = {
-    # external/higher-topos-theory at Hub 15915f09, also named by #4978.
-    "book_pin": "8e34bba90997acf82bc18dd50e42fedbad927d4d",
-    # higher-topos-theory main on 2026-12-27 (UTC).
-    "book_main": "8e34bba90997acf82bc18dd50e42fedbad927d4d",
-    # external/lean-formalizations at Hub 15915f09 (equal to its main).
-    "shared": "82f5986dfbd40df32ad36de5cd77a80673eb777b",
-    # .github main on 2026-12-27 (UTC): passage reports and docs/corrections.js.
-    "profile": "002dd2e23337fb51c38b35dbf6c81861772e9f31",
+    # external/higher-topos-theory as mounted at Hub main dc8810de.
+    "book_pin": "3758c342b7a57b0163fe249608eb233c480373a1",
+    # higher-topos-theory main on 2026-12-28 (UTC).
+    "book_main": "3758c342b7a57b0163fe249608eb233c480373a1",
+    # external/lean-formalizations as mounted at Hub main dc8810de.
+    "shared": "fce34f26192e5876d556bd85dc94126464013ab6",
+    # .github main on 2026-12-28 (UTC): passage reports and docs/corrections.js.
+    "profile": "86504019cbb896f4d8b58cda075f644ea1c0445e",
 }
+EVIDENCE = Path(__file__).resolve().with_name("source_corrections_evidence.json")
+EVIDENCE_ROLES = ("printed_statement", "refutation", "corrected_statement")
 
 FIELDS = ["ref", "kind", "subsection", "pdf_page", "printed_page",
           "status", "lean_declarations", "notes"]
@@ -249,6 +253,40 @@ def survey(profile_git, sha):
     return anchors, {"chart_baseline": chart, "report_coordinates": book, "correction_survey": audit}, shared
 
 
+def read_evidence(text, rows, tree, decls):
+    """Pinned repair records per item, checked against the ledger and the Book tree.
+
+    Each record must name a refuted row, files present at the pin, and
+    declarations that the row records and one of those files declares.
+    """
+    out = defaultdict(list)
+    for record in json.loads(text)["records"]:
+        ref = record["ref"]
+        if record["source"] != "htt" or rows.get(ref, {}).get("status") != "refuted":
+            raise ValueError(f"Evidence record {ref}: not a refuted HTT row at the pin")
+        for key in ("work_unit", "erratum", "repair_pr", "integration_pr"):
+            if not ISSUE.fullmatch(record[key]):
+                raise ValueError(f"Evidence record {ref}: {key} is not an Issue or PR link")
+        for key in ("repair_pr_head", "integration_commit"):
+            if not re.fullmatch(r"[0-9a-f]{40}", record[key]):
+                raise ValueError(f"Evidence record {ref}: {key} is not a full revision")
+        missing = [p for p in record["files"] if p not in tree]
+        if missing:
+            raise ValueError(f"Evidence record {ref}: absent at the pin: {', '.join(missing)}")
+        recorded = {n.strip() for n in rows[ref]["lean_declarations"].split("|")}
+        entry = dict(record, declaration_files={})
+        for role in EVIDENCE_ROLES:
+            name = record[role]
+            last = name.split(".")[-1]
+            files = [p for p in record["files"] if any(n.split(".")[-1] == last for n in decls.get(p, ()))]
+            if name not in recorded or len(files) != 1:
+                raise ValueError(f"Evidence record {ref}: {name} is not on the row or not declared "
+                                 "in exactly one listed file")
+            entry["declaration_files"][name] = files[0]
+        out[ref].append(entry)
+    return out
+
+
 def scan_book(book, sha):
     """Declarations per Lean file and identifier tokens per file at one revision."""
     tree = book.tree(sha, "HigherToposTheory", "Examples", "tests")
@@ -261,8 +299,10 @@ def scan_book(book, sha):
     return tree, decls, tokens
 
 
-def build(book, shared, profile):
+def build(book, shared, profile, evidence_text=None):
     rev = REVISIONS
+    if evidence_text is None:
+        evidence_text = EVIDENCE.read_text(encoding="utf-8")
     for git, keys in ((book, ("book_pin", "book_main")), (shared, ("shared",)), (profile, ("profile",))):
         for key in keys:
             git.need(rev[key])
@@ -273,6 +313,8 @@ def build(book, shared, profile):
         "generated_by": "scripts/source_corrections.py",
         "work_unit": f"{HUB}/issues/4981",
         "caveat": "Textual candidates only. No link here classifies a correction or grants credit.",
+        "evidence_records": {"path": f"scripts/{EVIDENCE.name}",
+                             "sha256": hashlib.sha256(evidence_text.encode()).hexdigest()},
         "revisions": {
             **{k: {"sha": v, "committed": gits["shared" if k == "shared" else "book"].date(v)
                    if k != "profile" else profile.date(v)} for k, v in rev.items()},
@@ -304,6 +346,8 @@ def build(book, shared, profile):
     for path, names in decls.items():
         for name in names:
             homes[name.split(".")[-1].strip("«»")].add(path)
+
+    evidence = read_evidence(evidence_text, pin, tree, decls)
 
     refuted_ever = [r for r in pin if any(l[r]["status"] == "refuted" for l in ledgers.values())]
     cited_by = defaultdict(list)      # ref -> other rows whose notes cite it
@@ -360,6 +404,7 @@ def build(book, shared, profile):
         entry["declarations_not_found"] = unlocated
         entry["declarations_with_several_homes"] = ambiguous
         entry["note_files"] = {p: tree.get(p) for p in sorted(set(LEAN_FILE.findall(row["notes"])))}
+        entry["recorded_evidence"] = evidence.get(ref, [])
         if ref in anchors:
             path = anchors[ref]["anchor"].split("#")[0]
             entry["correction_survey"] = dict(anchors[ref], state=(
@@ -447,6 +492,7 @@ def build(book, shared, profile):
             "htt_refuted_at_pin": len(refuted),
             "htt_refuted_at_main": sum(r["status"] == "refuted" for r in main.values()),
             "htt_refuted_with_report": sum(bool(e["reports"]) for e in refuted),
+            "htt_refuted_with_recorded_evidence": sum(bool(e["recorded_evidence"]) for e in refuted),
             "htt_refuted_with_declarations": sum(bool(e["declarations"]) for e in refuted),
             "htt_refuted_changed_since_correction_survey": sum(
                 bool(e["changed_since_correction_survey"]) for e in refuted),
@@ -459,6 +505,8 @@ def build(book, shared, profile):
         },
         "unmatched": {
             "htt_refuted_without_report": [e["ref"] for e in refuted if not e["reports"]],
+            "htt_refuted_without_report_or_recorded_evidence": [
+                e["ref"] for e in refuted if not e["reports"] and not e["recorded_evidence"]],
             "htt_refuted_without_any_issue_link": [
                 e["ref"] for e in refuted if not e["reports"] and not e["note_links"]],
             "htt_refuted_without_declarations": [e["ref"] for e in refuted if not e["declarations"]],
@@ -517,6 +565,8 @@ def markdown(data):
         "```sh", "python3 scripts/source_corrections.py --profile ../.github --fetch", "```", "",
         f"Work unit [#4981]({HUB}/issues/4981), part of [#4978]({HUB}/issues/4978). "
         "The script reads committed files at the revisions below and no live Issue state. "
+        f"Repair evidence that no passage report names comes from the pinned records in "
+        f"[`{data['evidence_records']['path']}`](../../{data['evidence_records']['path']}). "
         "**Every link is a textual candidate.** A ledger note, a matching name or an unchanged file "
         "classifies nothing and grants no credit. The JSON file holds the full records, "
         "including declaration files, note links and candidate consumers.", "",
@@ -548,6 +598,7 @@ def markdown(data):
     anchor = summary["htt_refuted_survey_anchor"]
     out += ["", f"At the pin {summary['htt_refuted_at_pin']} rows are refuted and at Book main "
             f"{summary['htt_refuted_at_main']}. {summary['htt_refuted_with_report']} have a passage report, "
+            f"{summary['htt_refuted_with_recorded_evidence']} have recorded repair evidence, "
             f"{summary['htt_refuted_with_declarations']} record declarations and "
             f"{summary['htt_refuted_changed_since_correction_survey']} changed status, declarations or notes "
             "since the correction survey. Of the survey's proposed repair anchors for these rows, "
@@ -575,6 +626,22 @@ def markdown(data):
             f"| {(e['correction_survey'] or {}).get('state', '—')} "
             f"| {len(rows)} + {len(e['consumers']['lean_files_naming_declarations'])} |")
 
+    out += ["", "## Recorded repair evidence", "",
+            "Refuted rows that no passage report names, with the repair recorded by hand in "
+            f"`{data['evidence_records']['path']}`. Each file exists at the pin, and each declaration is "
+            "recorded on the ledger row and declared in the linked file. The pull request heads and the "
+            "integration commit are recorded, not checked by the script.", "",
+            "| Item | Work unit | Erratum | Repair | Integration | Printed statement | Refutation | Corrected statement |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- |"]
+    blob = f"{BASE}higher-topos-theory/blob/{rev['book_pin']['sha']}/"
+    for e in data["items"]["htt"]:
+        for r in e.get("recorded_evidence", ()):
+            cells = [f"[`{r[k].split('.', 1)[1]}`]({blob}{r['declaration_files'][r[k]]})" for k in EVIDENCE_ROLES]
+            out.append(
+                f"| [{e['ref']}]({e['ledger']}) | {short(r['work_unit'])} | {short(r['erratum'])} "
+                f"| {short(r['repair_pr'])} at `{r['repair_pr_head'][:8]}` "
+                f"| {short(r['integration_pr'])}, merged as `{r['integration_commit'][:8]}` | {' | '.join(cells)} |")
+
     out += ["", "## Reported items outside the refuted rows", "",
             "A passage report on a row with another status is a candidate for the proof-only or clarification "
             "categories of #4978. The printed verdict stays as recorded.", "",
@@ -596,6 +663,8 @@ def markdown(data):
 
     out += ["", "## Unmatched records", "",
             f"- Refuted HTT rows without a passage report: {refs(unmatched['htt_refuted_without_report'])}.",
+            "- Refuted HTT rows with neither a passage report nor recorded repair evidence: "
+            f"{refs(unmatched['htt_refuted_without_report_or_recorded_evidence'])}.",
             "- Refuted HTT rows with neither a report nor an Issue or PR link in the notes: "
             f"{refs(unmatched['htt_refuted_without_any_issue_link'])}.",
             f"- Refuted HTT rows without declarations: {refs(unmatched['htt_refuted_without_declarations'])}.",

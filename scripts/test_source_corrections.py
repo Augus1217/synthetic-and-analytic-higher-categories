@@ -1,3 +1,4 @@
+import json
 import unittest
 
 import source_corrections as sc
@@ -30,6 +31,43 @@ class Passages(unittest.TestCase):
                           ["synthetic-and-analytic-higher-categories", "issues", "781"],
                           ["synthetic-and-analytic-higher-categories", "issues", "1869"]])
         self.assertEqual(bare, [2761])
+
+
+class Evidence(unittest.TestCase):
+    RECORD = {
+        "source": "htt", "ref": "5.4.7.12",
+        "work_unit": sc.HUB + "/issues/4630", "erratum": sc.HUB + "/issues/3700",
+        "repair_pr": sc.BASE + "higher-topos-theory/pull/2248", "repair_pr_head": "a" * 40,
+        "integration_pr": sc.BASE + "higher-topos-theory/pull/2358", "integration_commit": "b" * 40,
+        "files": ["HigherToposTheory/M.lean"],
+        "printed_statement": "HigherToposTheory.Printed", "refutation": "HigherToposTheory.not_printed",
+        "corrected_statement": "HigherToposTheory.N.corrected",
+    }
+    ROWS = {"5.4.7.12": {"status": "refuted", "lean_declarations":
+                         "HigherToposTheory.Printed | HigherToposTheory.not_printed | HigherToposTheory.N.corrected"}}
+    TREE = {"HigherToposTheory/M.lean": "0" * 40}
+    DECLS = {"HigherToposTheory/M.lean": ["Printed", "not_printed", "N.corrected"]}
+
+    def read(self, rows=None, tree=None, decls=None, **changes):
+        text = json.dumps({"records": [dict(self.RECORD, **changes)]})
+        return sc.read_evidence(text, rows or self.ROWS, self.TREE if tree is None else tree, decls or self.DECLS)
+
+    def test_record_is_attached_with_declaration_files(self):
+        (entry,) = self.read()["5.4.7.12"]
+        self.assertEqual(set(entry["declaration_files"].values()), {"HigherToposTheory/M.lean"})
+        self.assertEqual(len(entry["declaration_files"]), 3)
+
+    def test_record_must_match_the_pin(self):
+        with self.assertRaises(ValueError):   # row is not refuted
+            self.read(rows={"5.4.7.12": dict(self.ROWS["5.4.7.12"], status="proved")})
+        with self.assertRaises(ValueError):   # file absent at the pin
+            self.read(tree={})
+        with self.assertRaises(ValueError):   # declaration absent from the file
+            self.read(decls={"HigherToposTheory/M.lean": ["Printed", "not_printed"]})
+        with self.assertRaises(ValueError):   # declaration absent from the row
+            self.read(refutation="HigherToposTheory.other")
+        with self.assertRaises(ValueError):   # abbreviated revision
+            self.read(integration_commit="216d3e0c")
 
 
 if __name__ == "__main__":
