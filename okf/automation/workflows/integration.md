@@ -4,7 +4,7 @@ title: Integration
 description: Verify the frozen candidate and advance the Hub through a serial handoff.
 status: active
 tags: [automation, integration]
-updated: "2026-12-24"
+updated: "2026-12-28"
 ---
 
 # Integration
@@ -19,7 +19,7 @@ Only an authorized maintainer holds the Hub-wide serial reservation. Search live
 4. Follow [serial Hub steps](#serial-hub-steps) starting with the handoff check. Start on fresh Hub main, advance only verified pins, regenerate inventory and progress as applicable, validate OKF, merge through a Hub PR and read back the remote pin.
 5. Link the [Book release](builds.md#publication) if already available or hand off publication asynchronously. Record the actual Hub pin independently. Reconcile each included Issue and direct dependents against the mounted scope. Keep partial results open. Record pending tasks and release the reservation. A failed upload is a publication incident. Retry it without repeating the merge.
 
-For HA after explicit resumption, use the [HA verification procedure](../policies/verification-gates.md#higher-algebra) for step 2. Merge the combined integration PR only. Verify the mounted HA revision independently of the Hub's HTT and Shared pins.
+For HA, use the [HA verification procedure](../policies/verification-gates.md#higher-algebra) for step 2. Merge the combined integration PR only. Verify the mounted HA revision independently of the Hub's HTT and Shared pins.
 
 ## Book candidate check
 

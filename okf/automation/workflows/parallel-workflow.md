@@ -4,7 +4,7 @@ title: Assignments and claims
 description: Select work, coordinate ownership and hand off an Issue.
 status: active
 tags: [automation, ownership]
-updated: "2026-12-24"
+updated: "2026-12-28"
 ---
 
 # Assignments and claims
@@ -26,7 +26,7 @@ At the start of each coordination cycle run `python scripts/contributor_inbox.py
 
 ### Required labels
 
-Use one owning area for a work unit. `lane:rzk` covers Rzk libraries, `lane:lean` covers Shared, HTT and [HA after resumption](../policies/verification-gates.md#higher-algebra), `lane:core` covers core and semantics, and `lane:blueprint` covers scoped drafts and comparisons. Use the [work unit template](../../../.github/ISSUE_TEMPLATE/work-unit.md) and [provider checks](work.md). Mark genuine parent links with `Part of #580` using the actual number. List consumers separately.
+Use one owning area for a work unit. `lane:rzk` covers Rzk libraries, `lane:lean` covers Shared, HTT and [HA](../policies/verification-gates.md#higher-algebra), `lane:core` covers core and semantics, and `lane:blueprint` covers scoped drafts and comparisons. Use the [work unit template](../../../.github/ISSUE_TEMPLATE/work-unit.md) and [provider checks](work.md). Mark genuine parent links with `Part of #580` using the actual number. List consumers separately.
 - `kind:work-unit` — Independently acceptable outcome (**agent-closable** once gates + adversarial review `PASS` + Hub integration succeed).
 - `kind:debt` — Optional engineering or refactoring work. Track proofs required for a stated result as work units.
 - `kind:policy` — Architecture / repository-boundary / formalization-direction decisions.
@@ -51,7 +51,7 @@ Before reclaiming, inspect Issue history, remote branches, open PRs and recent u
 
 Use the same claim procedure.
 
-**Self-filed work units:** If you open a new work-unit Issue yourself without label permissions, prefix the title with `[Lane B / ...]`, `[Lane C / ...]`, or `[Lane D / ...]` (or name the lane under `## Target`), include `Part of #<parent>` (or `## Target` / `## Acceptance`), and comment `/claim` as the issue author. The bot adds `kind:work-unit`, the owning `lane:*` label (if missing), and `status:claimed` while enforcing the same pause rules (Lane A `lane:rzk` and non-audit Track 04 `track:04-ha` remain blocked).
+**Self-filed work units:** If you open a new work-unit Issue yourself without label permissions, prefix the title with `[Lane B / ...]`, `[Lane C / ...]`, or `[Lane D / ...]` (or name the lane under `## Target`), include `Part of #<parent>` (or `## Target` / `## Acceptance`), and comment `/claim` as the issue author. The bot adds `kind:work-unit`, the owning `lane:*` label (if missing), and `status:claimed` while enforcing the same pause rules (Lane A `lane:rzk` remains paused and individual holds apply).
 
 **Submit via fork PR:** Implement on an isolated branch in your own fork of the target child repository (`lean-formalizations`, `higher-topos-theory`, `rzk-lean-core`, etc.) and open a PR referencing `Refs higher-category-formalization/synthetic-and-analytic-higher-categories#<N>`. Do not edit Hub files directly.
 

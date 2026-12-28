@@ -63,9 +63,9 @@ class ClaimBotTest(unittest.TestCase):
         # Lane A (Rzk) is paused
         rzk = make_issue(["kind:work-unit", "lane:rzk", "status:ready"])
         self.assertEqual(bot.decide_action(rzk, make_comment("/claim"), [], now=NOW)["action"], "reply")
-        # Track 04 (HA) implementation is paused
+        # HA Lean implementation is active. Lane A and item-specific holds remain.
         ha_impl = make_issue(["kind:work-unit", "lane:lean", "track:04-ha", "status:ready"])
-        self.assertEqual(bot.decide_action(ha_impl, make_comment("/claim"), [], now=NOW)["action"], "reply")
+        self.assertEqual(bot.decide_action(ha_impl, make_comment("/claim"), [], now=NOW)["action"], "mutate")
         # Explicit PAUSED banner in body is paused
         paused_banner = make_issue(["kind:work-unit", "lane:lean", "status:ready"], body="> **PAUSED — Subject to #29**")
         self.assertEqual(bot.decide_action(paused_banner, make_comment("/claim"), [], now=NOW)["action"], "reply")
@@ -73,7 +73,7 @@ class ClaimBotTest(unittest.TestCase):
         ha_audit = make_issue(["kind:work-unit", "lane:blueprint", "track:04-ha", "status:ready"])
         self.assertEqual(bot.decide_action(ha_audit, make_comment("/claim"), [], now=NOW)["action"], "mutate")
 
-    def test_ha_repository_blocks_ready_and_self_filed_claims_without_track_or_parent(self):
+    def test_ha_ready_and_self_filed_claims_without_track_or_parent(self):
         for title, body in (
             ("[Lane B / HA] Step", "## Target\nexternal/higher-algebra"),
             ("[Lane B] Step", "## Target\n./external/higher-algebra/HASpec"),
@@ -90,10 +90,24 @@ class ClaimBotTest(unittest.TestCase):
                 with self.subTest(title=title, body=body, labels=labels):
                     issue = make_issue(labels, title=title, body=body, author="alice")
                     result = bot.decide_action(issue, make_comment("/claim", login="alice"), [])
-                    self.assertEqual(result["action"], "reply")
-                    self.assertIn("#29", result["reply"])
-                    self.assertEqual(result["add"], [])
-                    self.assertEqual(result["remove"], [])
+                    self.assertTrue(bot.targets_ha_repo(issue))
+                    self.assertEqual(result["action"], "mutate")
+                    self.assertIn("status:claimed", result["add"])
+                    self.assertEqual(result["remove"], ["status:ready"] if labels else [])
+
+    def test_ha_renewal_and_independent_holds(self):
+        body = "Part of #29\n\n## Target\nexternal/higher-algebra"
+        labels = ["kind:work-unit", "track:04-ha"]
+        claimant = make_comment("<!-- hcf-claim-bot:claim:alice -->", login="github-actions[bot]", user_type="Bot")
+        issue = make_issue(labels + ["lane:lean", "status:claimed"], body=body)
+        reply = bot.decide_action(issue, make_comment("/renew", login="alice"), [claimant], now=NOW)
+        self.assertIn("Renewed by @alice", reply["reply"])
+        for lane, state in (("lane:rzk", "status:ready"), ("lane:lean", "status:blocked")):
+            with self.subTest(lane=lane, state=state):
+                issue = make_issue(labels + [lane, state], body=body)
+                result = bot.decide_action(issue, make_comment("/claim"), [], now=NOW)
+                self.assertEqual(result["action"], "reply")
+                self.assertEqual(result["add"], [])
 
     def test_ha_references_do_not_block_other_repos_or_read_only_audits(self):
         for body in (
@@ -109,6 +123,7 @@ class ClaimBotTest(unittest.TestCase):
         ):
             with self.subTest(body=body):
                 issue = make_issue([], title="[Lane B / HTT] Support higher-algebra users", body=body, author="alice")
+                self.assertFalse(bot.targets_ha_repo(issue))
                 self.assertEqual(bot.decide_action(issue, make_comment("/claim", login="alice"), [])["action"], "mutate")
         audit = make_issue([], title="[Lane D] Audit", body="## Target\nexternal/higher-algebra", author="alice")
         self.assertEqual(bot.decide_action(audit, make_comment("/claim", login="alice"), [])["action"], "mutate")
@@ -116,7 +131,7 @@ class ClaimBotTest(unittest.TestCase):
     def test_pause_stops_renewal_but_allows_release(self):
         history = [make_comment("<!-- hcf-claim-bot:claim:alice -->", login="github-actions[bot]", user_type="Bot")]
         for lane, body, reason in (
-            ("lane:lean", "## Target\nexternal/higher-algebra", "#29"),
+            ("lane:lean", "> **Paused**\n## Target\nexternal/higher-algebra", "explicitly marked paused"),
             ("lane:rzk", "", "#30"),
             ("lane:blueprint", "> **Paused**", "explicitly marked paused"),
         ):
@@ -257,10 +272,10 @@ class ClaimBotTest(unittest.TestCase):
         self.assertEqual(stranger["action"], "reply")
         self.assertEqual(stranger["add"], [])
 
-        # Author cannot bootstrap paused Lane A, paused Track 04 HA, Lane E, conflicting kind, or plain discussion
+        # Author cannot bootstrap paused Lane A, explicit holds, Lane E, conflicting kind, or plain discussion
         for bad_issue in (
             make_issue([], author="alice", title="[Lane A / Rzk] New lemma", body="Part of #30"),
-            make_issue([], author="alice", title="[Lane B / HA] HA-W1 step", body="Part of #29"),
+            make_issue([], author="alice", title="[Lane B / HA] HA-W1 step", body="> **Paused**\nPart of #29"),
             make_issue([], author="alice", title="[Lane E / Sync] Integrate PRs", body="Part of #580"),
             make_issue([], author="alice", title="Question about Lake build", body="How do I build this?"),
             make_issue(["kind:policy"], author="alice", title="[Lane B] Policy", body="Part of #580"),
@@ -272,6 +287,9 @@ class ClaimBotTest(unittest.TestCase):
             self.assertEqual(res["action"], "reply", msg=f"Expected decline for {bad_issue['title']}")
             self.assertEqual(res["add"], [])
 
+        ha = make_issue([], author="alice", title="[Lane B / HA] HA-W1 step", body="Part of #29")
+        result = bot.decide_action(ha, make_comment("/claim", login="alice"), [], now=NOW)
+        self.assertEqual(result["add"], ["kind:work-unit", "lane:lean", "status:claimed"])
         # Author CAN bootstrap a read-only Lane D audit touching #29
         ha_audit = make_issue([], author="alice", title="[Lane D / HA audit] Check statement", body="Part of #29")
         res_d = bot.decide_action(ha_audit, make_comment("/claim", login="alice"), [], now=NOW)

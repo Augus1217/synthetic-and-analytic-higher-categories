@@ -20,10 +20,10 @@ REFERENCE_ONLY = {31, 530, 1090, 1587}
 
 # Reviewed decisions and proof targets. Dot checks these against the latest handoffs.
 # A release can restore status:ready while the parent project stays paused.
-PAUSES = {29: "#issuecomment-7624932011", 30: ""}
+PAUSES = {30: ""}
 # Keep one short goal per row. Milestone history belongs on the linked tracker.
 FOCUS = {
-    29: "Stable categories and higher algebra",
+    29: "Lean · pointed and stable ∞-categories",
     30: "Read-only comparisons (#1387)",
     580: "Compare the fibrant slice for HTT Lemma 2.2.3.9",
 }
@@ -169,12 +169,8 @@ def collect(get=github, now=None):
             milestones.setdefault(tag[1], {}).setdefault(state, []).append(num)
         if not matched:
             unmatched.append(num)
-        # A read-only Lane D audit can be ready under the HA implementation hold.
-        if state == "ready" and any(
-            n in PAUSES and (n != 30 or lane == "rzk")
-            and (n != 29 or lane != "blueprint" or claim_bot.pause_reason(item, tags))
-            for n in matched
-        ):
+        # Keep explicit item holds and the Lane A pause even on an active tracker.
+        if state == "ready" and claim_bot.pause_reason(item, tags):
             paused_ready.append(num)
 
         if lane == "core" and item["comments"]:
@@ -213,7 +209,7 @@ def render(data):
         values = " | ".join(str(row[k]) for k in (*STATES, "day", "week"))
         lines.append(f"| [{name}]({URL}?q=is%3Aissue+is%3Aopen+label%3Alane%3A{key}+label%3Akind%3Awork-unit) | {values} |")
     for key, heading in (("unmatched", "Outside the tracked projects"),
-                         ("paused_ready", "Ready label on a paused project — check before claiming")):
+                         ("paused_ready", "Ready label on paused work — check before claiming")):
         if data.get(key):
             lines.extend(["", f"**{heading}** " + ", ".join(map(link, data[key]))])
     lines += ["", "### Long-term projects", "",
@@ -245,10 +241,10 @@ def render(data):
             if group[state]:
                 label = state.replace("-", " ").capitalize()
                 numbers = group[state]
-                if state == "ready" and n in PAUSES:
+                if state == "ready":
                     held = [i for i in numbers if i in data["paused_ready"]]
                     if held:
-                        details.append("- Released " + ", ".join(map(link, held)))
+                        details.append("- On hold " + ", ".join(map(link, held)))
                         numbers = [i for i in numbers if i not in data["paused_ready"]]
                 if numbers:
                     details.append(f"- {label} " + ", ".join(map(link, numbers)))

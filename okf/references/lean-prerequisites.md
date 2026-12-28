@@ -1,10 +1,10 @@
 ---
 type: reference
-title: Finding Lean prerequisites for HTT and future HA work
+title: Finding Lean prerequisites for HTT and HA work
 description: Search by the missing mathematical statement, bound prerequisite work and preserve the analytic target for mRsk comparisons.
 status: reference-snapshot
 tags: [references, lean4, higher-topos-theory]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 # Finding Lean prerequisites
@@ -31,7 +31,7 @@ The repository names below are discovery leads from a December 2026 contributor 
 | Joins, nerves, fibrations and model structures | [lean4-simplicial](https://github.com/yun2liu3/lean4-simplicial), [atoms-formal](https://github.com/Shamrock-Frost/atoms-formal), [Reedy](https://github.com/joelriou/reedy), [topological models](https://github.com/joelriou/topcat-model-category). | Variance, marked edges, lifting class and model structure. A Reedy lemma alone does not interpret C1. |
 | Adjunctions, presentability, straightening | [Indexed declarations](lean-infty-prior-art.md), including SerrePositivity, Tau Ceti and [infinity-cosmos](https://github.com/emilyriehl/infinity-cosmos). | Check universe changes, finite versus general bases, mapping objects and the specified unit or counit. |
 | Homological algebra, dg categories, derived examples | Mathlib, Stacks, [dg-lean](https://github.com/apellis/dg-lean) and [LeanCondensed](https://github.com/dagurtomas/LeanCondensed). | Grading, differentials, localization and the comparison to the chosen nerve. |
-| Future HA leads only | [lean-operads](https://github.com/landonfox00/lean-operads), [ainfinity-lean](https://github.com/marco-david/ainfinity-lean), Tau Ceti and [formal-papers](https://github.com/google-deepmind/formal-papers) at an identified historical revision. | Check colors, coherence, symmetric actions and whether the result concerns chain complexes or infinity-operads. HA remains paused. |
+| HA leads | [lean-operads](https://github.com/landonfox00/lean-operads), [ainfinity-lean](https://github.com/marco-david/ainfinity-lean), Tau Ceti and [formal-papers](https://github.com/google-deepmind/formal-papers) at an identified historical revision. | Check colors, coherence, symmetric actions and whether the result concerns chain complexes or infinity-operads. |
 
 For a specific unresolved statement, try [Loogle](https://loogle.lean-lang.org/) for type search and [Reservoir](https://reservoir.lean-lang.org/) for package discovery. Check a paper's own formalization or search [openai/math](https://github.com/openai/math) and [atlas-lean](https://github.com/facebookresearch/atlas-lean) by theorem name if relevant. Verify use restrictions before handling external code. Distinguish statements, roadmaps and proof ideas from checked proofs. Omit size rankings and unrelated flagship projects.
 

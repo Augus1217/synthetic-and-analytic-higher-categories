@@ -25,7 +25,7 @@ Apply the rules for the selected task. A launch prompt defines the assignment, t
 ### Track 05 and historical plans
 
 - Follow [OKF status](../../index.md#document-status) and [current Track 05 goals](../../blueprint/synthetic-proof-transfer.md). C1 is retired. Do not inherit its design, implementation, research agenda, compatibility or roadmap. Do not task agents with deciding its adoption. Freely reuse relevant results or independently justified designs, including identical ones.
-- Check the current consumer before selecting older work under #1587, #1090, #530 or #31. Skip obsolete requirements even if a label says ready. Preserve leases, existing holds, library and HA pauses, and independent review. Follow the [revision rules](../workflows/issue-planning.md#directed-type-theory-revisions) when reusing a result. Keep C1 and DiagramCalculus Mathlib-free in their existing repositories.
+- Check the current consumer before selecting older work under #1587, #1090, #530 or #31. Skip obsolete requirements even if a label says ready. Preserve leases, existing holds, the Rzk library pause, and independent review. Follow the [revision rules](../workflows/issue-planning.md#directed-type-theory-revisions) when reusing a result. Keep C1 and DiagramCalculus Mathlib-free in their existing repositories.
 - Track 05 starts with an independent mathematical question. A paper argument, counterexample or construction can stand on its own. Choose formalization and tools only as needed. Follow the [scope rules](../workflows/issue-planning.md#track-05-implementation-and-proof).
 - Do not refill inherited queues or require a compiler, full-language soundness, Lean transport or exhaustive source coverage. Review actual claims and dependencies.
 

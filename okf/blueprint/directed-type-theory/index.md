@@ -2,7 +2,7 @@
 type: blueprint
 title: "Directed type theory formalization"
 description: "Six formalization areas, their evidence and the C1 development order."
-updated: "2026-12-17"
+updated: "2026-12-28"
 status: archive-reference
 ---
 
@@ -61,4 +61,4 @@ Record six separate findings on the work unit and the relevant area. Use the exa
 | Concrete instance | Actual operations and model realizing those premises |
 | Comparison | Independent verdict on the specified map and its applications |
 
-Use the [revision procedure](../../automation/workflows/issue-planning.md#directed-type-theory-revisions). Revalidate affected consumers after a specification change. Preserve the previous proof and state why its scope changed. Keep [#1561](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1561) for Phase I §§4–8, [#1563](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1563) for disputed ownership, [#1387](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387) for source fidelity and [#1530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1530) for research reports. The pauses on additions to the Rzk libraries and on Higher Algebra remain in force.
+Use the [revision procedure](../../automation/workflows/issue-planning.md#directed-type-theory-revisions). Revalidate affected consumers after a specification change. Preserve the previous proof and state why its scope changed. Keep [#1561](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1561) for Phase I §§4–8, [#1563](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1563) for disputed ownership, [#1387](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387) for source fidelity and [#1530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1530) for research reports. The pause on additions to the Rzk libraries and individual holds remain in force.

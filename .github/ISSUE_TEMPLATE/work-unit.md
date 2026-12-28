@@ -16,7 +16,7 @@ Give the edition and passage or versioned specification. State the model, binder
 ## Ownership and grouping
 List the stable IDs this outcome provides, including shared prerequisites. Link overlapping declarations, Issues and PRs. Explain the grouping and who owns each shared result. Keep local helpers and their regressions in this unit.
 
-<!-- HA stays paused. After explicit resumption identify the parent and repo.
+<!-- For HA Lean include Part of #29 on its own line and external/higher-algebra under Target.
      For each phase list the role, item IDs or API, session, branch, UTC lease,
      exact writable paths, public names, accepted base and provider SHAs.
      Record handoffs and independent judgments on source and proof separately. -->

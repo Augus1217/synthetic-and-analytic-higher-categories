@@ -145,17 +145,10 @@ def targets_ha_repo(issue: dict) -> bool:
 def pause_reason(issue: dict, label_names: set[str]) -> str | None:
     """Return a non-empty reason if claiming this issue is currently paused."""
     body = (issue.get("body") or "").lstrip()
-    title = issue.get("title") or ""
     if body.lower().startswith("> **paused"):
         return "this issue is explicitly marked paused"
     if "lane:rzk" in label_names:
         return "Lane A (`lane:rzk`) library work is currently paused under #30"
-    part_of = PART_OF_RE.search(body)
-    parent_nums = set(re.findall(r"#(\d+)", part_of.group(1))) if part_of else set()
-    is_ha = ("track:04-ha" in label_names or "HA-W" in title or "29" in parent_nums
-             or targets_ha_repo(issue))
-    if is_ha and "lane:blueprint" not in label_names:
-        return "Track 04 (`track:04-ha`) implementation is currently paused under #29"
     return None
 
 

@@ -101,10 +101,10 @@ class QueueTest(unittest.TestCase):
         other = dict(unit(80, "lean", "Related"), body="## Consumers\nexternal/higher-algebra")
         snap = read([worker, audit, held, other])
         self.assertEqual(snap["projects"]["29"]["ready"], [77, 78, 79])
-        self.assertEqual(snap["paused_ready"], [77, 79])
+        self.assertEqual(snap["paused_ready"], [79])
         self.assertEqual(snap["unmatched"], [80])
         page = "\n".join(queue.render(snap))
-        self.assertIn(f"- Released {queue.link(77)}, {queue.link(79)}\n- Ready {queue.link(78)}", page)
+        self.assertIn(f"- On hold {queue.link(79)}\n- Ready {queue.link(77)}, {queue.link(78)}", page)
 
     def test_source_audit_does_not_resume_the_library(self):
         audit = dict(unit(1392, "blueprint"), body="Part of #1387 · #30")
@@ -121,9 +121,9 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(snap["paused_ready"], [1088])
         page = "\n".join(queue.render(snap))
         self.assertIn(f"[**Paused**]({queue.URL}/30)", page)
-        self.assertIn(f"[**Paused**]({queue.URL}/29#issuecomment-7624932011)", page)
+        self.assertNotIn(f"[**Paused**]({queue.URL}/29", page)
         self.assertIn("Ready [#42]", page)
-        self.assertNotIn("Released [#42]", page)
+        self.assertNotIn("On hold [#42]", page)
 
     def test_reopened_shared_units_aliases_and_pauses(self):
         a = unit(69, tags=("track:03-htt", "track:03-presentability"))
@@ -136,7 +136,7 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(snap["projects"]["530"]["ready"], [69])
         page = "\n".join(queue.render(snap))
         self.assertIn("Paused", page)
-        self.assertIn("Released [#549]", page)
+        self.assertIn("On hold [#549]", page)
         self.assertIn("No ready or active unit", page)
 
     def test_declared_parents_and_references_to_readers(self):
@@ -239,6 +239,12 @@ class QueueTest(unittest.TestCase):
                 for book in ("Higher Topos Theory", "Riehl–Verity", "Cisinski"):
                     self.assertEqual(summary.count(f"| [{book}]("), 1)
                 self.assertIn("okf/generated/progress.md#paused-tracks", summary)
+                self.assertIn("Higher Algebra in Lean", summary)
+                active, paused = page.split("## Paused tracks")
+                self.assertIn("Higher Algebra in Lean", active)
+                self.assertIn(f"higher-algebra/tree/{report.hub_pins()['higher-algebra']}/catalog", active)
+                self.assertNotIn("Higher Algebra", paused.split("## Paper-level research tracks")[0])
+                self.assertIn("Synthetic Rzk", paused)
                 self.assertNotIn("Organization roadmap", page + summary)
                 headings = re.findall(r"^## (.+)$", page, re.MULTILINE)
                 for title in ("Active priorities", "Paused tracks", "Higher Topos Theory in Lean",
