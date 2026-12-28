@@ -9,6 +9,8 @@ updated: "2026-12-28"
 
 # Change Log
 
+- 2026-12-28 - Mounted [Book #2488](https://github.com/higher-category-formalization/higher-topos-theory/pull/2488) at 43d9eb0e. The corrected tensor-closure criterion in #4742 does not change the refutation of printed Remark A.1.2.6.
+
 - 2026-12-28 - [Resumed Higher Algebra in Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-8136716961) and mounted [HA #4](https://github.com/higher-category-formalization/higher-algebra/pull/4) at 4a6f91ee516a. Claims follow each unit’s role and prerequisites. The [Rzk library pause](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) and individual holds remain in force.
 
 - 2026-12-28 - Mounted [Shared #1319](https://github.com/higher-category-formalization/lean-formalizations/pull/1319) at a8c63dd2ddf7. [Elements F.3.i](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5009) proves invertibility of the vertical unit restricted to a section using the dimension-two lifting property.
