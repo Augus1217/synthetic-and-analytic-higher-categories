@@ -1458,8 +1458,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 9535,
-      "lean_decl_count": 135585,
+      "lean_file_count": 9656,
+      "lean_decl_count": 136029,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2906,7 +2906,15 @@
         {
           "path": "external/higher-topos-theory/Examples/BandedGerbeFixedBandBridge.lean",
           "decls": [
-            "witness_geometricPullback_B2"
+            "witness_geometricPullback_B2",
+            "witness_B_Z2_nonidentity_coefficient_transport",
+            "witness_relativeCircleClassifier_over_B2",
+            "witness_relativeCircleLimitCone_over_B2",
+            "witness_relativeCircleApexFactorization_over_B2",
+            "canonicalCircleFixedBandMappingSpaceComparison_over",
+            "cast_overcategoryVertex_of_edge_eq",
+            "isRelativeNGerbe_of_slice_edge",
+            "witness_spaces_relativeCircleFixedBandMapping"
           ]
         },
         {
@@ -24268,6 +24276,16 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/Examples/PresentableTensorProduct.lean",
+          "decls": [
+            "boolCat",
+            "boolSqCat",
+            "boolCat_presentable",
+            "boolSqCat_presentable",
+            "preservesSmallColimits_id"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/PresentableTruncatedMorphisms.lean",
           "decls": [
             "isTruncatedMorphism_of_edge_eq",
@@ -26865,6 +26883,12 @@
             "test",
             "source_not_cartesian",
             "test_cartesian"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/RelativeBandClassifier.lean",
+          "decls": [
+            "exists_relativeBandMap_over_B2_to_point"
           ]
         },
         {
@@ -33885,6 +33909,18 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/TrivialGerbeSource.lean",
+          "decls": [
+            "exists_trivialGerbe_over_B2",
+            "twoCoefficients",
+            "exists_trivialTwoGerbe_over_B2",
+            "exists_trivialTwoGerbeProductBanding_over_B2",
+            "exists_trivialOneGerbeProductBanding_over_B2",
+            "witness_trivialOneGerbeComparison_over_B2",
+            "witness_trivialOneGerbeComparison_to_point"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/TrivialKanSimplexLifts.lean",
           "decls": []
         },
@@ -34594,6 +34630,15 @@
             "sSup_inf_eq_ulift_fin3",
             "DiamondLattice'",
             "DiamondLattice'.le"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/UniversalGerbe.lean",
+          "decls": [
+            "surjective_of_emSliceComparison",
+            "exists_universalTwoGerbe_surjective",
+            "exists_universalCircleGerbe_surjective",
+            "exists_twoGerbe_section_and_zeroClass"
           ]
         },
         {
@@ -109388,6 +109433,77 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/PresentableTensorProduct.lean",
+          "decls": [
+            "tensorPrecomp",
+            "tensorPrecomp_ι",
+            "tensorPrecomp_vertex",
+            "tensorCurriedPrecomp",
+            "tensorCurriedPrecomp_comp_funLCurryingIso_hom",
+            "tensorCurriedPrecomp_vertex",
+            "isEquivalenceEdge_comp_functor",
+            "isEquivalenceEdge_comp_iff_of_isFullyFaithful",
+            "isEquivalenceEdge_comp_iff_map",
+            "nonempty_iso_functionSpaceVertexEquiv",
+            "areHomotopic_of_comp_fullSubcategory_ι",
+            "isEquivalenceEdge_ihom_iff_pointwise",
+            "pre_comp_evalAtVertex",
+            "sliceLeft_braiding_comp",
+            "sliceRight_braiding_comp",
+            "preservesSmallColimitsSeparately_braiding_comp",
+            "isFullyFaithful_funL_ι",
+            "areHomotopic_of_comp_funL_ι",
+            "isFullyFaithful_funLL_ι",
+            "isEquivalenceEdge_iff_of_areHomotopic_cocomplete",
+            "funLInverting",
+            "functionSpaceVertexEquiv_mem_funLInverting",
+            "quasicategory_funLInverting",
+            "apex_mem_funLInverting",
+            "admitsSmallColimits_funLInverting",
+            "isColimitDiagram_funLInverting_iff",
+            "funLInvertingPrecomp",
+            "funLInvertingPrecomp_ι",
+            "categoricalEquivalences_funLInvertingPrecomp",
+            "isPresentableQuasicategory_presheaves_zero",
+            "mem_invertedArrows_iff_isEquivalenceEdge",
+            "invertedArrows_comp_of_isFullyFaithful_local",
+            "exists_smallSetPresheafLocalization",
+            "funLLInverting",
+            "functionSpaceVertexEquiv_mem_funLLInverting",
+            "quasicategory_funLLInverting",
+            "funLInvertingCurryingIso",
+            "funLInvertingCurryingIso_hom_ι",
+            "funLLInvertingPrecomp",
+            "funLLInvertingPrecomp_ι",
+            "categoricalEquivalences_funLLInvertingPrecomp",
+            "forall_isEquivalenceEdge_sliceLeft_iff_yoneda",
+            "forall_isEquivalenceEdge_sliceRight_iff_yoneda",
+            "tensorGenerators",
+            "small_tensorGenerators",
+            "mem_funLInverting_tensorGenerators_iff",
+            "presheafTensorInvertingPrecomp",
+            "presheafTensorInvertingPrecomp_ι",
+            "categoricalEquivalences_presheafTensorInvertingPrecomp",
+            "exists_universal_tensorProduct",
+            "exists_universal_tensorProduct_curried",
+            "exists_universal_tensorProduct_isIndPresentable",
+            "exists_equivalence_of_universal_tensorBifunctor",
+            "categoricalEquivalences_tensorPrecomp_braiding",
+            "exists_symmetry_equivalence_of_universal_tensorBifunctor",
+            "presheafPointToSpaces",
+            "ptSpace",
+            "evalSpacesAtPoint",
+            "categoricalEquivalences_evalSpacesAtPoint",
+            "sliceSpacesAtPt",
+            "sliceSpacesAtPt_ι",
+            "categoricalEquivalences_sliceSpacesAtPt",
+            "exists_leftUnit_tensorBifunctor",
+            "exists_leftUnit_equivalence_of_universal_tensorBifunctor",
+            "exists_rightUnit_tensorBifunctor",
+            "exists_rightUnit_equivalence_of_universal_tensorBifunctor"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/PresentableTruncationComparison.lean",
           "decls": [
             "IsPresentableQuasicategory.admitsFiniteColimits_op_max",
@@ -150014,7 +150130,9 @@
             "mapHomotopyCategory_comp_nerveHomotopyEquiv",
             "exists_fiberIso_of_natural",
             "pureProp72212InputOfNatural",
+            "exists_pureProp72212GrpInput_areHomotopic",
             "nonempty_pureProp72212GrpInput",
+            "exists_pureProp72212CommGrpInput_areHomotopic",
             "nonempty_pureProp72212CommGrpInput",
             "inducedSliceEndOfBanding_castGrpObj",
             "rlp_monomorphisms_bandedGerbePrecomposition_grp",
@@ -150043,7 +150161,107 @@
             "isBandedPullbackSquareComponent_postcompCartSquare_iff_arrowIdentityBandPred",
             "isBandedPullbackSquareComponent_iff_compositionSummandOfHomPred",
             "exists_fixedBandMappingSpaceEquiv_lemma_7_2_2_25",
-            "exists_fixedBandMappingSpaceEquiv_relativeBand_lemma_7_2_2_25"
+            "exists_fixedBandMappingSpaceEquiv_relativeBand_lemma_7_2_2_25",
+            "inducedSliceEndOfBanding_coefficient_formula",
+            "projectedConstantMark_eq_iff",
+            "relativeCircleShape",
+            "relativeCircleShapeProjection",
+            "relativeCircleDiagram",
+            "exists_relativeCircleLimitCone",
+            "relativeCircleApexMap",
+            "relativeCircleMarkingClassifier",
+            "relativeCircleApexMap_vertex",
+            "relativeCircleMarkingClassifier_obj",
+            "relativeCircleMarkingClassifier_map_edge",
+            "relativeCircleMarks",
+            "relativeCircleMarkOfVertex",
+            "isFixedBandComponent_relativeCircle_iff",
+            "relativeCircleDiagram_atVertex",
+            "exists_relativeCircleLimitCone_in_slice",
+            "limitConeApex_overcategoryAmbientCone",
+            "relativeCircleApex_eq_of_ambientCone",
+            "exists_relativeCircleApex_in_slice",
+            "relativeCircleLimitCone_onEdge",
+            "relativeCircleLimitCone_onEdge_eval",
+            "relativeCircleLimitCone_onEdge_endpoints",
+            "relativeCircleLimitCone_onEdge_base",
+            "relativeCircleLimitCone_onEdge_isLimit",
+            "relativeCircleLimitCone_onEdge_base_diagram",
+            "relativeCircleApexMap_edge_eq_coneApex",
+            "positive_sphereRightCone",
+            "positive_sphereRightConeProj",
+            "positive_sphereRightConeVertex",
+            "positive_const_sphereRightConeVertex",
+            "positive_sphereRightCone_const_vertex_comp_proj",
+            "positive_overcategoryJoinDiagram_const_eq",
+            "positive_rightConeSliceVertex",
+            "positive_rightConeSliceVertex_overcategoryAmbientCone",
+            "positive_rightConeSliceIso",
+            "positive_rightConeSliceIso_refl",
+            "positive_rightConeSliceIso_trans",
+            "positive_arrowEdgeRightDiagram",
+            "positive_arrowEdgeRightDiagram_eval",
+            "positive_rightConeEval",
+            "positive_rightConeArr",
+            "positive_rightConeArr_target",
+            "positive_rightConeArr_vertex",
+            "positive_rightConeOverEdgeOfCone",
+            "positive_arrowEdgeRightDiagram_vertex",
+            "positive_rightConeOverEdgeOfCone_side_vertex",
+            "positive_rightConeOverEdgeOfCone_edge_eq",
+            "positive_rightConeOverEdgeOfCone_natural",
+            "positive_rightConeOverEdgeOfCone_id",
+            "positive_triangleFace_comp_arrowEndpoint_eq",
+            "positive_rightConeCompEval",
+            "positive_rightConeCompArr",
+            "positive_rightConeCompArr_target",
+            "positive_rightConeCompArr_face",
+            "positive_exists_arrowEdgeRightCone",
+            "positive_exists_triangleRightCone",
+            "positive_rightConeSliceVertex_eq",
+            "positive_rightConeOverEdgeOfCone_comp",
+            "positive_rightConeComparisonFromSlice",
+            "positive_limitConeApexIso_eq_rightConeSliceIso",
+            "positive_rightConeOverEdge_of_fixedArrowCone",
+            "positive_fixedArrowEdge_id_apex_map",
+            "positive_rightConeOverEdgeOfCone_slice_face",
+            "positive_rightConeOverEdgeOfCone_pullback_face",
+            "positive_projected_rightConeOverEdgeOfCone_comp",
+            "positive_rightConeComparisonFromSlice_match",
+            "positive_limitConeApexIso_comp_rightConeComparisonFromSlice",
+            "CircleEndpointData",
+            "circleEndpointData",
+            "CircleEndpointData.cotensorApex",
+            "circle_arrowEdgeRightDiagram_gerbe_eval",
+            "circle_arrowEdgeRightDiagram_gerbe_vertex_zero",
+            "circle_arrowEdgeRightDiagram_gerbe_vertex_one",
+            "circle_gerbeAmbientCone",
+            "circle_isLimitDiagram_gerbeAmbientCone",
+            "circle_cotensorOverEdgeOfCone",
+            "circle_cotensorOverEdgeOfCone_eq",
+            "circle_cotensorOverEdge",
+            "circle_cotensorOverEdge_eq_of_cone",
+            "positive_rightConeArr_source",
+            "positive_rightConeOverEdgeOfCone_map_source",
+            "positive_rightConeSliceIso_eqToHom",
+            "circle_cotensorOverEdge_map_source",
+            "circle_cotensorOverEdge_factor_from_triangle",
+            "circle_cotensorOverEdge_factorOverEdge",
+            "RelativeCircleApexFactorization",
+            "projectedFactorOverEdge",
+            "relativeCircleApexFactorization",
+            "circleSliceMarking_comp_iff_inducedSliceEndOfBanding_geometric",
+            "relativeCircleMarkEquation_iff_slice",
+            "relativeCircleVertexOfApexMark",
+            "relativeCircleMarkOfVertex_vertexOfApexMark",
+            "relativeCircleApexMarkOfBanding",
+            "relativeCircleApexMarkOfBanding_eq_of_cone",
+            "circleClassifierMarking_iff_inducedSliceEndOfBanding_geometric",
+            "isFixedBandComponent_circle_of_ambientRepresentative_iff",
+            "isFixedBandComponent_relativeCircle_iff_geometric",
+            "relativeCircleClassifier_bridge_compatibility",
+            "canonicalCircleFixedBandMappingSpaceComparison",
+            "exists_relativeCircleMappingSpaceComparison"
           ]
         },
         {
@@ -166031,6 +166249,18 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/BandCrossingLift.lean",
+          "decls": [
+            "bandEdgeOfCrossing",
+            "bandEdge_target_eq_of_crossing",
+            "exists_bandEdge_of_sliceIso"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/BandEdgeFactoring.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/BandIdentityProjection.lean",
           "decls": [
             "injective_comp_projected_zeroTruncation",
@@ -166040,9 +166270,275 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/BandInverseImageProjection.lean",
+          "decls": [
+            "gerbeBanding_inverseImage_transported_projection",
+            "gerbeBanding_inverseImage_apexCoefficientMap",
+            "gerbeBanding_slicePullback_aux_apexCoefficientMap"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/BandMarkConstruction.lean",
+          "decls": [
+            "exists_bandMap_of_sliceMonIso"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/BandMarkEquationOverEdge.lean",
+          "decls": [
+            "band_comp_eq_marking_iff_reindexedSlice"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/BandSource.lean",
+          "decls": [
+            "bandArrowSource",
+            "bandToSource",
+            "bandArrowSource_app",
+            "bandToSource_obj",
+            "bandToSource_map_injective_of_final",
+            "bandToSource_map_eq_sliceMapOfEdge"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/BandedGerbeClass.lean",
+          "decls": [
+            "section_iff_factor_of_cartesian",
+            "cartesian_unbanded",
+            "section_over_final"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/BandedGerbeVertexComponents.lean",
+          "decls": [
+            "markingEquation_iff_of_transport",
+            "isFixedBandComponent_of_markedVertices_iff"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/BandedGerbeVertices.lean",
+          "decls": [
+            "point_functorOfMapToNerve",
+            "bandedGerbeVertexOfMark",
+            "bandedGerbeVertexOfMark_fst",
+            "bandedGerbeVertexOfMark_snd"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/BandingOfMarking.lean",
+          "decls": [
+            "sphereGroupPresentationIso_self_hom"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CanonicalBridgeCompatibility.lean",
+          "decls": [
+            "canonicalClassifier_bridge_compatibility"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CanonicalFixedBandMappingComparison.lean",
+          "decls": [
+            "canonicalFixedBandMappingSpaceComparison"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CanonicalFixedBandMappingWithMarks.lean",
+          "decls": [
+            "exists_canonicalFixedBandMappingSpaceComparison"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CanonicalFixedMarking.lean",
+          "decls": [
+            "exists_canonicalFixedMark"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CanonicalFixedMarkingCoefficients.lean",
+          "decls": [
+            "exists_canonicalFixedMark_of_suppliedCoefficient"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CanonicalGeometricMarkEquation.lean",
+          "decls": [
+            "classifierMap_comp_iff_inducedSliceEndOfBanding_geometric"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CanonicalGerbeClass.lean",
+          "decls": [
+            "cohomologySetEquivHom_mk",
+            "canonicalFibreSpan",
+            "fibre_projection",
+            "fibre_postcomp",
+            "simplicialOvercategoryPostcomp_overVertexEdgeStruct",
+            "fibre_edge",
+            "hasSection_iff_canonicalFibreClass_eq_zero"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CanonicalMappingSpace.lean",
+          "decls": [
+            "exists_relativeBandMappingSpaceComparison"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CanonicalMarkFromBanding.lean",
+          "decls": [
+            "exists_canonicalFixedMark_forBanding"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CanonicalSliceMarking.lean",
+          "decls": [
+            "canonicalMarking_comp_iff_inducedSliceEndOfBanding"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CartesianSquareComparison.lean",
+          "decls": [
+            "arrowMap_overEdge_eq_cartesianSquare"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CastBandIdentity.lean",
+          "decls": [
+            "inducedSliceEndOfBanding_castSource_iff"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/ChangeGroupProducts.lean",
+          "decls": [
+            "idMonoidal",
+            "grpObjChangeProducts",
+            "grpObjChangeProducts_mul",
+            "isMonHom_changeProducts"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CircleGerbeClassifier.lean",
+          "decls": [
+            "circleTruncationAlongIso",
+            "circleGroupAlongIso",
+            "exists_circleBandingAlongIso",
+            "circleMark_edge",
+            "IsCircleBanding",
+            "CircleBandingProduct",
+            "circleGerbeSliceEdge",
+            "circleMarkOfBanding_comp_iff",
+            "IsCircleBanding.pullback",
+            "circleSieveInclusion",
+            "circleBandedGerbes",
+            "circleBandedGerbesTarget",
+            "isRightFibration_circleBandedGerbesTarget",
+            "exists_circleBandedGerbe_of_mark",
+            "circleFullMappingSpace",
+            "isIso_leftMappingSpaceMap_circleBandedGerbes",
+            "exists_leftMappingSpaceCircleBandedGerbesIso"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CircleGerbeDescent.lean",
+          "decls": [
+            "detectsMark_relativeCircleMarkingClassifier",
+            "isSimplicialResolution_relativeCircleMarks",
+            "circleMappingSpaceOfSection"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CircleGerbeSplitting.lean",
+          "decls": [
+            "exists_pointedFibre_of_banding",
+            "isWeaklyContractible_leftMappingSpace_of_circleGerbeSection"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CircleMarkingDetection.lean",
+          "decls": [
+            "injective_of_factorization",
+            "isEffectiveEpimorphism_relativeCircleApexMap",
+            "injective_relativeCircleMarkingClassifier"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/Classifier.lean",
+          "decls": [
+            "isIso_bandOverEdge_factorOverEdge",
+            "isMonHom_natTrans_app_pointwise",
+            "isIso_relativeBandSliceMap",
+            "eq_of_transport_eq",
+            "isMonHom_bandOverEdge_factorOverEdge",
+            "relativeBandEdgeLift",
+            "relativeBandEdgeOfEdge",
+            "relativeBandEdgeOfEdge_crossing",
+            "relativeBandEdgeOfEdge_map_incl",
+            "relativeBandEdgeOfEdge_target",
+            "factorOverEdge_of_relativeBandEdge_lift",
+            "sliceMapOfEdge_relativeBandEdgeOfEdge",
+            "isGroupPullbackHom_relativeBandEdgeOfEdge",
+            "relativeBandMapOfEdge",
+            "relativeBandToBase_obj",
+            "relativeBandToBase_map_relativeBandMapOfEdge",
+            "relativeBandMapOfEdge_id",
+            "relativeBandMapOfEdge_comp",
+            "relativeBandHomotopyFunctor",
+            "relativeBandHomotopyFunctor_obj",
+            "relativeBandHomotopyFunctor_map",
+            "relativeBandFunctor",
+            "functorOfMapToNerve_relativeBandFunctor",
+            "bandedGerbes",
+            "isRightFibration_bandedGerbes"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/ClassifierMarkEquation.lean",
+          "decls": [
+            "classifierMap_comp_eq_marking_iff_slice"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/ClassifierMarkedVertices.lean",
+          "decls": [
+            "markingEquation_iff_of_functorEq",
+            "classifierVertexOfMark",
+            "classifierVertexOfMark_fst",
+            "isFixedBandComponent_classifierVertex_iff"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CohomologyZero.lean",
+          "decls": [
+            "map_from_unit",
+            "abelianCohomologySetEquivHom_one",
+            "abelianCohomologySetEquivHom_zero",
+            "abelianCohomology_eq_one_iff_factors"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/ConeBaseChange.lean",
           "decls": [
             "limitConeApexIso_hom_map"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/ConstantBandEquation.lean",
+          "decls": [
+            "band_comp_eq_marking_iff_slice"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/ConstantGroupProducts.lean",
+          "decls": [
+            "constantSlice_mul_changeProducts",
+            "isMonHom_constantSlice_changeProducts"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/ConstantMarkConstruction.lean",
+          "decls": [
+            "exists_bandMark_of_constantSlice"
           ]
         },
         {
@@ -166054,8 +166550,6 @@
             "mem_truncatedArrowPullbackSubcategory_of_compStruct",
             "homMk_eq_of_map_discreteArrowCartIncl_eq",
             "gerbeEdgeToArrowsOver",
-            "gerbeEdgeSliceMap",
-            "isIso_gerbeEdgeSliceMap",
             "exists_edge_of_homMk_target",
             "gerbeEdgeSliceEdge",
             "gerbeEdgeSliceEdge_homMk",
@@ -166124,6 +166618,10 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/CrossingEdges.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/Descent.lean",
           "decls": [
             "isMonHom_natTrans_app",
@@ -166149,6 +166647,43 @@
             "GerbeBandDescentData.bijective_map_r",
             "bandDescentBaseChangeNatTrans",
             "GerbeBandDescentData.isMonHom_of_map_r"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/DiscretePullbackHoms.lean",
+          "decls": [
+            "bijective_map_discrete_sliceRightAdjoint_of_fullyFaithful"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/FinalBandCoefficient.lean",
+          "decls": [
+            "finalProjection_trivial",
+            "finalProjection_categorical",
+            "finalDiscreteProjection",
+            "finalDiscreteProjection_isEquivalence",
+            "finalDiscreteProjection_comp_inclusion",
+            "bandToSource_finalBandIso"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/FinalBandCoefficientGroup.lean",
+          "decls": [
+            "isMonHom_finalBandCoefficientIso"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/FinalConstantProjection.lean",
+          "decls": [
+            "sliceCoefficientProjection",
+            "isIso_sliceCoefficientProjection_of_final",
+            "isMonHom_sliceCoefficientProjection_of_final"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/FinalSliceConstantIso.lean",
+          "decls": [
+            "exists_finalSliceConstantIso"
           ]
         },
         {
@@ -166185,6 +166720,84 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/FixedArrowEdges.lean",
+          "decls": [
+            "fixedArrowEdge_slicePullbackToFixedArrow",
+            "fixedArrowEdge_id_apex_map",
+            "slicePullbackToFixedArrow_vertex",
+            "arrowOfSliceToFixedId_vertex"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/FixedCoefficientSliceMap.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/FixedCoefficientTruncation.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/GeometricCanonicalSliceMarking.lean",
+          "decls": [
+            "canonicalMarking_comp_iff_inducedSliceEndOfBanding_geometric"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/GeometricFixedBandSliceMap.lean",
+          "decls": [
+            "existsUnique_fixedBandSliceEnd_geometric"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/GeometricMarkedComponents.lean",
+          "decls": [
+            "isFixedBandComponent_classifierVertex_iff_geometric"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/GerbeBandingProducts.lean",
+          "decls": [
+            "SphereHomotopyGroupData.withProducts",
+            "GerbeBanding.withProducts"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/GerbeClassIndependence.lean",
+          "decls": [
+            "cancelVertical"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/GerbeComponentRepresentative.lean",
+          "decls": [
+            "leftMappingSpaceComponentsEquiv_unbanded_of_ambient"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/GerbeMappingDescent.lean",
+          "decls": [
+            "mappingSpace_of_cechLift",
+            "section_of_factorization",
+            "isWeaklyContractible_bandedGerbeMappingSpace_of_cechDescent"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/GerbeMarkingDetection.lean",
+          "decls": [
+            "marking_eq_of_effectiveEpi",
+            "gerbeMarking_of_cechDegreeZero"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/GerbeMarkingGroup.lean",
+          "decls": [
+            "transportSliceGrp",
+            "isMonHom_sphereGroupPresentationIso_of_cartSlice_eq",
+            "GerbeBandDescentData.isMonHom_markingOfBanding_of_cartSlice_eq",
+            "GerbeBandDescentData.isMonHom_markingOfBanding"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/GerbeMarkings.lean",
           "decls": [
             "sliceRightAdjointConstantIso",
@@ -166198,6 +166811,62 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/GerbeSquareLift.lean",
+          "decls": [
+            "gerbeEdgeToArrowsOver_map_toArrow"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/LocalGerbeSplitting.lean",
+          "decls": [
+            "diagonalSection",
+            "liftToTarget",
+            "exists_bandedGerbeSelfPullbackSection",
+            "exists_gerbeBanding_of_fixedMark",
+            "exists_under_component",
+            "isIso_base_of_under",
+            "exists_component_over_iso",
+            "nonempty_bandedGerbeIso_of_sectionEvaluation",
+            "overArrowOfEq",
+            "exists_markOfVertex",
+            "HasPointedBandPresentation",
+            "exists_product_of_sectionArrow",
+            "exists_markedTrivialProduct_of_section",
+            "exists_localGerbeSplitting"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/MarkedAmbientComponents.lean",
+          "decls": [
+            "isFixedBandComponent_of_ambientRepresentative_iff"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/MarkedGerbeResolution.lean",
+          "decls": [
+            "mark",
+            "mark_edge",
+            "mark_eq_of_vertex",
+            "vertex_of_mark_eq",
+            "over_ext",
+            "vertex_of_target",
+            "vertex_of_source",
+            "face",
+            "boundary_edge_last",
+            "DetectsMark",
+            "boundary_ext",
+            "colimit_fixed_marks",
+            "detectsMark_relativeBandFunctor",
+            "isSimplicialResolution_bandedGerbes"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/MarkedPostcompRepresentative.lean",
+          "decls": [
+            "exists_markedPostcompRepresentative"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/Markings.lean",
           "decls": [
             "GerbeBandDescentData.descendMarking",
@@ -166207,11 +166876,97 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/PointedSliceFibreProducts.lean",
+          "decls": [
+            "preservesFiniteProducts_pointedSliceFibreFunctor"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/PointedUniversalCircle.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/PointedUniversalGerbe.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/PostcompGerbeRepresentative.lean",
+          "decls": [
+            "exists_gerbeEdge_representing_postcompCartSquare"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/ProjectedCotensorTriangle.lean",
+          "decls": [
+            "castVertex",
+            "castVertexOfMapEq",
+            "projected_arrowTriangle_comp"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/ProjectedRightCone.lean",
+          "decls": [
+            "projected_rightConeOverEdgeOfCone_comp"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/SliceComparison.lean",
+          "decls": [
+            "cotensorOverEdge_factor_from_triangle",
+            "cotensorOverEdge_factorOverEdge"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/SliceComparisonSupport.lean",
+          "decls": [
+            "whiskerLeft_intervalEdge_eval",
+            "homMk_eq_of_edge_eq_with_casts",
+            "homMk_map_ofEq_eq_of_edge_eq",
+            "homotopyCategoryMap_comp_cast",
+            "rightConePointRestriction",
+            "rightConeComparisonFromSlice",
+            "limitConeApexIso_eq_rightConeSliceIso",
+            "comp_of_face_comparisons",
+            "map_comp_face_comparison"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/SliceFaceBoundaryComparisons.lean",
+          "decls": [
+            "rightConeComparisonFromSlice_match",
+            "limitConeApexIso_comp_rightConeComparisonFromSlice"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/SliceIsoConeFace.lean",
+          "decls": [
+            "rightConeOverEdgeOfCone_slice_face"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/SliceMap.lean",
           "decls": [
             "relativeBandSliceMap",
             "relativeBandSliceMap_totalTruncation",
             "relativeBandSliceMap_preserves_markings_iff_total"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/SliceMarkComparison.lean",
+          "decls": [
+            "relativeBandSliceMap_preserves_markings_iff_cotensor_projection"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/SlicePullbackConeFace.lean",
+          "decls": [
+            "rightConeOverEdgeOfCone_pullback_face"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/SphereCotensorIsomorphisms.lean",
+          "decls": [
+            "leanForm_arrowVertexOfEdge_eq"
           ]
         },
         {
@@ -166228,6 +166983,109 @@
             "arrowSlicePullbackNatTrans",
             "isMonHom_of_eq",
             "isMonHom_sphereCotensorFactorOverEdge"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/SphereGroupProducts.lean",
+          "decls": [
+            "sphereEvaluation_mul_changeProducts",
+            "isMonHom_sphereEvaluation_changeProducts"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/TrivialGerbeMappingSpace.lean",
+          "decls": [
+            "fixedBandMarkCoefficientMap",
+            "homotopyEquiv_of_sectionComparison",
+            "homotopyEquiv_of_gerbeSectionComparison",
+            "circleMarkOfBanding",
+            "exists_relativeCircleMappingSpaceComparison_trivialProduct",
+            "exists_relativeBandMappingSpaceComparison_trivialProduct_withMarking",
+            "exists_relativeBandMappingSpaceComparison_trivialProduct"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/TrivialGerbeProductBanding.lean",
+          "decls": [
+            "nonempty_pointedEMIso_of_square",
+            "classifyingIsoOfPointedFibreIso",
+            "shapeOfEdge",
+            "sourcePoint_shapeOfEdge",
+            "targetPoint_shapeOfEdge",
+            "edgeOfArrowShape_shapeOfEdge",
+            "PointedSphereFibre",
+            "PointedSphereFibre.cast",
+            "pointFinal",
+            "nonempty_pointedSphereFibre_of_equiv",
+            "pointedEMVertexOfEdge",
+            "nonempty_pointedSphereFibre_of_pointingSquare",
+            "exists_trivialGerbeProductBanding_succ",
+            "exists_trivialGerbeProductBanding"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/TrivialGerbeSource.lean",
+          "decls": [
+            "overcategoryVertex_eq_of_edge_eq",
+            "exists_unbandedGerbeOfSlice",
+            "exists_trivialGerbeProductSource",
+            "exists_pointedFibreIso_of_classificationIso",
+            "exists_pointedFibreIso_abelianEMObject_one",
+            "exists_pointedFibreIso_abelianEMObject"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/TrivialSourceFinality.lean",
+          "decls": [
+            "markedVertex_ext",
+            "contractible_of_finalTotal",
+            "exists_trivialProduct_isWeaklyContractible_leftMappingSpace",
+            "isWeaklyContractible_leftMappingSpace_of_pointedBanding",
+            "circleMark_snd",
+            "exists_trivialCircleProduct_isWeaklyContractible_leftMappingSpace",
+            "isWeaklyContractible_leftMappingSpace_of_pointedCircleBanding"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/UnbandedGerbeResolution.lean",
+          "decls": [
+            "gerbeArrowIncl",
+            "gerbeCartesian",
+            "gerbeColimit",
+            "isSimplicialResolution_unbandedGerbes"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/UniversalCircleMark.lean",
+          "decls": [
+            "finalProjectionEquiv",
+            "existsFibreMorphism",
+            "loopIso",
+            "circleFibre",
+            "src",
+            "fibreMap",
+            "sourceEq",
+            "isIso_fibreProjection",
+            "fibreProjectionIso",
+            "doubleProjectionEquivalence",
+            "coefficientMul",
+            "CirclePresentation",
+            "circlePresentationAtPoint"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/UniversalGerbe.lean",
+          "decls": [
+            "sliceComparisonOfContractibleMaps"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/RelativeBandFunctor/UniversalGerbeMark.lean",
+          "decls": [
+            "universalRelativeBand",
+            "isoOfProjections",
+            "geometricBanding",
+            "nativeSphere"
           ]
         },
         {
@@ -176805,6 +177663,10 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/PresentableTensorProductImports.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/PresentableUndercategoriesImports.lean",
           "decls": []
         },
@@ -178572,6 +179434,10 @@
         },
         {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/PresentableSubcategoryComparison.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/PresentableTensorProduct.lean",
           "decls": []
         },
         {
@@ -180835,7 +181701,83 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/BandEdgeFactoring.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/BandedGerbeClass.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/BandingOfMarking.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/CanonicalGerbeClass.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/CanonicalMappingSpace.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/CircleGerbeClassifier.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/CircleGerbeDescent.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/CircleGerbeSplitting.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/CircleMarkingDetection.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/Classifier.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/CohomologyZero.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/CotensorCoherence.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/CrossingEdges.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/Descent.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/DiscretePullbackHoms.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/FixedCoefficientSliceMap.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/FixedCoefficientTruncation.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/GerbeClassIndependence.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/GerbeMappingDescent.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/GerbeMarkingDetection.lean",
           "decls": []
         },
         {
@@ -180843,11 +181785,75 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/GerbeSquareLift.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/LocalGerbeSplitting.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/MarkedAmbientComponents.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/MarkedGerbeResolution.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/Markings.lean",
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/PointedUniversalCircle.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/PointedUniversalGerbe.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/SliceComparisonSupport.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/SliceMap.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/SphereCotensorIsomorphisms.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/TrivialGerbeMappingSpace.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/TrivialGerbeProductBanding.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/TrivialGerbeSource.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/TrivialSourceFinality.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/UnbandedGerbeResolution.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/UniversalCircleMark.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/UniversalGerbe.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/RelativeBandFunctor/UniversalGerbeMark.lean",
           "decls": []
         },
         {
