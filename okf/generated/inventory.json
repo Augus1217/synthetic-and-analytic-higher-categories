@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1571,
-      "lean_decl_count": 17217,
+      "lean_file_count": 1573,
+      "lean_decl_count": 17227,
       "rzk_files": [],
       "lean_files": [
         {
@@ -195096,6 +195096,26 @@
           "decls": [
             "cone",
             "cocone"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeComma.lean",
+          "decls": [
+            "endpoints_mono",
+            "joint",
+            "pair",
+            "Presents",
+            "present",
+            "point",
+            "cone",
+            "cocone"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeCommaTests.lean",
+          "decls": [
+            "over",
+            "under"
           ]
         },
         {

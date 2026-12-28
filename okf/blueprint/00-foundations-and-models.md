@@ -432,6 +432,9 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeComma.lean::Presents
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeComma.lean::cone
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeComma.lean::cocone
   - external/lean-formalizations/RiehlVerity/Quasicategories/FatConeComparison.lean::coneVertex
   - external/lean-formalizations/RiehlVerity/Quasicategories/FatConeComparison.lean::coconeVertex
   - external/lean-formalizations/RiehlVerity/Quasicategories/FatConeComparison.lean::coneEndpoints
@@ -1082,6 +1085,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Proposition 4.3.4](https://github.com/higher-category-formalization/lean-formalizations/pull/1303) tests a family of diagrams for a limit by lifting the family absolutely on the right through ordinary cone restriction. The comparison cell is always invertible. Lifting that isomorphism along restriction gives a strict representative over the same family and an isomorphism recovering the original cell.
 
 [Elements Notation 4.2.6](https://github.com/higher-category-formalization/lean-formalizations/pull/1304) distinguishes the left vertex of a cone and the right vertex of a cocone. For either ordinary join, a single equivalence to the corresponding comma model preserves both diagram restriction and evaluation at that vertex. This supplies the two projection equations needed in Corollary 4.2.8.
+
+[Elements Corollary 4.2.8](https://github.com/higher-category-formalization/lean-formalizations/pull/1306) gives comma squares for both ordinary joins with a point. The diagram and vertex projections together form an isofibration. Pulling back the same comparison along any family of diagrams gives an equivalence over the parameter and the vertex, ordered D × A for cones and A × D for cocones.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
