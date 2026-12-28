@@ -71,7 +71,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 9315,
-      "lean_decl_count": 131669,
+      "lean_decl_count": 131667,
       "rzk_files": [],
       "lean_files": [
         {
@@ -52970,7 +52970,7 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/RightFibrationPointwiseEquivalences.lean",
           "decls": [
-            "rightAnodyne_whiskerLeft",
+            "rightAnodyneExtensions_whiskerLeft",
             "rightFibrations_ihom_map",
             "sectionSpace_kanComplex_of_rightFibration",
             "rlp_monomorphisms_ihom_map",
@@ -93640,7 +93640,6 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/ColimitConeRetracts.lean",
           "decls": [
             "sectionRestrictTo_rlp",
-            "rightAnodyne_whiskerLeft",
             "sectionsInKanHomotopy",
             "sectionsInKanHomotopy_isIso",
             "restrictionArrows",
@@ -157590,7 +157589,6 @@
             "diagramFatSectionToPointedSections_naturality",
             "yonedaEquiv_symm_map_eq",
             "map_yonedaEquiv_eq",
-            "rightAnodyneExtensions_whiskerLeft",
             "rightAnodyneExtensions_whiskerRight",
             "simplicialGeometricWeakEquivalences_of_rightAnodyne",
             "simplicialGeometricWeakEquivalences_pullback_fst_of_rightAnodyne",
