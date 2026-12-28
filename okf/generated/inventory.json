@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1570,
-      "lean_decl_count": 17206,
+      "lean_file_count": 1571,
+      "lean_decl_count": 17217,
       "rzk_files": [],
       "lean_files": [
         {
@@ -189162,6 +189162,22 @@
             "reverseIntervalHomLimit",
             "identityCollageHomIsLimit",
             "existsUnique_identityCollageProduct"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialHomotopyGroupInvariance.lean",
+          "decls": [
+            "basedIteratedLoopMap",
+            "iteratedLoopMap",
+            "iteratedLoopMap_basepoint",
+            "iteratedLoopMap_zero",
+            "iteratedLoopMap_succ",
+            "homotopyGroupMap",
+            "homotopyGroupMap_apply",
+            "loopMap_hasInverse",
+            "hasSimplicialHomotopyInverse_iteratedLoopMap",
+            "homotopyGroupIso",
+            "homotopyGroupIso_apply"
           ]
         },
         {
