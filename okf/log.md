@@ -9,6 +9,8 @@ updated: "2026-12-28"
 
 # Change Log
 
+- 2026-12-28 - Mounted [Book #2502](https://github.com/higher-category-formalization/higher-topos-theory/pull/2502) at 271b8bd5. The relative homotopy sequence and the degree-zero actions now cover HTT Remark 6.5.1.5 (#3245).
+
 - 2026-12-28 - Mounted [HA #12](https://github.com/higher-category-formalization/higher-algebra/pull/12) at ecacbb96. Remark 1.1.1.3 has a reviewed statement on zero morphisms. Its proof remains open.
 
 - 2026-12-28 - Mounted [Book #2497](https://github.com/higher-category-formalization/higher-topos-theory/pull/2497) at f1048274. Ten HTT inputs retain the existing A.3.7.7 ledger promotion. [HA #11](https://github.com/higher-category-formalization/higher-algebra/pull/11) at 04380046 adds two providers and five reviewed statements with no proof credit.
