@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1567,
-      "lean_decl_count": 17189,
+      "lean_file_count": 1569,
+      "lean_decl_count": 17196,
       "rzk_files": [],
       "lean_files": [
         {
@@ -195071,6 +195071,23 @@
             "cone",
             "coconeComparison",
             "cocone"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeProjectionLifting.lean",
+          "decls": [
+            "across",
+            "hasLimit_iff",
+            "isIso",
+            "strictify"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeProjectionLiftingTests.lean",
+          "decls": [
+            "strict_iff",
+            "obstruction",
+            "recover"
           ]
         },
         {
