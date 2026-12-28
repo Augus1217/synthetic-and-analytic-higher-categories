@@ -9,6 +9,8 @@ updated: "2026-12-28"
 
 # Change Log
 
+- 2026-12-28 - Mounted [HTT #2631](https://github.com/higher-category-formalization/higher-topos-theory/pull/2631) at dbf484f3 and [HA #108](https://github.com/higher-category-formalization/higher-algebra/pull/108) at 2463cdb7 for [Book scope decisions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5277). Both exception ledgers start empty. Proof coverage is unchanged.
+
 - 2026-12-28 - Mounted [Shared #1321](https://github.com/higher-category-formalization/lean-formalizations/pull/1321) at abcb9cb1 for simple connectivity of the two-sphere and homology gluing (#4749, #4768). Book and HA retain their independent dependency locks.
 
 - 2026-12-28 - Mounted [Book #2630](https://github.com/higher-category-formalization/higher-topos-theory/pull/2630) at 190ef22d. Theorem 7.2.2.26 is proved. The fixed-band and section comparisons leave 7.2.2.25 and 7.2.2.28 planned. The binary tensor construction is a step toward 5.5.3.9.
