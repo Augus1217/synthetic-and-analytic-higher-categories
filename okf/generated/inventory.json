@@ -176142,8 +176142,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1580,
-      "lean_decl_count": 17285,
+      "lean_file_count": 1582,
+      "lean_decl_count": 17299,
       "rzk_files": [],
       "lean_files": [
         {
@@ -199560,6 +199560,30 @@
             "noCenter",
             "row",
             "nerve"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalSlice.lean",
+          "decls": [
+            "point",
+            "pt",
+            "pick",
+            "endpoint",
+            "square",
+            "source",
+            "comparison",
+            "terminal_iff",
+            "terminal_iff_final"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalSliceTests.lean",
+          "decls": [
+            "I",
+            "x",
+            "y",
+            "last",
+            "first"
           ]
         },
         {
