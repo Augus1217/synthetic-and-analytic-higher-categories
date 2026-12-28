@@ -14,10 +14,52 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 17,
-      "lean_decl_count": 25,
+      "lean_file_count": 258,
+      "lean_decl_count": 232,
       "rzk_files": [],
       "lean_files": [
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S01/S01/I001.lean",
+          "decls": [
+            "zeroAndPointed"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S01/S01/I002.lean",
+          "decls": [
+            "pointedCriterion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S01/S01/I003.lean",
+          "decls": [
+            "zeroMorphism"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S01/S01/I004.lean",
+          "decls": [
+            "triangleSequences"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S01/S02/I001.lean",
+          "decls": [
+            "additiveCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S01/S02/I002.lean",
+          "decls": [
+            "abelianCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S01/S02/I003.lean",
+          "decls": [
+            "compositionBilinear"
+          ]
+        },
         {
           "path": "external/higher-algebra/HABook.lean",
           "decls": []
@@ -62,6 +104,30 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S01/I005.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S01/I006.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S01/I007.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S01/I008.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S01/I009.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S01/I013.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch01/S01/S02/I001.lean",
           "decls": [
             "additiveCategory"
@@ -80,14 +146,1260 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S02/I004.lean",
+          "decls": [
+            "directSum"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S02/I005.lean",
+          "decls": [
+            "triangulatedCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S02/I007.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S02/I008.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S02/I009.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S02/I010.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S02/I011.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S02/I013.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S02/I014.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S02/I015.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S02/I017.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S03/I001.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S03/I002.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S03/I003.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S03/I004.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S03/I005.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S03/I006.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S03/I007.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S04/I001.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S04/I002.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S04/I003.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S04/I004.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S04/I005.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S01/S04/I006.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I001.lean",
+          "decls": [
+            "tStructure"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I002.lean",
+          "decls": [
+            "tStructureIndexing"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I003.lean",
+          "decls": [
+            "tStructureHalves"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I004.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I005.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I006.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I007.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I008.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I009.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I010.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I011.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I012.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I014.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I015.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I016.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I017.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I018.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I019.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S01/I020.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S02/I002.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S02/I003.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S02/I004.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S02/I006.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S02/I007.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S02/I008.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S02/I009.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S02/I010.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S02/I012.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S02/I013.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S02/I014.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I001.lean",
+          "decls": [
+            "chainComplexes"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I004.lean",
+          "decls": [
+            "chainTruncation"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I005.lean",
+          "decls": [
+            "doldKanConstruction"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I006.lean",
+          "decls": [
+            "doldKanSphere"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I007.lean",
+          "decls": [
+            "doldKanCorrespondence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I008.lean",
+          "decls": [
+            "unnormalizedComplex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I009.lean",
+          "decls": [
+            "normalizedComplex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I010.lean",
+          "decls": [
+            "simplicialChains"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I011.lean",
+          "decls": [
+            "doldKanUnit"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I012.lean",
+          "decls": [
+            "normalizedAdjunction"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I013.lean",
+          "decls": [
+            "doldKanAbelianGroups"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I014.lean",
+          "decls": [
+            "simplicialAbelianGroups"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I015.lean",
+          "decls": [
+            "normalizedKernel"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I016.lean",
+          "decls": [
+            "normalizedCokernel"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I017.lean",
+          "decls": [
+            "normalizedQuasiIso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I018.lean",
+          "decls": [
+            "freeSimplicialObject"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I019.lean",
+          "decls": [
+            "multiAdditive"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I020.lean",
+          "decls": [
+            "multiAdditiveHom"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I021.lean",
+          "decls": [
+            "multiAdditiveComplexes"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I022.lean",
+          "decls": [
+            "alexanderWhitney"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I023.lean",
+          "decls": [
+            "alexanderWhitneyOrder"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I024.lean",
+          "decls": [
+            "alexanderWhitneyNatural"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I025.lean",
+          "decls": [
+            "alexanderWhitneyComposition"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I026.lean",
+          "decls": [
+            "alexanderWhitneyMonoidal"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I027.lean",
+          "decls": [
+            "latticeTensorAlexanderWhitney"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S03/I028.lean",
+          "decls": [
+            "alexanderWhitneyQuasiIso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I006.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I008.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I013.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I014.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I015.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I016.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I017.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I018.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I019.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I001.lean",
+          "decls": [
+            "dgCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I002.lean",
+          "decls": [
+            "dgIdentityCycle"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I003.lean",
+          "decls": [
+            "dgRestrictScalars"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I004.lean",
+          "decls": [
+            "dgEnriched"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I005.lean",
+          "decls": [
+            "dgHomotopyCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I006.lean",
+          "decls": [
+            "dgNerve"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I008.lean",
+          "decls": [
+            "dgNerveLowSimplices"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I009.lean",
+          "decls": [
+            "dgNerveOrdinary"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I010.lean",
+          "decls": [
+            "dgNerveQuasicategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I011.lean",
+          "decls": [
+            "dgNerveHomotopyCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I012.lean",
+          "decls": [
+            "dgNerveMappingSpace"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I013.lean",
+          "decls": [
+            "dgUnderlyingSimplicialCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I014.lean",
+          "decls": [
+            "dgUnderlyingSimplicialCategoryFibrant"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I015.lean",
+          "decls": [
+            "coherentNerveChains"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I016.lean",
+          "decls": [
+            "dgNerveComparison"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I017.lean",
+          "decls": [
+            "dgNerveComparisonEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I018.lean",
+          "decls": [
+            "dgFunctor"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I019.lean",
+          "decls": [
+            "dgCategoryModelStructure"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S01/I020.lean",
+          "decls": [
+            "dgNerveRightQuillen"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I001.lean",
+          "decls": [
+            "mappingComplex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I002.lean",
+          "decls": [
+            "complexesInfinityCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I003.lean",
+          "decls": [
+            "mappingComplexHomology"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I004.lean",
+          "decls": [
+            "enoughProjectives"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I005.lean",
+          "decls": [
+            "projectiveObjectsNerve"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I006.lean",
+          "decls": [
+            "boundedComplexes"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I007.lean",
+          "decls": [
+            "derivedInfinityCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I008.lean",
+          "decls": [
+            "derivedInfinityCategoryInjective"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I009.lean",
+          "decls": [
+            "derivedHomotopyCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I010.lean",
+          "decls": [
+            "complexesStable"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I011.lean",
+          "decls": [
+            "kanFibrationNormalized"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I012.lean",
+          "decls": [
+            "simplicialGroupKan"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I014.lean",
+          "decls": [
+            "mappingSpaceFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I015.lean",
+          "decls": [
+            "mappingSpaceFibrationCases"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I016.lean",
+          "decls": [
+            "splitHomotopyPushout"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I017.lean",
+          "decls": [
+            "mappingConeCofiber"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I018.lean",
+          "decls": [
+            "derivedStable"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I019.lean",
+          "decls": [
+            "derivedTStructure"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I020.lean",
+          "decls": [
+            "projectiveMapping"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I021.lean",
+          "decls": [
+            "discreteMappingSpace"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I022.lean",
+          "decls": [
+            "connectiveDerivedSimplicial"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I023.lean",
+          "decls": [
+            "doldKanWeakEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S02/I024.lean",
+          "decls": [
+            "doldKanFullyFaithful"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S03/I001.lean",
+          "decls": [
+            "tExactFunctors"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S03/I002.lean",
+          "decls": [
+            "derivedUniversalProperty"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S03/I003.lean",
+          "decls": [
+            "derivedUniversalExtension"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S03/I004.lean",
+          "decls": [
+            "leftDerivedFunctor"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S03/I006.lean",
+          "decls": [
+            "leftTExactCriterion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S03/I009.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S03/I010.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S03/I011.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S03/I012.lean",
+          "decls": [
+            "rightTExactProjectiveRestriction"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I001.lean",
+          "decls": [
+            "grothendieckAbelian"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I003.lean",
+          "decls": [
+            "injectiveModelStructure"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I005.lean",
+          "decls": [
+            "filteredColimitQuasiIso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I006.lean",
+          "decls": [
+            "fibrantComplexes"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I007.lean",
+          "decls": [
+            "enoughInjectives"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I011.lean",
+          "decls": [
+            "acyclicMappingComplex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I012.lean",
+          "decls": [
+            "trivialCofibrationMapping"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I014.lean",
+          "decls": [
+            "quasiIsoMapping"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I017.lean",
+          "decls": [
+            "truncatedFibrantModel"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I001.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I002.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I003.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I004.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I005.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I006.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I007.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I008.lean",
+          "decls": [
+            "inertMorphism"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I009.lean",
+          "decls": [
+            "inertInjection"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I010.lean",
+          "decls": [
+            "infinityOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I013.lean",
+          "decls": [
+            "operadCategoricalFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I014.lean",
+          "decls": [
+            "operadFiberProducts"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I015.lean",
+          "decls": [
+            "operadObjectSequences"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I016.lean",
+          "decls": [
+            "operadMultimorphismSpace"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I018.lean",
+          "decls": [
+            "commutativeOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I019.lean",
+          "decls": [
+            "e0Operad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I020.lean",
+          "decls": [
+            "trivialOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I021.lean",
+          "decls": [
+            "coloredOperadInfinityOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I022.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I023.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I024.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I025.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I026.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S01/I027.lean",
+          "decls": [
+            "operadicNerveInfinityOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I001.lean",
+          "decls": [
+            "activeMorphism"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I002.lean",
+          "decls": [
+            "inertActiveFactorization"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I003.lean",
+          "decls": [
+            "activeInertMorphisms"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I004.lean",
+          "decls": [
+            "operadFactorizationSystem"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I005.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I006.lean",
+          "decls": [
+            "inertDecompositionLimit"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I007.lean",
+          "decls": [
+            "operadMap"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I009.lean",
+          "decls": [
+            "operadMapCriterion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I010.lean",
+          "decls": [
+            "operadFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I011.lean",
+          "decls": [
+            "operadFibrationInertLimit"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I012.lean",
+          "decls": [
+            "operadCocartesianCriterion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I013.lean",
+          "decls": [
+            "operadCocartesianFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I014.lean",
+          "decls": [
+            "operadCocartesianIsFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I016.lean",
+          "decls": [
+            "monoidalOperations"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I017.lean",
+          "decls": [
+            "monoidalUnderlyingFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I018.lean",
+          "decls": [
+            "symmetricMonoidalCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I019.lean",
+          "decls": [
+            "symmetricMonoidalCriterion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I020.lean",
+          "decls": [
+            "symmetricMonoidalOperations"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I021.lean",
+          "decls": [
+            "symmetricMonoidalNerve"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S02/I022.lean",
+          "decls": [
+            "operadFibrationCriterion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S03/I001.lean",
+          "decls": [
+            "relativeAlgebras"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S03/I002.lean",
+          "decls": [
+            "algebrasOverCommutative"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S03/I003.lean",
+          "decls": [
+            "commutativeAlgebrasNerve"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S03/I004.lean",
+          "decls": [
+            "diagramOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S03/I005.lean",
+          "decls": [
+            "trivialOperadAlgebras"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S03/I006.lean",
+          "decls": [
+            "trivialOperadMaps"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S03/I007.lean",
+          "decls": [
+            "operadMonoidalFunctors"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S03/I008.lean",
+          "decls": [
+            "monoidalFunctorEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S03/I009.lean",
+          "decls": [
+            "unitalArrowRestriction"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S03/I010.lean",
+          "decls": [
+            "unitalAlgebrasUnder"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S04/I002.lean",
+          "decls": [
+            "infinityPreoperads"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S04/I003.lean",
+          "decls": [
+            "preoperadsSlice"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S04/I004.lean",
+          "decls": [
+            "preoperadTensor"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S04/I005.lean",
+          "decls": [
+            "operadNaturalMarking"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S04/I006.lean",
+          "decls": [
+            "preoperadModelStructure"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S01/I001.lean",
+          "decls": [
+            "operadFullSubcategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S01/I002.lean",
+          "decls": [
+            "symmetricMonoidalSubcategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S01/I003.lean",
+          "decls": [
+            "connectiveSubcategoryOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S01/I004.lean",
+          "decls": [
+            "connectiveTensorProducts"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S01/I005.lean",
+          "decls": [
+            "colocalizationAlgebras"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S01/I006.lean",
+          "decls": [
+            "compatibleLocalizations"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S01/I007.lean",
+          "decls": [
+            "compatibleSymmetricLocalization"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S01/I008.lean",
+          "decls": [
+            "truncationsCompatible"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S01/I009.lean",
+          "decls": [
+            "monoidalLocalization"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S01/I010.lean",
+          "decls": [
+            "truncatedConnectiveMonoidal"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S01/I011.lean",
+          "decls": [
+            "localizationCocartesianFibration"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Additive/AbelianCriterion.lean",
+          "decls": [
+            "Criterion",
+            "criterion_of_eq",
+            "nonempty_abelian_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Additive/MatrixSum.lean",
+          "decls": [
+            "identityMatrix",
+            "matrixSum",
+            "identityMatrixIso",
+            "hasBinaryBiproducts_of_isIso_identityMatrix",
+            "identityMatrix_eq_isoCoprod_inv_comp_isoProd_hom",
+            "isIso_identityMatrix",
+            "matrixSum_eq_lift_desc",
+            "homMonoid",
+            "homMonoid_add",
+            "matrixSum_assoc",
+            "matrixSum_comm",
+            "matrixSum_zero",
+            "zero_matrixSum",
+            "matrixSum_comp",
+            "comp_matrixSum",
+            "exists_preadditive_add_eq_matrixSum",
+            "add_eq_matrixSum",
+            "nonempty_preadditive_iff"
+          ]
         },
         {
           "path": "external/higher-algebra/HigherAlgebra/FinitePointed/Defs.lean",
           "decls": [
             "FinitePointed",
             "nerve"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FinitePointed/Pullback.lean",
+          "decls": [
+            "triangleCone_isLimit"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FinitePointed/Pushout.lean",
+          "decls": [
+            "triangle_not_isPushout"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FinitePointed/Square.lean",
+          "decls": [
+            "triangleLeg",
+            "gridDiagram",
+            "triangleDiagram",
+            "wrongCornerDiagram",
+            "triangleSquare",
+            "wrongCornerSquare",
+            "triangleSquare_00",
+            "triangleSquare_10",
+            "triangleSquare_01",
+            "triangleSquare_11",
+            "wrongCornerSquare_00",
+            "wrongCornerSquare_10",
+            "wrongCornerSquare_01",
+            "wrongCornerSquare_11"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FinitePointed/Triangles.lean",
+          "decls": [
+            "triangleTests",
+            "wrongCorner"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FinitePointed/Zero.lean",
+          "decls": [
+            "zeroVertex",
+            "oneVertex",
+            "zero_isZero_obj",
+            "one_id_ne_collapse",
+            "zero_isZero",
+            "one_not_isZero"
           ]
         },
         {
@@ -101,6 +1413,26 @@
             "squareComparison",
             "squareTopEdge",
             "squareRightEdge"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/InitialFinal.lean",
+          "decls": [
+            "nonempty_homotopyCategoryIso",
+            "isZero_initial_of_final_to_initial",
+            "isZero_final_of_final_to_initial",
+            "isPointed_iff_exists_final_to_initial"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/ZeroMorphism.lean",
+          "decls": [
+            "isWeaklyContractible_of_rlp",
+            "rlp_tensor",
+            "isWeaklyContractible_rightMappingSpace_of_isFinal",
+            "isWeaklyContractible_rightMappingSpace_of_isInitial",
+            "isWeaklyContractible_rightMappingSpace_tensor",
+            "existsUnique_zeroMorphism"
           ]
         },
         {
