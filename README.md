@@ -72,8 +72,8 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 | Book | Proved in Lean | Reused | Covered | Coverage |
 | --- | ---: | ---: | ---: | ---: |
 | [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/190ef22d9f59c6f807581be6be231b4d0bec5b0f/docs/ledger.csv) | 1,535 | 60 | 1,595 / 1,730 | 92.2% |
-| [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/b95a0b17b70592a83df15df574b71c3ebfcf5473/docs/ledgers/rv.csv) | 195 | 56 | 251 / 1,097 | 22.9% |
-| [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/b95a0b17b70592a83df15df574b71c3ebfcf5473/docs/ledgers/cisinski.csv) | 93 | 48 | 141 / 848 | 16.6% |
+| [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/docs/ledgers/rv.csv) | 195 | 56 | 251 / 1,097 | 22.9% |
+| [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/docs/ledgers/cisinski.csv) | 93 | 48 | 141 / 848 | 16.6% |
 
 **HTT source statements assessed** — 1,658 / 1,730 (95.8%) · 63 refuted · 72 unresolved. Refutations count toward assessment only, never proof coverage.
 
