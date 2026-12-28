@@ -176142,8 +176142,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1591,
-      "lean_decl_count": 17406,
+      "lean_file_count": 1593,
+      "lean_decl_count": 17415,
       "rzk_files": [],
       "lean_files": [
         {
@@ -201462,6 +201462,25 @@
             "cone",
             "tower",
             "later_stage"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/VerticalUnit.lean",
+          "decls": [
+            "edge_id",
+            "triangle",
+            "inverse",
+            "restrict",
+            "evaluate",
+            "component",
+            "whisker"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/VerticalUnitTests.lean",
+          "decls": [
+            "moves",
+            "iso"
           ]
         },
         {

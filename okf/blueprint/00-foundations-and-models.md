@@ -432,6 +432,8 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/Quasicategories/VerticalUnit.lean::inverse
+  - external/lean-formalizations/RiehlVerity/Quasicategories/VerticalUnit.lean::whisker
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/InitialCriteria.lean::comparison
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/InitialCriteria.lean::tfae
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/InitialCriteria.lean::initial_iff
@@ -1122,6 +1124,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Lemma F.1.2](https://github.com/higher-category-formalization/lean-formalizations/pull/1315) reuses the relative boundary lift from #4739. In a pullback of quasicategories, compatible terminal points give a terminal point when one leg is a terminal-preserving isofibration. Fill the second component first, then prescribe its image exactly for the lift along the first leg. In particular a terminal point is terminal in the strict fiber over its image.
 
 [Elements Exercise F.1.ii](https://github.com/higher-category-formalization/lean-formalizations/pull/1317) gives six equivalent criteria for an initial vertex t of any quasicategory A. The point is left adjoint to the unique functor precisely when there is a counit invertible at t, the native comma target projection is trivial, every internal mapping space out of t is contractible, the join undercategory t/A → A is a trivial fibration, or every positive-dimensional boundary starting at t has a filler. The comparison from the undercategory to the native comma preserves the target.
+
+[Elements Exercise F.3.i](https://github.com/higher-category-formalization/lean-formalizations/pull/1319) treats the last step in the construction of a right adjoint section. Given a section u of p : B → A and a cylinder from the identity to up over p, two applications of the dimension-two lifting condition in (F.3.2) give both inverse triangles for the edge at ua. The inverse is the degenerate edge in B. The component projects to the degenerate edge at a in A. By D.4.19 the restricted cylinder represents an automorphism of u. The construction of u and the cylinder remain separate.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
