@@ -71,7 +71,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 9315,
-      "lean_decl_count": 131669,
+      "lean_decl_count": 131667,
       "rzk_files": [],
       "lean_files": [
         {
@@ -52970,7 +52970,7 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/RightFibrationPointwiseEquivalences.lean",
           "decls": [
-            "rightAnodyne_whiskerLeft",
+            "rightAnodyneExtensions_whiskerLeft",
             "rightFibrations_ihom_map",
             "sectionSpace_kanComplex_of_rightFibration",
             "rlp_monomorphisms_ihom_map",
@@ -93640,7 +93640,6 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/ColimitConeRetracts.lean",
           "decls": [
             "sectionRestrictTo_rlp",
-            "rightAnodyne_whiskerLeft",
             "sectionsInKanHomotopy",
             "sectionsInKanHomotopy_isIso",
             "restrictionArrows",
@@ -157590,7 +157589,6 @@
             "diagramFatSectionToPointedSections_naturality",
             "yonedaEquiv_symm_map_eq",
             "map_yonedaEquiv_eq",
-            "rightAnodyneExtensions_whiskerLeft",
             "rightAnodyneExtensions_whiskerRight",
             "simplicialGeometricWeakEquivalences_of_rightAnodyne",
             "simplicialGeometricWeakEquivalences_pullback_fst_of_rightAnodyne",
@@ -176144,8 +176142,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1579,
-      "lean_decl_count": 17277,
+      "lean_file_count": 1585,
+      "lean_decl_count": 17340,
       "rzk_files": [],
       "lean_files": [
         {
@@ -184180,6 +184178,19 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FreePointedSimplicialSet.lean",
+          "decls": [
+            "freePointedSSet",
+            "costarFreePointedIso",
+            "costarFreePointedNatIso",
+            "freePointedSSetAdjunction",
+            "costar_unit_app",
+            "freePointedSSetAdjunction_unit_app",
+            "freePointedSSetAdjunction_homEquiv_apply",
+            "freePointedSSetAdjunction_homEquiv_symm_right"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FunctionSpaceCoreRestrictionPullback.lean",
           "decls": [
             "preimage_equivalenceCore_ihom_pre_of_surjective_vertices",
@@ -187121,6 +187132,40 @@
             "underPointCofan_inj_coproductMap",
             "mono_from_point",
             "categoricalEquivalences_underPointCoproductMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointedSimplicialSmash.lean",
+          "decls": [
+            "pointedWedgeSubcomplex",
+            "pointRangeIso",
+            "pointRangeIso_hom_ι",
+            "pointRangeTerminal",
+            "pointRangesIso",
+            "leftAxisIso",
+            "rightAxisIso",
+            "pointedWedgeInl",
+            "pointedWedgeInr",
+            "pointedWedgeInl_ι",
+            "pointedWedgeInr_ι",
+            "pointedWedge_isPushout",
+            "pointedWedge_point_eq",
+            "pointedWedge",
+            "pointedWedgeLeft",
+            "pointedWedgeRight",
+            "pointedWedgeFamily",
+            "pointedWedgeCofan",
+            "pointedWedgeCofanIsColimit",
+            "pointedWedgeIsoCoproduct",
+            "pointedWedgeLeft_isoCoproduct",
+            "pointedWedgeRight_isoCoproduct",
+            "pointedSmash",
+            "pointedSmashQuot",
+            "pointedSmash_isPushout",
+            "pointedSmashInl_collapse",
+            "pointedSmashInr_collapse",
+            "pointedSmashHomEquiv",
+            "pointedSmashHomEquiv_apply_val"
           ]
         },
         {
@@ -199530,6 +199575,28 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCriteria.lean",
+          "decls": [
+            "pair",
+            "fiber",
+            "weak",
+            "withUnit",
+            "component",
+            "tfae"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalCriteriaTests.lean",
+          "decls": [
+            "I",
+            "x",
+            "y",
+            "last",
+            "first",
+            "incoming"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalMappingSpace.lean",
           "decls": [
             "family",
@@ -199549,6 +199616,30 @@
             "noCenter",
             "row",
             "nerve"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalSlice.lean",
+          "decls": [
+            "point",
+            "pt",
+            "pick",
+            "endpoint",
+            "square",
+            "source",
+            "comparison",
+            "terminal_iff",
+            "terminal_iff_final"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalSliceTests.lean",
+          "decls": [
+            "I",
+            "x",
+            "y",
+            "last",
+            "first"
           ]
         },
         {

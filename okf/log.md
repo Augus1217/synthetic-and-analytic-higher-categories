@@ -9,6 +9,16 @@ updated: "2026-12-28"
 
 # Change Log
 
+- 2026-12-28 - Mounted [Shared #1314](https://github.com/higher-category-formalization/lean-formalizations/pull/1314) at fce34f26192e. [Elements F.1.1](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4997) proves the six terminal element criteria in the native quasicategory cosmos.
+
+- 2026-12-28 - Mounted [Shared #1313](https://github.com/higher-category-formalization/lean-formalizations/pull/1313) at 8357ecff5b04. [Cisinski (3.8.8.2)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4993) identifies the wedge with the actual two axes in the cartesian product and constructs the pointed pushout collapsing them.
+
+- 2026-12-28 - Mounted [Shared #1312](https://github.com/higher-category-formalization/lean-formalizations/pull/1312) at 6c0362570671. [Elements 4.3.14](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4990) relates terminal elements of a quasicategory to trivial slice projections and Joyal final vertices.
+
+- 2026-12-28 - Mounted [Book #2471](https://github.com/higher-category-formalization/higher-topos-theory/pull/2471) at 3758c342. Chapters 2, 5 and 7 now use the Shared left whiskering proof for right anodyne maps. The remaining migrations in #1710 stay open.
+
+- 2026-12-28 - Mounted [Shared #1311](https://github.com/higher-category-formalization/lean-formalizations/pull/1311) at 740cf00a4b8d. [The opening free-point clause of Cisinski §3.8.8](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4979) gives the adjunction for the actual coproduct with the standard point and computes both summand maps.
+
 - 2026-12-28 - Mounted [Shared #1310](https://github.com/higher-category-formalization/lean-formalizations/pull/1310) at 82f5986dfbd4. [Elements D.6.i](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4975) identifies the right and left mapping spaces up to simplicial homotopy equivalence with the same point comma object.
 
 - 2026-12-28 - Mounted [Shared #1309](https://github.com/higher-category-formalization/lean-formalizations/pull/1309) at b682d2ca18fa. [Cisinski Corollary 3.8.7](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4973) proves that a Kan–Quillen weak homotopy equivalence induces an isomorphism on the actual Ex∞ homotopy groups in every positive degree.
