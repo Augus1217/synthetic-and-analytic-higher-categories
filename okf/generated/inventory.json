@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1579,
-      "lean_decl_count": 17277,
+      "lean_file_count": 1580,
+      "lean_decl_count": 17285,
       "rzk_files": [],
       "lean_files": [
         {
@@ -184177,6 +184177,19 @@
             "rlp_monomorphisms_spineCoreRestriction",
             "trivialFibrations_of_rlp_monomorphisms",
             "trivialFibrations_spineComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FreePointedSimplicialSet.lean",
+          "decls": [
+            "freePointedSSet",
+            "costarFreePointedIso",
+            "costarFreePointedNatIso",
+            "freePointedSSetAdjunction",
+            "costar_unit_app",
+            "freePointedSSetAdjunction_unit_app",
+            "freePointedSSetAdjunction_homEquiv_apply",
+            "freePointedSSetAdjunction_homEquiv_symm_right"
           ]
         },
         {

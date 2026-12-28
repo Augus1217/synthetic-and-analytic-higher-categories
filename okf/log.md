@@ -9,6 +9,8 @@ updated: "2026-12-28"
 
 # Change Log
 
+- 2026-12-28 - Mounted [Shared #1311](https://github.com/higher-category-formalization/lean-formalizations/pull/1311) at 740cf00a4b8d. [The opening free-point clause of Cisinski §3.8.8](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4979) gives the adjunction for the actual coproduct with the standard point and computes both summand maps.
+
 - 2026-12-28 - Mounted [Shared #1310](https://github.com/higher-category-formalization/lean-formalizations/pull/1310) at 82f5986dfbd4. [Elements D.6.i](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4975) identifies the right and left mapping spaces up to simplicial homotopy equivalence with the same point comma object.
 
 - 2026-12-28 - Mounted [Shared #1309](https://github.com/higher-category-formalization/lean-formalizations/pull/1309) at b682d2ca18fa. [Cisinski Corollary 3.8.7](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4973) proves that a Kan–Quillen weak homotopy equivalence induces an isomorphism on the actual Ex∞ homotopy groups in every positive degree.
