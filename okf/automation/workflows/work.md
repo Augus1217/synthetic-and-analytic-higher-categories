@@ -4,7 +4,7 @@ title: Work selection
 description: Group related changes and resolve shared prerequisites before claiming.
 status: active
 tags: [automation, work]
-updated: "2026-12-24"
+updated: "2026-12-28"
 ---
 
 # Work selection
@@ -53,13 +53,13 @@ Use the [candidate checks](staging.md#provider-checks) for a local preflight. Th
 
 For HTT use [Book checks](../policies/verification-gates.md#book-builds) and the [shared build thread](builds.md#one-shared-book-thread). Keep edits, review and acceptance on the work unit. Link its PR and the latest applicable result. A failed check is an attempt on the same outcome.
 
-For HA, [#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29) remains paused. After explicit resumption use the [HA gates](../policies/verification-gates.md#higher-algebra). Search the HA lock, existing Shared results, errata and open providers by type and source number. Check the source edition, hypotheses, implicit dependencies and consumers. A citation edge is a lead. An empty list of edges gives no readiness decision.
+For HA, [#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29) is active in Lean. Use the [HA gates](../policies/verification-gates.md#higher-algebra). Search the HA lock, existing Shared results, errata and open providers by type and source number. Check the source edition, hypotheses, implicit dependencies and consumers. A citation edge is a lead. An empty list of edges gives no readiness decision.
 
 ## Worker preflight
 
 Across projects, check for reuse before each nontrivial proof and each new prerequisite. Record the source statement, consumer and upstream main SHA. Search by type and alternate names on main, in pinned dependencies and in pending work. Test the closest declaration against the original hypotheses with the project’s pinned checker. Link the result or the first concrete mismatch. If the test cannot run, mark it unverified.
 
-For HTT, especially Chapter 7, use the following search order. Check the pinned Book, Shared library and Mathlib (by statement/type as well as name), then the generated inventory, open and closed Issues/PRs and okf/references/lean-infty-prior-art.md. Prefer an existing public declaration via a normal import at the target lock. For a near match, compare models, universes, hypotheses, conclusion and the original maps; implement only the missing comparison or adapter if it is in scope. Record one line per nontrivial premise: consumer | declaration/module@commit (or first missing statement) | reuse / adapt / missing. Audit external ports under verification-gates.md, including licenses/attribution, exact statements, pinned build and axioms. An index entry, an unmerged PR, a stub, or a result in a different model is not a verified prerequisite. Do not add dependencies or move pins during worker preflight. Coordinate necessary changes under the current Hub goals. Keep HA paused. If the first missing lemma belongs to another unit, use the existing handoff/blocked workflow rather than duplicating the work.
+For HTT, especially Chapter 7, use the following search order. Check the pinned Book, Shared library and Mathlib (by statement/type as well as name), then the generated inventory, open and closed Issues/PRs and okf/references/lean-infty-prior-art.md. Prefer an existing public declaration via a normal import at the target lock. For a near match, compare models, universes, hypotheses, conclusion and the original maps; implement only the missing comparison or adapter if it is in scope. Record one line per nontrivial premise: consumer | declaration/module@commit (or first missing statement) | reuse / adapt / missing. Audit external ports under verification-gates.md, including licenses/attribution, exact statements, pinned build and axioms. An index entry, an unmerged PR, a stub, or a result in a different model is not a verified prerequisite. Do not add dependencies or move pins during worker preflight. Coordinate necessary changes under the current Hub goals. If the first missing lemma belongs to another unit, use the existing handoff/blocked workflow rather than duplicating the work.
 
 For premises the source assumes, read partial proofs and ledger notes first. Use the relevant row of okf/references/lean-prerequisites.md for remaining gaps. Compare adaptation cost with a bounded local proof. If a separate theory is needed, record the smallest missing statement and its consumer in the same decision line and hand off that gap. Keep concrete proofs in their model and preserve the analytic maps and hypotheses for later mRsk comparison. Do not claim transport from Lean export or an unrelated model theorem.
 

@@ -10,7 +10,7 @@ tags:
   - infty-operads
   - symmetric-monoidal
   - monadicity
-updated: "2026-12-26"
+updated: "2026-12-28"
 rzk_refs:
   - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::zero-morphism
   - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::precompose-zero-morphism
@@ -643,7 +643,7 @@ lean_refs:
 
 # 04. Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)
 
-**Track 04 remains paused under [#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-7624932011).** The [Higher Algebra package](https://github.com/higher-category-formalization/higher-algebra) separates reusable Lean code, source statements and their proofs. Its [catalog](https://github.com/higher-category-formalization/higher-algebra/tree/main/catalog) indexes 2,866 numbered items from the September 2017 edition. The initial mount adds infrastructure only and credits no book results.
+**[Track 04 is active in Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-8136716961).** The [Higher Algebra package](https://github.com/higher-category-formalization/higher-algebra) separates reusable Lean code, source statements and their proofs. Its [catalog](https://github.com/higher-category-formalization/higher-algebra/tree/main/catalog) indexes 2,866 numbered items from the September 2017 edition. The initial mount adds infrastructure only and credits no book results.
 
 ## Mathematical Scope (Lurie HA Ch. 1–7)
 
@@ -684,7 +684,7 @@ An isomorphism from a chosen initial object to a chosen final object makes the f
 
 For the narrower [zero-morphism unit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/42), a Segal type and specified zero object give the factorization through zero. The two absorption laws use ExtExt ([independent review](https://github.com/higher-category-formalization/rzk-formalizations/pull/2#issuecomment-7594906158)). This scope does not require general stability.
 
-**Conditional** for results using `has-chosen-stable-structure`. A chosen zero object and chosen fibers and cofibers supply operations. The step from the existence assumptions in HA 1.1.1.9 remains open in [#104](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/104). This qualification preserves the pause in [#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29).
+**Conditional** for results using `has-chosen-stable-structure`. A chosen zero object and chosen fibers and cofibers supply operations. The step from the existence assumptions in HA 1.1.1.9 remains open in [#104](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/104). New Rzk library work remains paused under [#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30).
 
 | Mathematical input | Synthetic Rzk | Analytic Lean 4 | Hypotheses |
 |---|---|---|---|

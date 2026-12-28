@@ -9,7 +9,7 @@ tags:
   - palomar
   - lake
   - rzk
-updated: "2026-12-26"
+updated: "2026-12-28"
 ---
 
 # Multi-Repository Organization Topology (Option A)
@@ -29,7 +29,7 @@ GitHub Organization: `https://github.com/higher-category-formalization`
 | `lean-formalizations` | `external/lean-formalizations` *(live, Public)* | Analytic $(\infty,1)$-categories in Lean 4 / Mathlib: quasicategories, Complete Segal Spaces, model comparisons | Lean 4 (`v4.35.0`) + Mathlib | **Primary Analytic Palomar repo** (per-milestone `Challenge`/`Solution`) |
 | `rzk-lean-core` | `external/rzk-lean-core` *(live, Public)* | [Synthetic proof compilation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) + universe-stratified `RzkCore` verifier (strictly Mathlib-free) + Path 2 `CCTTWithShapes` direct semantics & bisimplicial soundness bridge | Lean 4 (`v4.35.0`; `RzkCore` Mathlib-free) | **Independent Metatheory Palomar repo** |
 | `higher-topos-theory` *(book repo)* | `external/higher-topos-theory` *(live, Public)* | Full-book formalization of Lurie's *Higher Topos Theory* (IAS April 9, 2017 edition, Ch. 1–7 & App. A, 1,730-item ledger) | Lean 4 (`v4.36.0`) + Mathlib | Book-level formalization repo |
-| [higher-algebra](https://github.com/higher-category-formalization/higher-algebra) | `external/higher-algebra` *(Public)* | Source catalog and Lean verification tools for *Higher Algebra*. [Track 04 remains paused](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29). | Lean 4 (`v4.36.0`) + [pinned HTT](https://github.com/higher-category-formalization/higher-algebra/blob/main/lakefile.toml) | Infrastructure only |
+| [higher-algebra](https://github.com/higher-category-formalization/higher-algebra) | `external/higher-algebra` *(Public)* | Lean statements, proofs and reusable definitions for *Higher Algebra*. [Track 04 is active in Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29). | Lean 4 (`v4.36.0`) + [pinned HTT](https://github.com/higher-category-formalization/higher-algebra/blob/main/lakefile.toml) | Lane B |
 
 ### Dependency Direction (`Foundational Formalizations → Book Repos`)
 

@@ -4,7 +4,7 @@ title: Staging
 description: Assemble related outcomes when their prerequisites and reviews are ready.
 status: active
 tags: [automation, staging]
-updated: "2026-12-24"
+updated: "2026-12-28"
 ---
 
 # Staging
@@ -20,7 +20,7 @@ Use an existing lead Issue for one coherent outcome and its necessary providers.
 - Route late additions to a subsequent candidate when ready. A maintainer may reopen for correctness or a blocking prerequisite with a recorded reason. Supersede the old manifest, invalidate affected evidence and review the new heads. Never silently append work.
 - Submit the frozen candidate to [Integration](integration.md). Staging grants no merge rights, pin changes, release credentials or independent review credit.
 
-For HA after explicit resumption, follow the [HA gates](../policies/verification-gates.md#higher-algebra). Compare the live assignments and reviewed heads before combining. Hold overlapping paths, declarations or item records and any consumers of a changed provider until reviewed. Keep independent outcomes eligible. Record which references are promised as complete separately from statements awaiting proof.
+For HA, follow the [HA gates](../policies/verification-gates.md#higher-algebra). Compare the live assignments and reviewed heads before combining. Hold overlapping paths, declarations or item records and any consumers of a changed provider until reviewed. Keep independent outcomes eligible. Record which references are promised as complete separately from statements awaiting proof.
 
 ## Book stack handoff
 
