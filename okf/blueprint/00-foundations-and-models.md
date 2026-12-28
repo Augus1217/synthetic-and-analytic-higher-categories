@@ -432,6 +432,12 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalSlice.lean::point
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalSlice.lean::pt
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalSlice.lean::pick
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalSlice.lean::comparison
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalSlice.lean::terminal_iff
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/TerminalSlice.lean::terminal_iff_final
   - external/lean-formalizations/RiehlVerity/Quasicategories/PointMappingComma.lean::presentation
   - external/lean-formalizations/RiehlVerity/Quasicategories/PointMappingComma.lean::comparison
   - external/lean-formalizations/RiehlVerity/Quasicategories/PointSliceComma.lean::under
@@ -1048,7 +1054,7 @@ For [Elements 4.3.2–3](https://github.com/higher-category-formalization/lean-f
 
 An absolute right lifting through f can be named as a lifting through the codomain projection of f ↓ A with identity comparison. Conversely, the comparison of any such lifting is invertible, and projection to B recovers an absolute lifting through f. For the diagonal this applies to the comma model of cones. Identifying the projection with restriction from a simplicial join is a separate step.
 
-[Elements 2.2.4, 2.2.i, 4.1.i and 4.3.13](https://github.com/higher-category-formalization/lean-formalizations/pull/1256) give two tests for initiality in an arbitrary ∞-cosmos. A point a of A is initial precisely when the constant at a is initial in Fun(X,A) for every X. The reverse implication evaluates at the simplicial unit to recover the unique 2-cell to each generalized element. Equivalently, the codomain projection a ↓ A → A is a trivial fibration. For terminality the corresponding test uses the domain projection A ↓ a → A. The comparison with the ordinary join slice in 4.3.14 is separate.
+[Elements 2.2.4, 2.2.i, 4.1.i and 4.3.13](https://github.com/higher-category-formalization/lean-formalizations/pull/1256) give two tests for initiality in an arbitrary ∞-cosmos. A point a of A is initial precisely when the constant at a is initial in Fun(X,A) for every X. The reverse implication evaluates at the simplicial unit to recover the unique 2-cell to each generalized element. Equivalently, the codomain projection a ↓ A → A is a trivial fibration. For terminality the corresponding test uses the domain projection A ↓ a → A. The comparison with the ordinary join slice is given by 4.3.14.
 
 [Elements Exercises 3.6.iv and 4.3.i](https://github.com/higher-category-formalization/lean-formalizations/pull/1274) provide two ingredients of Theorem 4.4.12. Passing between a lift and its comma description preserves and reflects the condition that a square preserves that lift. A parameterized limit in A gives a pointwise limit in a diagram object of A. The cone is the powered cone followed by interchange. Both the diagram index and the limit shape may be simplicial or internal, with cartesian closure for internal powers. Theorem 4.4.12 remains open.
 
@@ -1099,6 +1105,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Corollary D.6.6](https://github.com/higher-category-formalization/lean-formalizations/pull/1308) identifies the point slices of a quasicategory X up to categorical equivalence over X. The map from X/x to the comma object for (id,x) preserves the free source strictly. The map from x/X to the comma object for (x,id) preserves the free target strictly. The first comparison follows from the second by reversing the interval and transporting the point and the pullbacks through opposites. The general diagram comparison in D.6.4 remains separate.
 
 [Elements Exercise D.6.i](https://github.com/higher-category-formalization/lean-formalizations/pull/1310) compares the two mapping spaces of HTT §1.2.2 with the comma object of the same pair of points. For x and y in a quasicategory X, the fiber of X/y at x and the fiber of x/X at y are Kan complexes. Their maps to the common comma object admit simplicial homotopy inverses and preserve the underlying arrows.
+
+[Elements Digression 4.3.14](https://github.com/higher-category-formalization/lean-formalizations/pull/1312) identifies terminal elements of a quasicategory A with final vertices in the sense of Joyal. The map selecting t is right adjoint to the unique map to the point precisely when the slice projection A/t → A lifts against all monomorphisms. Equivalently every positive-dimensional boundary ending at t has a filler. The proof compares the ordinary slice to the chosen enriched comma over A by keeping the free source.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
