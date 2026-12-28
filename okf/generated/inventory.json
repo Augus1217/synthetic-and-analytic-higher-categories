@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1574,
-      "lean_decl_count": 17237,
+      "lean_file_count": 1576,
+      "lean_decl_count": 17263,
       "rzk_files": [],
       "lean_files": [
         {
@@ -201039,6 +201039,42 @@
             "splitCofan",
             "splitColim",
             "colour"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/PointSliceComma.lean",
+          "decls": [
+            "reverseMap",
+            "reverse",
+            "endpoint",
+            "restrict_inverse",
+            "underOp",
+            "underOp_projection",
+            "targetOp",
+            "targetOp_projection",
+            "target",
+            "target_projection",
+            "target_equivalence",
+            "overSquare",
+            "over_free",
+            "underSquare",
+            "under_free",
+            "under",
+            "under_projection",
+            "under_equivalence",
+            "over",
+            "over_projection",
+            "over_equivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Quasicategories/PointSliceCommaTests.lean",
+          "decls": [
+            "I",
+            "x",
+            "y",
+            "over",
+            "under"
           ]
         },
         {
