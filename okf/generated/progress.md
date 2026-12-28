@@ -15,8 +15,8 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 | Priority | Evidence | Next steps |
 | --- | --- | --- |
 | **[Synthetic mathematics](../blueprint/synthetic-proof-transfer.md)** | State the construction, hypotheses and scope of each result | Select work by its independent mathematical purpose |
-| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580)) | Book ledger, 1,535 proved · 60 reused / 1,730 · 63 refuted at [`190ef22`](https://github.com/higher-category-formalization/higher-topos-theory/blob/190ef22d9f59c6f807581be6be231b4d0bec5b0f/docs/ledger.csv) | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
-| **[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29)) | [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/6161ea7ec66dde19db17d7eeeeb0d10644d0a1ae/catalog) records source items only | Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming. |
+| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580)) | Book ledger, 1,535 proved · 60 reused / 1,730 · 63 refuted at [`dbf484f`](https://github.com/higher-category-formalization/higher-topos-theory/blob/dbf484f3b7e2e59a0aecf748013faff68c8c58c2/docs/ledger.csv) | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
+| **[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29)) | [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/2463cdb720c86e5717fb0ae4cfbaf4b556fbe929/catalog) records source items only | Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming. |
 
 ## Paused tracks
 
@@ -46,7 +46,7 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 ![HTT proof coverage rises from below and refutations extend down from above](htt.svg)
 
-1,535 proved · 60 reused · 63 refuted · [HTT ledger at `190ef22`](https://github.com/higher-category-formalization/higher-topos-theory/blob/190ef22d9f59c6f807581be6be231b4d0bec5b0f/docs/ledger.csv)
+1,535 proved · 60 reused · 63 refuted · [HTT ledger at `dbf484f`](https://github.com/higher-category-formalization/higher-topos-theory/blob/dbf484f3b7e2e59a0aecf748013faff68c8c58c2/docs/ledger.csv)
 
 <details>
 <summary>Coverage by chapter and appendix</summary>
