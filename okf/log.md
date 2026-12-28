@@ -9,6 +9,8 @@ updated: "2026-12-28"
 
 # Change Log
 
+- 2026-12-28 - Mounted [Shared #1308](https://github.com/higher-category-formalization/lean-formalizations/pull/1308) at 7559f7f73efd. [Elements D.6.6](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4971) compares both point slices with the corresponding simplicial comma objects over the base.
+
 - 2026-12-28 - Mounted [Shared #1307](https://github.com/higher-category-formalization/lean-formalizations/pull/1307) at 0c96da72dc39. [Cisinski §3.8.6](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4910) extends the original simplicial homotopy groups along the actual Ex∞ unit and compares them with the original groups of Kan inputs.
 
 - 2026-12-28 - Mounted [Shared #1306](https://github.com/higher-category-formalization/lean-formalizations/pull/1306) at 3e4f8f0854dc. [Elements Corollary 4.2.8](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4965) gives both comma squares and their fibered comparisons after pullback along arbitrary diagram families.
