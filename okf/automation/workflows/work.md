@@ -57,13 +57,19 @@ For HA, [#29](https://github.com/higher-category-formalization/synthetic-and-ana
 
 ## Book scope
 
+**When to ask.** Start with the exact source claim, its hypotheses and the result that will use it. Before adding a prerequisite, ask what the smallest missing step is and what else proving it would commit the project to.
+
+- **Proceed within the claim** when an existing result, a local comparison or a bounded chain of lemmas closes that gap. A difficult proof, a useful generalization or a different dependency alone needs no scope decision.
+- **Request a maintainer decision before expanding** if the next step would start an independent development. Signs include having to build a cited theorem's supporting theory from scratch, successive prerequisites opening new lines of work beyond the original goal, or an optional argument or generalization in a remark requiring its own body of theory. Check existing decisions first. If an optional branch can be omitted, continue the original proof.
+- **Example.** For HTT Warning 7.2.2.31, applying an available Sullivan result to the required mapping space is ordinary work. Starting a development of the Sullivan conjecture to supply that input calls for a decision. This example makes no decision about the item.
+
 HTT and HA items remain in scope by default. Leave unmarked items unmarked. Check the book’s `docs/scope-decisions.csv` and live Hub decisions before planning or claiming. Record only explicit maintainer exceptions in the owning book with edition, reference, clause, reason and a link to the decision. Reconcile reversals there before resuming. Keep pending requests on the Hub. Use `deferred` for postponed work, `external` for an explicit outside premise or `excluded` for an agreed omission. None grants proof credit. Keep conditional results and unaffected clauses separate.
 
-Before a major detour such as developing a cited theory from scratch, reuse or open one Hub policy Issue with the consumer, gap, alternatives and recommendation. Link it from the affected unit, save the revision, checks and restart conditions, block only dependent work and release the lease. Do not wait or poll. Continuous workers immediately choose eligible independent work within scope. Single assignments end at handoff. After a decision, recheck prerequisites and use normal claims.
+**Handoff.** Reuse or open one Hub policy Issue with the consumer, gap, alternatives and recommendation. Link it from the affected unit, save the revision, checks and restart conditions, block only dependent work and release the lease. Do not wait or poll. Continuous workers immediately choose eligible independent work within scope. Single assignments end at handoff. After a decision, recheck prerequisites and use normal claims.
 
 ## Worker preflight
 
-For HTT and HA, follow the source's main argument where practical. Use a known proof or generalization that recovers the original claim without ranking alternatives. Briefly note materially different arguments or dependencies on the Issue or PR. Apply [Book scope](#book-scope) for major expansions.
+For HTT and HA, follow the source's main argument where practical. Use a known proof or generalization that recovers the original claim without ranking alternatives. Briefly note materially different arguments or dependencies on the Issue or PR. Check [when to ask](#book-scope) before developing new prerequisites.
 
 Across projects, check for reuse before each nontrivial proof and each new prerequisite. Record the source statement, consumer and upstream main SHA. Search by type and alternate names on main, in pinned dependencies and in pending work. Test the closest declaration against the original hypotheses with the project’s pinned checker. Link the result or the first concrete mismatch. If the test cannot run, mark it unverified.
 
