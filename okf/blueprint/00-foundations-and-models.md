@@ -432,6 +432,8 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/Quasicategories/PointMappingComma.lean::presentation
+  - external/lean-formalizations/RiehlVerity/Quasicategories/PointMappingComma.lean::comparison
   - external/lean-formalizations/RiehlVerity/Quasicategories/PointSliceComma.lean::under
   - external/lean-formalizations/RiehlVerity/Quasicategories/PointSliceComma.lean::under_projection
   - external/lean-formalizations/RiehlVerity/Quasicategories/PointSliceComma.lean::under_equivalence
@@ -1095,6 +1097,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Corollary 4.2.8](https://github.com/higher-category-formalization/lean-formalizations/pull/1306) gives comma squares for both ordinary joins with a point. The diagram and vertex projections together form an isofibration. Pulling back the same comparison along any family of diagrams gives an equivalence over the parameter and the vertex, ordered D × A for cones and A × D for cocones.
 
 [Elements Corollary D.6.6](https://github.com/higher-category-formalization/lean-formalizations/pull/1308) identifies the point slices of a quasicategory X up to categorical equivalence over X. The map from X/x to the comma object for (id,x) preserves the free source strictly. The map from x/X to the comma object for (x,id) preserves the free target strictly. The first comparison follows from the second by reversing the interval and transporting the point and the pullbacks through opposites. The general diagram comparison in D.6.4 remains separate.
+
+[Elements Exercise D.6.i](https://github.com/higher-category-formalization/lean-formalizations/pull/1310) compares the two mapping spaces of HTT §1.2.2 with the comma object of the same pair of points. For x and y in a quasicategory X, the fiber of X/y at x and the fiber of x/X at y are Kan complexes. Their maps to the common comma object admit simplicial homotopy inverses and preserve the underlying arrows.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 
