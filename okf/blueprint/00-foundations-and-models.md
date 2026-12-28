@@ -432,6 +432,12 @@ lean_refs:
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/FiberedAdjointCriterion.lean::left_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::adjunction_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/GeneralizedAdjunction.lean::mapping
+  - external/lean-formalizations/RiehlVerity/Quasicategories/FatConeComparison.lean::coneVertex
+  - external/lean-formalizations/RiehlVerity/Quasicategories/FatConeComparison.lean::coconeVertex
+  - external/lean-formalizations/RiehlVerity/Quasicategories/FatConeComparison.lean::coneEndpoints
+  - external/lean-formalizations/RiehlVerity/Quasicategories/FatConeComparison.lean::coconeEndpoints
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeAdjunction.lean::coneEndpoints
+  - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeAdjunction.lean::coconeEndpoints
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeProjectionLifting.lean::hasLimit_iff
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeProjectionLifting.lean::isIso
   - external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeProjectionLifting.lean::strictify
@@ -1074,6 +1080,8 @@ An absolute right lifting through f can be named as a lifting through the codoma
 [Elements Corollary 4.3.5](https://github.com/higher-category-formalization/lean-formalizations/pull/1301) characterizes the existence of all limits of a given shape by a right adjoint to ordinary cone restriction in the enriched slice over the diagram object. The corresponding left adjoint for cocones characterizes all colimits. The equivalences with the two comma objects in that slice transport adjunctions in both directions.
 
 [Elements Proposition 4.3.4](https://github.com/higher-category-formalization/lean-formalizations/pull/1303) tests a family of diagrams for a limit by lifting the family absolutely on the right through ordinary cone restriction. The comparison cell is always invertible. Lifting that isomorphism along restriction gives a strict representative over the same family and an isomorphism recovering the original cell.
+
+[Elements Notation 4.2.6](https://github.com/higher-category-formalization/lean-formalizations/pull/1304) distinguishes the left vertex of a cone and the right vertex of a cocone. For either ordinary join, a single equivalence to the corresponding comma model preserves both diagram restriction and evaluation at that vertex. This supplies the two projection equations needed in Corollary 4.2.8.
 
 ### Absolute liftings and cosmological functors (BR-5a)
 

@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1569,
-      "lean_decl_count": 17196,
+      "lean_file_count": 1570,
+      "lean_decl_count": 17206,
       "rzk_files": [],
       "lean_files": [
         {
@@ -195067,9 +195067,18 @@
             "right",
             "left",
             "transfer",
+            "coneEndpoints",
             "coneComparison",
             "cone",
+            "coconeEndpoints",
             "coconeComparison",
+            "cocone"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/ConeAdjunctionTests.lean",
+          "decls": [
+            "cone",
             "cocone"
           ]
         },
@@ -200781,6 +200790,12 @@
             "point_end",
             "joinReverse",
             "joinReverse_end",
+            "joinReverse_vertex",
+            "coneVertex",
+            "coconeVertex",
+            "point_cancel",
+            "coneEndpoints",
+            "coconeEndpoints",
             "cone",
             "cocone"
           ]

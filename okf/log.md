@@ -9,6 +9,8 @@ updated: "2026-12-28"
 
 # Change Log
 
+- 2026-12-28 - Mounted [Shared #1304](https://github.com/higher-category-formalization/lean-formalizations/pull/1304) at 3709ebee6413. [Elements Notation 4.2.6](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4962) identifies the two ordinary cone vertices and verifies both endpoints on each comparison.
+
 - 2026-12-28 - Mounted [Shared #1303](https://github.com/higher-category-formalization/lean-formalizations/pull/1303) at 83dac8449cda. [Elements Proposition 4.3.4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4958) characterizes limits of diagram families by absolute lifts through ordinary cone restriction and gives strict representatives.
 
 - 2026-12-28 - Mounted [Shared #1302](https://github.com/higher-category-formalization/lean-formalizations/pull/1302) at 32e18fe8347c. [Cisinski Proposition 3.8.2](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4902) proves that the original simplicial homotopy groups of a pointed Kan complex are abelian in every degree at least two.
