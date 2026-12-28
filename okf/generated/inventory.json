@@ -176142,8 +176142,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1590,
-      "lean_decl_count": 17383,
+      "lean_file_count": 1591,
+      "lean_decl_count": 17406,
       "rzk_files": [],
       "lean_files": [
         {
@@ -187166,6 +187166,34 @@
             "pointedSmashInr_collapse",
             "pointedSmashHomEquiv",
             "pointedSmashHomEquiv_apply_val"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointedSimplicialSmashLeftUnit.lean",
+          "decls": [
+            "pointedSimplicialZeroSphere",
+            "Point",
+            "oldPoint",
+            "toPoint",
+            "unitProductCofan",
+            "unitProductMap",
+            "unitProductMap_old",
+            "unitProductMap_marked",
+            "unit_leftAxis_on_summand",
+            "unit_rightAxis",
+            "unitProductMap_leftAxis",
+            "unitProductMap_rightAxis",
+            "unitHom",
+            "unitHom_quot",
+            "unitInv",
+            "unitHom_inv_id",
+            "unitInv_hom_id",
+            "pointedSmashLeftUnit",
+            "pointedSmashLeftUnit_hom_old",
+            "pointedSmashLeftUnit_hom_marked",
+            "pointedSmashLeftUnit_inv_right",
+            "pointedSmashLeftUnit_naturality",
+            "pointedSmashLeftUnitNatIso"
           ]
         },
         {
