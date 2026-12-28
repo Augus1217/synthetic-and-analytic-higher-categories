@@ -37,6 +37,14 @@ A clean context is recommended to reduce confirmation bias. A subagent launched 
 
 ---
 
+## Early reading and repeat review
+
+On projects separating statements and proofs, a reviewer may inspect a pinned draft before, during or after compilation. When using blind back-translation, the coordinator records the original revision and supplies a neutral copy with essential definitions and context to a separate [blind reader](../prompts/blind-reader.txt). Omit the item identifier, identifying names, proof, source, comments and prior opinions. Keep the reconstruction fixed before revealing the source. If the reader has already seen the target, label the reading as informed or repeat in a fresh context.
+
+The independent source reviewer reconstructs the target from the cited edition first. Then compare the two readings and the actual draft, clause by clause. Check the compiled interpretation, including resolved names, instances, universes and hidden assumptions. Link the reconstruction, discrepancies, decisions and exact revision in the review. Early findings are provisional. Repeat affected checks after a change. Keep all required proof reviews, attacks, builds and per-head verdicts. A blind reading alone grants no approval.
+
+For an update, an independent agent chooses the depth of reassessment from the actual diff, prior evidence, changed dependencies and affected consumers. Reopen stale records. For a group with unchanged meaning, one comparison can explain why each previous finding still applies. Link old and new revisions, list affected items and identify evidence rerun or reused. Recheck individual statements and applications wherever meaning changes or remains uncertain. A matching digest never prevents further review. Never refresh evidence automatically to silence a mismatch. Preserve separate required reports, review roles, project checks and approval on the exact candidate.
+
 ## Two independent judgments
 
 For [directed type theory](../../blueprint/directed-type-theory/index.md), compare the pinned section and DTT row to the exact declaration and consumers. Test strict versus propositional computation, substitution under both sorts, varying boundaries, universes, flat quantification, the specified universal cell and which witnesses survive transfer. Record each applicable dependency and any remaining premise. Review a correction at its actual scope. Prior agent review of a research draft cannot replace this check. For C1 test later restrictions forcing a patch, coverage on chains, proof heights, typed endpoints and witness use where relevant. Check evidence reconstruction separately from recovering a term. Verify universality on the stated competitors before crediting an analytic application. Keep each PR review focused on its precise dependencies and claims. Use the [grouped comparison](issue-planning.md#directed-type-theory-revisions) for wider coverage across mounted results.
