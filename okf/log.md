@@ -9,6 +9,8 @@ updated: "2026-12-28"
 
 # Change Log
 
+- 2026-12-28 - Mounted [Shared #1307](https://github.com/higher-category-formalization/lean-formalizations/pull/1307) at 0c96da72dc39. [Cisinski §3.8.6](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4910) extends the original simplicial homotopy groups along the actual Ex∞ unit and compares them with the original groups of Kan inputs.
+
 - 2026-12-28 - Mounted [Shared #1306](https://github.com/higher-category-formalization/lean-formalizations/pull/1306) at 3e4f8f0854dc. [Elements Corollary 4.2.8](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4965) gives both comma squares and their fibered comparisons after pullback along arbitrary diagram families.
 
 - 2026-12-28 - Mounted [Shared #1305](https://github.com/higher-category-formalization/lean-formalizations/pull/1305) at 011ae22121b2. [Cisinski Corollary 3.8.5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4907) proves invariance of the original homotopy groups under categorical equivalence of Kan complexes at a vertex and its image in every positive degree.
