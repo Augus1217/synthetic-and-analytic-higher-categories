@@ -7,6 +7,8 @@
 
 **Search before proving.** Before each nontrivial formal proof and again before building any new prerequisite, follow the [worker preflight](okf/automation/workflows/work.md#worker-preflight). Record the exact goal and upstream main SHA. Search main, pinned dependencies and open PRs by type and alternate names. Test the closest declaration on the actual goal with the pinned checker. Use a small Lean file for Lean work. Link the evidence and report reuse, a possible PR overlap or the first concrete gap.
 
+**HTT and HA.** Before opening a major side project, [request a scope decision](okf/automation/workflows/work.md#book-scope), hand off and release the lease. Continuous workers immediately choose independent work.
+
 **Partial results.** Keep one editable draft per outcome. [Split only](okf/automation/workflows/work.md#partial-results) for a separate consumer, independent review or rollback need, distinct ownership or repository, or to protect a reviewed revision. On the existing Issue name who will apply the prerequisite to which declaration or application when it lands and record the result.
 
 **Distribute work by outcome.** [Classify and coordinate](okf/automation/workflows/work.md#distributing-source-work) against the pinned edition. Protect widely used definitions. Start [independent statement review](okf/automation/workflows/adversarial-review.md#early-reading-and-repeat-review) on a fixed draft while checks run. Only the verified revision can receive final approval.

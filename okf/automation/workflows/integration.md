@@ -23,6 +23,8 @@ For HA, use the [HA verification procedure](../policies/verification-gates.md#hi
 
 ## Book candidate check
 
+Keep one summary comment on the integration PR. Link the frozen base and candidate SHAs, included and excluded PRs with reasons, dependency pins, toolchain, independent source and proof reviews, build and axiom checks. Update it with the merge result and verified tree. Link existing evidence and the Hub handoff.
+
 Before the final build, compare the frozen candidate with each reviewed SHA in parent-first order. Retain the Book's `agent/integrator/` branch prefix where required by its CI. Record the base and candidate SHAs, included PRs and held descendants in the [existing handoff](staging.md#issue-group-record).
 
 If available in a trusted checkout, [Book #1902](https://github.com/higher-category-formalization/higher-topos-theory/pull/1902) can assist with `python3 tools/batch_preflight.py CANDIDATE --reviewed PR=FULL_SHA` repeated per reviewed input. Otherwise compare Git objects and ledger rows by HTT reference manually. Confirm the SHA belongs to the PR. An open head, matching filename or clean scan supplies no review verdict. Check shared files, namespaces, inherited changes, import order and resolution edits. Reconcile missing heads, rebases and cherry-picks before crediting them.
