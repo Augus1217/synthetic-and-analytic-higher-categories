@@ -15,7 +15,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 | Priority | Evidence | Next steps |
 | --- | --- | --- |
 | **[Synthetic mathematics](../blueprint/synthetic-proof-transfer.md)** | State the construction, hypotheses and scope of each result | Select work by its independent mathematical purpose |
-| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580)) | Book ledger, 1,534 proved · 60 reused / 1,730 · 63 refuted at [`147ec2a`](https://github.com/higher-category-formalization/higher-topos-theory/blob/147ec2ad3ea118b1f33c9099c94624ee7fc6d6b1/docs/ledger.csv) | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
+| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580)) | Book ledger, 1,535 proved · 60 reused / 1,730 · 63 refuted at [`190ef22`](https://github.com/higher-category-formalization/higher-topos-theory/blob/190ef22d9f59c6f807581be6be231b4d0bec5b0f/docs/ledger.csv) | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
 | **[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29)) | [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/6161ea7ec66dde19db17d7eeeeb0d10644d0a1ae/catalog) records source items only | Start with pointed and stable ∞-categories. Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming. |
 
 ## Paused tracks
@@ -40,13 +40,13 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 ## Higher Topos Theory in Lean
 
-**Proof coverage** `██████████████████▍░` **92.1%** (1,594 / 1,730)
+**Proof coverage** `██████████████████▍░` **92.2%** (1,595 / 1,730)
 
-**HTT source statements assessed** — 1,657 / 1,730 (95.8%) · 63 refuted · 73 unresolved. Refutations count toward assessment only, never proof coverage.
+**HTT source statements assessed** — 1,658 / 1,730 (95.8%) · 63 refuted · 72 unresolved. Refutations count toward assessment only, never proof coverage.
 
 ![HTT proof coverage rises from below and refutations extend down from above](htt.svg)
 
-1,534 proved · 60 reused · 63 refuted · [HTT ledger at `147ec2a`](https://github.com/higher-category-formalization/higher-topos-theory/blob/147ec2ad3ea118b1f33c9099c94624ee7fc6d6b1/docs/ledger.csv)
+1,535 proved · 60 reused · 63 refuted · [HTT ledger at `190ef22`](https://github.com/higher-category-formalization/higher-topos-theory/blob/190ef22d9f59c6f807581be6be231b4d0bec5b0f/docs/ledger.csv)
 
 <details>
 <summary>Coverage by chapter and appendix</summary>
@@ -61,7 +61,7 @@ Refuted items have a counterexample to at least one printed claim. A corrected s
 | Chapter 4 | 153/162 (94.4%) | 143 | 10 | 4 | 157 / 162 (96.9%) | 5 |
 | Chapter 5 | 406/427 (95.1%) | 396 | 10 | 16 | 422 / 427 (98.8%) | 5 |
 | Chapter 6 | 271/297 (91.2%) | 271 | 0 | 5 | 276 / 297 (92.9%) | 21 |
-| Chapter 7 | 166/203 (81.8%) | 166 | 0 | 10 | 176 / 203 (86.7%) | 27 |
+| Chapter 7 | 167/203 (82.3%) | 167 | 0 | 10 | 177 / 203 (87.2%) | 26 |
 | Appendix A | 204/226 (90.3%) | 197 | 7 | 21 | 225 / 226 (99.6%) | 1 |
 
 </details>
