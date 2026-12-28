@@ -176142,8 +176142,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1587,
-      "lean_decl_count": 17350,
+      "lean_file_count": 1588,
+      "lean_decl_count": 17369,
       "rzk_files": [],
       "lean_files": [
         {
@@ -187166,6 +187166,30 @@
             "pointedSmashInr_collapse",
             "pointedSmashHomEquiv",
             "pointedSmashHomEquiv_apply_val"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointedSimplicialSmashSymmetry.lean",
+          "decls": [
+            "pointedSmash_hom_ext",
+            "pointedSmash_desc_quot",
+            "pointedWedgeInl_tensorHom",
+            "pointedWedgeInr_tensorHom",
+            "pointedSmashMap",
+            "pointedSmashMap_quot",
+            "pointedSmashMap_id",
+            "pointedSmashMap_comp",
+            "pointedSmashBifunctor",
+            "pointedWedgeInl_swap",
+            "pointedWedgeInr_swap",
+            "pointedSmashSwap",
+            "pointedSmashSwap_quot",
+            "pointedSmashSwap_swap",
+            "pointedSmashSymmetry",
+            "pointedSmashSymmetry_hom_quot",
+            "pointedSmashSymmetry_inv_quot",
+            "pointedSmashSymmetry_naturality",
+            "pointedSmashSymmetryNatIso"
           ]
         },
         {
