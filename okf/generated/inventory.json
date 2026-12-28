@@ -176142,8 +176142,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1588,
-      "lean_decl_count": 17369,
+      "lean_file_count": 1590,
+      "lean_decl_count": 17383,
       "rzk_files": [],
       "lean_files": [
         {
@@ -196983,6 +196983,30 @@
             "A",
             "i",
             "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/InitialCriteria.lean",
+          "decls": [
+            "square",
+            "target",
+            "comparison",
+            "right",
+            "under",
+            "component",
+            "tfae",
+            "initial_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/InitialCriteriaTests.lean",
+          "decls": [
+            "I",
+            "x",
+            "y",
+            "first",
+            "last",
+            "outgoing"
           ]
         },
         {
