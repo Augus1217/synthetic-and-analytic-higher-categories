@@ -24,6 +24,12 @@ For HA, follow the [HA gates](../policies/verification-gates.md#higher-algebra).
 
 ## Book stack handoff
 
+HTT and HA allow one parent PR based on main and one dependent draft per chain in the same repository. Keep a single draft for one outcome unless the [split criteria](work.md#partial-results) apply. Require normal claims and separate ownership of edits. Keep blocked work blocked. Do not stack on a child or across repositories.
+
+Link both PRs and work units. Record the parent head SHA and child base on both PRs and the dependent Issue. Review the child delta against that SHA provisionally. A changed parent invalidates that comparison. Refresh the base, check the new delta and repeat affected reviews. An open parent grants no proof credit.
+
+Merge the verified parent first, retarget the child to current main and rerun its gates. Alternatively, include both reviewed heads in one frozen integration candidate in dependency order and verify the combined tree. Exclude the child if the parent drops out. Never merge a child into an open parent.
+
 Before restacking, check the [Book handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737) and the current reservation. For each PR record the exact base, ordered parents, current head, independently reviewed SHA, report URL and both judgments. A pushed head needs a recheck. Hold descendants whose parents moved until their evidence matches. Keep deliberate exclusions distinct from failed checks.
 
 Use the [Book candidate check](integration.md#book-candidate-check) on the proposed tree. Staging supplies the manifest. The Integration maintainer owns the single notice and updates it when inputs change. Freeze the reviewed input list first. Hand existing [build results](builds.md#from-request-to-result) to Integration for the combined candidate. Do not request a separate full run per parent.

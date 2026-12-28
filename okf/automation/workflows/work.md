@@ -43,7 +43,7 @@ For each partial result, link the original conclusion, first unmet premise, prov
 
 1. Check the [eligibility rules](issue-planning.md#htt-book-eligibility) for Book work. Search the ledger, mounted inventory, active Issues, branches, open PRs and current batch by source ID, aliases and statement. Compare hypotheses and conclusion, even across different names.
 2. Record stable provider IDs and required IDs. If two owners offer the same result, pause the overlap, link both and ask the maintainer to select a provider. Preserve existing claims. If X and Y both need P, choose one owner for P and record two edges. Do not implement P twice.
-3. A mounted provider permits normal work. An unmerged provider permits explicit stacked exploration at a pinned head only when allowed by the project. Keep blocked units blocked. A cycle needs a joint outcome or a weaker interface. Recheck every consumer when a provider changes.
+3. A mounted provider permits normal work. An unmerged provider permits explicit stacked exploration at a pinned head only when allowed by the project. For HTT and HA follow the [two-PR limit](staging.md#book-stack-handoff). Keep blocked units blocked. A cycle needs a joint outcome or a weaker interface. Recheck every consumer when a provider changes.
 4. Follow [claim and lease rules](parallel-workflow.md#claim--lease-rules-via-gh-issue). One PR should have one review and rollback boundary. Combine adjacent rows with the same proof idea and tests, list each Issue and acceptance mapping. Split unrelated changes, ownership boundaries and independent API upgrades. Push fixes to the existing PR. Retire superseded heads explicitly.
 5. Iterate on narrow targets. Run all [required checks](../policies/verification-gates.md) on the final head and obtain [independent review](adversarial-review.md). Attach the head, dependencies, tests and unresolved premises. Hand off to [Staging](staging.md).
 
@@ -55,7 +55,21 @@ For HTT use [Book checks](../policies/verification-gates.md#book-builds) and the
 
 For HA, [#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29) is active in Lean. Use the [HA gates](../policies/verification-gates.md#higher-algebra). Search the HA lock, existing Shared results, errata and open providers by type and source number. Check the source edition, hypotheses, implicit dependencies and consumers. A citation edge is a lead. An empty list of edges gives no readiness decision.
 
+## Book scope
+
+**When to ask.** Start with the exact source claim, its hypotheses and the result that will use it. Before adding a prerequisite, ask what the smallest missing step is and what else proving it would commit the project to.
+
+- **Proceed within the claim** when an existing result, a local comparison or a bounded chain of lemmas closes that gap. A difficult proof, a useful generalization or a different dependency alone needs no scope decision.
+- **Request a maintainer decision before expanding** if the next step would start an independent development. Signs include having to build a cited theorem's supporting theory from scratch, successive prerequisites opening new lines of work beyond the original goal, or an optional argument or generalization in a remark requiring its own body of theory. Check existing decisions first. If an optional branch can be omitted, continue the original proof.
+- **Example.** For HTT Warning 7.2.2.31, applying an available Sullivan result to the required mapping space is ordinary work. Starting a development of the Sullivan conjecture to supply that input calls for a decision. This example makes no decision about the item.
+
+HTT and HA items remain in scope by default. Leave unmarked items unmarked. Check the book’s `docs/scope-decisions.csv` and live Hub decisions before planning or claiming. Record only explicit maintainer exceptions in the owning book with edition, reference, clause, reason and a link to the decision. Reconcile reversals there before resuming. Keep pending requests on the Hub. Use `deferred` for postponed work, `external` for an explicit outside premise or `excluded` for an agreed omission. None grants proof credit. Keep conditional results and unaffected clauses separate.
+
+**Handoff.** Reuse or open one Hub policy Issue with the consumer, gap, alternatives and recommendation. Link it from the affected unit, save the revision, checks and restart conditions, block only dependent work and release the lease. Do not wait or poll. Continuous workers immediately choose eligible independent work within scope. Single assignments end at handoff. After a decision, recheck prerequisites and use normal claims.
+
 ## Worker preflight
+
+For HTT and HA, follow the source's main argument where practical. Use a known proof or generalization that recovers the original claim without ranking alternatives. Briefly note materially different arguments or dependencies on the Issue or PR. Check [when to ask](#book-scope) before developing new prerequisites.
 
 Across projects, check for reuse before each nontrivial proof and each new prerequisite. Record the source statement, consumer and upstream main SHA. Search by type and alternate names on main, in pinned dependencies and in pending work. Test the closest declaration against the original hypotheses with the project’s pinned checker. Link the result or the first concrete mismatch. If the test cannot run, mark it unverified.
 
