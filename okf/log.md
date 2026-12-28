@@ -4,10 +4,12 @@ title: Knowledge Hub Change Log
 description: Chronological log of Organization architecture decisions, submodule pins, HTT/HA blueprint milestones, and open-problem updates.
 tags:
   - log
-updated: "2026-12-27"
+updated: "2026-12-28"
 ---
 
 # Change Log
+
+- 2026-12-28 - Mounted [Shared #1302](https://github.com/higher-category-formalization/lean-formalizations/pull/1302) at 32e18fe8347c. [Cisinski Proposition 3.8.2](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4902) proves that the original simplicial homotopy groups of a pointed Kan complex are abelian in every degree at least two.
 
 - 2026-12-27 - Mounted [Shared #1301](https://github.com/higher-category-formalization/lean-formalizations/pull/1301) at d943b1cb80f7. [Elements Corollary 4.3.5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4954) completes both directions of the fibered adjunction criteria for all limits and colimits of a given simplicial shape.
 
