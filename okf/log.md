@@ -9,6 +9,8 @@ updated: "2026-12-28"
 
 # Change Log
 
+- 2026-12-28 - Mounted [Shared #1319](https://github.com/higher-category-formalization/lean-formalizations/pull/1319) at a8c63dd2ddf7. [Elements F.3.i](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5009) proves invertibility of the vertical unit restricted to a section using the dimension-two lifting property.
+
 - 2026-12-28 - Mounted [Shared #1318](https://github.com/higher-category-formalization/lean-formalizations/pull/1318) at e34ace2f986f. [Cisinski (3.8.8.3)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5007) constructs the natural left unit of the actual pointed smash, with the original free-point summands.
 
 - 2026-12-28 - Mounted [HA #2](https://github.com/higher-category-formalization/higher-algebra/pull/2) and [HA #3](https://github.com/higher-category-formalization/higher-algebra/pull/3) at 133ee945. HA pins HTT 4d9f02a3 and adds provisional source readings and review guidance. [Track 04](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29) remains paused with no change to proof coverage.
