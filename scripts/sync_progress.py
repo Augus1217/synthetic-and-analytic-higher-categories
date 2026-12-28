@@ -41,7 +41,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 | --- | --- | --- |
 | **[Synthetic mathematics](../blueprint/synthetic-proof-transfer.md)** | State the construction, hypotheses and scope of each result | Select work by its independent mathematical purpose |
 | **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** (#580) | Book ledger, {ledger} | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
-| **[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** (#29) | [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/{ha}/catalog) records source items only | Start with pointed and stable ∞-categories. Check each Issue's prerequisites and ownership before claiming. |"""
+| **[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** (#29) | [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/{ha}/catalog) records source items only | Start with pointed and stable ∞-categories. Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming. |"""
 
 DTT = "https://github.com/higher-category-formalization/directed-type-theory/tree"
 
