@@ -176144,8 +176144,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1563,
-      "lean_decl_count": 17125,
+      "lean_file_count": 1567,
+      "lean_decl_count": 17189,
       "rzk_files": [],
       "lean_files": [
         {
@@ -181885,6 +181885,12 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingProduct.lean",
+          "decls": [
+            "isIso_pair_paths"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/DiscreteDiagrams.lean",
           "decls": [
             "constNonDegenerateEquiv",
@@ -184032,6 +184038,43 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FixedVertexLoopComposition.lean",
+          "decls": [
+            "leftAxis",
+            "rightAxis",
+            "exists_section_with_axes",
+            "repeatedSpineVertices",
+            "triangleFiber",
+            "triangleAmbient",
+            "loop_inclusion_evaluation",
+            "sigma_vertex_cases",
+            "degenerateAmbient",
+            "degenerateAmbient_fixed",
+            "degenerateTriangle",
+            "degenerateTriangle_ambient",
+            "sigma_long",
+            "degenerateTriangle_long",
+            "shortEdge",
+            "shortEdge_zero",
+            "shortEdge_one",
+            "degenerateTriangle_short",
+            "tensor_constant_source",
+            "degenerateTriangle_axis_component",
+            "degenerateTriangle_agree",
+            "spinePair",
+            "orderedProjection",
+            "spinePairOut",
+            "spinePairIn",
+            "spinePairIso",
+            "spinePairIso_inv_π",
+            "binarySpineRestriction",
+            "degenerateTriangle_axis_left",
+            "degenerateTriangle_axis_right",
+            "binaryLoopComposition",
+            "exists_unital_binaryLoopComposition"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FixedVertexSpineComponents.lean",
           "decls": [
             "orderedVertex",
@@ -184250,6 +184293,30 @@
             "A",
             "i",
             "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/HigherSimplicialHomotopyGroups.lean",
+          "decls": [
+            "loopProductIso",
+            "fundamentalGroupProduct",
+            "fundamentalGroupProduct_components",
+            "loopedBinaryMap",
+            "loopedBinaryHom",
+            "loopedBinaryOperation",
+            "loopedBinaryOperation_components",
+            "loopedBinaryOperation_interchange",
+            "fundamentalGroupMap_comp_apply_of_eq",
+            "leftAxis_basepoint",
+            "rightAxis_basepoint",
+            "fundamentalGroupProduct_axis",
+            "loopedBinaryOperation_mul_one",
+            "loopedBinaryOperation_one_mul",
+            "homotopyGroup_comm_of_based_unital",
+            "binaryLoopComposition_components",
+            "secondHomotopyGroup_mul_comm",
+            "homotopyGroup_mul_comm",
+            "homotopyGroup_mul_comm_of_two_le"
           ]
         },
         {
@@ -189478,6 +189545,24 @@
             "allSame",
             "pair",
             "first"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialLoopMaps.lean",
+          "decls": [
+            "loopMap",
+            "loopMap_homEquiv",
+            "loopMap_comp",
+            "loopMap_id",
+            "loopMap_basepoint",
+            "fundamentalGroupMap",
+            "fundamentalGroupMap_apply",
+            "fundamentalGroupMap_id",
+            "fundamentalGroupMap_comp",
+            "loopBasepoint_constant_run",
+            "const_at_vertex",
+            "loopMap_const",
+            "fundamentalGroupMap_const"
           ]
         },
         {
@@ -195619,7 +195704,6 @@
             "unique_path_lift",
             "isIso_paths_of_mono_fibration",
             "fiber_selected_paths",
-            "isIso_pair_paths",
             "eligibleUnitPaths",
             "eligibleCounitPaths",
             "jointRepresentativePaths",
