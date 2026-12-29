@@ -8,6 +8,8 @@ updated: "2026-12-29"
 ---
 
 # Change Log
+- 2026-12-29 - Mounted [HA #252](https://github.com/higher-category-formalization/higher-algebra/pull/252) at d8706ca2 for the free pointed object comparison with the second coproduct inclusion. [Integration checks](https://github.com/higher-category-formalization/higher-algebra/pull/252#issuecomment-8182460017) passed. HA 1.4.2.20–21 remain open.
+
 - 2026-12-29 - Mounted [HA #246](https://github.com/higher-category-formalization/higher-algebra/pull/246) at 0ac15d05 for the reviewed statements of HA 2.4.1.2 and 2.4.1.3 on the pointed subset fibration and its section. [Integration checks](https://github.com/higher-category-formalization/higher-algebra/pull/246#issuecomment-8181612107) passed. Both proofs remain open.
 
 - 2026-12-29 - Mounted [HA #242](https://github.com/higher-category-formalization/higher-algebra/pull/242) at da35e150 for finite colimits, spectrum objects, excision and free pointed objects. [Integration checks](https://github.com/higher-category-formalization/higher-algebra/pull/242#issuecomment-8180739346) passed. Verified coverage remains 157 of 2,866.
