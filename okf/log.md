@@ -9,6 +9,8 @@ updated: "2026-12-29"
 
 # Change Log
 
+- 2026-12-29 - Mounted [HA #156](https://github.com/higher-category-formalization/higher-algebra/pull/156) at ef3b0ff4 with 31 additional verified proofs on DG nerves, Dold–Kan, operads, stability and exactness.
+
 - 2026-12-29 - Mounted [HA #149](https://github.com/higher-category-formalization/higher-algebra/pull/149) at f5cd2b5a with eleven additional verified proofs on cofibers, simplicial indexing, finite colimits, operads and active maps.
 
 - 2026-12-29 - Mounted [Shared #1322](https://github.com/higher-category-formalization/lean-formalizations/pull/1322) at aa293daf for the inverse-limit lower-set compatibility fix (#5278). RV and Cisinski coverage is unchanged.
