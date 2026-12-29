@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 768,
-      "lean_decl_count": 4005,
+      "lean_file_count": 771,
+      "lean_decl_count": 4020,
       "rzk_files": [],
       "lean_files": [
         {
@@ -974,6 +974,18 @@
           "path": "external/higher-algebra/HABook/Ch02/S02/S01/I011.lean",
           "decls": [
             "localizationCocartesianFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S04/S01/I002.lean",
+          "decls": [
+            "pointedSubsetFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S04/S01/I003.lean",
+          "decls": [
+            "pointedSubsetSection"
           ]
         },
         {
@@ -4246,6 +4258,24 @@
             "existsUnique_of_function",
             "active_iso",
             "active_comp"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FinitePointed/ChosenSubset.lean",
+          "decls": [
+            "ChosenSubset",
+            "mk",
+            "projection",
+            "inverseImage",
+            "lift",
+            "lift_isStronglyCartesian",
+            "isFibered",
+            "allInputs",
+            "isCartesianFibration",
+            "fibration",
+            "allInputs_projection",
+            "nerveMap_allInputs_projection",
+            "sectionEquations"
           ]
         },
         {
