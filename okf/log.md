@@ -9,6 +9,8 @@ updated: "2026-12-29"
 
 # Change Log
 
+- 2026-12-29 - Mounted [HTT #2633](https://github.com/higher-category-formalization/higher-topos-theory/pull/2633) at 06c75c53 for the coherent right adjoint to shape and its comparison with local systems on the original pro-space (Remark 7.1.6.15, #4352).
+
 - 2026-12-29 - Mounted [HA #156](https://github.com/higher-category-formalization/higher-algebra/pull/156) at ef3b0ff4 with 31 additional verified proofs on DG nerves, Dold–Kan, operads, stability and exactness.
 
 - 2026-12-29 - Mounted [HA #149](https://github.com/higher-category-formalization/higher-algebra/pull/149) at f5cd2b5a with eleven additional verified proofs on cofibers, simplicial indexing, finite colimits, operads and active maps.
