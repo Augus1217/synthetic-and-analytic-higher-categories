@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 913,
-      "lean_decl_count": 5353,
+      "lean_file_count": 914,
+      "lean_decl_count": 5355,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4707,6 +4707,13 @@
             "range_le_excisiveFunctors_of_pointwiseLimit",
             "range_le_reducedFunctors_of_pointwiseLimit",
             "range_le_reducedExcisiveFunctors_of_pointwiseLimit"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/Reduction.lean",
+          "decls": [
+            "isHFinal_image_iff",
+            "preservesFinal_iff"
           ]
         },
         {
