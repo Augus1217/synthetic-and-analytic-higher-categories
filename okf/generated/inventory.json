@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 912,
-      "lean_decl_count": 5346,
+      "lean_file_count": 913,
+      "lean_decl_count": 5353,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4695,6 +4695,18 @@
             "restrict_reduced",
             "exists_trivialKanFibration_reducedFunctors",
             "exists_trivialKanFibration_reducedExcisiveFunctors"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/PointwiseLimits.lean",
+          "decls": [
+            "IsExcisive.of_pointwiseLimit",
+            "empty_limit_iff",
+            "IsReduced.of_pointwiseLimit",
+            "range_of_apex",
+            "range_le_excisiveFunctors_of_pointwiseLimit",
+            "range_le_reducedFunctors_of_pointwiseLimit",
+            "range_le_reducedExcisiveFunctors_of_pointwiseLimit"
           ]
         },
         {

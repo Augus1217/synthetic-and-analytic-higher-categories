@@ -8,6 +8,7 @@ updated: "2026-12-29"
 ---
 
 # Change Log
+- 2026-12-29 - Mounted [HA #322](https://github.com/higher-category-formalization/higher-algebra/pull/322) at 9b66bd83. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/322#issuecomment-8192746341) covered closure of excisive and reduced functors under pointwise limits for [#5434](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5434). No numbered items changed.
 - 2026-12-29 - Mounted [HA #309](https://github.com/higher-category-formalization/higher-algebra/pull/309) at 6ae0f33a. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/309#issuecomment-8191107584) covered 16 new proofs on stable categories, complexes, monoidal structures and operads, plus the localized-cofiber library.
 - 2026-12-29 - Mounted [HA #297](https://github.com/higher-category-formalization/higher-algebra/pull/297) at 5e7a5c4d. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/297#issuecomment-8190283201) covers the differential graded nerve comparison and right Quillen results in 1.3.1.16–17 and 1.3.1.19–20, bringing verified links to 163.
 - 2026-12-29 - Mounted [HA #286](https://github.com/higher-category-formalization/higher-algebra/pull/286) at bd153815. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/286#issuecomment-8189611088) covered the chosen-input representation of coproduct diagrams in Construction 2.4.3.1. Numbered coverage is unchanged.
