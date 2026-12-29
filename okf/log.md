@@ -8,6 +8,7 @@ updated: "2026-12-29"
 ---
 
 # Change Log
+- 2026-12-29 - Mounted [HA #297](https://github.com/higher-category-formalization/higher-algebra/pull/297) at 5e7a5c4d. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/297#issuecomment-8190283201) covers the differential graded nerve comparison and right Quillen results in 1.3.1.16–17 and 1.3.1.19–20, bringing verified links to 163.
 - 2026-12-29 - Mounted [HA #286](https://github.com/higher-category-formalization/higher-algebra/pull/286) at bd153815. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/286#issuecomment-8189611088) covered the chosen-input representation of coproduct diagrams in Construction 2.4.3.1. Numbered coverage is unchanged.
 - 2026-12-29 - Mounted [HA #283](https://github.com/higher-category-formalization/higher-algebra/pull/283) at 342d12be. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/283#issuecomment-8188864570) covered the comparison of localized nerves in Remark 1.3.4.16. Numbered coverage is unchanged.
 

@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 782,
-      "lean_decl_count": 4129,
+      "lean_file_count": 808,
+      "lean_decl_count": 4427,
       "rzk_files": [],
       "lean_files": [
         {
@@ -508,9 +508,33 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S01/I016.lean",
+          "decls": [
+            "dgNerveComparison"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S01/I017.lean",
+          "decls": [
+            "dgNerveComparisonEquivalence"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S03/S01/I018.lean",
           "decls": [
             "dgFunctor"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S01/I019.lean",
+          "decls": [
+            "dgCategoryModelStructure"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S01/I020.lean",
+          "decls": [
+            "dgNerveRightQuillen"
           ]
         },
         {
@@ -3099,6 +3123,45 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/CoherentEquivalence.lean",
+          "decls": [
+            "CoherentEquivalence",
+            "CoherentEquivalence.map",
+            "CoherentEquivalence.isHomotopyEquivalence",
+            "isCycle_and_d_eq",
+            "exists_coherentEquivalence",
+            "isFibration_iff_coherentEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/CoherentNerve.lean",
+          "decls": [
+            "SimplicialModel",
+            "gammaChain",
+            "gammaEquiv_app",
+            "ofGamma",
+            "chain",
+            "chain_ofGamma",
+            "iso_app_apply",
+            "hom_ext_chain",
+            "chain_id",
+            "chain_comp",
+            "cubeFamily",
+            "cubeFamily_vertexSets",
+            "cubeFamily_eq_zero",
+            "iso_map_app",
+            "isFunctorial_cubeFamily",
+            "cubeMap",
+            "chain_cubeMap",
+            "chain_map_cubeMap",
+            "apply_singleton",
+            "toFunctor",
+            "exists_cubeFamily_eq",
+            "cubeFamily_ext",
+            "cubeFamily_functor_comp"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DGCategory/Colimits.lean",
           "decls": [
             "Gen",
@@ -3235,6 +3298,25 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Generators.lean",
+          "decls": [
+            "point",
+            "objects",
+            "objectPairs",
+            "cycles",
+            "coherentEquivalences",
+            "CycleGen",
+            "eq_of_mapHom_eq",
+            "EquivalenceGen",
+            "equivalenceLabelling",
+            "trivialGenerator",
+            "generator",
+            "rlp_trivialGenerator",
+            "rlp_generator",
+            "exists_generators"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DGCategory/GradedLinearCategory.lean",
           "decls": [
             "exists_sumComp",
@@ -3261,9 +3343,71 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/HomotopyEquivalence.lean",
+          "decls": [
+            "d_comp",
+            "isCycle_one",
+            "isCycle_comp",
+            "isBoundary_comp_left",
+            "isBoundary_comp_right",
+            "precomp",
+            "precomp_apply",
+            "postcomp",
+            "postcomp_apply",
+            "IsHomotopyEquivalence",
+            "isHomotopyEquivalence_iff",
+            "IsHomotopyEquivalence.quasiIso_precomp",
+            "IsHomotopyEquivalence.quasiIso_postcomp",
+            "isHomotopyEquivalence_of_quasiIso_precomp",
+            "isHomotopyEquivalence_one",
+            "IsHomotopyEquivalence.comp",
+            "IsHomotopyEquivalence.of_isBoundary_sub",
+            "isCycle_mapHom",
+            "isBoundary_mapHom",
+            "isHomotopyEquivalence_mapHom",
+            "isHomotopyEquivalence_of_mapHom"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DGCategory/LocallyPresentable.lean",
           "decls": [
             "ArrowGen"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/MappingPath.lean",
+          "decls": [
+            "Obj",
+            "Hom",
+            "d",
+            "d_d",
+            "complex",
+            "complex_d",
+            "complex_d_eq_zero",
+            "comp",
+            "comp_add_left",
+            "comp_smul_left",
+            "comp_add_right",
+            "comp_smul_right",
+            "comp_assoc",
+            "d_comp'",
+            "category",
+            "fst",
+            "snd",
+            "lift",
+            "exists_lift_fst",
+            "isQuasiEquivalence_fst",
+            "isFibration_snd",
+            "llp_fibrations_le_quasiEquivalences"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/ModelStructure.lean",
+          "decls": [
+            "exists_modelCategory",
+            "modelCategory",
+            "modelCategory_classes",
+            "exists_modelCategory_of_isEquivalence"
           ]
         },
         {
@@ -3318,6 +3462,14 @@
             "rightUnitor_inv_whiskerLeft_comp_apply",
             "associator_inv_whiskerRight_comp_apply",
             "whiskerLeft_comp_apply"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/Adjunction.lean",
+          "decls": [
+            "FamilyGen",
+            "familyLabelling",
+            "familyLabelling_injective"
           ]
         },
         {
@@ -3381,6 +3533,32 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/Comparison.lean",
+          "decls": [
+            "coherentFamily",
+            "coherentFamily_map",
+            "comparison",
+            "equiv_comparison",
+            "coherentFamily_apply",
+            "eq_comparison",
+            "eq_comparison_iff",
+            "quasicategory_simplicialNerve",
+            "comparison_injective",
+            "cubes",
+            "cubes_map",
+            "cubes_injective",
+            "coherentFamily_eq",
+            "exists_simplex",
+            "yonedaEquiv_δ_comp",
+            "exists_of_le_one",
+            "hasLiftingProperty_boundary",
+            "rlp_monomorphisms_comparison",
+            "categoricalEquivalences_comparison",
+            "comparison_surjective",
+            "comparison_bijective"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/Cone.lean",
           "decls": [
             "IsConeOver",
@@ -3419,11 +3597,142 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/CubeBoundary.lean",
+          "decls": [
+            "restrict",
+            "restrict_eq",
+            "apply_eq_of_restrict_eq",
+            "coeff_eq_of_pullback_eq",
+            "exists_isFunctorial_of_faces"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/CubeExtension.lean",
+          "decls": [
+            "totalD",
+            "totalD_single",
+            "totalD_totalD",
+            "exists_extension",
+            "exists_extend",
+            "image_comp_injective",
+            "Gluing",
+            "IsGlued",
+            "exists_isGlued",
+            "exists_image",
+            "exists_notMem",
+            "eq_left",
+            "comp_aux",
+            "eq_left_of_mem_zero",
+            "comp",
+            "eq_zero_of_not_injective",
+            "d_zero",
+            "d_succ"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/CubeFamily.lean",
+          "decls": [
+            "IsPathChain",
+            "isPathChain_iff",
+            "IsPathChain.le",
+            "IsPathChain.union",
+            "IsPathChain.image",
+            "IsPathChain.exists_image",
+            "HasEnds.exists_image",
+            "IsPathChain.exists_union",
+            "IsPathChain.eq_singleton",
+            "isPathChain_flag",
+            "CubeFamily",
+            "CubeFamily.IsFunctorial",
+            "compose_sum_sum",
+            "compose_heq_congr",
+            "heq_of_val",
+            "exists_fin_add",
+            "upper",
+            "lower",
+            "mem_Icc_of_mem_flag",
+            "isPathChain_upper",
+            "isPathChain_lower",
+            "upper_castSucc",
+            "lower_castSucc",
+            "val_eq_of_forall_iff",
+            "signedFlagSum_eq_compose",
+            "subsetSum",
+            "subsetSum_of_enumerates",
+            "subsetSum_eq_zero",
+            "toFamily",
+            "coeff_toFamily",
+            "signedFlagSum_insert",
+            "d_eq_signedFlagSum_iff",
+            "IsFunctorial.isCoherent",
+            "subsetSum_congr",
+            "subsetSum_eq_signedFlagSum_image",
+            "subsetSum_image",
+            "IsFunctorial.toFamily_eq_pullback",
+            "IsFunctorial.of_lt"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/CubeLowDimensions.lean",
+          "decls": [
+            "eq_subsetSum",
+            "IsFunctorial.eq_of_subsetSum_eq",
+            "IsFunctorial.sigma_eq_of_toFamily_eq",
+            "exists_toFamily_eq"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/Edges.lean",
           "decls": [
             "cycle_bijective",
             "nonempty_compStruct_iff",
             "nonempty_compStruct_id_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/Enumeration.lean",
+          "decls": [
+            "Enumerates",
+            "HasEnds.exists_enumerates",
+            "mem_iff",
+            "hasEnds",
+            "range_eq",
+            "unique",
+            "sum_between",
+            "image",
+            "erase",
+            "above",
+            "below",
+            "signAt_eq"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/Faces.lean",
+          "decls": [
+            "HasEnds.eq_zero_and_eq_last",
+            "not_inHorn_univ",
+            "not_inHorn_erase",
+            "eq_univ_or_eq_erase_or_inHorn",
+            "inHorn_of_ssubset_erase",
+            "HasEnds.of_erase",
+            "changeTop",
+            "coeff_eq_zero",
+            "coeff_changeTop_univ",
+            "coeff_changeTop_erase",
+            "coeff_changeTop",
+            "inHorn_above",
+            "inHorn_below",
+            "boundary_changeTop_univ",
+            "IsCoherent.changeTop",
+            "changeTop_zero",
+            "pullback_changeTop",
+            "exists_eq_mk_of_faces",
+            "coeff_erase_eq",
+            "exists_eq_changeTop",
+            "mapFamily_changeTop",
+            "exists_lift_one",
+            "exists_lift_of_faces",
+            "exists_lift_of_face"
           ]
         },
         {
@@ -3459,6 +3768,19 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/Functor.lean",
+          "decls": [
+            "mapFamily",
+            "coeff_mapFamily",
+            "mapHom_compose",
+            "mapHom_boundary",
+            "isCoherent_mapFamily",
+            "mapHom_castOne",
+            "pullback_mapFamily",
+            "nerveFunctor"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/HomotopyCategory.lean",
           "decls": [
             "homotopyClass",
@@ -3490,6 +3812,20 @@
             "toHomotopyCategory_comp_fromHomotopyCategory",
             "fromHomotopyCategory_comp_toHomotopyCategory",
             "existsUnique_functor_homotopyCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/Lifting.lean",
+          "decls": [
+            "family",
+            "family_injective",
+            "family_surjective",
+            "family_δ_comp",
+            "family_comp_map",
+            "hasLiftingProperty_horn_nerveFunctor_map",
+            "hasLiftingProperty_boundary_zero",
+            "hasLiftingProperty_boundary_one",
+            "rlp_monomorphisms_nerveFunctor_map"
           ]
         },
         {
@@ -3571,6 +3907,16 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/RightQuillen.lean",
+          "decls": [
+            "nonempty_invStruct_iff",
+            "categoricalFibrations_nerveFunctor_map",
+            "fibration_nerveFunctor_map",
+            "weakEquivalence_nerveFunctor_map",
+            "nerveFunctor_isRightQuillen"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/Subsets.lean",
           "decls": [
             "HasEnds",
@@ -3598,6 +3944,26 @@
             "image_erase_eq",
             "injOn_erase_iff",
             "between_image"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/ThickeningChains.lean",
+          "decls": [
+            "vertex",
+            "ThickeningHom",
+            "vertexSets",
+            "mem_vertexSets",
+            "vertexSets_injective",
+            "injective_vertexSets_of_nonDegenerate",
+            "isPathChain_vertexSets",
+            "exists_vertexSets_eq",
+            "flagSimplex",
+            "vertexSets_flagSimplex",
+            "eq_flagSimplex",
+            "vertexSets_map",
+            "vertexSets_id",
+            "vertexSets_comp",
+            "vertexSets_functorMap"
           ]
         },
         {
@@ -3660,6 +4026,20 @@
             "pull_injective",
             "exists_universal_labelling",
             "isCorepresentable_of_labelling"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/QuasiEquivalence.lean",
+          "decls": [
+            "IsQuasiEquivalence",
+            "IsFibration",
+            "IsQuasiEquivalence.comp",
+            "IsQuasiEquivalence.of_comp_right",
+            "IsQuasiEquivalence.of_comp_left",
+            "isFibration_iff_exists_isBoundary",
+            "isFibration_and_isQuasiEquivalence_iff",
+            "quasiEquivalences",
+            "fibrations"
           ]
         },
         {
@@ -4190,6 +4570,14 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/FactorizationSystems/CorepresentableLifting.lean",
+          "decls": [
+            "coreprMap",
+            "homEquiv_coreprMap_comp",
+            "hasLiftingProperty_coreprMap_iff"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/FactorizationSystems/Nerve.lean",
           "decls": [
             "nerve_hom_ext",
@@ -4668,6 +5056,35 @@
             "acyclic_cochainComplex",
             "acyclic_chainComplex",
             "exists_homotopyEquiv_of_cochainComplex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/CyclesAndBoundaries.lean",
+          "decls": [
+            "IsCycle",
+            "IsBoundary",
+            "isCycle_iff",
+            "isBoundary_iff",
+            "isBoundary_d",
+            "IsBoundary.isCycle",
+            "isCycle_zero",
+            "isBoundary_zero",
+            "IsCycle.add",
+            "IsCycle.sub",
+            "IsBoundary.neg",
+            "IsBoundary.add",
+            "IsBoundary.sub",
+            "hom_d_apply",
+            "IsCycle.map",
+            "IsBoundary.map",
+            "exists_iCycles",
+            "isCycle_iCycles",
+            "homologyπ_eq_zero_iff",
+            "quasiIso_iff_isBoundary",
+            "exists_d_eq_of_quasiIso",
+            "exists_lift_d_eq_of_quasiIso",
+            "exists_lift_of_quasiIso_of_surjective",
+            "quasiIso_and_surjective_iff"
           ]
         },
         {
@@ -5525,6 +5942,17 @@
             "TargetReplacement.map_weak",
             "restrict",
             "compare"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/Recognition.lean",
+          "decls": [
+            "isWeakFactorizationSystem_llp_rlp",
+            "llp_inf_eq_llp",
+            "modelCategoryOfRLP",
+            "isCombinatorialModelCategory_modelCategoryOfRLP",
+            "exists_rlp_eq_inverseImage",
+            "exists_modelCategory_of_equivalence"
           ]
         },
         {
