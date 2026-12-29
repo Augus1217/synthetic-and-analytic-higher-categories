@@ -8,6 +8,7 @@ updated: "2026-12-29"
 ---
 
 # Change Log
+- 2026-12-29 - Mounted [HA #242](https://github.com/higher-category-formalization/higher-algebra/pull/242) at da35e150 for finite colimits, spectrum objects, excision and free pointed objects. [Integration checks](https://github.com/higher-category-formalization/higher-algebra/pull/242#issuecomment-8180739346) passed. Verified coverage remains 157 of 2,866.
 
 - 2026-12-29 - Mounted [HA #241](https://github.com/higher-category-formalization/higher-algebra/pull/241) at ada3432e for [44 editorial exclusions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-8180294430). The [44 illustrations](blueprint/ha-expository-supplement.md#b-lower-priority-illustrations) remain in scope at lower priority.
 

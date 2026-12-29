@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 760,
-      "lean_decl_count": 3967,
+      "lean_file_count": 766,
+      "lean_decl_count": 4001,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4109,6 +4109,32 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/FunctorCategory.lean",
+          "decls": [
+            "isExcisive_iff_evalAtVertex",
+            "isReduced_iff_evalAtVertex",
+            "range_reducedExcisiveFunctors_swap",
+            "reducedExcisiveFunctorCategoryIso",
+            "reducedExcisiveFunctorCategoryIso_hom_ι",
+            "reducedExcisiveFunctorCategoryIso_hom_evalAtVertex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/PointedTarget.lean",
+          "decls": [
+            "isLimitDiagram_of_pointedObjectsTarget",
+            "isReduced_iff_pointedObjectsTarget",
+            "isExcisive_iff_pointedObjectsTarget",
+            "trivial_over_finals",
+            "trivial_fiber_at_final",
+            "trivialKanFibrations_restrict_pointedObjectsTarget",
+            "preimage_test",
+            "restrict_reduced",
+            "exists_trivialKanFibration_reducedFunctors",
+            "exists_trivialKanFibration_reducedExcisiveFunctors"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/FactorizationSystems/Basic.lean",
           "decls": [
             "isEquivalenceEdge_iff_mem_and_mem"
@@ -4336,6 +4362,19 @@
             "one_id_ne_collapse",
             "zero_isZero",
             "one_not_isZero"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FiniteSpaces/Colimits.lean",
+          "decls": [
+            "spaces_finite_shapes",
+            "finiteSpaces_quasicategory",
+            "admitsFiniteColimits_finiteSpaces",
+            "preservesFiniteColimits_finiteSpaces_ι",
+            "exists_isFinal_finiteSpaces",
+            "pointedFiniteSpaces_quasicategory",
+            "isPointed_pointedFiniteSpaces",
+            "admitsFiniteColimits_pointedFiniteSpaces"
           ]
         },
         {
@@ -6165,6 +6204,24 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/PointedObjects/Colimits.lean",
+          "decls": [
+            "span_contractible",
+            "isPushoutSquare_iff_pointedObjectsTarget",
+            "admitsFiniteColimits_pointedObjects"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/PointedObjects/Free.lean",
+          "decls": [
+            "pair_pullback",
+            "comma_leftFibration",
+            "exists_coproductCommaComparison",
+            "exists_leftAdjoint_pointedObjectsTarget_iff",
+            "exists_leftAdjoint_pointedObjectsTarget"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Presentable/CorepresentableFunctors.lean",
           "decls": [
             "isCardinalLocallyPresentable_of_isCorepresentable"
@@ -7262,6 +7319,13 @@
             "exists_toSimplex_eq_iff",
             "toSimplex_map",
             "toSimplex_map_extendLast"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Spectra/Defs.lean",
+          "decls": [
+            "IsSpectrumObject",
+            "spectrumObjects"
           ]
         },
         {
