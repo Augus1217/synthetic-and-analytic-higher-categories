@@ -8,6 +8,8 @@ updated: "2026-12-29"
 ---
 
 # Change Log
+- 2026-12-29 - Mounted [HA #262](https://github.com/higher-category-formalization/higher-algebra/pull/262) at 89d3575a. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/262#issuecomment-8185018115) passed for the HA library result on preservation of existing colimits by suspension. No change to numbered coverage.
+
 - 2026-12-29 - Mounted [HTT #2716](https://github.com/higher-category-formalization/higher-topos-theory/pull/2716) at 2d3d2014. [Verification](https://github.com/higher-category-formalization/higher-topos-theory/pull/2716#issuecomment-8183826676) passed for the lower endpoint of HTT 7.2.3.7. No change to numbered coverage.
 
 - 2026-12-29 - Mounted [HA #258](https://github.com/higher-category-formalization/higher-algebra/pull/258) at 32ece5db. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/258#issuecomment-8184220366) passed for the marked nerve comparison in HA 1.3.4.21. Library only.
