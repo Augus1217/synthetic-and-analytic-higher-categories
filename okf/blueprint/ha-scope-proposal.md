@@ -1,20 +1,20 @@
 ---
 type: reference
-title: Higher Algebra scope proposal
-description: Candidate exclusions and deferrals for the September 2017 edition, awaiting maintainer decisions.
-status: proposed
+title: Higher Algebra scope decisions
+description: Approved exclusions, retained claims and conditions for resuming deferred work in the September 2017 edition.
+status: active
 tags: [higher-algebra, scope]
 ---
 
-# Higher Algebra scope proposal
+# Higher Algebra scope decisions
 
-**For maintainer discussion on [Track 04](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29).** Please decide the 49 exclusions in A–C by group or individual clause. Section D retains two definitions. Decide the five possible deferrals in E separately. Cite the reference and aspect for any exception.
+[Track 04 decision, 29 December 2026](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-8175397325) on [Hub #5444](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5444). Sections A–C exclude 49 specific obligations. Section D retains two definitions by reference. Section E defers five developments individually.
 
-Until maintainers decide, follow the current [HA scope register](https://github.com/higher-category-formalization/higher-algebra/blob/main/docs/scope-decisions.csv) and live Hub decisions. Before starting a substantial development for a listed passage, check the work Issue and the [Book scope policy](../automation/workflows/work.md#book-scope). Keep independent claims and existing assignments intact.
+Follow the current [HA scope register](https://github.com/higher-category-formalization/higher-algebra/blob/main/docs/scope-decisions.csv) and live Hub decisions. Before starting a substantial development for a listed passage, check the work Issue and the [Book scope policy](../automation/workflows/work.md#book-scope). Keep independent claims and existing assignments intact.
 
-The exclusions concern four questions presented as open in the 2017 edition, two other research proposals and 43 passages of exposition. The two definitions stay in scope. The five possible deferrals in §6.3 await a separate decision. No external premises are proposed. The Book register is unchanged.
+The exclusions concern four questions presented as open in the 2017 edition, two other research proposals and 43 passages of exposition. The two definitions stay in scope. The five deferred developments in §6.3 remain open. There are no external premises in this decision.
 
-Following [Hub #5290](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5290) and the [Book scope policy](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/workflows/work.md#book-scope), each decision applies only to the specified aspect. Preserve printed statements, hypotheses, existing work, independent mathematical claims and adjacent proofs. No proposal supplies an axiom, earns proof credit, changes a review or releases an assignment. Any use of an unproved claim remains conditional.
+Under the [Book scope policy](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/workflows/work.md#book-scope), each decision applies only to the specified aspect. Preserve printed statements, hypotheses, existing work, independent mathematical claims and adjacent proofs. No decision supplies an axiom, earns proof credit, changes a review or releases an assignment. Any use of an unproved claim remains conditional.
 
 ## A. Open questions as presented in Higher Algebra (2017)
 
@@ -22,7 +22,7 @@ Here **open** means that Lurie presented the question as unsettled when writing 
 
 The [catalog](https://github.com/higher-category-formalization/higher-algebra/blob/addfa357887dd671a8d7971c021bef089d82b6fa/catalog/items.csv) labels 4.5.4.9 and 5.5.4.12 as *Remarks*. Only the final sentence of each belongs in this group. The other two entries are HA’s numbered *Conjectures*. Conjecture 6.3.0.13 makes part (1) of 6.3.0.7 precise.
 
-| HA passage | Proposed exclusion | Keep in scope |
+| HA passage | Excluded aspect | Keep in scope |
 |---|---|---|
 | [4.5.4.9](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=608) · p. 608 | Final sentence only. Deciding whether presentability and preservation of small colimits separately by tensor suffice for a presentation as in 4.1.7.10. | The asserted necessity, with its hypotheses checked separately, and the construction in 4.1.7.10. |
 | [5.5.4.12](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=985) · p. 985 | Final sentence only. Finding a simple characterization of which factorizable cosheaves on the Ran space including the empty set come from locally constant unital disk algebras. | The topology, the non-Hausdorff observation, the claimed fully faithful embedding by operadic left Kan extension and Theorem 5.5.4.10. |
@@ -31,7 +31,7 @@ The [catalog](https://github.com/higher-category-formalization/higher-algebra/bl
 
 ## B. Other research proposals
 
-| HA passage | Proposed exclusion | Keep in scope |
+| HA passage | Excluded aspect | Keep in scope |
 |---|---|---|
 | [2.0.0.8](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=169) · p. 169 | Establishing the predicted Quillen equivalence between dendroidal sets and ∞-preoperads, or finding shorter dendroidal proofs of 3.1.2.3 and 3.4.4.3. | The model structure in 2.1.4.6 and both HA theorems. Treat the separate tensor product claim in 2.2.5.8 independently. |
 | [After 5.3.3.31](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=920) · p. 920 | In the unnumbered paragraph after the warning, deciding whether one multiplication map M(η) being an equivalence suffices in general, in place of all M(γ). | Warning (a)–(c), Proposition 5.3.3.30, the connected space of binary operations argument for Eₖ with k > 1, and 5.3.3.32–34, including the order of multiplication. |
@@ -42,7 +42,7 @@ All independent mathematical claims remain in scope.
 
 ### Naming and notation (14)
 
-| HA passage | Proposed exclusion | Keep in scope |
+| HA passage | Excluded aspect | Keep in scope |
 |---|---|---|
 | [1.1.2.6](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=24) · p. 24 | Subscripts indicating the ambient category. | Suspension and loop functors. |
 | [1.2.1.13](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=40) · p. 40 | Historical notation and the preference for π over H. | Homological indexing, shifts and the truncation formula. |
@@ -61,7 +61,7 @@ All independent mathematical claims remain in scope.
 
 ### Attribution and reading references (18)
 
-| HA passage | Proposed exclusion | Keep in scope |
+| HA passage | Excluded aspect | Keep in scope |
 |---|---|---|
 | [0.0.0.2](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=11) · p. 11 | Attribution and historical names for ∞-categories. | The nerve of an ordinary category is an ∞-category. |
 | [0.0.0.3](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=11) · p. 11 | Alternative introductions and recommended prerequisites. | Any mathematical inputs used later. |
@@ -84,7 +84,7 @@ All independent mathematical claims remain in scope.
 
 ### Analogies, previews and reading advice (11)
 
-| HA passage | Proposed exclusion | Keep in scope |
+| HA passage | Excluded aspect | Keep in scope |
 |---|---|---|
 | [1.1.1.10](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=20) · p. 20 | The analogy with images and coimages in abelian categories. | The fiber and cofiber condition in Definition 1.1.1.9. |
 | [1.1.2.12](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=26) · p. 26 | Why the terminology of distinguished triangles is introduced early. | Definition 1.1.2.11 under its stated hypotheses, including before stability is assumed. |
@@ -107,17 +107,17 @@ Both entries retain their printed label *Remark*. Each gives a useful name to an
 | [2.1.4.7](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=190) · p. 190 | The ∞-operadic model structure on the category of ∞-preoperads is the structure of [Proposition 2.1.4.6](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=189). | Name that construction once. All existence and characterization claims stay with 2.1.4.6. |
 | [4.7.4.15](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=698) · p. 698 | For a commutative square of ordinary categories, the left or right Beck–Chevalley condition means left or right adjointability, respectively, in the sense of [Definition 4.7.4.13](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=697). | Specify which direction is meant. The corresponding adjoints must exist and the specified comparison must be a natural isomorphism. Keep the transposition result in 4.7.4.14 separate. |
 
-## E. Five proposed deferrals in §6.3 · decision pending
+## E. Five deferrals in §6.3
 
 The book sketches these constructions or postpones their justification. A deferral keeps the claim open. The first four are related, and the final one concerns the proposed route from coderivatives to derivatives.
 
-| HA passage | Proposed deferral | What remains and when to revisit |
+| HA passage | Deferred aspect | What remains and when to revisit |
 |---|---|---|
 | [6.3.0.6](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=1131) · p. 1131 | A complete construction and coherence proof for composition of symmetric sequences from the preceding informal formula. | Keep the symmetric sequences and all concretely used operations. Resume when a consumer specifies the required composition and coherence. |
 | [6.3.0.10](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=1132) · p. 1132 | The full equivalence of coalgebras with invertible unary counit and unital stable ∞-operads on a fixed stable ∞-category. | Keep the particular constructions. Resume when a formulation specifies the morphisms on both sides. |
 | [6.3.1.2](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=1136) · p. 1136 | The heuristic correspondence between compatible left and right coactions and stable correspondences satisfying the stated unit condition. | Keep Proposition 6.3.1.3. Resume when the equivalence in 6.3.0.10 and the two-sided version are specified. |
 | [6.3.2.14](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=1156) · p. 1156 | Building the proposed (∞,2)-category of symmetric sequences and translating thinness into invertibility of its comparison 2-morphism. | Keep Definition 6.3.2.12 and Theorems 6.3.2.1–2. Resume when a model of composition and the preceding correspondences are available. |
-| [6.3.0.17](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=1135) · p. 1135 | The asserted Koszul duality between derivatives and coderivatives of the identity and the suggested deduction of the conjectures. | Keep HA’s independent Koszul duality results. Revisit the duality claim if a concrete application specifies the comparison. The conjectures remain excluded under this proposal. |
+| [6.3.0.17](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=1135) · p. 1135 | The asserted Koszul duality between derivatives and coderivatives of the identity and the suggested deduction of the conjectures. | Keep HA’s independent Koszul duality results. Revisit the duality claim if a concrete application specifies the comparison. The conjectures remain excluded under this decision. |
 
 ## Mathematical boundaries
 

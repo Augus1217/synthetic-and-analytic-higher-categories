@@ -9,6 +9,8 @@ updated: "2026-12-29"
 
 # Change Log
 
+- 2026-12-29 - Mounted [HA #203](https://github.com/higher-category-formalization/higher-algebra/pull/203) at 6f671472 for the [Track 04 scope decision](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-8175397325). The 49 exclusions and five deferrals leave proof coverage unchanged.
+
 - 2026-12-29 - Mounted [HA #163](https://github.com/higher-category-formalization/higher-algebra/pull/163) at addfa357 with 5 additional verified proofs on operad nerves and the underlying fibration.
 
 - 2026-12-29 - Mounted [HA #160](https://github.com/higher-category-formalization/higher-algebra/pull/160) at bb897523 with 16 additional verified proofs on DG mapping spaces, truncation and operads.

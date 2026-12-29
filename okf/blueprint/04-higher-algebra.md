@@ -645,7 +645,7 @@ lean_refs:
 
 **[Track 04 is active in Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-8136716961).** The [Higher Algebra package](https://github.com/higher-category-formalization/higher-algebra) separates reusable Lean code, source statements and their proofs. Its [catalog](https://github.com/higher-category-formalization/higher-algebra/tree/main/catalog) indexes 2,866 numbered items from the September 2017 edition. The initial mount adds infrastructure only and credits no book results.
 
-See the [proposed scope decisions](ha-scope-proposal.md) before planning work on a listed clause. The proposal is pending. Only explicit maintainer decisions change scope.
+Check the [HA scope decisions](ha-scope-proposal.md) before planning work. Exceptions apply only to the specified clauses. All unmarked items remain in scope.
 
 ## Mathematical Scope (Lurie HA Ch. 1–7)
 
