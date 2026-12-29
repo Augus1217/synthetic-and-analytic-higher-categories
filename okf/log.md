@@ -8,6 +8,7 @@ updated: "2026-12-29"
 ---
 
 # Change Log
+- 2026-12-29 - Mounted [HA #286](https://github.com/higher-category-formalization/higher-algebra/pull/286) at bd153815. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/286#issuecomment-8189611088) covered the chosen-input representation of coproduct diagrams in Construction 2.4.3.1. Numbered coverage is unchanged.
 - 2026-12-29 - Mounted [HA #283](https://github.com/higher-category-formalization/higher-algebra/pull/283) at 342d12be. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/283#issuecomment-8188864570) covered the comparison of localized nerves in Remark 1.3.4.16. Numbered coverage is unchanged.
 
 - 2026-12-29 - Mounted [HA #278](https://github.com/higher-category-formalization/higher-algebra/pull/278) at ba7c749e. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/278#issuecomment-8187935323) covered the strict representative in Remark 1.3.5.17. Numbered coverage is unchanged.
