@@ -15,7 +15,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 768,
-      "lean_decl_count": 4003,
+      "lean_decl_count": 4005,
       "rzk_files": [],
       "lean_files": [
         {
@@ -6228,9 +6228,11 @@
           "decls": [
             "pair_pullback",
             "comma_leftFibration",
+            "exists_coproductCommaComparison_pointed",
             "exists_coproductCommaComparison",
             "exists_leftAdjoint_pointedObjectsTarget_iff",
-            "exists_leftAdjoint_pointedObjectsTarget"
+            "exists_leftAdjoint_pointedObjectsTarget",
+            "nonempty_iso_leftAdjoint_coproductPointing"
           ]
         },
         {
