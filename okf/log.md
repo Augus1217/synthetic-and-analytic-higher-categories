@@ -9,6 +9,8 @@ updated: "2026-12-29"
 
 # Change Log
 
+- 2026-12-29 - Mounted [HA #241](https://github.com/higher-category-formalization/higher-algebra/pull/241) at ada3432e for [44 editorial exclusions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-8180294430). The [44 illustrations](blueprint/ha-expository-supplement.md#b-lower-priority-illustrations) remain in scope at lower priority.
+
 - 2026-12-29 - Mounted [HA #235](https://github.com/higher-category-formalization/higher-algebra/pull/235) at f9e9e56f for the [simplicial category of infinity-operads and its nerve](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5486). [Integration checks](https://github.com/higher-category-formalization/higher-algebra/pull/235#issuecomment-8179305168) verified HA 2.1.4.1, bringing coverage to 157 of 2,866.
 
 - 2026-12-29 - Mounted [HA #228](https://github.com/higher-category-formalization/higher-algebra/pull/228) at b3936dc5 for the [corrected statement of 1.4.2.15](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5466#issuecomment-8177566414). [Integration checks](https://github.com/higher-category-formalization/higher-algebra/pull/228#issuecomment-8177955072) passed. The proof remains open. Verified coverage stays at 156 of 2,866.
