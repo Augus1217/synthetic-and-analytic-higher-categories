@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 920,
-      "lean_decl_count": 5381,
+      "lean_file_count": 921,
+      "lean_decl_count": 5386,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4745,6 +4745,16 @@
           "decls": [
             "isHFinal_image_iff",
             "preservesFinal_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/Reflective.lean",
+          "decls": [
+            "Localization.isStronglyReflective_of_coneTests",
+            "isStronglyReflective_reduced",
+            "small_squares",
+            "isStronglyReflective_excisive",
+            "isStronglyReflective_reducedExcisive"
           ]
         },
         {
