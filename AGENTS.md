@@ -11,6 +11,8 @@
 
 **Partial results.** Keep one editable draft per outcome. [Split only](okf/automation/workflows/work.md#partial-results) for a separate consumer, independent review or rollback need, distinct ownership or repository, or to protect a reviewed revision. On the existing Issue name who will apply the prerequisite to which declaration or application when it lands and record the result.
 
+**Expository examples and remarks.** For HTT and HA, [check what the passage is doing](okf/automation/workflows/work.md#expository-passages) before assigning proof work. Even a precise theorem may serve only as an illustration. Ask before turning that illustration into an independent development, especially one drawn from outside literature.
+
 **Distribute work by outcome.** [Classify and coordinate](okf/automation/workflows/work.md#distributing-source-work) against the pinned edition. Protect widely used definitions. Start [independent statement review](okf/automation/workflows/adversarial-review.md#early-reading-and-repeat-review) on a fixed draft while checks run. Only the verified revision can receive final approval.
 
 Never treat a historical snapshot, draft, cached build or open PR as proof of current acceptance.

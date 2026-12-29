@@ -4,7 +4,7 @@ title: Work selection
 description: Group related changes and resolve shared prerequisites before claiming.
 status: active
 tags: [automation, work]
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Work selection
@@ -54,6 +54,14 @@ Use the [candidate checks](staging.md#provider-checks) for a local preflight. Th
 For HTT use [Book checks](../policies/verification-gates.md#book-builds) and the [shared build thread](builds.md#one-shared-book-thread). Keep edits, review and acceptance on the work unit. Link its PR and the latest applicable result. A failed check is an attempt on the same outcome.
 
 For HA, [#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29) is active in Lean. Use the [HA gates](../policies/verification-gates.md#higher-algebra). Search the HA lock, existing Shared results, errata and open providers by type and source number. Check the source edition, hypotheses, implicit dependencies and consumers. A citation edge is a lead. An empty list of edges gives no readiness decision.
+
+## Expository passages
+
+Before assigning, claiming or resuming an HTT or HA example or remark, read the surrounding argument. What does the passage help the reader understand? Does a later proof actually use the result, or does the author mention it to illustrate a definition, give motivation or point to the literature? A precise mathematical statement can serve a purely expository purpose.
+
+If a result serves only as an illustration, pause before undertaking its formalization. This matters especially when the author cites outside work. Check existing scope decisions and available formalizations. If the scope is unsettled, use the [Book scope handoff](#book-scope) to explain the passage’s purpose, the work a full proof would entail and which part, if any, the project needs. Ask for a human scope decision before starting that development. Preserve any partial results and leave the ledger unchanged pending a decision.
+
+For example, a remark might illustrate a new definition by citing a deep classification theorem. If a later proof uses only one example, look for a direct construction of that example or an existing result that supplies it. Proving the entire classification requires separate justification. If the later proof really uses the classification, identify the application and follow the [prerequisite rules](#book-scope).
 
 ## Book scope
 
