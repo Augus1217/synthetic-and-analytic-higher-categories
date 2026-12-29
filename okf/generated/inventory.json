@@ -7826,8 +7826,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 9838,
-      "lean_decl_count": 137337,
+      "lean_file_count": 9844,
+      "lean_decl_count": 137375,
       "rzk_files": [],
       "lean_files": [
         {
@@ -27233,6 +27233,26 @@
             "not_isNegOneTopos_initial",
             "not_isNegOneTopos_coprod_stdSimplex_zero",
             "not_isNegOneTopos_stdSimplex_one"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/NegativeSphereExtension.lean",
+          "decls": [
+            "empty_coveringDim_and_sphereExtension",
+            "ulift_empty_unique_extension",
+            "bool_nonconstant_zeroSphere_extension",
+            "bool_not_negativeOne_sphereExtension",
+            "indiscrete_bool_not_negativeOne_sphereExtension"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/NegativeSphereHomotopyDimension.lean",
+          "decls": [
+            "empty_satisfies_cor_7_2_3_7_bot",
+            "ulift_empty_withBot_tfae_bot",
+            "bool_exact_zero_vs_bot",
+            "bool_natural_tfae_unchanged",
+            "indiscrete_bool_bot_at_tfae"
           ]
         },
         {
@@ -168176,6 +168196,44 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/NegativeSphereExtension.lean",
+          "decls": [
+            "isEmpty_sphere_finZero",
+            "sphere_finZero_eq_empty",
+            "sphereAmbientDim",
+            "sphereAmbientDim_bot",
+            "sphereAmbientDim_coe",
+            "HasSphereExtensionPropertyWithBot",
+            "hasSphereExtensionPropertyWithBot_coe_iff",
+            "hasSphereExtensionPropertyWithBot_bot_iff_literal",
+            "existsUnique_sphereExtension_of_isEmpty",
+            "hasSphereExtensionPropertyWithBot_of_isEmpty",
+            "hasSphereExtensionProperty_of_isEmpty",
+            "isEmpty_of_hasSphereExtensionPropertyWithBot_bot",
+            "not_hasSphereExtensionPropertyWithBot_bot_of_nonempty",
+            "hasSphereExtensionPropertyWithBot_bot_iff_isEmpty",
+            "forall_hasSphereExtensionPropertyWithBot_iff_isEmpty",
+            "coveringDim_eq_bot_iff_hasSphereExtensionPropertyWithBot_bot",
+            "coveringDim_eq_bot_iff_forall_hasSphereExtensionPropertyWithBot"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/NegativeSphereHomotopyDimension.lean",
+          "decls": [
+            "nonempty_edge_openSubterminal_bot_iff_isEmpty",
+            "hasHomotopyDimensionLE_bot_sheavesOfSpace_iff_isEmpty",
+            "exists_hasHomotopyDimensionLE_bot_sheavesOfSpace_iff_isEmpty",
+            "forall_hasHomotopyDimensionLE_bot_sheavesOfSpace_iff_isEmpty",
+            "coveringDim_homotopyDim_sphereExtension_bot_tfae",
+            "coveringDim_homotopyDim_sphereExtension_bot_at_tfae",
+            "HasHomotopyDimensionLE.hasSphereExtensionPropertyWithBot",
+            "coveringDim_homotopyDim_sphereExtension_withBot_tfae",
+            "exists_hasHomotopyDimensionLE_sheavesOfSpace_withBot_iff",
+            "hasHomotopyDimensionLE_sheavesOfSpace_withBot_iff",
+            "coveringDim_le_iff_hasSphereExtensionPropertyWithBot"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/NerveGroupObjects.lean",
           "decls": [
             "smallUp",
@@ -189697,6 +189755,14 @@
         },
         {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/MonotoneCollageCollapseUnit.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/NegativeSphereExtension.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/NegativeSphereHomotopyDimension.lean",
           "decls": []
         },
         {
