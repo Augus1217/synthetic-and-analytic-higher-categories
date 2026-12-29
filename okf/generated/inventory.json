@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 781,
-      "lean_decl_count": 4118,
+      "lean_file_count": 782,
+      "lean_decl_count": 4129,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5778,6 +5778,22 @@
             "toLifts",
             "nerveULiftHom",
             "exists_categoricalEquivalence_nerve_commMon"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/CoproductDiagrams.lean",
+          "decls": [
+            "ChosenInput",
+            "projection",
+            "family",
+            "map",
+            "classify",
+            "restrict",
+            "classify_precomp",
+            "classify_postcomp",
+            "evaluation",
+            "classify_eq_restrict",
+            "existsUnique_classifying"
           ]
         },
         {
