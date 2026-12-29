@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 258,
-      "lean_decl_count": 232,
+      "lean_file_count": 386,
+      "lean_decl_count": 964,
       "rzk_files": [],
       "lean_files": [
         {
@@ -43,6 +43,24 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S01/S01/I005.lean",
+          "decls": [
+            "triangleData"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S01/S01/I006.lean",
+          "decls": [
+            "fixedEdgeFibers"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S01/S01/I007.lean",
+          "decls": [
+            "cofiberUniqueness"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S01/S02/I001.lean",
           "decls": [
             "additiveCategory"
@@ -58,6 +76,309 @@
           "path": "external/higher-algebra/HABook/Ch01/S01/S02/I003.lean",
           "decls": [
             "compositionBilinear"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S01/S02/I004.lean",
+          "decls": [
+            "directSum"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S01/S02/I005.lean",
+          "decls": [
+            "triangulatedCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S01/I001.lean",
+          "decls": [
+            "tStructure"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S01/I002.lean",
+          "decls": [
+            "tStructureIndexing"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S01/I003.lean",
+          "decls": [
+            "tStructureHalves"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S01/I014.lean",
+          "decls": [
+            "quasisaturated"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S03/I001.lean",
+          "decls": [
+            "chainComplexes"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S03/I004.lean",
+          "decls": [
+            "chainTruncation"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S03/I005.lean",
+          "decls": [
+            "doldKanConstruction"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S03/I006.lean",
+          "decls": [
+            "doldKanSphere"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S03/I007.lean",
+          "decls": [
+            "doldKanCorrespondence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S03/I008.lean",
+          "decls": [
+            "unnormalizedComplex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S03/I009.lean",
+          "decls": [
+            "normalizedComplex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S03/I010.lean",
+          "decls": [
+            "simplicialChains"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S03/I012.lean",
+          "decls": [
+            "normalizedAdjunction"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S03/I013.lean",
+          "decls": [
+            "doldKanAbelianGroups"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S03/I014.lean",
+          "decls": [
+            "simplicialAbelianGroups"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S03/I015.lean",
+          "decls": [
+            "normalizedKernel"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S03/I016.lean",
+          "decls": [
+            "normalizedCokernel"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S03/I017.lean",
+          "decls": [
+            "normalizedQuasiIso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S03/I019.lean",
+          "decls": [
+            "multiAdditive"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S03/I020.lean",
+          "decls": [
+            "multiAdditiveHom"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S03/I021.lean",
+          "decls": [
+            "multiAdditiveComplexes"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S01/I001.lean",
+          "decls": [
+            "dgCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S01/I002.lean",
+          "decls": [
+            "dgIdentityCycle"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S01/I003.lean",
+          "decls": [
+            "dgRestrictScalars"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S01/I004.lean",
+          "decls": [
+            "dgEnriched"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S01/I005.lean",
+          "decls": [
+            "dgHomotopyCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S02/I001.lean",
+          "decls": [
+            "mappingComplex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S02/I003.lean",
+          "decls": [
+            "mappingComplexHomology"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S02/I004.lean",
+          "decls": [
+            "enoughProjectives"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S02/I006.lean",
+          "decls": [
+            "boundedComplexes"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S02/I011.lean",
+          "decls": [
+            "kanFibrationNormalized"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S02/I012.lean",
+          "decls": [
+            "simplicialGroupKan"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S02/I014.lean",
+          "decls": [
+            "exists_hom_of_injective",
+            "mappingSpaceFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S02/I015.lean",
+          "decls": [
+            "mappingSpaceFibrationCases"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S05/I001.lean",
+          "decls": [
+            "grothendieckAbelian"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S05/I003.lean",
+          "decls": [
+            "injectiveModelStructure"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S05/I005.lean",
+          "decls": [
+            "filteredColimitQuasiIso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S05/I006.lean",
+          "decls": [
+            "fibrantComplexes"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S05/I007.lean",
+          "decls": [
+            "enoughInjectives"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S01/S01/I001.lean",
+          "decls": [
+            "coloredOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S01/S01/I002.lean",
+          "decls": [
+            "coloredOperadCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S01/S01/I004.lean",
+          "decls": [
+            "categoryAsColoredOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S01/S01/I007.lean",
+          "decls": [
+            "existsUnique_fiber",
+            "operatorCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S01/S02/I005.lean",
+          "decls": [
+            "liftedFactorizationSystem"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S01/S04/I002.lean",
+          "decls": [
+            "infinityPreoperads"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S01/S04/I003.lean",
+          "decls": [
+            "preoperadsSlice"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S01/S04/I004.lean",
+          "decls": [
+            "inertEdges",
+            "preoperadTensor"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S01/I011.lean",
+          "decls": [
+            "localizationCocartesianFibration"
           ]
         },
         {
@@ -528,6 +849,26 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I001.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I002.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I003.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I004.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I005.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I006.lean",
           "decls": []
         },
@@ -846,6 +1187,18 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S03/I007.lean",
+          "decls": [
+            "derivedCategoryRecognition"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S03/I008.lean",
+          "decls": [
+            "connectiveDerivedUniversalProperty"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch01/S03/S03/I009.lean",
           "decls": []
         },
@@ -861,6 +1214,12 @@
           "path": "external/higher-algebra/HASpec/Ch01/S03/S03/I012.lean",
           "decls": [
             "rightTExactProjectiveRestriction"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S03/I016.lean",
+          "decls": [
+            "derivedLeftComplete"
           ]
         },
         {
@@ -1246,6 +1605,30 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S04/I008.lean",
+          "decls": [
+            "trivialOperadFibrantReplacement"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S04/I009.lean",
+          "decls": [
+            "pointedOperadFibrantReplacement"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S04/I010.lean",
+          "decls": [
+            "operadicSliceModelStructure"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S04/I012.lean",
+          "decls": [
+            "trivialOperadQuillenEquivalence"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch02/S02/S01/I001.lean",
           "decls": [
             "operadFullSubcategory"
@@ -1347,10 +1730,487 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Additive/MultiAdditive.lean",
+          "decls": [
+            "preservesFiniteCoproducts_iff_isColimit_cofan",
+            "additive_of_preservesFiniteCoproducts",
+            "insertFunctor",
+            "insertFunctor_obj",
+            "component",
+            "component_self",
+            "component_ne",
+            "IsMultiAdditive",
+            "map_eq_zero",
+            "isZero_obj",
+            "additive",
+            "preservesFiniteCoproducts",
+            "exists_update_eq",
+            "isMultiAdditive_iff_additive",
+            "isMultiAdditive_iff_preservesFiniteCoproducts",
+            "isMultiAdditive_iff_exists_multilinearMap"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ColoredOperad/Basic.lean",
+          "decls": [
+            "ColoredOperad",
+            "relabel",
+            "assoc_of_heq",
+            "apply_cast_eq",
+            "comp_one_of_heq",
+            "one_comp_of_forall_eq",
+            "relabel_eq_self",
+            "comp_relabel_left",
+            "relabel_comp",
+            "comp_relabel_right",
+            "relabel_relabel",
+            "relabel_relabel_cancel",
+            "relabel_symm_relabel",
+            "relabel_bijective",
+            "comp_one_eq_relabel",
+            "comp_relabel_one",
+            "pointEquiv",
+            "comp_eq_of_forall_eq",
+            "comp_relabel_unary"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ColoredOperad/Category.lean",
+          "decls": [
+            "categoryStruct",
+            "category",
+            "existsUnique_category",
+            "Underlying"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ColoredOperad/Fiberwise.lean",
+          "decls": [
+            "FiberwiseColoredOperad",
+            "relabel_relabel",
+            "comp_relabel_of_heq",
+            "fiberEquiv",
+            "fiberEquiv_spec",
+            "compSigma",
+            "compSigma_eq",
+            "relabel_heq",
+            "relabel_relabel_heq",
+            "toColoredOperad",
+            "toFiberwise",
+            "toColoredOperad_toFiberwise",
+            "toFiberwise_toColoredOperad",
+            "equivFiberwise",
+            "toFiberwise_bijective"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ColoredOperad/Hom.lean",
+          "decls": [
+            "IsHom",
+            "relabel",
+            "functor"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ColoredOperad/OfCategory.lean",
+          "decls": [
+            "UnaryOperation",
+            "homAt",
+            "ofHom",
+            "homAt_ofHom",
+            "ext_homAt",
+            "homEquiv",
+            "comp",
+            "homAt_comp",
+            "ofCategory",
+            "IsOfCategory",
+            "isOfCategory_ofCategory",
+            "exists_forall_eq",
+            "eq_relabel",
+            "unit",
+            "counit",
+            "existsUnique_isHom",
+            "unaryEquiv",
+            "isOfCategory_underlying"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ColoredOperad/Operators.lean",
+          "decls": [
+            "Operators",
+            "of",
+            "single",
+            "Hom",
+            "fiberIdEquiv",
+            "vertical",
+            "id",
+            "comp",
+            "hom_id_comp",
+            "hom_comp_id",
+            "hom_assoc",
+            "projection",
+            "homSingleEquiv",
+            "homSingleEquiv_one",
+            "homSingleEquiv_comp"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ColoredOperad/OperatorsFibers.lean",
+          "decls": [
+            "vertical_comp",
+            "vertical_injective",
+            "exists_vertical_eq",
+            "lift",
+            "lift_comp_snd",
+            "existsUnique_lift_comp_eq",
+            "isStronglyCocartesian_lift",
+            "vertical_comp_lift",
+            "fiberFunctor",
+            "singleFunctor",
+            "isEquivalence_const"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Basic.lean",
+          "decls": [
+            "DGCategory",
+            "d_one_eq_add",
+            "d_one",
+            "restrictScalars",
+            "restrictScalarsEquiv",
+            "restrictScalarsEquiv_smul",
+            "restrictScalarsEquiv_d",
+            "restrictScalarsEquiv_comp",
+            "restrictScalarsEquiv_one"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Enriched.lean",
+          "decls": [
+            "enrichedPairing",
+            "isLeibniz_enrichedPairing",
+            "ofEnriched",
+            "ofEnriched_comp_apply",
+            "compHom",
+            "compHom_tensorMk",
+            "compHom_assoc",
+            "oneHom",
+            "oneHom_unitGen",
+            "oneHom_compHom",
+            "compHom_oneHom",
+            "toEnriched",
+            "enriched_congr",
+            "mk_congr",
+            "enrichedEquiv",
+            "bijective_ofEnriched",
+            "homElement",
+            "homElement_injective",
+            "d_eq_zero_iff_exists_homElement",
+            "homElement_id",
+            "homElement_comp"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/GradedLinearCategory.lean",
+          "decls": [
+            "exists_sumComp",
+            "unital_and_assoc_iff_exists_linear"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/HomotopyCategory.lean",
+          "decls": [
+            "exists_cyclesQuotientEquivHomology",
+            "zeroCycles",
+            "zeroBoundaries",
+            "HomotopyHom",
+            "d_mem_zeroCycles",
+            "homotopyClass_eq_iff",
+            "oneCycle",
+            "compCycles",
+            "compCycles_mem_zeroBoundaries_left",
+            "compCycles_mem_zeroBoundaries_right",
+            "homotopyComp",
+            "homotopyComp_mk",
+            "existsUnique_homotopyComp",
+            "homotopyCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Monoidal.lean",
+          "decls": [
+            "tensorComplexMap",
+            "tensorComplexMap_tensorMk",
+            "assocPairing",
+            "assocPairing_tensorMk",
+            "isLeibniz_assocPairing",
+            "assocInvPairing",
+            "assocInvPairing_tensorMk",
+            "isLeibniz_assocInvPairing",
+            "tensorComplex_hom_ext₃",
+            "tensorComplex_hom_ext₃'",
+            "tensorComplex_hom_ext₄",
+            "comp_f_apply",
+            "id_f_apply",
+            "inv_f_apply",
+            "tensorComplexAssoc",
+            "tensorComplexAssoc_tensorMk",
+            "unitComplex",
+            "unitEquiv",
+            "unitGen",
+            "unitEquiv_unitGen",
+            "bijective_smul_unitGen",
+            "subsingleton_unitComplex",
+            "unit_cases",
+            "unitComplex_d",
+            "degreeCast",
+            "degreeCast_self",
+            "unitPairing",
+            "unitPairing_unitGen",
+            "isLeibniz_unitPairing",
+            "unitPairing'",
+            "unitPairing'_unitGen",
+            "isLeibniz_unitPairing'",
+            "tensorComplexLeftUnitor",
+            "tensorComplexRightUnitor",
+            "tensorComplexLeftUnitor_tensorMk",
+            "tensorComplexRightUnitor_tensorMk",
+            "unitComplex_hom_ext",
+            "d_eq_zero_iff_exists_unitComplex_hom",
+            "tensorComplexMap_comp",
+            "tensorComplexAssoc_naturality",
+            "tensorComplexLeftUnitor_naturality",
+            "tensorComplexRightUnitor_naturality",
+            "tensorComplex_pentagon",
+            "tensorComplex_triangle",
+            "monoidalCategoryStruct",
+            "leftUnitor_inv_whiskerRight_comp_apply",
+            "rightUnitor_inv_whiskerLeft_comp_apply",
+            "associator_inv_whiskerRight_comp_apply",
+            "whiskerLeft_comp_apply"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Pairing.lean",
+          "decls": [
+            "ComplexPairing",
+            "IsLeibniz",
+            "IsTensor",
+            "IsLeibniz.d_apply",
+            "swap",
+            "swap_apply",
+            "swap_swap",
+            "IsLeibniz.swap",
+            "d_hom_apply",
+            "complexHom_ext",
+            "toModule_lof",
+            "induction_on",
+            "lift",
+            "lift_apply",
+            "hom_ext",
+            "desc",
+            "desc_apply",
+            "isLeibniz_iff_exists_hom"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/TensorProduct.lean",
+          "decls": [
+            "TensorX",
+            "toTensorX",
+            "toModule_toTensorX",
+            "tensorX_ext",
+            "tensorD",
+            "tensorD_apply",
+            "tensorComplex",
+            "tensorMk",
+            "isTensor_tensorMk"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DoldKan/FullyFaithful.lean",
+          "decls": [
+            "full_and_faithful_gamma",
+            "isEquivalence_gamma"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DoldKan/MooreComplex.lean",
+          "decls": [
+            "moore",
+            "moore_i_f",
+            "moore_naturality",
+            "nonempty_iso_normalizedMooreComplex_iff",
+            "normalizedMooreComplexΓ₀Iso",
+            "normalizedMooreComplexΓ₀Iso_hom_app_f_arrow",
+            "Γ₀NormalizedMooreComplexAdjunction",
+            "Γ₀NormalizedMooreComplexAdjunction_unit"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DoldKan/Normalization.lean",
+          "decls": [
+            "comp_PInfty_f_eq_self_iff",
+            "PInfty_f_comp_eq_self_iff",
+            "comp_d_eq_comp_δ_zero",
+            "Normalization",
+            "i_f_r_f",
+            "r_f_i_f",
+            "i_PInfty",
+            "PInfty_r",
+            "mono_i_f",
+            "epi_r_f",
+            "isIso_i_f_zero",
+            "isIso_r_f_zero",
+            "exists_comp_i_f_iff",
+            "exists_r_f_comp_iff",
+            "i_f_δ_succ",
+            "σ_r_f",
+            "eq_r",
+            "d_i_f",
+            "exists_i_f_eq_iff",
+            "homotopyEquiv",
+            "quasiIso_i",
+            "quasiIso_r",
+            "map",
+            "ofIso",
+            "r_naturality",
+            "iso",
+            "iso_hom_i",
+            "natIso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DoldKan/QuasiInverse.lean",
+          "decls": [
+            "isEquivalence_Γ₀",
+            "gamma",
+            "gamma_i_f",
+            "gamma_r_f",
+            "gamma_naturality",
+            "ofQuasiInverse",
+            "ofQuasiInverse_i_f",
+            "ofQuasiInverse_r_f",
+            "ofQuasiInverse_naturality",
+            "inclusion",
+            "projection",
+            "inclusion_projection",
+            "compIso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DoldKan/SimplicialSphere.lean",
+          "decls": [
+            "freeBoundaryMap",
+            "summandι",
+            "summandι_id_map_eq_zero",
+            "generator",
+            "toGamma",
+            "toGamma_id",
+            "toGamma_of_epi",
+            "toGamma_of_not_epi",
+            "mem_boundary_iff_not_epi",
+            "freeBoundaryMap_toGamma",
+            "fromCokernel",
+            "proj",
+            "fromCokernel_proj",
+            "proj_of_not_epi",
+            "toCokernelSummand",
+            "toCokernelSummand_apply",
+            "toCokernel",
+            "toCokernel_summandι",
+            "fromCokernel_toCokernel",
+            "toCokernel_fromCokernel",
+            "gammaIsoCokernel",
+            "gammaIsoCokernel_hom_app_generator",
+            "existsUnique_gammaIsoCokernel"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DoldKan/SumFormula.lean",
+          "decls": [
+            "SurjectionIndex",
+            "SurjectionIndex.equivIndexSet",
+            "SumFormula",
+            "hom_ext",
+            "sum_π_ι",
+            "hom_ext_π",
+            "comparison",
+            "ι_comparison",
+            "comparison_π",
+            "comparison_comparison",
+            "map_comparison",
+            "iso",
+            "ofIso",
+            "gammaι",
+            "gammaπ",
+            "gammaι_π",
+            "gammaι_map",
+            "gammaι_map_π",
+            "gamma",
+            "nonempty_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/Defs.lean",
+          "decls": [
+            "IsExcisive",
+            "IsReduced",
+            "excisiveFunctors",
+            "reducedFunctors",
+            "reducedExcisiveFunctors"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FactorizationSystems/CocartesianLift.lean",
+          "decls": [
+            "edgeSource_comp_eq",
+            "homEquiv_const_edgeToUndercategoryVertex",
+            "const_edgeToUndercategoryVertex_change",
+            "isOrthogonal_of_isCocartesianEdge",
+            "firstOuterHornInitialEdge_zero",
+            "δ_one_comp_eq_const_edgeSource",
+            "exists_triangle_of_isCocartesianEdge",
+            "isFactorizationSystem_of_exists_isCocartesianEdge"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Fibrations/RelativeInitialVertices.lean",
+          "decls": [
+            "isRelativeInitialVertex_of_isRelativeColimitDiagram",
+            "isRelativeInitialVertex_of_isCocartesianEdge",
+            "pointJoinIso",
+            "exists_boundary_pushout",
+            "trivialKanFibrations_fiberChange_of_isRelativeInitialVertex",
+            "isIso_of_trivialKan",
+            "hasSimplicialHomotopyInverse_fiberSquareTop_iff"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/FinitePointed/Defs.lean",
           "decls": [
             "FinitePointed",
             "nerve"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FinitePointed/Fiber.lean",
+          "decls": [
+            "Fiber",
+            "sigmaFiberComp",
+            "exists_toFun_eq_some",
+            "sigmaFiber",
+            "preimage_none_of_eq_id",
+            "comp_preimage_none",
+            "eq_up_zero",
+            "toOne",
+            "toOne_preimage_none",
+            "eq_toOne",
+            "equivFiberOne",
+            "fiber_id_eq",
+            "fiberCompEquiv",
+            "fiberCompEquiv_sigmaFiberComp",
+            "eq_fiberCompEquiv"
           ]
         },
         {
@@ -1392,6 +2252,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/FinitePointed/UniqueLifting.lean",
+          "decls": [
+            "hasUniqueLiftingProperty_of_inert_active"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/FinitePointed/Zero.lean",
           "decls": [
             "zeroVertex",
@@ -1400,6 +2266,236 @@
             "one_id_ne_collapse",
             "zero_isZero",
             "one_not_isZero"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FiniteSpaces/Defs.lean",
+          "decls": [
+            "IsFiniteSpace",
+            "finiteSpaces",
+            "pointedFiniteSpaces"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/GrothendieckAbelian/FibrantComplex.lean",
+          "decls": [
+            "acyclic_double_id",
+            "injective_X_of_rlp",
+            "exists_comp_eq_of_isKInjective",
+            "rlp_of_injective_X"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/GrothendieckAbelian/FilteredColimitQuasiIso.lean",
+          "decls": [
+            "preservesColimitsOfShape_homologyFunctor",
+            "isStableUnderColimitsOfShape_quasiIso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/GrothendieckAbelian/InjectiveModelStructure.lean",
+          "decls": [
+            "allHomology",
+            "quasiIso_eq_inverseImage",
+            "isPerfectMorphismClass_quasiIso",
+            "quasiIso_of_rlp_monomorphisms",
+            "exists_injectiveModelStructure"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/GrothendieckAbelian/LocallyPresentable.lean",
+          "decls": [
+            "isLocallyPresentable_iff",
+            "ab5OfSize_iff_mono_map",
+            "isGrothendieckAbelian_iff_isLocallyPresentable_and_mono_map"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/GrothendieckAbelian/QuasiIsoPushout.lean",
+          "decls": [
+            "quasiIso_biprod_map_id",
+            "quasiIso_of_isPushout_of_mono"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/BoundedChainComplex.lean",
+          "decls": [
+            "boundedBelow",
+            "boundedAbove",
+            "boundedBelow_iff",
+            "boundedAbove_iff",
+            "isStrictlyLE_cochainComplex_iff",
+            "isStrictlyGE_cochainComplex_iff",
+            "inverseImage_minus",
+            "inverseImage_plus",
+            "boundedBelowEquivalence",
+            "boundedAboveEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/IntChainComplex.lean",
+          "decls": [
+            "chainComplex_bijective_components",
+            "chainComplexHom_bijective_components",
+            "embeddingDownIntGE",
+            "embeddingDownIntGE_f",
+            "boundaryLE_embeddingDownIntGE_iff",
+            "embeddingDownIntLE",
+            "embeddingDownIntLE_f",
+            "boundaryGE_embeddingDownIntLE_iff",
+            "strictlySupported_embeddingDownIntGE",
+            "strictlySupported_embeddingDownIntLE"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/IntTruncation.lean",
+          "decls": [
+            "isLeftAdjoint_ι_isZero_of_lt",
+            "isRightAdjoint_ι_isZero_of_gt",
+            "counit_f_isZero_of_lt",
+            "unit_f_isZero_of_gt"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/MappingComplex.lean",
+          "decls": [
+            "Family",
+            "entry",
+            "entry_rfl",
+            "entry_zero",
+            "entry_add",
+            "family_ext",
+            "differential",
+            "entry_differential",
+            "comp",
+            "entry_comp",
+            "identity",
+            "entry_identity",
+            "add_comp",
+            "comp_add",
+            "entry_comp_assoc",
+            "entry_comp_identity",
+            "entry_identity_comp",
+            "entry_differential_comp",
+            "regrade",
+            "toCochain",
+            "toCochain_v",
+            "toCochain_bijective",
+            "δ_toCochain",
+            "toCochain_comp",
+            "differential_differential",
+            "mappingComplex",
+            "mappingComplex_d_apply",
+            "isoMappingComplex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/MappingComplexHomology.lean",
+          "decls": [
+            "signedShift",
+            "signedShiftIso",
+            "signedShiftIso_hom_f",
+            "differential_eq_zero_iff",
+            "homOfCycle",
+            "nonempty_homotopy_zero_iff",
+            "iCycles_injective",
+            "exists_iCycles_eq",
+            "homologyπ_eq_zero_iff",
+            "exists_mappingComplex_homology_addEquiv"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/MultiAdditiveTotal.lean",
+          "decls": [
+            "termFamily",
+            "lowerDegree",
+            "partialDifferential",
+            "TotalComplexData",
+            "hom_ext",
+            "isMultiAdditive",
+            "ofIso",
+            "iso",
+            "finite_setOf_nonneg_sum_eq",
+            "sum_lowerDegree",
+            "sum_lowerDegree_eq_iff",
+            "lowerDegree_comm",
+            "f_comp_XIsoOfEq_hom",
+            "totalX",
+            "totalι",
+            "totalX_hom_ext",
+            "totalD",
+            "totalι_totalD",
+            "map_totalι_congr",
+            "totalD_comp_totalD",
+            "totalMap",
+            "totalι_totalMap",
+            "totalMap_comp_totalD",
+            "total",
+            "totalData",
+            "nonempty_totalComplexData_iff",
+            "isMultiAdditive_total"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/StrictSupport.lean",
+          "decls": [
+            "strictlySupported",
+            "extendRestrictionIso",
+            "nonempty_iso_extend_restriction",
+            "isEquivalence_restrictionFunctor"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/TruncationAdjunction.lean",
+          "decls": [
+            "isIso_πTruncGE_f",
+            "isIso_ιTruncLE_f",
+            "πTruncGE_f_eq",
+            "ιTruncLE_f_eq",
+            "nonempty_isColimit_πTruncGE_f",
+            "nonempty_isLimit_ιTruncLE_f",
+            "truncLEAdjunction",
+            "truncGEAdjunction",
+            "exists_iso_comp_ιTruncLE_eq_counit",
+            "exists_πTruncGE_comp_iso_eq_unit",
+            "counit_f_of_adjunction",
+            "unit_f_of_adjunction"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/ColimitCones.lean",
+          "decls": [
+            "isPointwiseLeftKan_iff_isColimitDiagram",
+            "trivialKanFibrations_colimitCones"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/KernelFamily.lean",
+          "decls": [
+            "comp_biproductLift_eq_zero_iff",
+            "isKernel_biproductLift_iff",
+            "isKernel_biproductLift_iff_mk_eq_inf",
+            "biproductDesc_comp_eq_zero_iff",
+            "isCokernel_biproductDesc_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/SpanExtensions.lean",
+          "decls": [
+            "legObjects",
+            "legEnd",
+            "quasicategory_span",
+            "legObjects_iff",
+            "range_leg",
+            "legIso",
+            "legIso_hom_ι",
+            "rightKan_of_final",
+            "exists_span",
+            "areHomotopic_span",
+            "isFinal_of_areHomotopic",
+            "rightKan_iff",
+            "trivialKanFibrations_firstLeg",
+            "exists_colimit_of_firstLeg_eq"
           ]
         },
         {
@@ -1413,6 +2509,139 @@
             "squareComparison",
             "squareTopEdge",
             "squareRightEdge"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/SquareSimplices.lean",
+          "decls": [
+            "face_vertex",
+            "app_vertex",
+            "existsUnique_square_of_compStruct",
+            "exists_compStruct_of_square"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Localization/CocartesianFibration.lean",
+          "decls": [
+            "δ_one_comp_δ_one",
+            "exists_triangle_of_innerFibration",
+            "exists_inverse_triangle",
+            "isCocartesianEdge_last_iff_long",
+            "isCocartesianEdge_of_isEquivalenceEdge",
+            "exists_isCocartesianEdge_of_isEquivalenceEdge",
+            "isCocartesianEdge_of_comp",
+            "isCocartesianEdge_fullSubcategory_ι",
+            "exists_lift_triangle",
+            "isEquivalenceEdge_of_mem_arrowsInvertedBy",
+            "prop_map",
+            "cylinder_edge_app",
+            "isPullback_fst_whiskerRight",
+            "edgeSource_cylinder",
+            "prop_edgeTarget_cylinder",
+            "exists_end",
+            "isPullback_end",
+            "isCocartesianEdge_comp_reflector",
+            "isCocartesianFibration_fullSubcategory",
+            "isEquivalenceEdge_comp_iff",
+            "isCocartesianFibration_essentialImage"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Localization/Quasisaturated.lean",
+          "decls": [
+            "IsQuasisaturated",
+            "quasisaturation",
+            "IsQuasisaturated.sInter",
+            "isLeast_quasisaturation",
+            "isStronglySaturatedClass_iff_isQuasisaturated"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/RestrictedMarking.lean",
+          "decls": [
+            "markedEdgesIn",
+            "MarkedOver",
+            "hom_ext",
+            "toOver",
+            "toOver_obj_bijective",
+            "toOver_isEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/SimplexMarking.lean",
+          "decls": [
+            "SimplexMarkedOver",
+            "toMarkedSSet",
+            "toMarkedOver",
+            "toMarkedOver_obj_bijective",
+            "toMarkedOver_isEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/Tensor.lean",
+          "decls": [
+            "tensor",
+            "tensorFst",
+            "tensorDiag",
+            "tensor_map_app_comp_tensorFst",
+            "tensorDiag_comp_tensorFst",
+            "tensorAssoc",
+            "tensorAssocInv",
+            "tensorAssocIso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/TensorEnrichment.lean",
+          "decls": [
+            "tensorHomEquiv",
+            "tensorHomEquiv_comp_left",
+            "tensorHomEquiv_lift_comp",
+            "tensorHomEquiv_comp_right",
+            "tensorHomEquiv_id",
+            "tensorHomEquiv_eHomEquiv",
+            "mappingSpace",
+            "mappingSpaceIso",
+            "mappingSpaceIso_hom_app",
+            "mappingSpaceIso_eHomEquiv",
+            "mappingSpaceIso_eComp",
+            "tensorFamily",
+            "tensorFamily_comp_mappingSpaceIso_inv",
+            "isIso_curry_tensorFamily"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/CofiberChoices.lean",
+          "decls": [
+            "exists_square",
+            "whisker_δ_one",
+            "whisker_δ_zero",
+            "fib_vertex",
+            "triv_terminal",
+            "triv_fiber",
+            "triv_fiber_sub",
+            "triv_top",
+            "triv_ihom",
+            "hasCofiber_of_rlp_topEdge",
+            "topEdge_app",
+            "nonempty_fiber_topEdge_iff",
+            "trivialKanFibrations_fiber_topEdge",
+            "trivialKanFibrations_topEdge",
+            "rlp_topEdge_iff",
+            "trivialKanFibrations_sections_topEdge"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/CofiberSequences.lean",
+          "decls": [
+            "IsCofiberSequence",
+            "HasCofiber",
+            "cofiberSequences",
+            "arrowsWithCofiber",
+            "topEdge",
+            "leg_top",
+            "leg_end",
+            "isZero_of_isFinal",
+            "exists_trivialKanFibrations_topEdge"
           ]
         },
         {
@@ -1433,6 +2662,144 @@
             "isWeaklyContractible_rightMappingSpace_of_isInitial",
             "isWeaklyContractible_rightMappingSpace_tensor",
             "existsUnique_zeroMorphism"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/RelativeSlices/Defs.lean",
+          "decls": [
+            "underDiagrams",
+            "overDiagrams"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SemiSimplicial/AlternatingFaceMapComplex.lean",
+          "decls": [
+            "alternatingSum_comp_alternatingSum",
+            "face",
+            "face_comp_face",
+            "differential",
+            "differential_comp_differential",
+            "alternatingFaceMapComplex",
+            "alternatingFaceMapComplex_d",
+            "alternatingFaceMapComplex_toSimplexCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplexCategory/CodimensionOne.lean",
+          "decls": [
+            "notMem_range_iff_eq_succAboveOrderEmb",
+            "surjective_and_eq_iff_eq_σ"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialAbelian/Chains.lean",
+          "decls": [
+            "integers",
+            "integers_hom_ext",
+            "sigmaConstIntegersIso",
+            "sigmaConstIntegersIso_hom_app_ι",
+            "chainComplexIso",
+            "chainComplexIso_hom_app_f_ι",
+            "existsUnique_chainComplexIso",
+            "alternatingFaceMapComplex_d_apply"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialAbelian/Free.lean",
+          "decls": [
+            "free",
+            "freeAdjunction",
+            "ofSimplex",
+            "freeAdjunction_unit_app_app",
+            "existsUnique_unit_comp_eq",
+            "free_obj_hom_ext",
+            "free_hom_ext",
+            "free_map_app_ofSimplex",
+            "free_obj_map_ofSimplex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialAbelian/HomotopyGroups.lean",
+          "decls": [
+            "PointedSimplex",
+            "HomotopyGroup",
+            "PointedSimplex.val",
+            "injective_val",
+            "mem_range_val_iff",
+            "range_val_zero",
+            "range_val_succ",
+            "exists_val_eq_add",
+            "homotopyAddCommGroup",
+            "mk_eq_mk_add_mk",
+            "eq_homotopyAddCommGroup_iff",
+            "homotopyGroup_add_eq_mul",
+            "homotopyGroupEquivHomology",
+            "mooreHomologyIso_mk",
+            "homotopyGroupEquivHomology_mk"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialAbelian/KanFibration.lean",
+          "decls": [
+            "toSSet",
+            "NormalizedSurjective",
+            "normalizedSurjective_of_fibration",
+            "fibration_toSSet_map_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialAbelian/NormalizedSimplices.lean",
+          "decls": [
+            "normalizedMooreComplex_map_surjective_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Triangulated/Axioms.lean",
+          "decls": [
+            "TriangulationAxioms",
+            "triangulationAxioms_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Triangulated/ShiftOfEquivalence.lean",
+          "decls": [
+            "Telescope",
+            "Hom",
+            "id_app",
+            "comp_app",
+            "hom_ext",
+            "isoMk",
+            "ev",
+            "tr",
+            "tr_rfl",
+            "tr_tr",
+            "tr_nat",
+            "tr_iso",
+            "sh",
+            "sh_iso",
+            "sh_tr",
+            "eqToHom_sh",
+            "zeroIso",
+            "addIso",
+            "core",
+            "exists_section",
+            "step",
+            "step_apply"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Triangulated/TStructureOfPair.lean",
+          "decls": [
+            "map_shiftFunctor_eq_shift",
+            "map_shiftFunctor_le_zero",
+            "map_shiftFunctor_ge_zero",
+            "ge_iff_forall_eq_zero",
+            "le_iff_forall_eq_zero",
+            "tStructure_ext",
+            "tStructure_eq_of_le_zero",
+            "tStructure_eq_of_ge_zero",
+            "tStructureOfPair",
+            "exists_tStructure_iff"
           ]
         },
         {
