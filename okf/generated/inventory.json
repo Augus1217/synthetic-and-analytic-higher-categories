@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 756,
-      "lean_decl_count": 3942,
+      "lean_file_count": 757,
+      "lean_decl_count": 3947,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5112,6 +5112,16 @@
             "isIso_of_isFinal",
             "δ_yonedaEquiv_intervalEdge",
             "isPushoutSquare_of_homotopy"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/SquareFamilyComparison.lean",
+          "decls": [
+            "fixedBase",
+            "evaluateCone",
+            "exists_pullbackFamily_comparison",
+            "evaluateCocone",
+            "exists_pushoutFamily_comparison"
           ]
         },
         {
