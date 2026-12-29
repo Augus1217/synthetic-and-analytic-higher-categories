@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 921,
-      "lean_decl_count": 5386,
+      "lean_file_count": 925,
+      "lean_decl_count": 5394,
       "rzk_files": [],
       "lean_files": [
         {
@@ -724,6 +724,10 @@
           "decls": [
             "truncatedFibrantModel"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S02/I001.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HABook/Ch02/S01/S01/I001.lean",
@@ -2047,6 +2051,10 @@
         },
         {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I010.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I012.lean",
           "decls": []
         },
         {
@@ -4678,6 +4686,19 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/Cofiber.lean",
+          "decls": [
+            "cofiberOnPointedObjects",
+            "cofiberOnPointedObjects_app",
+            "isEquivalenceEdge_of_isFinal",
+            "isZero_cofiber_of_isEquivalenceEdge",
+            "isExcisive_cofiberOnPointedObjects_vertex",
+            "isReduced_cofiberOnPointedObjects_vertex",
+            "cofiberReduction",
+            "cofiberReduction_ι"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Excision/ConstantFinal.lean",
           "decls": [
             "contractible_iff_cylinder",
@@ -6165,6 +6186,10 @@
             "isEquivalenceEdge_comp_iff",
             "isCocartesianFibration_essentialImage"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Localization/InvertingEdges.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HigherAlgebra/Localization/ProductTests.lean",
