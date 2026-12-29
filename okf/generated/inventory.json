@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 918,
-      "lean_decl_count": 5375,
+      "lean_file_count": 919,
+      "lean_decl_count": 5381,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5826,6 +5826,17 @@
             "hasColimitsOfShape_categoryOfSimplices",
             "preservesColimitsOfShape_categoryOfSimplices",
             "exists_isCofinal_categoryOfSimplices"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/FullSubcategory.lean",
+          "decls": [
+            "existsUnique_limitLift",
+            "isLimitDiagram_iff_of_limitLift",
+            "intersection_full",
+            "range_intersection",
+            "exists_limit_of_closed_intersection",
+            "isLimitDiagram_iff_of_closed_intersection"
           ]
         },
         {
