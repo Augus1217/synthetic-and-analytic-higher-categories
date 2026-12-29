@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 771,
-      "lean_decl_count": 4020,
+      "lean_file_count": 773,
+      "lean_decl_count": 4035,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5455,6 +5455,31 @@
             "isHomotopyPullback_of_flip",
             "isHomotopyPullback_flip_iff",
             "isHomotopyPullback_of_isPullback_of_fibration_right"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/QuillenCofibrantNerve.lean",
+          "decls": [
+            "SourceReplacement",
+            "TargetReplacement",
+            "sourceReplacement",
+            "targetReplacement",
+            "SourceReplacement.map_weak",
+            "TargetReplacement.map_weak",
+            "restrict",
+            "compare"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/RelativeNerveComparison.lean",
+          "decls": [
+            "map_interval",
+            "interval_projection",
+            "intervalPair",
+            "path",
+            "endpoints",
+            "cylinder",
+            "map_eq"
           ]
         },
         {

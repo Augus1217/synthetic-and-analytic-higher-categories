@@ -8,6 +8,8 @@ updated: "2026-12-29"
 ---
 
 # Change Log
+- 2026-12-29 - Mounted [HA #258](https://github.com/higher-category-formalization/higher-algebra/pull/258) at 32ece5db. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/258#issuecomment-8184220366) passed for the marked nerve comparison in HA 1.3.4.21. Library only.
+
 - 2026-12-29 - Mounted [HA #257](https://github.com/higher-category-formalization/higher-algebra/pull/257) at 7f63a190. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/257#issuecomment-8183411605) passed for the chosen-subset Cartesian fibration and its section, HA 2.4.1.2 and 2.4.1.3.
 
 - 2026-12-29 - Mounted [HTT #2636](https://github.com/higher-category-formalization/higher-topos-theory/pull/2636) at f85324d2. Example 6.3.5.20 is proved. The ordinary continuous G-set comparison and the forward base-change argument leave 7.1.6.14 and 7.3.1.5 planned. [Verification](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4117#issuecomment-8182485859) passed.
