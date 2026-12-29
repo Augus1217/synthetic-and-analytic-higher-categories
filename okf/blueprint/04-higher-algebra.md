@@ -647,6 +647,8 @@ lean_refs:
 
 Check the [HA scope decisions](ha-scope-proposal.md) before planning work. Exceptions apply only to the specified clauses. All unmarked items remain in scope.
 
+The [supplement on expository passages](ha-expository-supplement.md) is pending review. It does not change current scope or priorities.
+
 ## Mathematical Scope (Lurie HA Ch. 1–7)
 
 The roadmap covers analytic Lean (`higher-algebra` and `lean-formalizations`) and synthetic Rzk (`rzk-formalizations`).
