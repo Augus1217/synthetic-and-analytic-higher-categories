@@ -5,7 +5,7 @@ description: Mechanically extracted file and declaration counts across all mount
 tags:
   - generated
   - inventory
-updated: "2026-12-29"
+updated: "2026-12-28"
 ---
 
 # Auto-Generated Declaration Inventory
@@ -22,9 +22,9 @@ Full per-file and per-declaration index for LLM/script lookup: [`inventory.json`
 |---|---:|---:|---:|---:|
 | `directed-type-theory` | 0 | 0 | 0 | 0 |
 | `higher-algebra` | 0 | 0 | 519 | 2039 |
-| `higher-topos-theory` | 0 | 0 | 9656 | 136029 |
+| `higher-topos-theory` | 0 | 0 | 9808 | 137046 |
 | `lean-formalizations` | 0 | 0 | 1615 | 17511 |
 | `rzk-formalizations` | 250 | 2162 | 0 | 0 |
 | `rzk-lean-core` | 6 | 0 | 518 | 13132 |
 | `rzk-shott` | 33 | 1784 | 0 | 0 |
-| **Total** | **289** | **3946** | **12308** | **168711** |
+| **Total** | **289** | **3946** | **12460** | **169728** |
