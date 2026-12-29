@@ -8,6 +8,8 @@ updated: "2026-12-29"
 ---
 
 # Change Log
+- 2026-12-29 - Mounted [HA #278](https://github.com/higher-category-formalization/higher-algebra/pull/278) at ba7c749e. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/278#issuecomment-8187935323) covered the strict representative in Remark 1.3.5.17. Numbered coverage is unchanged.
+
 - 2026-12-29 - Mounted [HA #276](https://github.com/higher-category-formalization/higher-algebra/pull/276) at 1530a257. Independent review and integration checks passed for the statements of 1.4.2.6, 1.4.2.9 and 1.4.2.19. Proof coverage is unchanged.
 
 - 2026-12-29 - Mounted [HA #270](https://github.com/higher-category-formalization/higher-algebra/pull/270) at 00d39144. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/270#issuecomment-8186731964) covered the full inclusion of bounded injective complexes in Remark 1.3.5.10. Numbered coverage is unchanged.
