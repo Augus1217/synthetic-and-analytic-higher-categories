@@ -1,0 +1,42 @@
+{
+ "description": "Repair evidence recorded by hand for refuted rows that no passage report names. Read by scripts/source_corrections.py, which checks every file and declaration against the Book pin. A record is a pointer for inspection: it classifies nothing and grants no credit.",
+ "recorded": "2026-12-28",
+ "records": [
+  {
+   "source": "htt",
+   "ref": "5.4.7.12",
+   "work_unit": "https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4630",
+   "erratum": "https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3700",
+   "repair_pr": "https://github.com/higher-category-formalization/higher-topos-theory/pull/2248",
+   "repair_pr_head": "cad34db49621332f33222aaa67cb55bf6d661587",
+   "integration_pr": "https://github.com/higher-category-formalization/higher-topos-theory/pull/2358",
+   "integration_commit": "216d3e0c7a702096b411429ecd0a5c5a79e688af",
+   "files": [
+    "HigherToposTheory/Chapter5/CocartesianClassifierSectionHypotheses.lean",
+    "Examples/CocartesianClassifierSectionHypotheses.lean",
+    "tests/PublicAPI/Chapter5/CocartesianClassifierSectionHypotheses.lean"
+   ],
+   "printed_statement": "HigherToposTheory.PrintedCocartesianClassifierSectionHypothesesStatement",
+   "refutation": "HigherToposTheory.not_printedCocartesianClassifierSectionHypothesesStatement",
+   "corrected_statement": "HigherToposTheory.ClassifiesCocartesianFibration.satisfiesSectionLimitHypotheses_iff_factorsThrough"
+  },
+  {
+   "source": "htt",
+   "ref": "5.4.7.14",
+   "work_unit": "https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4644",
+   "erratum": "https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3700",
+   "repair_pr": "https://github.com/higher-category-formalization/higher-topos-theory/pull/2257",
+   "repair_pr_head": "6a2f10093b7d172c9bbef2f54a64f941ea1e6fb6",
+   "integration_pr": "https://github.com/higher-category-formalization/higher-topos-theory/pull/2358",
+   "integration_commit": "216d3e0c7a702096b411429ecd0a5c5a79e688af",
+   "files": [
+    "HigherToposTheory/Chapter5/CartesianSectionLimitCriteria.lean",
+    "Examples/CartesianSectionLimitCriteria.lean",
+    "tests/PublicAPI/Chapter5/CartesianSectionLimitCriteria.lean"
+   ],
+   "printed_statement": "HigherToposTheory.PrintedLocallyCartesianSectionsStatement",
+   "refutation": "HigherToposTheory.not_printedLocallyCartesianSectionsStatement",
+   "corrected_statement": "HigherToposTheory.locallyCartesianSectionsStatement"
+  }
+ ]
+}
