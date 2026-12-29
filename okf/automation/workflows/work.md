@@ -4,7 +4,7 @@ title: Work selection
 description: Group related changes and resolve shared prerequisites before claiming.
 status: active
 tags: [automation, work]
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Work selection
@@ -66,6 +66,14 @@ For HA, [#29](https://github.com/higher-category-formalization/synthetic-and-ana
 HTT and HA items remain in scope by default. Leave unmarked items unmarked. Check the book’s `docs/scope-decisions.csv` and live Hub decisions before planning or claiming. Record only explicit maintainer exceptions in the owning book with edition, reference, clause, reason and a link to the decision. Reconcile reversals there before resuming. Keep pending requests on the Hub. Use `deferred` for postponed work, `external` for an explicit outside premise or `excluded` for an agreed omission. None grants proof credit. Keep conditional results and unaffected clauses separate.
 
 **Handoff.** Reuse or open one Hub policy Issue with the consumer, gap, alternatives and recommendation. Link it from the affected unit, save the revision, checks and restart conditions, block only dependent work and release the lease. Do not wait or poll. Continuous workers immediately choose eligible independent work within scope. Single assignments end at handoff. After a decision, recheck prerequisites and use normal claims.
+
+### Expository passages
+
+Before assigning, claiming or resuming an HTT or HA example or remark, read the surrounding argument. What does the passage help the reader understand? Does a later proof actually use the result, or does the author mention it to illustrate a definition, give motivation or point to the literature? A precise mathematical statement can serve a purely expository purpose.
+
+If a result serves only as an illustration, pause before undertaking its formalization. This matters especially when the author cites outside work. Check existing scope decisions and available formalizations. If the scope is unsettled, use the handoff above to explain the passage’s purpose, the work a full proof would entail and which part, if any, the project needs. Ask for a human scope decision before starting that development. Preserve any partial results and leave the ledger unchanged pending a decision.
+
+For example, a remark might illustrate a new definition by citing a deep classification theorem. If a later proof uses only one example, look for a direct construction of that example or an existing result that supplies it. Proving the entire classification requires separate justification. If the later proof really uses the classification, identify the application and follow the prerequisite rules above.
 
 ## Worker preflight
 
