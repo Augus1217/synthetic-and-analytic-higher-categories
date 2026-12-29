@@ -113,7 +113,7 @@ lean_refs:
 
 ## Mathematical Scope (Lurie HTT Ch. 5–7)
 
-See the [HTT scope proposal](htt-scope-proposal.md) for the clauses under discussion in [#5290](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5290). Check the [Book register](https://github.com/higher-category-formalization/higher-topos-theory/blob/main/docs/scope-decisions.csv) and live Hub decisions before assigning work.
+See the [HTT scope decisions](htt-scope-proposal.md) for the clauses reviewed in [#5290](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5290). Check the [Book register](https://github.com/higher-category-formalization/higher-topos-theory/blob/main/docs/scope-decisions.csv) and live Hub decisions before assigning work.
 
 Target large-scale formalization track for both Analytic Lean (`lean-formalizations` / future `lean-htt`) and Synthetic Rzk (`rzk-formalizations`):
 
