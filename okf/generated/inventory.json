@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 766,
-      "lean_decl_count": 4001,
+      "lean_file_count": 768,
+      "lean_decl_count": 4003,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2313,6 +2313,18 @@
           "path": "external/higher-algebra/HASpec/Ch02/S02/S01/I011.lean",
           "decls": [
             "localizationCocartesianFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S01/I002.lean",
+          "decls": [
+            "pointedSubsetFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S01/I003.lean",
+          "decls": [
+            "pointedSubsetSection"
           ]
         },
         {
