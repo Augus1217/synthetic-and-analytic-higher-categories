@@ -1,22 +1,22 @@
 ---
 type: reference
-title: Higher Algebra expository passages under review
-description: Two independent proposals for 44 editorial clauses and 44 illustrations in the September 2017 edition.
-status: draft
+title: Higher Algebra editorial exclusions and illustration priorities
+description: Scope and scheduling decisions for 44 editorial clauses and 44 illustrations in the September 2017 edition.
+status: active
 tags: [higher-algebra, scope]
 ---
 
-# Higher Algebra expository passages under review
+# Higher Algebra editorial exclusions and illustration priorities
 
-**Pending maintainer review.** The [approved scope decisions](ha-scope-proposal.md) and the [HA scope register](https://github.com/higher-category-formalization/higher-algebra/blob/main/docs/scope-decisions.csv) continue to govern work. This proposal changes no assignments, proof credit or review requirements.
+[Track 04 decision of 29 December 2026](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-8180294430) supplementing the [earlier scope decisions](ha-scope-proposal.md). Existing assignments, proof credit and review requirements are unchanged.
 
-Please decide [A](#a-editorial-clauses) and [B](#b-lower-priority-illustrations) independently. Individual entries can be amended or declined by reference. Each row identifies a passage and the mathematics to preserve. No proposal removes an entire numbered item.
+Only [A](#a-editorial-clauses) adds entries to the [HA scope register](https://github.com/higher-category-formalization/higher-algebra/blob/main/docs/scope-decisions.csv). [B](#b-lower-priority-illustrations) sets scheduling priorities. Every numbered item retains its mathematical content.
 
 ## A. Editorial clauses
 
-Exclude only the specified words from proof obligations. For example, the bibliography in 1.1.0.2 requires no proof. The comparison of enrichments still does. After approval, record each accepted clause in the HA scope register with a link to the maintainer decision under the [Book scope policy](../automation/workflows/work.md#book-scope).
+Exclude only the specified words from proof obligations. For example, the bibliography in 1.1.0.2 requires no proof. The comparison of enrichments still does.
 
-| HA and PDF page | Proposed exclusion | Reason and retained mathematics |
+| HA and PDF page | Excluded wording | Reason and retained mathematics |
 |---|---|---|
 | [1.1.0.2](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=17) · remark p. 17 | Final literature survey and bibliography only | Preserve enrichment over k-complexes and the asserted pretriangulated dg versus k-module-spectrum enrichment equivalence, including its scope limits. |
 | [1.1.1.5](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=18) · remark p. 18 | Closing convention of displaying only the two arrows | Retain both 2-simplices specifying composition and its nullhomotopy through zero. |
@@ -32,7 +32,7 @@ Exclude only the specified words from proof obligations. For example, the biblio
 | [4.1.3.4](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=466) · remark p. 466 | Suppressing the projection when naming a planar operad | The projection to the opposite simplex nerve remains specified as required by 4.1.3.2. |
 | [4.2.1.4](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=505) · remark p. 505 | Motivation for naming the colors a and m | The algebra and module evaluations are already the forward direction of 4.2.1.3. |
 | [4.2.1.14](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=507) · remark p. 507 | Calling the abbreviation LMod(M) abusive | Keep the dependence on the chosen LM fibration explicit in 4.2.1.13. |
-| [4.2.3.8](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=529) · remark p. 529 | Forward pointer to a later proof of the left adjoint | Keep both adjoints to restriction under 4.2.3.7 via HTT 5.5.2.9. The printed section pointer says 4.4.3 but 4.6.2.17 gives the geometric realization result. |
+| [4.2.3.8](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=529) · remark p. 529 | Forward pointer to a later proof of the left adjoint | Keep both adjoints to restriction under 4.2.3.7 via HTT 5.5.2.9. The same sentence points to [§4.4.3](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=580) on associativity and explicitly cites [Proposition 4.6.2.17](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=627). Read the section pointer as §4.6.2. Keep the left adjoint via relative tensor product under the weaker geometric realization hypotheses. |
 | [4.3.1.13](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=538) · remark p. 538 | Calling the abbreviation BMod(M) abusive | Retain the chosen BM fibration as a parameter of 4.3.1.12 even when only its module fiber is displayed. |
 | [4.3.2.3](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=541) · remark p. 541 | Comment on suppressing q in the notation for the RM operad of left modules | Keep the full BM fibration as input to the construction. The middle fiber alone does not specify it. |
 | [4.4.3.11](https://www.math.ias.edu/~lurie/papers/HA.pdf#page=585) · remark p. 585 | Only the informal interpretation as an (∞,2)-category | Retain the coCartesian fibration, algebra and bimodule fibers, iterated Segal equivalence and description of the A-to-B fiber. |
@@ -65,7 +65,7 @@ Exclude only the specified words from proof obligations. For example, the biblio
 
 ## B. Lower-priority illustrations
 
-Keep these 44 passages in scope. Schedule a separate proof of an illustration after the results it illustrates, unless a named consumer or review needs it sooner. Continue existing assignments. This scheduling guidance creates no deferrals or exception rows.
+Keep these 44 passages in scope. Schedule a separate proof of an illustration after the results it illustrates, unless a named consumer or review needs it sooner. Continue existing assignments. No further human scope decision is needed for the listed illustrations. They create no deferrals or exception rows. A substantial expansion beyond the described work still follows [Book scope](../automation/workflows/work.md#book-scope).
 
 For example, 1.2.2.5 gives a construction of K-theory that can proceed independently of the classical comparison. In 7.4.2.3 the obstruction and torsor statements take priority over the example from algebraic geometry.
 
@@ -118,6 +118,6 @@ For example, 1.2.2.5 gives a construction of K-theory that can proceed independe
 
 ## Coverage and limits
 
-The [catalog](https://github.com/higher-category-formalization/higher-algebra/tree/main/catalog) lists 2,866 headings. The review examined 1,214 passages across remarks, examples, warnings, variants, questions, conjectures and conventions. It retained the other 1,652 by kind. The two tables contain 88 distinct references outside the existing register. PDF links use file pages.
+The [catalog](https://github.com/higher-category-formalization/higher-algebra/tree/main/catalog) lists 2,866 headings. The review examined 1,214 passages across remarks, examples, warnings, variants, questions, conjectures and conventions. It retained the other 1,652 by kind. The two tables contain 88 distinct references, none of which appeared in the preceding 54-row register. PDF links use file pages.
 
 The review compared the printed passages with catalog citation edges and searched open Track 04 issues and HA pull requests for explicit references. Those checks can miss implicit uses and discussion in comments. Check the live assignment and the needs of its consumers before changing priority. All unlisted passages retain their current treatment.
