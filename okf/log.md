@@ -9,6 +9,8 @@ updated: "2026-12-29"
 
 # Change Log
 
+- 2026-12-29 - Mounted [HA #215](https://github.com/higher-category-formalization/higher-algebra/pull/215) at 947f2300 for comparisons of pullback and pushout families over prescribed boundaries. [Integration checks](https://github.com/higher-category-formalization/higher-algebra/pull/215#issuecomment-8177477213) passed. Verified coverage remains 156 of 2,866.
+
 - 2026-12-29 - Mounted [HTT #2666](https://github.com/higher-category-formalization/higher-topos-theory/pull/2666) at a686e3f8 for [29 exclusions, 11 deferrals and four external premises](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5290#issuecomment-8177140310). Remarks 6.3.5.26 and 6.5.2.15 remain in scope. Proof coverage is unchanged.
 
 - 2026-12-29 - Mounted [HA #211](https://github.com/higher-category-formalization/higher-algebra/pull/211) at 7bbeff83. The [combined checks](https://github.com/higher-category-formalization/higher-algebra/pull/211#issuecomment-8176720232) verified 33 additional items, bringing the total to 156 of 2,866. Five statements remain reviewed only. Four library contributions carry no numbered credit.
