@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 773,
-      "lean_decl_count": 4035,
+      "lean_file_count": 774,
+      "lean_decl_count": 4041,
       "rzk_files": [],
       "lean_files": [
         {
@@ -6169,6 +6169,17 @@
             "IsSuspensionSection.hasFiniteProducts_and_nonempty_preadditive",
             "mul_eq_add",
             "hasSquareMap_swap_neg"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/SuspensionColimits.lean",
+          "decls": [
+            "hasCofiber_of_admitsPushouts",
+            "endpointColimit",
+            "arrowsColimit",
+            "cofiberExtension",
+            "IsSuspensionSection.isColimitDiagram_comp",
+            "IsSuspensionSection.isZero_app"
           ]
         },
         {
