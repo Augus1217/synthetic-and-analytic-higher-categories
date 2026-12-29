@@ -10,7 +10,7 @@ tags:
   - infty-topoi
   - giraud-axioms
   - localization
-updated: "2026-12-21"
+updated: "2026-12-29"
 rzk_refs:
   - external/rzk-formalizations/src/categories/34-descent-of-classifying-maps.rzk.md::is-homotopy-cartesian-classified-family-comparison
   - external/rzk-formalizations/src/categories/34-descent-of-classifying-maps.rzk.md::descend-classified-cocartesian-family
@@ -112,6 +112,8 @@ lean_refs:
 # 03. Presentability & Higher Topos Theory (HTT)
 
 ## Mathematical Scope (Lurie HTT Ch. 5–7)
+
+See the [HTT scope proposal](htt-scope-proposal.md) for the clauses under discussion in [#5290](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5290). Check the [Book register](https://github.com/higher-category-formalization/higher-topos-theory/blob/main/docs/scope-decisions.csv) and live Hub decisions before assigning work.
 
 Target large-scale formalization track for both Analytic Lean (`lean-formalizations` / future `lean-htt`) and Synthetic Rzk (`rzk-formalizations`):
 
