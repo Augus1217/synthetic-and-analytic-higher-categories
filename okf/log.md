@@ -9,6 +9,8 @@ updated: "2026-12-29"
 
 # Change Log
 
+- 2026-12-29 - Mounted [HA #235](https://github.com/higher-category-formalization/higher-algebra/pull/235) at f9e9e56f for the [simplicial category of infinity-operads and its nerve](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5486). [Integration checks](https://github.com/higher-category-formalization/higher-algebra/pull/235#issuecomment-8179305168) verified HA 2.1.4.1, bringing coverage to 157 of 2,866.
+
 - 2026-12-29 - Mounted [HA #228](https://github.com/higher-category-formalization/higher-algebra/pull/228) at b3936dc5 for the [corrected statement of 1.4.2.15](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5466#issuecomment-8177566414). [Integration checks](https://github.com/higher-category-formalization/higher-algebra/pull/228#issuecomment-8177955072) passed. The proof remains open. Verified coverage stays at 156 of 2,866.
 
 - 2026-12-29 - Mounted [HA #215](https://github.com/higher-category-formalization/higher-algebra/pull/215) at 947f2300 for comparisons of pullback and pushout families over prescribed boundaries. [Integration checks](https://github.com/higher-category-formalization/higher-algebra/pull/215#issuecomment-8177477213) passed. Verified coverage remains 156 of 2,866.
