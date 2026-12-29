@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 780,
-      "lean_decl_count": 4110,
+      "lean_file_count": 781,
+      "lean_decl_count": 4118,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5537,6 +5537,19 @@
             "endpoints",
             "cylinder",
             "map_eq"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/ReplacementNerves.lean",
+          "decls": [
+            "compareCounit",
+            "compareUnit",
+            "cofibrantReplacementData",
+            "fibrantReplacementData",
+            "compareCofibrant",
+            "compareFibrant",
+            "replacementQuasicategory",
+            "replaceMap"
           ]
         },
         {
