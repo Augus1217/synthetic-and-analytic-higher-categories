@@ -4,10 +4,12 @@ title: Knowledge Hub Change Log
 description: Chronological log of Organization architecture decisions, submodule pins, HTT/HA blueprint milestones, and open-problem updates.
 tags:
   - log
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Change Log
+
+- 2026-12-29 - Mounted [HA #144](https://github.com/higher-category-formalization/higher-algebra/pull/144) at 096e9593 with 53 verified proofs and 12 reviewed statements awaiting proof. [Source corrections inventory](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4996) records historical evidence without changing coverage.
 
 - 2026-12-28 - Mounted [HTT #2631](https://github.com/higher-category-formalization/higher-topos-theory/pull/2631) at dbf484f3 and [HA #108](https://github.com/higher-category-formalization/higher-algebra/pull/108) at 2463cdb7 for [Book scope decisions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5277). Both exception ledgers start empty. Proof coverage is unchanged.
 
