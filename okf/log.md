@@ -9,6 +9,8 @@ updated: "2026-12-29"
 
 # Change Log
 
+- 2026-12-29 - Mounted [HA #163](https://github.com/higher-category-formalization/higher-algebra/pull/163) at addfa357 with 5 additional verified proofs on operad nerves and the underlying fibration.
+
 - 2026-12-29 - Mounted [HA #160](https://github.com/higher-category-formalization/higher-algebra/pull/160) at bb897523 with 16 additional verified proofs on DG mapping spaces, truncation and operads.
 
 - 2026-12-29 - Mounted [HTT #2633](https://github.com/higher-category-formalization/higher-topos-theory/pull/2633) at 06c75c53 for the coherent right adjoint to shape and its comparison with local systems on the original pro-space (Remark 7.1.6.15, #4352).
