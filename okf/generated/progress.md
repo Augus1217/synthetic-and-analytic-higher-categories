@@ -15,7 +15,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 | Priority | Evidence | Next steps |
 | --- | --- | --- |
 | **[Synthetic mathematics](../blueprint/synthetic-proof-transfer.md)** | State the construction, hypotheses and scope of each result | Select work by its independent mathematical purpose |
-| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580)) | Book ledger, 1,538 proved · 60 reused / 1,730 · 63 refuted at [`2d3d201`](https://github.com/higher-category-formalization/higher-topos-theory/blob/2d3d20143ef0a4d96e1ef4703876114b25dde551/docs/ledger.csv) | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
+| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580)) | Book ledger, 1,544 proved · 60 reused / 1,730 · 63 refuted at [`064ddec`](https://github.com/higher-category-formalization/higher-topos-theory/blob/064ddecad5165e5cecf5df60b9e7412ccdd5be09/docs/ledger.csv) | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
 | **[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29)) | [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/f5018f8e53ab4b7437dcd751af39612a9209682b/catalog) records source items only | Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming. |
 
 ## Paused tracks
@@ -40,13 +40,13 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 ## Higher Topos Theory in Lean
 
-**Proof coverage** `██████████████████▍░` **92.4%** (1,598 / 1,730)
+**Proof coverage** `██████████████████▌░` **92.7%** (1,604 / 1,730)
 
-**HTT source statements assessed** — 1,661 / 1,730 (96.0%) · 63 refuted · 69 unresolved. Refutations count toward assessment only, never proof coverage.
+**HTT source statements assessed** — 1,667 / 1,730 (96.4%) · 63 refuted · 63 unresolved. Refutations count toward assessment only, never proof coverage.
 
 ![HTT proof coverage rises from below and refutations extend down from above](htt.svg)
 
-1,538 proved · 60 reused · 63 refuted · [HTT ledger at `2d3d201`](https://github.com/higher-category-formalization/higher-topos-theory/blob/2d3d20143ef0a4d96e1ef4703876114b25dde551/docs/ledger.csv)
+1,544 proved · 60 reused · 63 refuted · [HTT ledger at `064ddec`](https://github.com/higher-category-formalization/higher-topos-theory/blob/064ddecad5165e5cecf5df60b9e7412ccdd5be09/docs/ledger.csv)
 
 <details>
 <summary>Coverage by chapter and appendix</summary>
@@ -56,12 +56,12 @@ Refuted items have a counterexample to at least one printed claim. A corrected s
 | Scope | Covered | Proved | Reused | Refuted | Assessed | Unresolved |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Chapter 1 | 98/110 (89.1%) | 85 | 13 | 2 | 100 / 110 (90.9%) | 10 |
-| Chapter 2 | 171/177 (96.6%) | 151 | 20 | 2 | 173 / 177 (97.7%) | 4 |
+| Chapter 2 | 172/177 (97.2%) | 152 | 20 | 2 | 174 / 177 (98.3%) | 3 |
 | Chapter 3 | 125/128 (97.7%) | 125 | 0 | 3 | 128 / 128 (100.0%) | 0 |
 | Chapter 4 | 153/162 (94.4%) | 143 | 10 | 4 | 157 / 162 (96.9%) | 5 |
 | Chapter 5 | 406/427 (95.1%) | 396 | 10 | 16 | 422 / 427 (98.8%) | 5 |
-| Chapter 6 | 272/297 (91.6%) | 272 | 0 | 5 | 277 / 297 (93.3%) | 20 |
-| Chapter 7 | 168/203 (82.8%) | 168 | 0 | 10 | 178 / 203 (87.7%) | 25 |
+| Chapter 6 | 273/297 (91.9%) | 273 | 0 | 5 | 278 / 297 (93.6%) | 19 |
+| Chapter 7 | 172/203 (84.7%) | 172 | 0 | 10 | 182 / 203 (89.7%) | 21 |
 | Appendix A | 205/226 (90.7%) | 198 | 7 | 21 | 226 / 226 (100.0%) | 0 |
 
 </details>
