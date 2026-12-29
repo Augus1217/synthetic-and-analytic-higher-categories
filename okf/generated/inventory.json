@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 915,
-      "lean_decl_count": 5356,
+      "lean_file_count": 917,
+      "lean_decl_count": 5365,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1100,6 +1100,12 @@
           "path": "external/higher-algebra/HABook/Ch02/S02/S01/I002.lean",
           "decls": [
             "symmetricMonoidalSubcategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S01/I006.lean",
+          "decls": [
+            "compatibleLocalizations"
           ]
         },
         {
@@ -6118,6 +6124,19 @@
             "isCocartesianFibration_fullSubcategory",
             "isEquivalenceEdge_comp_iff",
             "isCocartesianFibration_essentialImage"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Localization/ProductTests.lean",
+          "decls": [
+            "isEquivalenceEdge_iff_invertedBy_essentialImage",
+            "mapEquiv",
+            "triangle",
+            "diagonalEquiv",
+            "topEquiv",
+            "lift_comp_piLift",
+            "invertsFamilies_iff_oneVariable",
+            "invertsFamilies_iff_units"
           ]
         },
         {
