@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 758,
-      "lean_decl_count": 3947,
+      "lean_file_count": 760,
+      "lean_decl_count": 3967,
       "rzk_files": [],
       "lean_files": [
         {
@@ -937,6 +937,12 @@
           "path": "external/higher-algebra/HABook/Ch02/S01/S03/I007.lean",
           "decls": [
             "operadMonoidalFunctors"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S01/S04/I001.lean",
+          "decls": [
+            "infinityCategoryOfOperads"
           ]
         },
         {
@@ -5739,6 +5745,30 @@
             "isHomLift_projection_iff",
             "isStronglyCocartesian_toSingle",
             "isInfinityOperad_nerveMap_projection"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/OperadEnrichment.lean",
+          "decls": [
+            "SmallOperad",
+            "toOver",
+            "algebras",
+            "mappingSpace",
+            "ambientHom",
+            "sectionIso",
+            "inclusion",
+            "isOperadMap_vertex",
+            "liftMappingSpace",
+            "lift_inclusion",
+            "kanComplex_unit",
+            "kanComplex_tensor",
+            "identity",
+            "composition",
+            "identity_inclusion",
+            "composition_inclusion",
+            "enrichment",
+            "nerve",
+            "quasicategory_nerve"
           ]
         },
         {
