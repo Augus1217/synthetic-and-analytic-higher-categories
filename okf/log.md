@@ -9,6 +9,8 @@ updated: "2026-12-29"
 
 # Change Log
 
+- 2026-12-29 - Mounted [HA #207](https://github.com/higher-category-formalization/higher-algebra/pull/207) at 1fa71155 for partial HTT reuse and [HTT #2639](https://github.com/higher-category-formalization/higher-topos-theory/pull/2639) with [#2664](https://github.com/higher-category-formalization/higher-topos-theory/pull/2664) at 1842cbbd. A.3.1.10 is proved under the [accepted tensor correction](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2938#issuecomment-8172117398). The proof comparison register carries no proof credit.
+
 - 2026-12-29 - Mounted [HA #203](https://github.com/higher-category-formalization/higher-algebra/pull/203) at 6f671472 for the [Track 04 scope decision](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-8175397325). The 49 exclusions and five deferrals leave proof coverage unchanged.
 
 - 2026-12-29 - Mounted [HA #163](https://github.com/higher-category-formalization/higher-algebra/pull/163) at addfa357 with 5 additional verified proofs on operad nerves and the underlying fibration.
