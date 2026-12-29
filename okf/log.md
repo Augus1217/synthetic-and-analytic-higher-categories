@@ -8,6 +8,8 @@ updated: "2026-12-29"
 ---
 
 # Change Log
+- 2026-12-29 - Mounted [HA #270](https://github.com/higher-category-formalization/higher-algebra/pull/270) at 00d39144. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/270#issuecomment-8186731964) covered the full inclusion of bounded injective complexes in Remark 1.3.5.10. Numbered coverage is unchanged.
+
 - 2026-12-29 - Mounted [HTT #2718](https://github.com/higher-category-formalization/higher-topos-theory/pull/2718) at 064ddeca. [Verification](https://github.com/higher-category-formalization/higher-topos-theory/pull/2718#issuecomment-8185385300) covered thirteen contributions. Six numbered items advanced. Warning 7.2.2.31 remains open.
 
 - 2026-12-29 - Mounted [HA #265](https://github.com/higher-category-formalization/higher-algebra/pull/265) at f5018f8e. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/265#issuecomment-8185854291) passed for the HA library proof of the translation contraction in Lemma 1.3.4.12. No change to numbered coverage.

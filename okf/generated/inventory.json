@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 775,
-      "lean_decl_count": 4075,
+      "lean_file_count": 776,
+      "lean_decl_count": 4101,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4445,6 +4445,37 @@
             "IsComplex.of_areHomotopic",
             "square_along",
             "IsComplex.reindex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/GrothendieckAbelian/BoundedInjectiveNerve.lean",
+          "decls": [
+            "Inj",
+            "Plus",
+            "underlying",
+            "fibrant",
+            "vanish",
+            "underlying_injective",
+            "underlying_bounded",
+            "underlying_fibrant",
+            "underlying_inj",
+            "decorate",
+            "ambient",
+            "forgetSimplex",
+            "forgetSimplex_inj",
+            "cast_id",
+            "forgetNerve",
+            "forget_mem",
+            "fibrant_bounded_of_lift",
+            "simplex_lift",
+            "full_range",
+            "inclusion_inj",
+            "comparison_iso",
+            "families",
+            "entry_family",
+            "differential_family",
+            "composition_family",
+            "identity_family"
           ]
         },
         {
