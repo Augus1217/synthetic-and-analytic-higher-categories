@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 917,
-      "lean_decl_count": 5365,
+      "lean_file_count": 918,
+      "lean_decl_count": 5375,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4671,6 +4671,21 @@
             "gammaι_map_π",
             "gamma",
             "nonempty_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/ConstantFinal.lean",
+          "decls": [
+            "contractible_iff_cylinder",
+            "rlp_source",
+            "isWeaklyContractible_from_const",
+            "const_value",
+            "isFinal_const",
+            "rlp_full",
+            "zero_in_full",
+            "reduced_const",
+            "isZero_const_reduced",
+            "isZero_const_reducedExcisive"
           ]
         },
         {

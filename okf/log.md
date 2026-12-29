@@ -8,6 +8,7 @@ updated: "2026-12-29"
 ---
 
 # Change Log
+- 2026-12-29 - Mounted [HA #365](https://github.com/higher-category-formalization/higher-algebra/pull/365) at 18dac432. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/365#issuecomment-8197210531) covered the constant-final zero witnesses for reduced and reduced excisive functors in [#5440](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5440). No numbered items changed.
 - 2026-12-29 - Mounted [HA #362](https://github.com/higher-category-formalization/higher-algebra/pull/362) at 355c92c4. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/362#issuecomment-8196261373) covered the tensor compatibility criteria for localizations in Definition 2.2.1.6.
 - 2026-12-29 - Mounted [HA #357](https://github.com/higher-category-formalization/higher-algebra/pull/357) at 30a32d43. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/357#issuecomment-8195273840) covered Example 2.1.2.18, the product criterion for symmetric monoidal categories.
 - 2026-12-29 - Mounted [HA #339](https://github.com/higher-category-formalization/higher-algebra/pull/339) at 1ef48e52. [Verification](https://github.com/higher-category-formalization/higher-algebra/pull/339#issuecomment-8194226499) covered the one-vertex test for preservation of final vertices in [#5206](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5206). No numbered items changed.
