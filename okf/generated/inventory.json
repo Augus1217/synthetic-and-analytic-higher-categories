@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 578,
-      "lean_decl_count": 2378,
+      "lean_file_count": 596,
+      "lean_decl_count": 2516,
       "rzk_files": [],
       "lean_files": [
         {
@@ -643,9 +643,33 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch02/S01/S01/I023.lean",
+          "decls": [
+            "operadicNerve"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S01/S01/I024.lean",
+          "decls": [
+            "operadicNerveProjection"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S01/S01/I025.lean",
+          "decls": [
+            "operadicNerveFiber"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S01/S01/I026.lean",
           "decls": [
             "fibrantSimplicialColoredOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S01/S01/I027.lean",
+          "decls": [
+            "operadicNerveInfinityOperad"
           ]
         },
         {
@@ -700,6 +724,12 @@
           "path": "external/higher-algebra/HABook/Ch02/S01/S02/I014.lean",
           "decls": [
             "operadCocartesianIsFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S01/S02/I017.lean",
+          "decls": [
+            "monoidalUnderlyingFibration"
           ]
         },
         {
@@ -2372,6 +2402,59 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/ColoredOperad/Simplicial/InfinityOperad.lean",
+          "decls": [
+            "map_lift",
+            "isDegreewiseCocartesian_lift",
+            "isDegreewiseCocartesian_toSingle",
+            "isDegreewiseProduct_toSingle",
+            "IsFibrant.quasicategory_operadicNerve",
+            "IsFibrant.isInfinityOperad_operadicNerveProjection"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ColoredOperad/Simplicial/Nerve.lean",
+          "decls": [
+            "operators",
+            "forget",
+            "operadicNerve",
+            "operadicNerveProjection",
+            "operadicNerveProjection_app_one",
+            "eq_operadicNerveProjection_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ColoredOperad/Simplicial/NerveFiber.lean",
+          "decls": [
+            "Underlying",
+            "Underlying.Hom",
+            "inclusionHom",
+            "inclusion",
+            "inclusion_obj_injective",
+            "inclusion_map_injective",
+            "exists_inclusion_eq",
+            "isPullback_inclusion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ColoredOperad/Simplicial/NerveMap.lean",
+          "decls": [
+            "Hom",
+            "id",
+            "comp",
+            "map_degree_one",
+            "mk_eq",
+            "operatorsMapObj",
+            "operatorsMapHom",
+            "operatorsMap",
+            "operatorsMap_id",
+            "operatorsMap_comp",
+            "nerveMap",
+            "nerveMap_id",
+            "nerveMap_comp"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/ColoredOperad/Simplicial/Operators.lean",
           "decls": [
             "Operators",
@@ -3224,6 +3307,12 @@
             "isIso_postcompose_iff_hasSimplicialHomotopyInverse_fiberSquareTop",
             "isIso_postcompose_of_isCartesianEdge",
             "isIso_postcompose_of_isCartesianEdge_of_isInitial"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Fibrations/ClassifierBaseChange.lean",
+          "decls": [
+            "classifierValue_of_isPullback"
           ]
         },
         {
@@ -4317,6 +4406,13 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/SimplicialNerveCriterion.lean",
+          "decls": [
+            "toNerve_app_eq_iff",
+            "isInfinityOperad_toNerve"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operads/CocartesianLifts.lean",
           "decls": [
             "isCocartesianEdge_comp",
@@ -4923,6 +5019,138 @@
           "path": "external/higher-algebra/HigherAlgebra/SimplicialAbelian/NormalizedSimplices.lean",
           "decls": [
             "normalizedMooreComplex_map_surjective_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/NerveCocartesian.lean",
+          "decls": [
+            "fibration_to_const",
+            "homIso",
+            "kanComplex_hom",
+            "fibration_to_hom",
+            "comp",
+            "constSimplex",
+            "IsDegreewiseCocartesian",
+            "isPullback_of_isDegreewiseCocartesian",
+            "isCocartesianEdge_toNerve",
+            "edgeMap",
+            "edgeOver_toNerve_iff",
+            "isCocartesianLift_toNerve"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/NerveInjective.lean",
+          "decls": [
+            "map_app_heq",
+            "exists_comp_eq",
+            "map_app_heq_of_eq",
+            "injective_map_app",
+            "exists_map_app_eq"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/NerveLowSimplices.lean",
+          "decls": [
+            "path",
+            "step",
+            "obj",
+            "arrow",
+            "filler",
+            "Th",
+            "cmp",
+            "idn",
+            "id_cmp",
+            "cmp_id",
+            "map_idn",
+            "map_cmp",
+            "map_const_zero",
+            "pt",
+            "eq_of_forall_not_lt",
+            "eq_idn",
+            "le_of_simplex",
+            "characteristicMap",
+            "notMem_source_step",
+            "mem_target_step",
+            "map_characteristicMap",
+            "characteristicMap_eq",
+            "map_idn_eq",
+            "map_cmp_eq",
+            "map_app_eq_arrow",
+            "map_app_eq_filler",
+            "δ_zero_filler",
+            "δ_one_filler",
+            "ext_of_lt",
+            "map_heq",
+            "ext_zero",
+            "ext_one",
+            "ext_two",
+            "fromEmpty",
+            "triangleMap",
+            "triangleMap_self",
+            "triangleMap_cmp",
+            "triangle",
+            "triangle_filler",
+            "exists_triangle",
+            "exists_edge",
+            "exists_vertex",
+            "bijective_vertex",
+            "sigma_heq₂",
+            "sigma_heq₃",
+            "bijective_edge",
+            "injective_triangle",
+            "mem_range_triangle_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/NerveMappingSpaceProduct.lean",
+          "decls": [
+            "IsDegreewiseProduct",
+            "homOver",
+            "mem_homOver",
+            "homOver_edge",
+            "postcompose_app",
+            "baseMap_comp",
+            "mk₁_comp_congr",
+            "homOverPostcompose",
+            "homOverPostcompose_ι",
+            "homOverPostcompose_app",
+            "isIso_piLift_homOverPostcompose",
+            "exists_homOver_mappingSpaceOver",
+            "isMappingSpaceProduct_toNerve"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/NerveMappingSpaces.lean",
+          "decls": [
+            "nonempty_homotopy_of_map_eq",
+            "homToMappingSpace",
+            "hasSimplicialHomotopyInverse_homToMappingSpace",
+            "map_homToMappingSpace_comp",
+            "nonempty_homotopy_homToMappingSpace_postcompose",
+            "rightMappingSpaceVertexEquiv_homToMappingSpace",
+            "coherentNerveEdgePoint_eq",
+            "exists_coherentNerveEdgeEquiv_eq"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/NerveToOrdinary.lean",
+          "decls": [
+            "nerve_hom_ext_of_edges",
+            "baseObj",
+            "baseMap",
+            "baseMap_map",
+            "toNerve",
+            "toNerve_app_one",
+            "eq_toNerve_iff",
+            "toNerve_app_yonedaEquiv"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialSet/FullSubcomplexEquivalence.lean",
+          "decls": [
+            "exists_fullSubcategory_hasSimplicialHomotopyInverse",
+            "isIso_piLift",
+            "hasSimplicialHomotopyInverse_of_square"
           ]
         },
         {
