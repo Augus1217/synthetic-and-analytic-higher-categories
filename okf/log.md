@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted [HA #490](https://github.com/higher-category-formalization/higher-algebra/pull/490) at `80d90bc5` with the verified forgetful equivalence for spectrum objects (1.4.2.18) and the reviewed statement on shifted sphere evaluation (1.4.2.20). [Exact integration verification](https://github.com/higher-category-formalization/higher-algebra/pull/490#issuecomment-8227473840).
+
 - 2026-12-30 - Mounted [HA #488](https://github.com/higher-category-formalization/higher-algebra/pull/488) at `da92914` with five reviewed statements and three unital-operad library providers. [Exact integration verification](https://github.com/higher-category-formalization/higher-algebra/pull/488#issuecomment-8227210761).
 
 - 2026-12-30 - Mounted [HA #487](https://github.com/higher-category-formalization/higher-algebra/pull/487) at `caa70dea` with six proofs of the skeletal realization comparison and spectral sequences of filtered objects. [Exact integration verification](https://github.com/higher-category-formalization/higher-algebra/pull/487#issuecomment-8226965346).
