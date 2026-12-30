@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted HA ef343f54 ([HA #520](https://github.com/higher-category-formalization/higher-algebra/pull/520), inputs #361, #363 and #364), adding the reviewed statement and pointed Yoneda, locality and restriction library for HA 1.4.2.26. The numbered proof remains open. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/520#issuecomment-8232013020) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5739#issuecomment-8231951210)
+
 - 2026-12-30 - Mounted HTT 5c0b910a ([Book #2747](https://github.com/higher-category-formalization/higher-topos-theory/pull/2747), input #2744), consolidating the Kan core truncation comparison through the pinned Shared equivalence. The public API and ledger dispositions are unchanged. [Exact gate](https://github.com/higher-category-formalization/higher-topos-theory/pull/2747#issuecomment-8231957365) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5652#issuecomment-8231731851)
 
 - 2026-12-30 - Mounted HA 6e668171 ([HA #519](https://github.com/higher-category-formalization/higher-algebra/pull/519), input #516), verifying the bifunctor category and unique tensor-product precomposition comparison in HA 2.2.5.3. HA has 281 reviewed statements including 252 verified proofs. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/519#issuecomment-8231748479) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5913#issuecomment-8231669212)
