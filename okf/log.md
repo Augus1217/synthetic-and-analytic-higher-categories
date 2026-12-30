@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted HTT 5c0b910a ([Book #2747](https://github.com/higher-category-formalization/higher-topos-theory/pull/2747), input #2744), consolidating the Kan core truncation comparison through the pinned Shared equivalence. The public API and ledger dispositions are unchanged. [Exact gate](https://github.com/higher-category-formalization/higher-topos-theory/pull/2747#issuecomment-8231957365) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5652#issuecomment-8231731851)
+
 - 2026-12-30 - Mounted HA 6e668171 ([HA #519](https://github.com/higher-category-formalization/higher-algebra/pull/519), input #516), verifying the bifunctor category and unique tensor-product precomposition comparison in HA 2.2.5.3. HA has 281 reviewed statements including 252 verified proofs. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/519#issuecomment-8231748479) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5913#issuecomment-8231669212)
 
 - 2026-12-30 - Mounted HA 22456e97 ([HA #518](https://github.com/higher-category-formalization/higher-algebra/pull/518), input #505), verifying that an operad is pointed if and only if it is unital (HA 2.3.1.4). HA has 281 reviewed statements including 251 verified proofs. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/518#issuecomment-8231340320) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5901#issuecomment-8231305224)
