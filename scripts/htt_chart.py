@@ -117,8 +117,8 @@ def render_resolution(rows, *, title="Higher Topos Theory ledger resolution", wi
     outside = boundary((row.refuted + row.excluded) / row.total for row in plotted)
     resolved = boundary(row.resolved / row.total for row in plotted)
     svg.append(
-        "<desc>The upper line shows the share of ledger entries with a proof, reuse, refutation "
-        "or a decision that the item is out of scope. Refutations and out-of-scope items form the bottom bands. "
+        "<desc>The upper line shows the share of ledger entries marked proved, reused, refuted or excluded. "
+        "Refutations and out-of-scope items form the bottom bands. "
         "The blue band shows Lean proof coverage. The space above the line shows open items.</desc>"
     )
     for lower, upper, fill in (

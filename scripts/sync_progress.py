@@ -266,11 +266,12 @@ def main():
         outcomes += " · " + " · ".join(f"{book_total[k]:,} {k}" for k in OPEN_STATUSES if book_total[k])
     notes = [
         "<details>", "<summary>How ledger resolution is counted</summary>", "",
-        "Each item counts once when it is proved, reused, refuted or approved as out of scope. "
-        "An exclusion must apply to the entire item. Lean proof coverage counts proofs and reuse.", "",
+        "Ledger resolution counts proved, reused, refuted and excluded items. "
+        "An item is excluded when scope decisions cover all remaining work. "
+        "Lean proof coverage counts proofs and reuse.", "",
     ]
     if latest.excluded:
-        notes += [f"Entries recorded as out of scope — {latest.excluded:,}.", ""]
+        notes += [f"Out of scope — {latest.excluded:,} items.", ""]
     notes += [scope_summary(book_total, scoped, kinds, ledger_url.removesuffix(LEDGER) + SCOPE),
               "", "</details>", ""]
     chart_alt = "HTT ledger resolution over time with separate bands for Lean proof coverage and other resolved items"
