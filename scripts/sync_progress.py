@@ -8,6 +8,7 @@ import subprocess
 from collections import Counter, defaultdict
 from pathlib import Path
 
+import ha_chart
 import htt_chart
 import shared_books
 import issue_progress
@@ -49,7 +50,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 
 **[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** (#29)
 
-- **Evidence** — [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/{ha}/catalog) records source items only
+- **Evidence** — [Statement reviews and verified proofs](#higher-algebra-in-lean) · [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/{ha}/catalog)
 - **Next steps** — Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming."""
 
 DTT = "https://github.com/higher-category-formalization/directed-type-theory/tree"
@@ -234,6 +235,7 @@ def main():
         raise SystemExit("Latest HTT history point differs from pinned ledger.")
     shared_lines, shared_charts, shared_rows, window = shared_books.dashboard(
         pins["lean-formalizations"], history)
+    ha_lines, shared_charts["ha.svg"] = ha_chart.dashboard(pins["higher-algebra"])
     chart = htt_chart.render(history, window=window)
     total = sum(book_total.values())
     counts = f"{book_total['proved']:,} proved · {book_total['reused']:,} reused / {total:,} · {book_total['refuted']:,} refuted"
@@ -310,6 +312,7 @@ def main():
         *(chapter_row(key, counts) for key, counts in chapters.items()),
     ]
     lines += ["", "</details>", ""]
+    lines += ha_lines
     lines += shared_lines
     lines += issue_progress.render(snapshot)
     lines += rzk_evidence(pins)
