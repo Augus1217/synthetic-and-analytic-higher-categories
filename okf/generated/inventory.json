@@ -198916,8 +198916,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1625,
-      "lean_decl_count": 17585,
+      "lean_file_count": 1627,
+      "lean_decl_count": 17597,
       "rzk_files": [],
       "lean_files": [
         {
@@ -221817,6 +221817,15 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentableEquivalenceWhiskering.lean",
+          "decls": [
+            "precomposition_vertex",
+            "precomposition_isoClass_eq",
+            "categoricalEquivalences_precomposition",
+            "categoricalEquivalences_functorSpaceMap"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentableInitial.lean",
           "decls": [
             "terminal",
@@ -224581,6 +224590,19 @@
           "decls": [
             "moves",
             "iso"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/Regression/RepresentableEquivalenceWhiskering.lean",
+          "decls": [
+            "X",
+            "Y",
+            "f",
+            "K",
+            "projection_equivalence",
+            "projection_not_iso",
+            "moving_precomposition",
+            "moving_both_variables"
           ]
         },
         {

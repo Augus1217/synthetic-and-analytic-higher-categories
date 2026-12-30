@@ -11,6 +11,8 @@ updated: "2026-12-30"
 
 [Earlier entries](#archive) · [Formalization progress](generated/progress.md) · [OKF index](index.md)
 
+- 2026-12-30 - Mounted [Shared Lean #1115](https://github.com/higher-category-formalization/lean-formalizations/pull/1115) at 70b33152. RV 1.4.8 proves a categorical equivalence of the actual functor spaces induced by equivalences in both variables. [Independent verification](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4637#issuecomment-8211439783).
+
 - 2026-12-30 - Mounted [HTT #2734](https://github.com/higher-category-formalization/higher-topos-theory/pull/2734) at 385a0330. HTT 6.3.5.21 proves left exactness and preservation of the indicated larger-universe small colimits by restriction. HTT 6.3.5.24 applies that comparison to universality of the indicated colimit legs. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5347#issuecomment-8211162965).
 
 - 2026-12-30 - Mounted [Core #287](https://github.com/higher-category-formalization/rzk-lean-core/pull/287) at b97a7bf3. The two checked Yoneda applications in the supplied bisimplicial displays agree with evaluation of the single dependent product at the specified identity and commute with restriction. [Verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5740#issuecomment-8196277758).
