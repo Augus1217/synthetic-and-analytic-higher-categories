@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted HA 72a7cd67 ([HA #521](https://github.com/higher-category-formalization/higher-algebra/pull/521), input #517), verifying the pointed operad tensor square in HA 2.3.1.6. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/521#issuecomment-8232380339) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5908#issuecomment-8232345829)
+
 - 2026-12-30 - Mounted HA ef343f54 ([HA #520](https://github.com/higher-category-formalization/higher-algebra/pull/520), inputs #361, #363 and #364), adding the reviewed statement and pointed Yoneda, locality and restriction library for HA 1.4.2.26. The numbered proof remains open. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/520#issuecomment-8232013020) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5739#issuecomment-8231951210)
 
 - 2026-12-30 - Mounted HTT 5c0b910a ([Book #2747](https://github.com/higher-category-formalization/higher-topos-theory/pull/2747), input #2744), consolidating the Kan core truncation comparison through the pinned Shared equivalence. The public API and ledger dispositions are unchanged. [Exact gate](https://github.com/higher-category-formalization/higher-topos-theory/pull/2747#issuecomment-8231957365) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5652#issuecomment-8231731851)
