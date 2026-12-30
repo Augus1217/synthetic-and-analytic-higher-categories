@@ -198020,8 +198020,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1617,
-      "lean_decl_count": 17527,
+      "lean_file_count": 1620,
+      "lean_decl_count": 17564,
       "rzk_files": [],
       "lean_files": [
         {
@@ -216233,6 +216233,52 @@
           "decls": []
         },
         {
+          "path": "external/lean-formalizations/RiehlVerity/CategoryTheory/FibrantSlice.lean",
+          "decls": [
+            "Slice",
+            "domain",
+            "createsConnected",
+            "TowerSteps",
+            "TowerAxiom",
+            "towerHasLimit",
+            "towerProjection",
+            "createsTower",
+            "towerProjectionSlice",
+            "towerAxiomSlice",
+            "fibrationTowerSlice",
+            "trivialFibrationTowerSlice",
+            "productMap",
+            "diagonal",
+            "productMap_mem",
+            "productObject",
+            "productLeg",
+            "fanLift",
+            "fanLift_leg",
+            "fanLimit",
+            "hasProduct",
+            "hasProductsOfShape",
+            "hasProducts",
+            "productPullback",
+            "productMap_lifted",
+            "lifted_isStableUnderProductsOfShape",
+            "ambientPullback",
+            "createsPullback",
+            "hasPullbacks",
+            "isStableUnderBaseChange",
+            "toTerminal",
+            "pathObjects",
+            "FibrantObjectAxioms",
+            "FibrantObjectAxioms.slice"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/CategoryTheory/FibrantSliceBaseChange.lean",
+          "decls": [
+            "FibrantObjectAxioms.pullback_map_weakEquivalence",
+            "FibrantObjectAxioms.pullback_weakEquivalence_of_isPullback"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/RiehlVerity/CategoryTheory/GenericBrownPathFactorization.lean",
           "decls": [
             "PathFactorization",
@@ -216256,6 +216302,12 @@
             "negativeFibrationProjection",
             "trivialRetractionForCollapse",
             "collapseFromPathObjects"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/CategoryTheory/KenBrownFibrantObjects.lean",
+          "decls": [
+            "map_weakEquivalence_of_map_trivialFibration"
           ]
         },
         {
