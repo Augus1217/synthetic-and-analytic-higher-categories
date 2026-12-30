@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1358,
-      "lean_decl_count": 8605,
+      "lean_file_count": 1364,
+      "lean_decl_count": 8647,
       "rzk_files": [],
       "lean_files": [
         {
@@ -8708,6 +8708,28 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/EnrichedRightAdjoint.lean",
+          "decls": [
+            "tensorObj",
+            "tensorMap",
+            "tensorMap_comp",
+            "diag_natural",
+            "transpose",
+            "transpose_apply",
+            "mapFamily",
+            "transpose_mapFamily",
+            "transpose_precomp",
+            "mapFamily_param",
+            "mapFamily_const",
+            "mapFamily_comp",
+            "family_map",
+            "map_hom",
+            "hom_formula",
+            "hom_isIso",
+            "mate_family"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/EquivalenceMarking.lean",
           "decls": [
             "isEquivalenceEdge_iff_nonempty_invStruct",
@@ -8783,6 +8805,10 @@
             "leftMarkedAnodyneOver_tensor",
             "leftMarkedAnodyneOver_le_cofibrations"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/LiftAdjunction.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/LocalFibrations.lean",
@@ -8923,6 +8949,50 @@
             "tensorFamily_comp_mappingSpaceIso_inv",
             "isIso_curry_tensorFamily"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/TensorStrength.lean",
+          "decls": [
+            "param",
+            "flipLast",
+            "comparison",
+            "comparison_eq",
+            "comparison_proj",
+            "comparisonOver",
+            "comparison_map",
+            "comparison_param",
+            "comparison_natural",
+            "comparison_diag"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/BifibrantNerve.lean",
+          "decls": [
+            "catC",
+            "nerveToComponents",
+            "nerveToComponents_obj",
+            "shrink",
+            "tensors",
+            "component_faithful",
+            "component_full"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/DerivedAdjunction.lean",
+          "decls": [
+            "cat",
+            "universal",
+            "point",
+            "point_precomp",
+            "replacement",
+            "kan",
+            "unitAt",
+            "unitAt_weak"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/DerivedImage.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HigherAlgebra/ModelCategory/HomotopyPullbackSymmetry.lean",
