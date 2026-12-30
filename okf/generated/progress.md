@@ -24,7 +24,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 
 **[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29))
 
-- **Evidence** — [Statement reviews and verified proofs](#higher-algebra-in-lean) · [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/0b08fc0875f395eaf35a2f07a289e5a2db2bcb41/catalog)
+- **Evidence** — [Statement reviews and verified proofs](#higher-algebra-in-lean) · [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/4c9270c74524b17089b7393a792aa7206d8a7c6b/catalog)
 - **Next steps** — Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming.
 
 ## Paused tracks
@@ -93,9 +93,9 @@ Refuted items have a counterexample to at least one printed claim. A corrected s
 
 ![Higher Algebra statement reviews and verified proofs over time](ha.svg)
 
-Of [2,866 catalog items](https://github.com/higher-category-formalization/higher-algebra/tree/0b08fc0875f395eaf35a2f07a289e5a2db2bcb41/catalog/items.csv), **266** (9.28%) have reviewed statements, including **207** (7.22%) with verified proofs.
+Of [2,866 catalog items](https://github.com/higher-category-formalization/higher-algebra/tree/4c9270c74524b17089b7393a792aa7206d8a7c6b/catalog/items.csv), **266** (9.28%) have reviewed statements, including **209** (7.29%) with verified proofs.
 
-[Item metadata at `0b08fc0`](https://github.com/higher-category-formalization/higher-algebra/tree/0b08fc0875f395eaf35a2f07a289e5a2db2bcb41/metadata) · Reviewed includes `reviewed`, `linked` and `verified`. Only `verified` counts toward proof coverage.
+[Item metadata at `4c9270c`](https://github.com/higher-category-formalization/higher-algebra/tree/4c9270c74524b17089b7393a792aa7206d8a7c6b/metadata) · Reviewed includes `reviewed`, `linked` and `verified`. Only `verified` counts toward proof coverage.
 
 ## Riehl–Verity and Cisinski in Lean
 
