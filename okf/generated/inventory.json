@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1435,
-      "lean_decl_count": 9213,
+      "lean_file_count": 1437,
+      "lean_decl_count": 9269,
       "rzk_files": [],
       "lean_files": [
         {
@@ -9960,6 +9960,52 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/CoproductDiagramFibers.lean",
+          "decls": [
+            "Input",
+            "inputObject",
+            "inputFunctor",
+            "inputFunctor_bijective",
+            "inputFunctor_map_base",
+            "inputFunctor_objects_eq",
+            "exists_chosenInputFiberIso",
+            "chosenInputFiberIso",
+            "inputPoint",
+            "constantBase",
+            "parameter",
+            "parameter_isPullback",
+            "parameterIso",
+            "parameterIso_hom_fst",
+            "parameterIso_hom_snd",
+            "tensorPointIso",
+            "chosenInputLeg",
+            "chosenInputVertex",
+            "chosenInputVertex_obj",
+            "chosenInputLeg_ι",
+            "chosenInputCofan",
+            "chosenInputCofanIsColimit",
+            "parameterLeg",
+            "parameterLeg_fst",
+            "parameterLeg_snd",
+            "parameterCofanIsColimit",
+            "parameterMap",
+            "parameterLeg_restrict",
+            "Fiber",
+            "fiberOverEquiv",
+            "fiberDiagramEquiv",
+            "fiberDiagramEquiv_precomp",
+            "fiberProjection",
+            "fiberInput",
+            "fiberInput_fst",
+            "fiberInput_snd",
+            "fiberProjection_eq_evaluation",
+            "fiberProjection_comp",
+            "fiberProductIsLimit",
+            "fiberIsoProduct",
+            "fiberIsoProduct_hom_π"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/CoproductDiagrams.lean",
           "decls": [
             "ChosenInput",
@@ -10202,6 +10248,26 @@
             "mapsOnto_of_comp_ρ",
             "isInfinityOperad_nerveMap_forget",
             "isOperadMap_nerveMap_unmark"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/MonoidObjects.lean",
+          "decls": [
+            "IsOperadMonoid",
+            "isOperadMonoid_iff_projections",
+            "IsOperadMonoid.comp",
+            "IsOperadMonoid.postcomp",
+            "IsOperadMonoid.product",
+            "IsOperadMonoid.exists_product",
+            "IsOperadMonoid.isFinal",
+            "isOperadMonoid_comm_iff",
+            "operadMonoidProperty",
+            "operadMonoidSubcomplex",
+            "mem_operadMonoidSubcomplex_zero",
+            "mem_operadMonoidSubcomplex",
+            "isOperadMonoid_iff_mem",
+            "restrictOperadMonoids",
+            "restrictOperadMonoids_ι"
           ]
         },
         {
