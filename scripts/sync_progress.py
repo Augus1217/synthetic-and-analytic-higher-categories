@@ -24,6 +24,8 @@ SNAPSHOT = OUT.with_name("issue-progress.json")
 README = ROOT / "README.md"
 README_START = "<!-- formalization-progress:start -->"
 README_END = "<!-- formalization-progress:end -->"
+RESOLVED = ("proved", "reused", "refuted", "excluded")
+OPEN_STATUSES = ("planned", "blocked", "deferred", "external")
 
 TRACKS = (
     "00-foundations-and-models",
@@ -175,16 +177,13 @@ def hub_pins():
     return pins
 
 
-def disposition(counts):
-    total = sum(counts.values())
-    assessed = counts["proved"] + counts["reused"] + counts["refuted"]
-    return f"{assessed:,} / {total:,} ({assessed / total:.1%})", total - assessed
+def resolved_count(counts):
+    return sum(counts[status] for status in RESOLVED)
 
 
 def scope_breakdown(rows, decisions):
     """Count unresolved references once even if several clauses have decisions."""
-    unresolved = {row["ref"] for row in rows
-                  if row["status"] not in {"proved", "reused", "refuted"}}
+    unresolved = {row["ref"] for row in rows if row["status"] not in RESOLVED}
     scoped = defaultdict(set)
     for row in decisions:
         if row["edition"] == "April 2017" and row["ref"] in unresolved:
@@ -194,28 +193,30 @@ def scope_breakdown(rows, decisions):
     return chapters, kinds
 
 
-def scope_summary(total, remaining, scoped, kinds, url):
-    recorded = total - remaining + scoped
+def scope_summary(counts, scoped, kinds, url):
+    register = f"The [scope register]({url})"
+    if not scoped:
+        return register + " records decisions on individual clauses."
+    remaining = sum(counts.values()) - resolved_count(counts)
+    span = f"all {remaining:,}" if scoped == remaining else f"{scoped:,} of the {remaining:,}"
     return (
-        f"**HTT ledger** — {recorded:,} / {total:,} ({recorded / total:.1%}) entries have "
-        f"a proof, reuse, refutation or [scope decision]({url}). "
-        f"The {remaining:,} unresolved entries include {remaining - scoped:,} without a scope decision "
-        f"and {scoped:,} with decisions on specific clauses "
-        f"({kinds['excluded']} excluded · {kinds['deferred']} deferred · {kinds['external']} external). "
-        "Decisions can overlap and leave other clauses open. They grant no proof credit."
+        f"{register} has clause decisions for {span} open items "
+        f"({kinds['excluded']:,} clause exclusions · {kinds['deferred']:,} deferrals "
+        f"· {kinds['external']:,} external inputs). Each decision applies to its specified clause."
     )
 
 
 def chapter_row(key, counts, scoped=0):
     label = f"Chapter {key}" if key.isdigit() else f"Appendix {key}"
-    assessed, remaining = disposition(counts)
-    detail = f" ({scoped} with scope decisions, {remaining - scoped} without)" if scoped else ""
     done = counts["proved"] + counts["reused"]
     total = sum(counts.values())
+    resolved = resolved_count(counts)
+    detail = f" ({scoped} with clause decisions)" if scoped else ""
+    exclusions = f" · {counts['excluded']} excluded" if counts["excluded"] else ""
     return (
         f"| {label} | **{done}/{total} ({done / total:.1%}) covered** · {counts['proved']} proved"
-        f" · {counts['reused']} reused<br>{assessed} assessed · {counts['refuted']} refuted"
-        f" · {remaining} unresolved{detail} |"
+        f" · {counts['reused']} reused<br>{resolved}/{total} ({htt_chart.resolution_percent(resolved, total)})"
+        f" resolved · {counts['refuted']} refuted{exclusions} · {total - resolved} open{detail} |"
     )
 
 
@@ -257,36 +258,44 @@ def main():
         "https://github.com/higher-category-formalization/higher-topos-theory/"
         f"blob/{revision}/{LEDGER}"
     )
+    total = sum(book_total.values())
     covered = book_total["proved"] + book_total["reused"]
-    history = htt_chart.revision_counts(
-        git_book, revision, LEDGER, with_refutations=True, scope_decisions=SCOPE)
-    if history[-1][1:] != (book_total["proved"], covered, sum(book_total.values()),
-                           book_total["refuted"], sum(scoped.values())):
+    history = htt_chart.revision_counts(git_book, revision, LEDGER, with_resolution=True)
+    if history[-1][1:] != (book_total["proved"], covered, total, book_total["refuted"], book_total["excluded"]):
         raise SystemExit("Latest HTT history point differs from pinned ledger.")
     shared_lines, shared_charts, shared_rows, window = shared_books.dashboard(
         pins["lean-formalizations"], history)
     ha_lines, shared_charts["ha.svg"] = ha_chart.dashboard(pins["higher-algebra"])
-    chart = htt_chart.render(
-        history, window=window,
-        caption="Each point marks a ledger or scope-decision revision at its commit time.")
-    total = sum(book_total.values())
+    chart = htt_chart.render_resolution(history, window=window)
     counts = f"{book_total['proved']:,} proved · {book_total['reused']:,} reused / {total:,} · {book_total['refuted']:,} refuted"
     pin = f"at [`{revision[:7]}`]({ledger_url})"
     page = "okf/generated/progress.md"
-    assessed, remaining = disposition(book_total)
-    assessment = (f"**HTT source statements assessed** — {assessed} · "
-                  f"{book_total['refuted']:,} refuted · {remaining:,} unresolved. "
-                  "Refutations count toward assessment only, never proof coverage.")
-    scope = scope_summary(total, remaining, sum(scoped.values()), kinds,
-                          ledger_url.removesuffix(LEDGER) + SCOPE)
+    resolved = resolved_count(book_total)
+    remaining = total - resolved
+    headline = (f"**HTT ledger resolution** — **{htt_chart.resolution_percent(resolved, total)}**"
+                f" · {resolved:,} / {total:,} items resolved")
+    outcomes = (f"**HTT ledger outcomes** — {book_total['refuted']:,} refuted · "
+                f"{book_total['excluded']:,} whole-item exclusions · {remaining:,} open")
+    if book_total["planned"] < remaining:
+        breakdown = " · ".join(f"{book_total[k]:,} {k}" for k in OPEN_STATUSES if book_total[k])
+        if breakdown:
+            outcomes += f" ({breakdown})"
+    outcomes += ". Resolution counts proofs, reuse, refutations and approved whole-item exclusions."
+    scope = scope_summary(book_total, sum(scoped.values()), kinds, ledger_url.removesuffix(LEDGER) + SCOPE)
+    chart_alt = "HTT ledger resolution over time with refutations and whole-item exclusions below proofs and reuse"
     summary = [
+        "",
+        "",
+        headline,
         "",
         "| Book | Proof coverage |",
         "| --- | --- |",
         shared_books.coverage_row("Higher Topos Theory", ledger_url, history[-1][:4]),
         *shared_rows,
         "",
-        assessment,
+        f"[![{chart_alt}](okf/generated/htt.svg)]({page}#higher-topos-theory-in-lean)",
+        "",
+        outcomes,
         "",
         scope,
         "",
@@ -329,23 +338,25 @@ def main():
         "",
         "## Higher Topos Theory in Lean",
         "",
+        headline,
+        "",
         "**Proof coverage** " + progress(covered, total),
         "",
-        assessment,
+        f"![{chart_alt}](htt.svg)",
+        "",
+        outcomes,
         "",
         scope,
         "",
-        "![HTT proof coverage rises from below; refutations and clause-level scope decisions extend down from above](htt.svg)",
-        "",
-        f"{book_total['proved']:,} proved · {book_total['reused']:,} reused · {book_total['refuted']:,} refuted · [HTT ledger at `{revision[:7]}`]({ledger_url})",
+        f"{book_total['proved']:,} proved · {book_total['reused']:,} reused · [HTT ledger at `{revision[:7]}`]({ledger_url})",
         "",
         "<details>",
-        "<summary>Coverage by chapter and appendix</summary>",
+        "<summary>Coverage and resolution by chapter and appendix</summary>",
         "",
         "Refuted items have a counterexample to at least one printed claim. "
-        "A corrected statement or a remaining clause may still need work. Assessment does not close Issues.",
+        "Track work on corrected statements or remaining clauses in the corresponding Issues.",
         "",
-        "| Scope | Coverage and assessment |",
+        "| Scope | Coverage and resolution |",
         "| --- | --- |",
         *(chapter_row(key, counts, scoped[key]) for key, counts in chapters.items()),
     ]

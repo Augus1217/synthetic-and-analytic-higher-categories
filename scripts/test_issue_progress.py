@@ -20,32 +20,33 @@ class BookCoverageTest(unittest.TestCase):
     def test_scope_decisions_count_distinct_unresolved_references(self):
         rows = [{"ref": ref, "status": status} for ref, status in
                 [("1.1", "planned"), ("1.2", "blocked"), ("1.3", "proved"),
-                 ("A.1", "planned"), ("A.2", "refuted"), ("A.3", "reused")]]
+                 ("A.1", "planned"), ("A.2", "refuted"), ("A.3", "reused"), ("A.4", "excluded")]]
         decisions = [{"ref": ref, "edition": "April 2017", "decision": kind}
                      for ref, kind in [("1.1", "excluded"), ("1.1", "excluded"),
                                        ("1.1", "external"), ("A.1", "deferred"),
                                        ("1.3", "excluded"), ("A.2", "excluded"),
-                                       ("A.3", "excluded"), ("9.9", "excluded")]]
+                                       ("A.3", "excluded"), ("A.4", "excluded"), ("9.9", "excluded")]]
         decisions.append({"ref": "1.2", "edition": "Other", "decision": "excluded"})
         scoped, kinds = report.scope_breakdown(rows, decisions)
         self.assertEqual(scoped, {"1": 1, "A": 1})
         self.assertEqual(kinds, {"excluded": 1, "external": 1, "deferred": 1})
-        summary = report.scope_summary(6, 3, sum(scoped.values()), kinds, "scope.csv")
-        self.assertIn("5 / 6 (83.3%)", summary)
-        self.assertIn("1 without a scope decision", summary)
+        counts = Counter(row["status"] for row in rows)
+        summary = report.scope_summary(counts, sum(scoped.values()), kinds, "scope.csv")
+        self.assertEqual(report.resolved_count(counts), 4)
+        self.assertIn("2 of the 3 open items", summary)
         chapter = report.chapter_row("1", Counter(["planned", "blocked", "proved"]), scoped["1"])
         self.assertIn("1/3 (33.3%) covered", chapter)
-        self.assertIn("2 unresolved (1 with scope decisions, 1 without)", chapter)
+        self.assertIn("2 open (1 with clause decisions)", chapter)
 
-    def test_refuted_is_separate_from_coverage(self):
+    def test_refuted_and_excluded_resolve_rows_without_proof_credit(self):
         counts = Counter(["proved", "reused", "planned", "refuted"])
         self.assertEqual(report.chapter_row("A", counts),
                          "| Appendix A | **2/4 (50.0%) covered** · 1 proved · 1 reused"
-                         "<br>3 / 4 (75.0%) assessed · 1 refuted · 1 unresolved |")
-        del counts["refuted"]
+                         "<br>3/4 (75.0%) resolved · 1 refuted · 1 open |")
+        counts["excluded"] = 1
         self.assertEqual(report.chapter_row("1", counts),
-                         "| Chapter 1 | **2/3 (66.7%) covered** · 1 proved · 1 reused"
-                         "<br>2 / 3 (66.7%) assessed · 0 refuted · 1 unresolved |")
+                         "| Chapter 1 | **2/5 (40.0%) covered** · 1 proved · 1 reused"
+                         "<br>4/5 (80.0%) resolved · 1 refuted · 1 excluded · 1 open |")
 
 
 def unit(n, lane="rzk", name="HTT-R3", tags=(), hours=None):
@@ -268,6 +269,11 @@ class QueueTest(unittest.TestCase):
                 self.assertTrue(summary.startswith(prefix))
                 self.assertTrue(summary.endswith(suffix))
                 self.assertIn("| Book | Proof coverage |", summary)
+                headline = "**HTT ledger resolution**"
+                self.assertLess(summary.index(headline), summary.index("| Book | Proof coverage |"))
+                self.assertLess(page.index(headline), page.index("**Proof coverage**"))
+                self.assertIn("okf/generated/htt.svg", summary)
+                self.assertNotIn("entries have a proof, reuse, refutation or", summary)
                 for book in ("Higher Topos Theory", "Riehl–Verity", "Cisinski"):
                     self.assertEqual(summary.count(f"| [{book}]("), 1)
                 self.assertIn("okf/generated/progress.md#paused-tracks", summary)

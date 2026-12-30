@@ -104,6 +104,35 @@ class ChartTests(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 htt_chart.revision_counts(lambda *args: result, "pin", "ledger")
 
+    def test_resolution_uses_row_outcomes_and_reaches_one_hundred(self):
+        def git(command, *args):
+            if command == "rev-parse":
+                return "false"
+            if command == "log":
+                self.assertEqual(args[-2:], ("--", "ledger"))
+                return "90000 complete\n60000 partial\n32400 start"
+            return {
+                "start:ledger": "status\n" + "planned\n" * 8,
+                "partial:ledger": "status\nproved\nreused\nrefuted\nexcluded\nplanned\nblocked\ndeferred\nexternal\n",
+                "complete:ledger": "status\n" + "proved\n" * 5 + "reused\nrefuted\nexcluded\n",
+            }[args[0]]
+
+        rows = htt_chart.revision_counts(git, "complete", "ledger", with_resolution=True)
+        self.assertEqual([row.resolved for row in rows], [0, 4, 8])
+        self.assertEqual([row.covered for row in rows], [0, 2, 6])
+        svg = htt_chart.render_resolution(rows)
+        root = ElementTree.fromstring(svg)
+        self.assertEqual([circle.get("cy") for circle in root.findall(".//{*}circle")], ["226.0", "116.0"])
+        self.assertEqual([band.get("fill") for band in root.findall(".//{*}polygon")],
+                         ["#ffdab7", "#e4e4e7", "#e8f1fd"])
+        self.assertEqual(root.findall(".//{*}text")[-1].text, "100%")
+        self.assertIn("Proved or reused 75.0%", svg)
+        self.assertIn("Whole-item exclusions 12.5%", svg)
+
+    def test_near_completion_cannot_round_to_one_hundred(self):
+        self.assertEqual(htt_chart.resolution_percent(9999, 10000), "99.9%")
+        self.assertEqual(htt_chart.resolution_percent(10000, 10000), "100%")
+
     def test_single_zero_coverage_day(self):
         rows = [(datetime(2026, 12, 10, tzinfo=htt_chart.JST), 0, 0, 1)]
         root = ElementTree.fromstring(htt_chart.render(rows))

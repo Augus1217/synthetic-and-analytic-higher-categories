@@ -2,11 +2,35 @@
 import csv
 from collections import Counter
 from datetime import datetime, timedelta, timezone
+from typing import NamedTuple
 
 JST = timezone(timedelta(hours=9))
 
 
-def revision_counts(git, revision, ledger, *, with_refutations=False, scope_decisions=None):
+class ResolutionPoint(NamedTuple):
+    instant: datetime
+    proved: int
+    covered: int
+    total: int
+    refuted: int
+    excluded: int
+
+    @property
+    def resolved(self):
+        return self.covered + self.refuted + self.excluded
+
+
+def resolution_percent(resolved, total):
+    if resolved == total:
+        return "100%"
+    # Keep partial results below 100% even when they round up at one decimal place.
+    return f"{min(resolved / total, 0.999):.1%}"
+
+
+def revision_counts(git, revision, ledger, *, with_refutations=False, scope_decisions=None,
+                    with_resolution=False):
+    if with_resolution and (with_refutations or scope_decisions):
+        raise ValueError("Resolution uses outcomes recorded on ledger rows")
     if scope_decisions and not with_refutations:
         raise ValueError("Scope decisions require refutations")
     if git("rev-parse", "--is-shallow-repository").strip() == "true":
@@ -28,7 +52,9 @@ def revision_counts(git, revision, ledger, *, with_refutations=False, scope_deci
         if not total:
             raise SystemExit(f"Empty {ledger} at {sha}")
         point = (instant, counts["proved"], counts["proved"] + counts["reused"], total)
-        if with_refutations:
+        if with_resolution:
+            point = ResolutionPoint(*point, counts["refuted"], counts["excluded"])
+        elif with_refutations:
             point = (*point, counts["refuted"])
         if scope_decisions:
             if sha in scope_commits:
@@ -52,21 +78,9 @@ def time_window(*histories):
     return start, (max(dates) - min(dates)).days + 1
 
 
-def render(rows, *, window=None, title="Higher Topos Theory in Lean", ceiling=1,
-           labels=("Proved", "Proved + reused"), denominator="ledger entries", highlight_lower=False,
-           caption="Each point marks a ledger revision at its commit time."):
+def chart_frame(rows, window, title, ceiling, denominator, caption):
     first, span = window or time_window(rows)
     last = first + timedelta(days=span - 1)
-    # Sort for plotting only. The last ledger revision determines the totals.
-    latest = rows[-1]
-    rows = sorted(rows, key=lambda row: row[0])
-    show_refuted = len(latest) >= 5
-    show_scoped = len(latest) == 6
-    if show_refuted and ceiling != 1:
-        raise ValueError("Refutations require the full ledger scale")
-    shares = [(r[0], r[1] / r[3], r[2] / r[3]) for r in rows]
-    blue, green = "#155bc4", "#08796f"
-
     def x(day):
         return 70 + 740 * (day - first) / timedelta(days=span)
 
@@ -97,6 +111,79 @@ def render(rows, *, window=None, title="Higher Topos Theory in Lean", ceiling=1,
         center = day + timedelta(hours=12)
         svg.append(f'<text x="{x(center):.1f}" y="363" text-anchor="middle">{day:%m-%d}</text>')
     svg.append('<path d="M810 116 V336" stroke="#e6ebf1"/>')
+    return svg, x, y
+
+
+def render_resolution(rows, *, window=None):
+    # Keep the first real outcome and any subsequent revisions, including reversals.
+    start = next((i for i, row in enumerate(rows) if row.resolved), None)
+    plotted = sorted(rows[start or 0:], key=lambda row: row.instant)
+    caption = ("Ledger revisions by commit time · Starts at the first resolved item"
+               if start is not None else "Ledger revisions by commit time")
+    svg, x, y = chart_frame(
+        plotted, window, "Higher Topos Theory ledger resolution", 1, "ledger entries", caption)
+    latest = rows[-1]
+    blue, orange, gray = "#155bc4", "#a34410", "#52525b"
+    dates = [x(row.instant) for row in plotted]
+
+    def boundary(values):
+        levels = [y(value) for value in values]
+        points = [f"{dates[0]:.1f},{levels[0]:.1f}"]
+        for idx in range(1, len(dates)):
+            points.extend((f"{dates[idx]:.1f},{levels[idx - 1]:.1f}",
+                           f"{dates[idx]:.1f},{levels[idx]:.1f}"))
+        return points
+
+    zero = boundary(0 for _ in plotted)
+    refuted = boundary(row.refuted / row.total for row in plotted)
+    outside = boundary((row.refuted + row.excluded) / row.total for row in plotted)
+    resolved = boundary(row.resolved / row.total for row in plotted)
+    svg.append(
+        "<desc>The upper line shows the share of ledger entries with a proof, reuse, refutation "
+        "or whole-item exclusion. The bottom bands show refutations and whole-item exclusions. "
+        "Proofs and reuse form the upper band. The space above the line shows open items.</desc>"
+    )
+    for lower, upper, fill in (
+        (zero, refuted, "#ffdab7"),
+        (refuted, outside, "#e4e4e7"),
+        (outside, resolved, "#e8f1fd"),
+    ):
+        if lower != upper:
+            svg.append(f'<polygon points="{" ".join(upper + lower[::-1])}" fill="{fill}"/>')
+    if any(row.excluded for row in plotted):
+        svg.append(f'<polyline points="{" ".join(outside)}" stroke="{gray}" stroke-width="1.5" fill="none"/>')
+    if any(row.refuted for row in plotted):
+        svg.append(f'<polyline points="{" ".join(refuted)}" stroke="{orange}" stroke-width="1.5" fill="none"/>')
+    svg.append(f'<polyline points="{" ".join(resolved)}" stroke="{blue}" stroke-width="2" fill="none"/>')
+    for row in plotted:
+        svg.append(
+            f'<circle cx="{x(row.instant):.1f}" cy="{y(row.resolved / row.total):.1f}" r="1.9" fill="{blue}"/>'
+        )
+    svg += [
+        f'<path d="M490 66 h36" stroke="{blue}" stroke-width="2"/>',
+        f'<text x="534" y="72" fill="{blue}">Ledger resolution</text>',
+        f'<text x="32" y="99" fill="{orange}">Refuted {latest.refuted / latest.total:.1%}</text>',
+        f'<text x="220" y="99" fill="{gray}">Whole-item exclusions {latest.excluded / latest.total:.1%}</text>',
+        f'<text x="490" y="99" fill="{blue}">Proved or reused {latest.covered / latest.total:.1%}</text>',
+        f'<text x="822" y="{y(latest.resolved / latest.total) + 5:.1f}" fill="{blue}" font-weight="bold">'
+        f'{resolution_percent(latest.resolved, latest.total)}</text>',
+    ]
+    return "\n".join(svg + ["</g></svg>", ""])
+
+
+def render(rows, *, window=None, title="Higher Topos Theory in Lean", ceiling=1,
+           labels=("Proved", "Proved + reused"), denominator="ledger entries", highlight_lower=False,
+           caption="Each point marks a ledger revision at its commit time."):
+    # Sort for plotting only. The last ledger revision determines the totals.
+    latest = rows[-1]
+    rows = sorted(rows, key=lambda row: row[0])
+    show_refuted = len(latest) >= 5
+    show_scoped = len(latest) == 6
+    if show_refuted and ceiling != 1:
+        raise ValueError("Refutations require the full ledger scale")
+    shares = [(r[0], r[1] / r[3], r[2] / r[3]) for r in rows]
+    blue, green = "#155bc4", "#08796f"
+    svg, x, y = chart_frame(rows, window, title, ceiling, denominator, caption)
     upper = [f"{x(d):.1f},{y(t):.1f}" for d, _, t in shares]
     lower = [f"{x(d):.1f},{y(p):.1f}" for d, p, _ in shares]
     if show_refuted:
