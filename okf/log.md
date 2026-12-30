@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted HA 6e668171 ([HA #519](https://github.com/higher-category-formalization/higher-algebra/pull/519), input #516), verifying the bifunctor category and unique tensor-product precomposition comparison in HA 2.2.5.3. HA has 281 reviewed statements including 252 verified proofs. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/519#issuecomment-8231748479) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5913#issuecomment-8231669212)
+
 - 2026-12-30 - Mounted HA 22456e97 ([HA #518](https://github.com/higher-category-formalization/higher-algebra/pull/518), input #505), verifying that an operad is pointed if and only if it is unital (HA 2.3.1.4). HA has 281 reviewed statements including 251 verified proofs. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/518#issuecomment-8231340320) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5901#issuecomment-8231305224)
 
 - 2026-12-30 - Mounted HA e6883099 (HA #515, inputs #443, #450 and #451), adding marked-slice adjoints, tensor enrichment and the bifibrant nerve comparison for HA 2.3.1.8–9. The numbered proofs remain open. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/515#issuecomment-8231119974) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5856#issuecomment-8231076702)

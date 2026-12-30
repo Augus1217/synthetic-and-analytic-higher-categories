@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1365,
-      "lean_decl_count": 8647,
+      "lean_file_count": 1367,
+      "lean_decl_count": 8656,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1518,6 +1518,12 @@
           "path": "external/higher-algebra/HABook/Ch02/S02/S05/I002.lean",
           "decls": [
             "strictSmashSimplicialMonoid"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S05/I003.lean",
+          "decls": [
+            "operadBifunctorsAndTensorProduct"
           ]
         },
         {
@@ -9658,6 +9664,19 @@
           "decls": [
             "exists_hom_naturalPreoperad_iso",
             "isCategoricalEquivalence_bifibrant"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Bifunctor.lean",
+          "decls": [
+            "functionSpaceDiagramPoint_comp_pre",
+            "existsUnique_mapsOverPrecomp",
+            "IsOperadBifunctor",
+            "IsOperadBifunctor.comp",
+            "bifunctorSubcomplex",
+            "IsOperadBifunctor.existsUnique_precomp",
+            "ExhibitsOperadTensorProduct",
+            "IsOperadBifunctor.exhibitsOperadTensorProduct_iff"
           ]
         },
         {
