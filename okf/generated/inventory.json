@@ -12171,8 +12171,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 9979,
-      "lean_decl_count": 140552,
+      "lean_file_count": 9988,
+      "lean_decl_count": 140648,
       "rzk_files": [],
       "lean_files": [
         {
@@ -17985,6 +17985,16 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/CoherentNerveCounitNecklaces.lean",
+          "decls": [
+            "star",
+            "zeroLoop",
+            "K",
+            "notKan",
+            "singular"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/CoherentNerveCounitNonKan.lean",
           "decls": [
             "horn_two_one_le_boundary",
@@ -23255,6 +23265,17 @@
         {
           "path": "external/higher-topos-theory/Examples/EtaleSliceFunctor.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/EtaleSmallLimits.lean",
+          "decls": [
+            "pullback_iff_cartesian",
+            "target_adjunct_pullbacks",
+            "target_not_conservative",
+            "target_evaluation_not_conservative",
+            "π",
+            "conditions_one_and_three_without_two"
+          ]
         },
         {
           "path": "external/higher-topos-theory/Examples/EtaleToposSubcategory.lean",
@@ -29842,6 +29863,10 @@
             "idSpaces",
             "geometricEquivalence_idSpaces"
           ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/LocalicEnvelopeAlgebraicComparison.lean",
+          "decls": []
         },
         {
           "path": "external/higher-topos-theory/Examples/LocalicEnvelopes.lean",
@@ -50561,6 +50586,80 @@
             "coherentHorn_existsUnique_factorization_iff",
             "coherentLastHornToThickening_coface",
             "coherentLastHornToThickening_factorization"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentNerveCounitNecklaces.lean",
+          "decls": [
+            "extend",
+            "extend_mono",
+            "extend_comp",
+            "extend_image",
+            "string",
+            "flagMap",
+            "deform",
+            "deform_comp",
+            "maximal",
+            "deform_zero",
+            "deform_one",
+            "projection",
+            "sectionMap",
+            "sectionMap_projection",
+            "prism",
+            "cylinder",
+            "cylinder_zero",
+            "cylinder_one",
+            "cylinder_vertex",
+            "projection_categorical",
+            "necklaceUnit_projection",
+            "unit_categorical",
+            "Pair",
+            "nervePair",
+            "A",
+            "B",
+            "Arrow",
+            "Arrow.mapN",
+            "Arrow.mapA",
+            "Arrow.obj_eq",
+            "Arrow.mapB",
+            "Arrow.mapN_comp",
+            "Arrow.mapB_comp",
+            "lift",
+            "Arrow.naturality",
+            "free",
+            "freeMap",
+            "unitMap",
+            "adjoint_eq",
+            "adjoint",
+            "adjoint_comp",
+            "freeN",
+            "freeB",
+            "freeA",
+            "freeA_contractible",
+            "freeB_eq",
+            "right_contractible",
+            "IndexCat",
+            "shapes",
+            "middle",
+            "right",
+            "leftLeg",
+            "rightLeg",
+            "triangle",
+            "middleCone",
+            "rightCone",
+            "leftLeg_middleCone",
+            "rightLeg_middleCone",
+            "map_weak",
+            "middle_weak",
+            "right_weak",
+            "middle_iso",
+            "lift_weak",
+            "counit_weak",
+            "coherentNerveCounit_geometricWeakEquivalence_unrestricted",
+            "coherentNerveCounit_isGeometricEquivalence_unrestricted",
+            "mixedCoherentNerveCounit_map_weakEquivalence_unrestricted",
+            "mixedCoherentNerveCounitHom_weakEquivalence_unrestricted",
+            "mixedCoherentNerveCounit_isGeometricEquivalence_unrestricted"
           ]
         },
         {
@@ -140795,6 +140894,13 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter6/EtaleSmallLimits.lean",
+          "decls": [
+            "exists_leftAdjoint_iff_preservesSmallLimits",
+            "isEtale_iff_preservesSmallLimits"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter6/EtaleToposSubcategory.lean",
           "decls": [
             "edge_mem_wideHomotopySubcategory_iff",
@@ -148383,6 +148489,25 @@
             "satisfiesCorollary6367_of_isLocalic",
             "isAlgebraic_of_isLocalic_of_le_two",
             "isAlgebraic_of_isLocalic_of_hasGerbeDelooping"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter6/LocalicEnvelopeAlgebraicComparison.lean",
+          "decls": [
+            "IsLocalic.of_le",
+            "geometricPostcomp_vertex",
+            "infinityLocalicComparison_vertex",
+            "localicComparison_vertex",
+            "isLocalic_of_infinityLocalicComparison",
+            "isNLocalic_of_localicComparison",
+            "exists_localicEnvelopeMorphism",
+            "exists_nLocalicEnvelopePushforward",
+            "categoricalEquivalences_of_isLocalic_both",
+            "exists_twoLocalicEnvelopeMorphism_isAlgebraic_of_satisfiesCorollary6367",
+            "exists_twoLocalicEnvelopeMorphism_isAlgebraic_of_isLocalic_of_le_two",
+            "exists_twoLocalicEnvelopeMorphism_isAlgebraic_of_isLocalic_of_hasGerbeDelooping",
+            "exists_twoLocalicEnvelopeMorphism_isAlgebraic_of_isLocalic",
+            "exists_twoLocalicEnvelopeMorphism_isAlgebraic_of_isLocalic_unconditional"
           ]
         },
         {
@@ -194273,6 +194398,10 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter1/CoherentNerveCounitNecklaces.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter1/CoherentNerveCounitNonKan.lean",
           "decls": []
         },
@@ -196413,6 +196542,10 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter6/EtaleSmallLimits.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter6/FiberwiseEquivalences.lean",
           "decls": []
         },
@@ -196742,6 +196875,10 @@
         },
         {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter6/LocalicCorollaryContract.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter6/LocalicEnvelopeAlgebraicComparison.lean",
           "decls": []
         },
         {

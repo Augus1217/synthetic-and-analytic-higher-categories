@@ -11,6 +11,8 @@ updated: "2026-12-30"
 
 [Earlier entries](#archive) · [Formalization progress](generated/progress.md) · [OKF index](index.md)
 
+- 2026-12-30 - Mounted [HTT #2739](https://github.com/higher-category-formalization/higher-topos-theory/pull/2739) at 0ef0420d. The batch adds the unrestricted enriched counit comparison, the étale small-limit criterion and finite localic algebraicity, and records two approved ledger readings. The k = 2 question in 6.3.6.9 remains open. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4724#issuecomment-8215628272).
+
 - 2026-12-30 - Mounted [HA #448](https://github.com/higher-category-formalization/higher-algebra/pull/448) at 107e5858. HA 1.2.1.17 establishes the left-completion properties in the explicit tower model. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5412#issuecomment-8213436826).
 
 - 2026-12-30 - Mounted [HA #446](https://github.com/higher-category-formalization/higher-algebra/pull/446) at 5e581bd9. HA 1.3.2.10 gives stability of the ∞-category of chain complexes. HA 1.3.2.17 identifies the mapping cone as the cofiber. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5379#issuecomment-8212442027).
