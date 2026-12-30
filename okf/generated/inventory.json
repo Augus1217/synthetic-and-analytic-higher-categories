@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1422,
-      "lean_decl_count": 9179,
+      "lean_file_count": 1424,
+      "lean_decl_count": 9182,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1038,6 +1038,10 @@
         },
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I016.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S02/I017.lean",
           "decls": []
         },
         {
@@ -14305,6 +14309,14 @@
             "exists_sections_spectrumObjects",
             "areHomotopic_shiftedOmegaInfinity",
             "areHomotopic_shiftedOmegaInfinity_evalAtVertex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Spectra/Stability.lean",
+          "decls": [
+            "quasicategory_spectrumObjects",
+            "isStable_spectrumObjects",
+            "isStableQuasicategory_spectrumObjects"
           ]
         },
         {
