@@ -89,8 +89,8 @@ class ChartTests(unittest.TestCase):
         ])
         svg = htt_chart.render(rows)
         self.assertIn("↓ Refuted 25.0%", svg)
-        self.assertIn("Scope decision (clause-level) 25.0%", svg)
-        self.assertIn("No decision 0.0%", svg)
+        self.assertIn("Unassessed with clause decisions 25.0%", svg)
+        self.assertIn("Unassessed without clause decisions 0.0%", svg)
         self.assertNotIn("Unresolved gap", svg)
         self.assertIn("without granting proof credit", svg)
         root = ElementTree.fromstring(svg)
@@ -98,6 +98,26 @@ class ChartTests(unittest.TestCase):
         self.assertEqual(fills, ["#ffdab7", "#e4e4e7", "#e8f1fd"])
         with self.assertRaises(ValueError):
             htt_chart.revision_counts(git, "new", "ledger", scope_decisions="scope")
+
+    def test_row_dispositions_do_not_reclassify_historical_clauses(self):
+        def git(command, *args):
+            if command == "rev-parse":
+                return "false"
+            if command == "log":
+                return "old" if args[-2:] == ("--", "scope") else "54000 new\n32400 old"
+            if args[0] == "old:scope":
+                return "edition,ref\n" + "".join(f"April 2017,{n}\n" for n in (1, 3, 4, 4, 5, 6, 7))
+            statuses = ["proved", "reused", "refuted"] + (
+                ["excluded", "deferred", "external", "blocked", "planned"]
+                if args[0] == "new:ledger" else ["planned"] * 5)
+            return "ref,status\n" + "".join(f"{n},{s}\n" for n, s in enumerate(statuses, 1))
+
+        rows = htt_chart.revision_counts(
+            git, "new", "ledger", with_refutations=True, scope_decisions="scope")
+        self.assertEqual([row[1:] for row in rows], [(1, 2, 8, 1, 4)] * 2)
+        svg = htt_chart.render(rows)
+        self.assertIn("Unassessed with clause decisions 50.0%", svg)
+        self.assertIn("Unassessed without clause decisions 12.5%", svg)
 
     def test_incomplete_history(self):
         for result in ("true", ""):

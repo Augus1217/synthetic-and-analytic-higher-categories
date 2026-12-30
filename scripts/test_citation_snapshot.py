@@ -9,10 +9,14 @@ from citation_snapshot import coverage, dependencies, git, mount_urls
 
 class SnapshotTests(unittest.TestCase):
     def test_only_complete_rows_count(self):
-        data = b"ref,status\n1,proved\n2,refuted\n3,reused\n4,planned\n5,blocked\n"
-        self.assertEqual(coverage(data)["complete"], 2)
-        self.assertEqual(coverage(data)["rows"], 5)
-        for invalid in [b"1,reused\n", b"6,partial\n"]:
+        data = (b"ref,status\n1,proved\n2,refuted\n3,reused\n4,planned\n5,blocked\n"
+                b"6,excluded\n7,deferred\n8,external\n9,blocked\n")
+        self.assertEqual(coverage(data), {
+            "complete": 2, "rows": 9,
+            "counts": {"proved": 1, "refuted": 1, "reused": 1, "planned": 1,
+                       "blocked": 2, "excluded": 1, "deferred": 1, "external": 1},
+        })
+        for invalid in [b"1,reused\n", b"10,partial\n"]:
             with self.assertRaises(ValueError):
                 coverage(data + invalid)
 

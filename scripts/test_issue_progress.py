@@ -17,35 +17,56 @@ END = datetime(2026, 12, 11, 18, tzinfo=timezone.utc)
 
 
 class BookCoverageTest(unittest.TestCase):
-    def test_scope_decisions_count_distinct_unresolved_references(self):
+    def test_covered_by_decisions_but_still_blocked(self):
+        summary = report.scope_summary(Counter(blocked=1, deferred=1), 2,
+                                       Counter(excluded=1, deferred=1), "scope.csv")
+        self.assertIn("1 deferred · 0 external · 1 blocked · 0 planned", summary)
+        self.assertIn("2 clause decisions covering all 2 rows outside assessment", summary)
+
+    def test_scope_decisions_count_clauses_and_distinct_unassessed_references(self):
         rows = [{"ref": ref, "status": status} for ref, status in
                 [("1.1", "planned"), ("1.2", "blocked"), ("1.3", "proved"),
                  ("A.1", "planned"), ("A.2", "refuted"), ("A.3", "reused")]]
-        decisions = [{"ref": ref, "edition": "April 2017", "decision": kind}
-                     for ref, kind in [("1.1", "excluded"), ("1.1", "excluded"),
-                                       ("1.1", "external"), ("A.1", "deferred"),
-                                       ("1.3", "excluded"), ("A.2", "excluded"),
-                                       ("A.3", "excluded"), ("9.9", "excluded")]]
+        clauses = [("1.1", "excluded"), ("1.1", "excluded"), ("1.1", "external"),
+                   ("A.1", "deferred"), ("1.3", "excluded"), ("A.2", "excluded"),
+                   ("A.3", "excluded"), ("9.9", "excluded")]
+        decisions = [{"ref": ref, "edition": "April 2017", "decision": kind, "aspect": str(i)}
+                     for i, (ref, kind) in enumerate(clauses)]
         decisions.append({"ref": "1.2", "edition": "Other", "decision": "excluded"})
         scoped, kinds = report.scope_breakdown(rows, decisions)
         self.assertEqual(scoped, {"1": 1, "A": 1})
-        self.assertEqual(kinds, {"excluded": 1, "external": 1, "deferred": 1})
-        summary = report.scope_summary(6, 3, sum(scoped.values()), kinds, "scope.csv")
-        self.assertIn("5 / 6 (83.3%)", summary)
-        self.assertIn("1 without a scope decision", summary)
+        self.assertEqual(kinds, {"excluded": 2, "external": 1, "deferred": 1})
+        counts = Counter(r["status"] for r in rows)
+        summary = report.scope_summary(counts, sum(scoped.values()), kinds, "scope.csv")
+        self.assertIn("4 clause decisions covering 2 of 3 rows outside assessment", summary)
+        self.assertIn("1 blocked · 2 planned", summary)
         chapter = report.chapter_row("1", Counter(["planned", "blocked", "proved"]), scoped["1"])
         self.assertIn("1/3 (33.3%) covered", chapter)
-        self.assertIn("2 unresolved (1 with scope decisions, 1 without)", chapter)
+        self.assertIn("1 blocked · 1 planned · 1 of 2 with clause decisions", chapter)
+
+    def test_mixed_ledger_outcomes_are_separate_from_clause_counts(self):
+        counts = Counter(["proved", "reused", "refuted", "excluded", "deferred",
+                          "external", "blocked", "blocked", "planned"])
+        self.assertEqual(report.disposition(counts), ("3 / 9 (33.3%)", 6))
+        chapter = report.chapter_row("7", counts, 4)
+        self.assertIn("2/9 (22.2%) covered", chapter)
+        self.assertIn("3 / 9 (33.3%) assessed · 1 refuted", chapter)
+        kinds = Counter(excluded=3, deferred=1, external=1)
+        summary = report.scope_summary(counts, 4, kinds, "scope.csv")
+        for text in (chapter, summary):
+            self.assertIn("1 excluded · 1 deferred · 1 external · 2 blocked · 1 planned", text)
+        self.assertIn("5 clause decisions covering 4 of 6 rows outside assessment", summary)
+        self.assertIn("(3 excluded · 1 deferred · 1 external)", summary)
 
     def test_refuted_is_separate_from_coverage(self):
         counts = Counter(["proved", "reused", "planned", "refuted"])
         self.assertEqual(report.chapter_row("A", counts),
                          "| Appendix A | **2/4 (50.0%) covered** · 1 proved · 1 reused"
-                         "<br>3 / 4 (75.0%) assessed · 1 refuted · 1 unresolved |")
+                         "<br>3 / 4 (75.0%) assessed · 1 refuted<br>1 planned · 0 of 1 with clause decisions |")
         del counts["refuted"]
         self.assertEqual(report.chapter_row("1", counts),
                          "| Chapter 1 | **2/3 (66.7%) covered** · 1 proved · 1 reused"
-                         "<br>2 / 3 (66.7%) assessed · 0 refuted · 1 unresolved |")
+                         "<br>2 / 3 (66.7%) assessed · 0 refuted<br>1 planned · 0 of 1 with clause decisions |")
 
 
 def unit(n, lane="rzk", name="HTT-R3", tags=(), hours=None):

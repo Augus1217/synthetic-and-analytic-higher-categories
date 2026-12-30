@@ -9,6 +9,8 @@ from pathlib import Path
 import re
 import subprocess
 
+from htt_ledger import STATUSES
+
 ROOT = Path(__file__).resolve().parents[1]
 HUB = "synthetic-and-analytic-higher-categories"
 BOOK = "higher-topos-theory"
@@ -65,7 +67,7 @@ def coverage(ledger):
     if not rows or len({r["ref"] for r in rows}) != len(rows):
         raise ValueError("Empty or ambiguous ledger")
     counts = Counter(r["status"] for r in rows)
-    if set(counts) - {"proved", "reused", "planned", "blocked", "refuted"}:
+    if set(counts).difference(STATUSES):
         raise ValueError("Unknown status. Check the current coverage convention.")
     return {"rows": len(rows), "complete": counts["proved"] + counts["reused"], "counts": counts}
 
