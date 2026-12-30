@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted HA 27eb915d ([HA #542](https://github.com/higher-category-formalization/higher-algebra/pull/542), input #536), verifying stability of spectrum objects in HA 1.4.2.17. The ordinary client identifies pushout and pullback squares on the original spectrum objects. HA 1.4.2.21 remains open. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/542#issuecomment-8235392604) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5937#issuecomment-8235337116)
+
 - 2026-12-30 - Mounted HA b437d174 ([HA #541](https://github.com/higher-category-formalization/higher-algebra/pull/541), input #540), verifying shifted spectrum evaluation in HA 1.4.2.20. The ordinary clients check zero-sphere evaluation and choice independence on the original spectrum objects. HA 1.4.2.21 remains open. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/541#issuecomment-8235180581) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5938#issuecomment-8235118329)
 
 - 2026-12-30 - Mounted HA 7aba7cf1 ([HA #539](https://github.com/higher-category-formalization/higher-algebra/pull/539), inputs #358 and #538), verifying all three parts of HA 1.4.2.11. The joint zero-square client uses the same source and sections. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/539#issuecomment-8234967333) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5909#issuecomment-8234925570)
