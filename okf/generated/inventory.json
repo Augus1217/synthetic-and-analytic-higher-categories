@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1471,
-      "lean_decl_count": 9769,
+      "lean_file_count": 1477,
+      "lean_decl_count": 9791,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1630,6 +1630,20 @@
           "path": "external/higher-algebra/HABook/Ch02/S04/S01/I003.lean",
           "decls": [
             "pointedSubsetSection"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch05/S02/S01/I001.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch05/S02/S01/I003.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch05/S02/S01/I005.lean",
+          "decls": [
+            "pairingOfCategories"
           ]
         },
         {
@@ -6748,6 +6762,15 @@
           "path": "external/higher-algebra/HigherAlgebra/Fibrations/FiberInclusion.lean",
           "decls": [
             "IsFiberInclusion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Fibrations/Pairing.lean",
+          "decls": [
+            "quasicategory_prod",
+            "quasicategory_of_rightFibrations",
+            "rightFibrations_prod_iff",
+            "pairing_iff_rightFibrations"
           ]
         },
         {
@@ -13109,6 +13132,33 @@
             "isHomotopyTruncated_of_subsingleton",
             "isHomotopyTruncated_fullSubcategory_iff",
             "categoricalEquivalences_nerveAdjunction_unit"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/TwistedArrow.lean",
+          "decls": [
+            "quasicategory_prod",
+            "quasicategory_of_rightFibrations",
+            "inl'_eq_of_val",
+            "inr'_eq_of_val",
+            "eq_twistedArrowProjection_iff",
+            "quasicategory_twistedArrow"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/TwistedArrowConstruction.lean",
+          "decls": [
+            "sumLex_linearOrder_iff",
+            "fin_orderIso_self_eq",
+            "twistedArrowOrdinalOrderIso",
+            "twistedArrowOrdinalOrderIso_inl",
+            "twistedArrowOrdinalOrderIso_inr",
+            "twistedArrowOrdinalOrderIso_naturality",
+            "eq_twistedArrowOrdinal_iff",
+            "twistedArrowOrdinal_obj",
+            "bijective_twistedArrow_edge",
+            "twistedArrowOrdinal_map_const",
+            "twistedArrow_map_const"
           ]
         },
         {
