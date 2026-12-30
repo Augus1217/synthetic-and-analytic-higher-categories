@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 925,
-      "lean_decl_count": 5394,
+      "lean_file_count": 931,
+      "lean_decl_count": 5407,
       "rzk_files": [],
       "lean_files": [
         {
@@ -728,6 +728,12 @@
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I001.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S02/I002.lean",
+          "decls": [
+            "reducedExcisiveIffExact"
+          ]
         },
         {
           "path": "external/higher-algebra/HABook/Ch02/S01/S01/I001.lean",
@@ -2058,11 +2064,23 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I013.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I014.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I015.lean",
           "decls": []
         },
         {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I019.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I025.lean",
           "decls": []
         },
         {
@@ -4724,6 +4742,14 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/Exactness.lean",
+          "decls": [
+            "reduced_excisive_iff_preservesFiniteLimits",
+            "reduced_excisive_iff_preservesFiniteColimits",
+            "reduced_excisive_iff_isExact"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Excision/FunctorCategory.lean",
           "decls": [
             "isExcisive_iff_evalAtVertex",
@@ -6190,6 +6216,20 @@
         {
           "path": "external/higher-algebra/HigherAlgebra/Localization/InvertingEdges.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Localization/MarkedReplacement.lean",
+          "decls": [
+            "markedSource",
+            "marked_iff_iso",
+            "preserves_iff",
+            "iso_inverts",
+            "fullyFaithful_of_range",
+            "inverts_post",
+            "markedVertex",
+            "fullyFaithful_restriction",
+            "extends_of_inverts"
+          ]
         },
         {
           "path": "external/higher-algebra/HigherAlgebra/Localization/ProductTests.lean",
