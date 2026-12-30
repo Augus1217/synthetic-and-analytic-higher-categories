@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1349,
-      "lean_decl_count": 8548,
+      "lean_file_count": 1358,
+      "lean_decl_count": 8605,
       "rzk_files": [],
       "lean_files": [
         {
@@ -356,6 +356,13 @@
           "path": "external/higher-algebra/HABook/Ch01/S02/S01/I019.lean",
           "decls": [
             "leftCompleteCriterion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S01/I020.lean",
+          "decls": [
+            "oppositeObjectProperty_iff",
+            "rightCompletion"
           ]
         },
         {
@@ -8102,6 +8109,20 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/OppositeProducts.lean",
+          "decls": [
+            "discrete",
+            "discreteOpIso",
+            "coneOpIso",
+            "coneOpIso_hom",
+            "inr_coneOpIso",
+            "isLimitDiagram_coneOpIso_iff",
+            "range_comp_opFunctor_map_le_iff",
+            "exists_isLimitDiagram_const_op",
+            "range_le_fullSubcategory_of_isLimitDiagram_const_op"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Limits/OppositeSquares.lean",
           "decls": [
             "shapeOpIso",
@@ -11466,6 +11487,25 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/OppositeFullSubcategory.lean",
+          "decls": [
+            "exists_fullSubcategory_op_iso",
+            "exists_fullSubcategory_restriction_of_op"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/OppositeHomotopies.lean",
+          "decls": [
+            "cylinderMap",
+            "ι₀_comp_cylinderMap",
+            "ι₁_comp_cylinderMap",
+            "isIso_cylinderMap",
+            "oppositeHomotopy",
+            "lift_const_oppositeHomotopy",
+            "oppositeHomotopy_surjective"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategories/OppositeHoms.lean",
           "decls": [
             "opEdge_surjective",
@@ -14281,6 +14321,60 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/RightCompleteTStructure.lean",
+          "decls": [
+            "IsTStructure.isRightComplete_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/RightCompletion.lean",
+          "decls": [
+            "IsCotower",
+            "rightCompletion",
+            "rightCompletionClass",
+            "IsRightCompletionFunctor",
+            "IsRightComplete",
+            "rightCompletionClass_iff",
+            "isCotower_iff_isTower",
+            "exists_rightCompletionOpIso",
+            "rightCompletionOpIso",
+            "rightCompletionOpIso_hom_ι",
+            "opFunctor_map_uncurry_rightCompletion_ι",
+            "leftCompletionClass_rightCompletionOpIso",
+            "isRightCompletionFunctor_iff",
+            "exists_opFunctor_map_comp_rightCompletionOpIso",
+            "isRightComplete_iff_isLeftComplete_op"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/RightCompletionBounded.lean",
+          "decls": [
+            "inverseImage_oppositeObjectProperty",
+            "IsExact.isCotower_comp_iff",
+            "rightCompletionClass_inverseImage_iff",
+            "isCotower_bounded_iff",
+            "IsTStructure.exists_isIso_rightCompletion_bounded"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/RightCompletionTStructure.lean",
+          "decls": [
+            "IsExact.bounded_inverseImage",
+            "inverseImage_leftCompletionClass",
+            "IsTStructure.isStable_rightCompletion",
+            "IsTStructure.isTStructure_rightCompletion",
+            "isTExact_rightCompletionOpIso",
+            "IsTStructure.isRightComplete_rightCompletion",
+            "IsTStructure.exists_isRightCompletionFunctor",
+            "areHomotopic",
+            "isTExact",
+            "exists_categoricalEquivalences_left",
+            "exists_categoricalEquivalences_bounded",
+            "prop_of_rightCompletionClass",
+            "restrictClass_iff_of_comp_ι_eq"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/RightTExactRestriction.lean",
           "decls": [
             "IsExact.preservesSuspensions",
@@ -14699,6 +14793,14 @@
             "exists_completion_family",
             "existsUnique_isCompletionFunctor",
             "IsCompletionFunctor.areHomotopic"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/TExactOpposite.lean",
+          "decls": [
+            "isTStructure_oppositeObjectProperty_iff",
+            "bounded_oppositeObjectProperty",
+            "isTExact_op_iff"
           ]
         },
         {

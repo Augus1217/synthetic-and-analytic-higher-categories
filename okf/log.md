@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted HA b74cf28b (HA #514, input #512), verifying the right-completion duality for stable categories with t-structures in HA 1.2.1.20. HA has 281 reviewed statements including 250 verified proofs. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/514#issuecomment-8230770856) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5467#issuecomment-8230734104)
+
 - 2026-12-30 - Mounted HA 06e1bfb2 (HA #513, input #496), verifying tensor compatibility of truncations and the monoidal structure on the truncated connective category and the heart in HA 2.2.1.8 and 2.2.1.10. HA has 281 reviewed statements including 249 verified proofs. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/513#issuecomment-8230462736) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5445#issuecomment-8230423185)
 
 - 2026-12-30 - Mounted HA 0652a8e6 (HA #511, input #508), verifying the bounded completion comparisons in HA 1.2.1.18. HA now has 281 reviewed statements including 247 verified proofs. [HA #511](https://github.com/higher-category-formalization/higher-algebra/pull/511) · [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/511#issuecomment-8230188522) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5462#issuecomment-8230157198)
