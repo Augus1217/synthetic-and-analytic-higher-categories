@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1424,
-      "lean_decl_count": 9182,
+      "lean_file_count": 1428,
+      "lean_decl_count": 9203,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2581,6 +2581,10 @@
         },
         {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I026.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S04/I003.lean",
           "decls": []
         },
         {
@@ -8010,6 +8014,22 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/CoproductLifting.lean",
+          "decls": [
+            "point",
+            "family",
+            "cones",
+            "legs",
+            "assemble",
+            "projection_assemble",
+            "assembled",
+            "lift_iff",
+            "weakCone",
+            "invertibleEndo",
+            "existsColimit"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Limits/FiniteColimitsOfRealizations.lean",
           "decls": [
             "Cone",
@@ -8252,6 +8272,20 @@
             "squaresOpIso_hom_app",
             "shapeOpIso_hom_app",
             "squaresOpIso_hom_comp_evalAtVertex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/PointUndercategory.lean",
+          "decls": [
+            "probe",
+            "probe_injective",
+            "probe_succ_face",
+            "probe_proj",
+            "probe_at_point",
+            "probe_target",
+            "probe_base",
+            "legEdge",
+            "exists_probe"
           ]
         },
         {
@@ -8618,6 +8652,12 @@
             "exists_isNCategory",
             "hasColimitsOfShape_simplicialObjectShape_of_isHomotopyTruncated",
             "preservesColimitsOfShape_simplicialObjectShape_of_isHomotopyTruncated"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/WeakInitial.lean",
+          "decls": [
+            "coneWithApex"
           ]
         },
         {
