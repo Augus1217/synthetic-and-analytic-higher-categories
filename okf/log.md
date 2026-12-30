@@ -11,6 +11,8 @@ updated: "2026-12-30"
 
 [Earlier entries](#archive) · [Formalization progress](generated/progress.md) · [OKF index](index.md)
 
+- 2026-12-30 - Mounted [HA #446](https://github.com/higher-category-formalization/higher-algebra/pull/446) at 5e581bd9. HA 1.3.2.10 gives stability of the ∞-category of chain complexes. HA 1.3.2.17 identifies the mapping cone as the cofiber. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5379#issuecomment-8212442027).
+
 - 2026-12-30 - Mounted [HTT #2738](https://github.com/higher-category-formalization/higher-topos-theory/pull/2738) at 22bd28ae. HTT 6.3.5.26 establishes universality and essential smallness of the indicated homotopy fibers. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5377#issuecomment-8212539266).
 
 - 2026-12-30 - Mounted [Core #290](https://github.com/higher-category-formalization/rzk-lean-core/pull/290) at cabcb2e3. In the selected ordinal Reedy displays, ordinary based transport is joined to the far endpoint of a lift of the specified cylinder by a vertical path over the actual endpoint that is constant on the reflexive locus. [Verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5757#issuecomment-8211709058).
