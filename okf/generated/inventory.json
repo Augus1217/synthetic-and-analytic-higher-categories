@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1428,
-      "lean_decl_count": 9203,
+      "lean_file_count": 1435,
+      "lean_decl_count": 9213,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3167,6 +3167,12 @@
             "exists_negative",
             "nonempty_preadditive",
             "HasComplementsOfSections.exists_splitting"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Additive/Corepresentable.lean",
+          "decls": [
+            "exists_iso_of_corepresentable"
           ]
         },
         {
@@ -11218,6 +11224,14 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/ComponentGroups.lean",
+          "decls": [
+            "preservesFiniteProducts_evalComponents",
+            "exists_evaluatedComponentMap",
+            "liftComponentDiagram"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Pointed/DistinguishedTriangles.lean",
           "decls": [
             "exists_edge_lift",
@@ -11334,6 +11348,10 @@
             "exists_functorial_cofiberSequence",
             "exists_functorial_fiberSequence"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/HomotopyGroups.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HigherAlgebra/Pointed/InitialFinal.lean",
@@ -11477,6 +11495,12 @@
             "isLocal_iff_isFinal_evaluation",
             "isWeaklyContractible_leftMappingSpace_iff_of_fullyFaithful",
             "exists_pointedYoneda"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/SphereEvaluation.lean",
+          "decls": [
+            "diagramLimits"
           ]
         },
         {
@@ -14887,6 +14911,25 @@
             "exists_eq_comp",
             "eq_zero_of_comp_homMk_eq_zero",
             "eq_zero_of_homMk_comp_eq_zero"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/HomotopyObjectComponents.lean",
+          "decls": [
+            "isIso_map_of_bijective_postcomp",
+            "IsTruncationPair.isIso_map_of_corepresentable"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/HomotopyObjectDetection.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/HomotopyObjectVanishing.lean",
+          "decls": [
+            "shift_one_of_isZero_doubleTruncation",
+            "shift_succ_of_isZero_homotopyObject",
+            "isZero_of_isZero_homotopyObjects"
           ]
         },
         {
