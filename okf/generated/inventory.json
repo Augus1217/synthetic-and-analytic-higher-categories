@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1410,
-      "lean_decl_count": 8957,
+      "lean_file_count": 1414,
+      "lean_decl_count": 9074,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1531,6 +1531,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S05/I004.lean",
+          "decls": [
+            "operadTensorProductCoreCriterion"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S02/S05/I005.lean",
           "decls": [
             "preoperadSmashAndTensorProduct"
@@ -1565,6 +1571,10 @@
           "decls": [
             "pointedOperadTensorSquare"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S01/I007.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HABook/Ch02/S04/S01/I002.lean",
@@ -10403,6 +10413,112 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/PointedOperadTensorUnit.lean",
+          "decls": [
+            "PointedArity",
+            "pointedArityObj",
+            "pointedIncl",
+            "isInert_smashFunctor_map",
+            "atMostOnePreimage_smashFunctor_map",
+            "smashPointed",
+            "smashPointed_comp_inclusion",
+            "nerveProdIso",
+            "nerveProdComparison_naturality",
+            "yonedaEquiv_nerveEdge",
+            "pointedPreoperad",
+            "smashPreoperad",
+            "smashPreoperadMap",
+            "pointPreoperad",
+            "pointIncl",
+            "pointedLeftIncl",
+            "pointedRightIncl",
+            "isInertEdge_pointedIncl_of_isInert",
+            "exists_inert_pointedArity_of_edge",
+            "pointedMul",
+            "isTerminal_flatPoint",
+            "eqToHom_wideSubcategory_hom",
+            "smashPointed_unit_left",
+            "smashPointed_unit_right",
+            "pointedLeftIncl_one_comp_mul_hom",
+            "pointedRightIncl_one_comp_mul_hom",
+            "pointedLeftUnitIso",
+            "pointedRightUnitIso",
+            "pointedLeftUnitIso_hom_left_hom",
+            "pointedRightUnitIso_hom_left_hom",
+            "pointedLeftUnitIso_hom_eq",
+            "pointedRightUnitIso_hom_eq",
+            "pointedAlpha",
+            "eq_none_of_arity_zero",
+            "pointedHom_eq_of_arity_zero",
+            "hom_ext_pointed",
+            "hom_ext_zero",
+            "arrowPreoperad",
+            "arrowIncl",
+            "arrowSquare",
+            "arrowSquareIncl",
+            "arrowDiag",
+            "arrowDiag_comp_arrowSquareIncl_comp_mul",
+            "edge01",
+            "edge10",
+            "arrowSquareBase",
+            "edge01_comp_base",
+            "edge10_comp_base",
+            "mem_inertEdges_id_zero",
+            "arrowSquareMarked",
+            "markTwoEdges",
+            "isInertEdge_of_over_id_zero",
+            "isIso_precomp_markTwoEdges",
+            "upperTri",
+            "lowerTri",
+            "δ₂_upperTri",
+            "δ₁_upperTri",
+            "δ₂_lowerTri",
+            "δ₁_lowerTri",
+            "exists_triangle_of_cocartesian",
+            "monotone_fin2_dichotomy",
+            "fin2PairToTri",
+            "fin2PairToTri_mono",
+            "pairToUpper",
+            "pairToLower",
+            "pairToUpper_diag",
+            "pairToLower_diag",
+            "glueSquareEval",
+            "glueSquareEval_pos",
+            "glueSquareEval_neg",
+            "glueSquare",
+            "upperTri_comp_glueSquare",
+            "lowerTri_comp_glueSquare",
+            "glueSquare_comp",
+            "leftMarkedAnodyne_of_llp_rlp",
+            "leftMarkedAnodyneOver_arrowDiag_markTwoEdges",
+            "simplicialGeometricWeakEquivalences_precomp_of_leftMarkedAnodyneOver",
+            "simplicialGeometricWeakEquivalences_precomp_arrowDiag",
+            "arrowFunctor",
+            "legTarget",
+            "leg",
+            "isInert_leg",
+            "existsUnique_leg_comp",
+            "exists_leg_comp_eq_id",
+            "arrowSquareFunctor",
+            "pairLegTarget",
+            "pairLeg",
+            "isInert_smash_pairLeg",
+            "pairLegEquiv",
+            "smash_pairLeg_equiv",
+            "simplicialGeometricWeakEquivalences_precomp_arrowSquareIncl",
+            "simplicialGeometricWeakEquivalences_precomp_pointedUnit",
+            "isInfinityOperad_pointZero",
+            "naturalPreoperad_pointZero",
+            "nonempty_hom_pointedLeft_zero",
+            "nonempty_hom_pointedRight_zero",
+            "isEmpty_hom_pointedPreoperad_zero",
+            "isEmpty_hom_pointedSquare_zero",
+            "not_simplicialGeometricWeakEquivalences_of_isEmpty_nonempty",
+            "not_weak_pointedLeftIncl_zero",
+            "not_weak_pointedRightIncl_zero"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/PointedPreorder.lean",
           "decls": [
             "isCocartesianFibration_nerveMap_forget",
@@ -10735,6 +10851,26 @@
           "decls": [
             "IsTensorChoice",
             "IsTensorChoice.exists_extension"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/TensorCoreCriterion.lean",
+          "decls": [
+            "isGreatest_kanComplex_equivalenceCore",
+            "lift_comp_tensorHom_comp_smash_mem_inertEdges",
+            "lift_comp_nerveProdComparison_comp_nerveMap_mem_inertEdges",
+            "mapsOverSubcomplex_congr",
+            "eqToIso_toSSet_comp_ι",
+            "hasSimplicialHomotopyInverse_equivalenceCoreMap_congr",
+            "exists_mapsOverSubcomplex_precomp_congr",
+            "exhibitsOperadTensorProduct_iff_hasSimplicialHomotopyInverse_equivalenceCoreMap",
+            "overSubcomplex_vertex_ext",
+            "precomp_app_vertex",
+            "postcomp_app_vertex",
+            "exists_edge_equivalenceCore_of_iso",
+            "exists_equivalentToId_of_bifunctor_isos",
+            "exists_operadEquiv_of_exhibitsOperadTensorProduct",
+            "operadTensorProductCoreCriterion"
           ]
         },
         {

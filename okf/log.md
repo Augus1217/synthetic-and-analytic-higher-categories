@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted HA 424fcb07 ([HA #535](https://github.com/higher-category-formalization/higher-algebra/pull/535), inputs #531 and #526), verifying HA 2.3.1.7 and 2.2.5.4 with the reviewed corrections. Both clients use the actual pointed operad tensor multiplication. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/535#issuecomment-8234495307) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5920#issuecomment-8234372579)
+
 - 2026-12-30 - Mounted HA 6694d2fe ([HA #534](https://github.com/higher-category-formalization/higher-algebra/pull/534), inputs #374 and #528), verifying HA 1.4.2.26 and adding finite-limit detection in the pointed presheaf loop tower. The 1.4.2.24 spectrum comparison remains open. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/534#issuecomment-8234216463) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5927#issuecomment-8234180678)
 
 - 2026-12-30 - Mounted HA 9e6ba955 ([HA #533](https://github.com/higher-category-formalization/higher-algebra/pull/533), inputs #462, #463 and #469), adding local smallness, a small stable model and the Ind criterion for the one-generator direction of HA 1.4.4.2. The numbered proof remains open. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/533#issuecomment-8233926051) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5878#issuecomment-8233894339)
