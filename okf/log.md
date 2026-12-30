@@ -11,6 +11,8 @@ updated: "2026-12-30"
 
 [Earlier entries](#archive) · [Formalization progress](generated/progress.md) · [OKF index](index.md)
 
+- 2026-12-30 - Mounted [HA #448](https://github.com/higher-category-formalization/higher-algebra/pull/448) at 107e5858. HA 1.2.1.17 establishes the left-completion properties in the explicit tower model. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5412#issuecomment-8213436826).
+
 - 2026-12-30 - Mounted [HA #446](https://github.com/higher-category-formalization/higher-algebra/pull/446) at 5e581bd9. HA 1.3.2.10 gives stability of the ∞-category of chain complexes. HA 1.3.2.17 identifies the mapping cone as the cofiber. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5379#issuecomment-8212442027).
 
 - 2026-12-30 - Mounted [HTT #2738](https://github.com/higher-category-formalization/higher-topos-theory/pull/2738) at 22bd28ae. HTT 6.3.5.26 establishes universality and essential smallness of the indicated homotopy fibers. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5377#issuecomment-8212539266).

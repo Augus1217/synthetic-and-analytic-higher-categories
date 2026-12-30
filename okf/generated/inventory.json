@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1106,
-      "lean_decl_count": 6573,
+      "lean_file_count": 1113,
+      "lean_decl_count": 6698,
       "rzk_files": [],
       "lean_files": [
         {
@@ -332,6 +332,12 @@
           "path": "external/higher-algebra/HABook/Ch01/S02/S01/I015.lean",
           "decls": [
             "closedUnderExtensions"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S01/I017.lean",
+          "decls": [
+            "leftCompletion"
           ]
         },
         {
@@ -11424,6 +11430,77 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/LeftCompletion.lean",
+          "decls": [
+            "HasFiberSequence.exists_homMk_comp_eq",
+            "lift_leftSquareInclusion",
+            "HasFiberSequence.exists_of_comp",
+            "delay",
+            "exists_delay_homotopy",
+            "subsingleton_hom_of_cofiberShift",
+            "isStableUnderFiniteLimits_cofiberShift",
+            "isWeaklyContractible_of_cofiberShift",
+            "diagonalShift_middle",
+            "diagonalShift_right_last",
+            "diagonalShift_right_first",
+            "diagonalShift_iff_of_isSuspension",
+            "diagonalShift_right_mono",
+            "diagonalShift_anti",
+            "cofiberShift_anti",
+            "exists_tower_of_cofiber",
+            "exists_tower_of_fiber",
+            "IsTStructure.mem_leftCompletion_of_isZero",
+            "IsTStructure.isStable_leftCompletion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/LeftCompletionComparison.lean",
+          "decls": [
+            "IsLeftCompletionFunctor.exists_homotopy",
+            "isZero_of_isLocalizationMorphism",
+            "curry_snd_comp_evalAtVertex",
+            "isExact_curry_snd",
+            "IsLeftCompletionFunctor.isExact",
+            "IsLeftCompletionFunctor.exists_edge",
+            "IsLeftCompletionFunctor.leftCompletionClass_shift_right",
+            "IsLeftCompletionFunctor.leftCompletionClass_right",
+            "IsLeftCompletionFunctor.leftCompletionClass_left",
+            "areHomotopic_of_components",
+            "reindexDiagram_const",
+            "towerEdge_max",
+            "exists_categoricalEquivalences_shift_neg",
+            "IsLeftCompletionFunctor.exists_categoricalEquivalences_shift_right",
+            "IsLeftCompletionFunctor.exists_categoricalEquivalences_right"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/LeftCompletionFunctor.lean",
+          "decls": [
+            "IsLeftCompletionFunctor",
+            "IsLeftComplete",
+            "exists_edge_functionSpace",
+            "IsTStructure.areHomotopic_of_isLocalizationMorphism",
+            "IsLeftCompletionFunctor.areHomotopic",
+            "IsTStructure.exists_isLeftCompletionFunctor",
+            "IsLeftCompletionFunctor.isLeftComplete_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/LeftCompletionTStructure.lean",
+          "decls": [
+            "advance",
+            "exists_advance_homotopy",
+            "IsSuspension.towerValue_leftCompletion",
+            "pointwiseProperty_iff_towerValue",
+            "leftCompletionClass_mono",
+            "isClosedUnderIsomorphisms_leftCompletionClass",
+            "IsTStructure.shift_leftCompletionClass",
+            "exists_isFiberSequence_fullSubcategory",
+            "mem_leftCompletion_truncation",
+            "IsTStructure.isTStructure_leftCompletion"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/LimitClosed.lean",
           "decls": [
             "finite_initial",
@@ -11788,6 +11865,89 @@
             "IsSuspensionFamily.nonempty_iso_shift",
             "shift_eq_map",
             "isTStructure_iff_exists_tStructure"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/TowerFibration.lean",
+          "decls": [
+            "isCocartesianEdge_iff_exists_filler",
+            "HasFillers",
+            "initialEdge_app",
+            "eq_initialEdge_app",
+            "nonempty_edge",
+            "collapse",
+            "collapse_app",
+            "collapse_app_ne",
+            "initialEdge_collapse",
+            "isLocalizationMorphism_iff_hasFillers",
+            "towerTotal",
+            "towerProjection",
+            "mem_towerTotal_iff",
+            "prop_of_towerTotal",
+            "exists_lift",
+            "comp_projection_of_lift",
+            "comp_snd_of_lift",
+            "towerTotal_hom_ext",
+            "isCocartesianEdge_iff_exists_filler'",
+            "isCocartesianEdge_towerProjection_iff",
+            "exists_eq_intArrow",
+            "isCocartesianFibration_towerProjection",
+            "forall_isLocalizationMorphism_iff_exists_section",
+            "antitone_shift_neg",
+            "isCocartesianFibration_towerProjection",
+            "isCocartesianEdge_towerProjection_iff",
+            "isTower_iff_exists_section"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/Towers.lean",
+          "decls": [
+            "shift_le_shift",
+            "shift_middle",
+            "shift_last",
+            "shift_first",
+            "shift_right_middle",
+            "shift_right_last",
+            "shift_right_first",
+            "isZero",
+            "IsTower",
+            "leftCompletion",
+            "towerValue",
+            "towerEdge",
+            "yonedaEquiv_symm_towerEdge",
+            "evalAtVertex_app_eq_towerValue",
+            "HasFiberSequence.exists_towerValue",
+            "diagonalShift",
+            "diagonalShift_iff",
+            "IsTStructure.isTruncationPair_diagonalShift",
+            "IsStable.stepCofiber",
+            "IsStable.isExact_stepCofiber",
+            "IsStable.exists_hasFiberSequence_stepCofiber",
+            "cofiberShift",
+            "cofiberShift_iff",
+            "IsTStructure.isTower_iff",
+            "mem_leftCompletion_iff",
+            "IsTStructure.cofiberShift_middle",
+            "IsTStructure.cofiberShift_last",
+            "IsTStructure.cofiberShift_first",
+            "IsTStructure.cofiberShift_of_diagonalShift",
+            "isZero_of_isEquivalenceEdge",
+            "IsTStructure.cofiberShift_const",
+            "IsTStructure.mem_leftCompletion_of_hasFiberSequence",
+            "leftCompletionClass",
+            "leftCompletionClass_iff",
+            "reindexDiagram",
+            "reindexDiagram_id",
+            "functionSpaceVertexEquiv_symm_reindexDiagram",
+            "towerValue_reindexDiagram",
+            "isExact_reindexDiagram",
+            "HasFiberSequence.nonempty_iso_last",
+            "IsStable.nonempty_iso_stepCofiber_reindexDiagram",
+            "restriction",
+            "lift_const_restriction",
+            "lift_restriction_evalAtVertex",
+            "exists_homotopy_reindexDiagram",
+            "IsStable.exists_homotopy_stepCofiber"
           ]
         },
         {
