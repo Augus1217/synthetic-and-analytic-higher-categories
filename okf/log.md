@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted HA 7aba7cf1 ([HA #539](https://github.com/higher-category-formalization/higher-algebra/pull/539), inputs #358 and #538), verifying all three parts of HA 1.4.2.11. The joint zero-square client uses the same source and sections. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/539#issuecomment-8234967333) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5909#issuecomment-8234925570)
+
 - 2026-12-30 - Mounted HA c2c9aa11 ([HA #537](https://github.com/higher-category-formalization/higher-algebra/pull/537), input #529), verifying stability of reduced excisive functors in HA 1.4.2.16. The pointed finite spaces client uses the original spectrum subcategory. HA 1.4.2.17 remains open. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/537#issuecomment-8234719010) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5929#issuecomment-8234651637)
 
 - 2026-12-30 - Mounted HA 424fcb07 ([HA #535](https://github.com/higher-category-formalization/higher-algebra/pull/535), inputs #531 and #526), verifying HA 2.3.1.7 and 2.2.5.4 with the reviewed corrections. Both clients use the actual pointed operad tensor multiplication. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/535#issuecomment-8234495307) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5920#issuecomment-8234372579)
