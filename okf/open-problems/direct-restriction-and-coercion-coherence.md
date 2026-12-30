@@ -10,17 +10,14 @@ tags:
   - restriction-types
   - coercive-subtyping
   - conservativity
-updated: "2026-12-14"
-rzk_refs: []
-lean_refs:
-  - external/rzk-lean-core/RzkCore/Syntax.lean::Expr
-  - external/rzk-lean-core/RzkCore/Judgment.lean::Derivable
-  - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
-  - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
+updated: "2026-12-30"
+refs_file: direct-restriction-and-coercion-coherence.refs.yml
 target_repo: rzk-lean-core
 ---
 
 # Direct Restriction Semantics, Coercion Coherence & RSTT Conservativity
+
+[Subproblems](#open-subproblems) · [Impact](#architectural-impact-in-this-repo) · [Declaration list](direct-restriction-and-coercion-coherence.refs.yml)
 
 ## Context
 
@@ -61,4 +58,4 @@ Adjoining `z : T` gives the checked raw forgetting coercion and its conversion t
 The positive comparison for this example uses the selected display and ordinal comprehension operations. General coherent evaluation of dependent telescopes, substitutions and application, and concrete validity, remain **Unverified** in #703. [Riehl–Shulman, Appendix A.1–A.6 and A.9](https://arxiv.org/pdf/1705.07442v5#page=64) · [#1402 audit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1402#issuecomment-7688134094) · [One-way comparison](https://github.com/higher-category-formalization/rzk-lean-core/blob/d93f3d6dbf7ffee0fb0bd210d46316d4fbeb27c0/Bridge/RzkBridge/DecodedInterval.lean#L98-L114) · [#703 bounded example and general obligations](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/703#issuecomment-7694994412)
 
 - **Short-term pragmatic anchor**: Work inside `SplitComprehensionCat` (`CCTTsplit`) inside `rzk-lean-core` and prove coherence on the core fragment needed for Track 01–02 synthetic proofs.
-- **Blueprint links**: [05. Stratified Rzk Core & CCTT Semantics](../blueprint/05-rzk-core-and-cctt-semantics.md), [01. Basic $(\infty,1)$-Categories](../blueprint/01-infty-categories-basics.md).
+- **Blueprint links**: [05. Stratified Rzk Core & CCTT Semantics](../blueprint/05-rzk-core-and-cctt-semantics.md), [01. Basic (∞,1)-Categories](../blueprint/01-infty-categories-basics.md).

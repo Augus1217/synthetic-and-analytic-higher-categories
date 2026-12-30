@@ -37,11 +37,20 @@ ACTIVE_PRIORITIES = """\
 
 See the [current project goals](../../README.md#current-project-goals). Machine-checked Lean results cover the stated scope. [Conditional comparisons](../blueprint/index.md#source-applicability) depend on extra premises or unresolved source matches. Paper-only claims await formalization.
 
-| Priority | Evidence | Next steps |
-| --- | --- | --- |
-| **[Synthetic mathematics](../blueprint/synthetic-proof-transfer.md)** | State the construction, hypotheses and scope of each result | Select work by its independent mathematical purpose |
-| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** (#580) | Book ledger, {ledger} | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
-| **[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** (#29) | [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/{ha}/catalog) records source items only | Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming. |"""
+**[Synthetic mathematics](../blueprint/synthetic-proof-transfer.md)**
+
+- **Evidence** — State the construction, hypotheses and scope of each result
+- **Next steps** — Select work by its independent mathematical purpose
+
+**[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** (#580)
+
+- **Evidence** — Book ledger, {ledger}
+- **Next steps** — Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](https://github.com/higher-category-formalization/lean-formalizations/tree/{lean})
+
+**[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** (#29)
+
+- **Evidence** — [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/{ha}/catalog) records source items only
+- **Next steps** — Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming."""
 
 DTT = "https://github.com/higher-category-formalization/directed-type-theory/tree"
 
@@ -59,13 +68,25 @@ PAPER_TRACKS = """\
 
 These drafts are paper-only. Lean verification of their full claims remains open.
 
-| Draft | Revision | Specification | Tracker, audit and follow-ups |
-| --- | --- | --- | --- |
-| [Phase III C1]({dtt}/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3) | `d63a8df` | `8c97f8ab716bc372` | #1587 |
-| [`okf/tiny/`]({dtt}/e22dd61e353e0c310446fd8277062d045efa0914/okf/tiny) | `e22dd61` | `23b28d8e6b81d5cc` | Audit #1834 → #1833, #1835, #709 |
-| [`okf/algorithms/`]({dtt}/e29d3a2445c8544dc0c0e83cde4cfe0422611ade/okf/algorithms) | `e29d3a2` | `6b5ad07df004fc34` | Audit #1883 → #1740, #1741, #1751 |
-| [`okf/transfer/`]({dtt}/7a0ae24627fe0f15a52fc45ab6db8d088fce571f/okf/transfer) | `7a0ae24` | `416eeb2270439cfe` | Audit #1883 → #1885, #1887, #1886, #1752, #1387 |
-| [`okf/cat-universe/`]({dtt}/1aad1b5e5a3e143eae257990fb7673c70acecc49/okf/cat-universe) | `1aad1b5` | `d0a4379b7c9c3d7f` | Audit #1884 → #1888, #1889, #1890 |"""
+**[Phase III C1]({dtt}/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3)** · Revision `d63a8df` · Specification `8c97f8ab716bc372`
+
+- Tracker #1587
+
+**[`okf/tiny/`]({dtt}/e22dd61e353e0c310446fd8277062d045efa0914/okf/tiny)** · Revision `e22dd61` · Specification `23b28d8e6b81d5cc`
+
+- Audit #1834 → #1833, #1835, #709
+
+**[`okf/algorithms/`]({dtt}/e29d3a2445c8544dc0c0e83cde4cfe0422611ade/okf/algorithms)** · Revision `e29d3a2` · Specification `6b5ad07df004fc34`
+
+- Audit #1883 → #1740, #1741, #1751
+
+**[`okf/transfer/`]({dtt}/7a0ae24627fe0f15a52fc45ab6db8d088fce571f/okf/transfer)** · Revision `7a0ae24` · Specification `416eeb2270439cfe`
+
+- Audit #1883 → #1885, #1887, #1886, #1752, #1387
+
+**[`okf/cat-universe/`]({dtt}/1aad1b5e5a3e143eae257990fb7673c70acecc49/okf/cat-universe)** · Revision `1aad1b5` · Specification `d0a4379b7c9c3d7f`
+
+- Audit #1884 → #1888, #1889, #1890"""
 
 
 # Each book view follows the stages in its Hub proposal. Evidence links for
@@ -110,28 +131,20 @@ def book_roadmaps():
         "",
         "Partial stages have checked components or prerequisites. These counts are separate from the HTT ledger.",
         "",
-        "| Source | Complete | Partial |",
-        "| --- | ---: | ---: |",
     ]
     for title, (issue, stages) in BOOK_ROADMAPS.items():
         counts = Counter(status for _, _, status, _ in stages)
         lines.append(
-            f"| [{title}]({issue_progress.URL}/{issue}) | {counts['Complete']}/{len(stages)}"
-            f" | {counts['Partial']} |"
+            f"- [{title}]({issue_progress.URL}/{issue}) · {counts['Complete']}/{len(stages)} complete"
+            f" · {counts['Partial']} partial"
         )
 
     lines += ["", "<details>", "<summary>Stage targets and Blueprint evidence</summary>"]
     for title, (_, stages) in BOOK_ROADMAPS.items():
-        lines += [
-            "",
-            f"### {title}",
-            "",
-            "| Stage | Target | Status | Blueprint evidence |",
-            "| --- | --- | --- | --- |",
-        ]
+        lines += ["", f"### {title}", ""]
         for stage, target, status, track in stages:
-            evidence = f"[Track {track:02}](../blueprint/{TRACKS[track]}.md)" if track is not None else "—"
-            lines.append(f"| {stage} | {target} | {status} | {evidence} |")
+            evidence = f" · [Track {track:02}](../blueprint/{TRACKS[track]}.md)" if track is not None else ""
+            lines.append(f"- **{stage}** · {target} · **{status}**{evidence}")
     return lines + ["", "</details>"]
 
 
@@ -172,8 +185,9 @@ def chapter_row(key, counts):
     done = counts["proved"] + counts["reused"]
     total = sum(counts.values())
     return (
-        f"| {label} | {done}/{total} ({done / total:.1%}) | {counts['proved']} "
-        f"| {counts['reused']} | {counts['refuted']} | {assessed} | {remaining} |"
+        f"| {label} | **{done}/{total} ({done / total:.1%}) covered** · {counts['proved']} proved"
+        f" · {counts['reused']} reused<br>{assessed} assessed · {counts['refuted']} refuted"
+        f" · {remaining} unresolved |"
     )
 
 
@@ -268,7 +282,8 @@ def main():
         "[Work queues](#work-queues) · [Research notes](#informal-mathematical-research) · "
         "[Rzk evidence](#rzk-verification-evidence) · [Book roadmaps](#book-and-source-roadmaps)",
         "",
-        issue_progress.linked(ACTIVE_PRIORITIES.format(ledger=f"{counts} {pin}", ha=pins["higher-algebra"])),
+        issue_progress.linked(ACTIVE_PRIORITIES.format(
+            ledger=f"{counts} {pin}", ha=pins["higher-algebra"], lean=pins["lean-formalizations"])),
         "",
         issue_progress.linked(PAUSED_TRACKS.format(issues=issue_progress.URL, dtt=DTT)),
         "",
@@ -290,8 +305,8 @@ def main():
         "Refuted items have a counterexample to at least one printed claim. "
         "A corrected statement or a remaining clause may still need work. Assessment does not close Issues.",
         "",
-        "| Scope | Covered | Proved | Reused | Refuted | Assessed | Unresolved |",
-        "| --- | ---: | ---: | ---: | ---: | ---: | ---: |",
+        "| Scope | Coverage and assessment |",
+        "| --- | --- |",
         *(chapter_row(key, counts) for key, counts in chapters.items()),
     ]
     lines += ["", "</details>", ""]

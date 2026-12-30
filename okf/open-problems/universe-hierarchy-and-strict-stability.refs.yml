@@ -1,0 +1,6 @@
+rzk_refs:
+  - external/rzk-formalizations/src/categories/05-quillen-theorem-a.rzk.md::is-weakly-contractible
+lean_refs:
+  - external/rzk-lean-core/RzkCore/Universe.lean::Level
+  - external/rzk-lean-core/Semantics/CCTT.lean::UniverseStack
+  - external/rzk-lean-core/Semantics/Bisimplicial.lean::BisimplicialSet

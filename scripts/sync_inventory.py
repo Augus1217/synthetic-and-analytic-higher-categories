@@ -75,23 +75,7 @@ def scan_repo(repo_dir: pathlib.Path) -> Dict[str, Any]:
     }
 
 
-def main() -> int:
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    repos: List[Dict[str, Any]] = []
-    if EXTERNAL_ROOT.is_dir():
-        for sub in sorted(EXTERNAL_ROOT.iterdir()):
-            if sub.is_dir():
-                repos.append(scan_repo(sub))
-
-    today = dt.date.today().isoformat()
-    payload = {
-        "generated_by": "scripts/sync_inventory.py",
-        "repos": repos,
-    }
-
-    json_path = OUT_DIR / "inventory.json"
-    json_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-
+def render_index(repos: List[Dict[str, Any]], today: str) -> str:
     lines = [
         "---",
         "type: generated-index",
@@ -113,23 +97,45 @@ def main() -> int:
         "",
         "Full per-file and per-declaration index for LLM/script lookup: [`inventory.json`](inventory.json).",
         "",
-        "| Submodule (`external/`) | `.rzk.md` files | Rzk decls | `.lean` files | Lean decls |",
-        "|---|---:|---:|---:|---:|",
+        "Each submodule under `external/` lists file and declaration counts for Rzk (`.rzk.md`) and Lean (`.lean`).",
+        "",
+        "| Submodule | Files / declarations |",
+        "| --- | --- |",
     ]
-    total_rf = total_rd = total_lf = total_ld = 0
     for r in repos:
-        total_rf += r["rzk_file_count"]
-        total_rd += r["rzk_decl_count"]
-        total_lf += r["lean_file_count"]
-        total_ld += r["lean_decl_count"]
         lines.append(
-            f"| `{r['name']}` | {r['rzk_file_count']} | {r['rzk_decl_count']} | "
-            f"{r['lean_file_count']} | {r['lean_decl_count']} |"
+            f"| {r['name']} | Rzk · {r['rzk_file_count']} / {r['rzk_decl_count']}"
+            f"<br>Lean · {r['lean_file_count']} / {r['lean_decl_count']} |"
         )
-    lines.append(f"| **Total** | **{total_rf}** | **{total_rd}** | **{total_lf}** | **{total_ld}** |")
-    lines.append("")
+    rf, rd, lf, ld = totals(repos)
+    lines.append(f"| **Total** | **Rzk · {rf} / {rd}**<br>**Lean · {lf} / {ld}** |")
+    return "\n".join(lines) + "\n"
 
-    (OUT_DIR / "index.md").write_text("\n".join(lines), encoding="utf-8")
+
+def totals(repos: List[Dict[str, Any]]) -> tuple[int, ...]:
+    fields = ("rzk_file_count", "rzk_decl_count", "lean_file_count", "lean_decl_count")
+    return tuple(sum(repo[key] for repo in repos) for key in fields)
+
+
+def main() -> int:
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    repos: List[Dict[str, Any]] = []
+    if EXTERNAL_ROOT.is_dir():
+        for sub in sorted(EXTERNAL_ROOT.iterdir()):
+            if sub.is_dir():
+                repos.append(scan_repo(sub))
+
+    today = dt.date.today().isoformat()
+    payload = {
+        "generated_by": "scripts/sync_inventory.py",
+        "repos": repos,
+    }
+
+    json_path = OUT_DIR / "inventory.json"
+    json_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+    (OUT_DIR / "index.md").write_text(render_index(repos, today), encoding="utf-8")
+    total_rf, total_rd, total_lf, total_ld = totals(repos)
     print(
         f"INVENTORY SYNCED: {len(repos)} repos, "
         f"{total_rf} Rzk files ({total_rd} decls), "

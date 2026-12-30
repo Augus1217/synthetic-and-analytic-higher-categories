@@ -4,10 +4,12 @@ title: Finding Lean prerequisites for HTT and HA work
 description: Search by the missing mathematical statement, bound prerequisite work and preserve the analytic target for mRsk comparisons.
 status: reference-snapshot
 tags: [references, lean4, higher-topos-theory]
-updated: "2026-12-28"
+updated: "2026-12-30"
 ---
 
 # Finding Lean prerequisites
+
+[Search by premise](#search-by-mathematical-premise) · [Analytic target](#preserve-the-analytic-target-for-mrsk) · [Reuse decisions](#leave-a-reusable-decision)
 
 Use the [HTT search order](lean-infty-prior-art.md#htt-search-order) first. This directory narrows the external search when the pinned libraries leave a gap. A source number indexes a passage. A single passage can contain several independent claims, including mathematics assumed without proof.
 
@@ -15,23 +17,52 @@ Use the [HTT search order](lean-infty-prior-art.md#htt-search-order) first. This
 
 1. Write down the consuming theorem, the first missing statement and its actual maps. Read the ledger notes and existing partial proofs even for a planned row. Look for a weaker sufficient lemma before pursuing a general theorem.
 2. Search the target imports and pinned Book, Shared and Mathlib by type, alternate names and source number. Consult the inventory, open and closed Issues and PRs, and the [prior-art index](lean-infty-prior-art.md). Check earlier search results against the current lock. Stop on a verified match.
-3. For an unresolved premise, pick the relevant row below. Follow a promising declaration through its imports. Compare the work needed to connect it with a short local proof, including any comparisons that would need maintenance. Skip unrelated corpora.
+3. For an unresolved premise, pick the relevant entry below. Follow a promising declaration through its imports. Compare the work needed to connect it with a short local proof, including any comparisons that would need maintenance. Skip unrelated corpora.
 4. Reuse a public declaration, adapt a small in-scope difference or prove the bounded gap locally. If a proof opens a separate theory, requires a new dependency or duplicates another unit, state the first missing lemma and the consumer it would unblock. Continue independent work and follow the [existing handoff procedure](../automation/workflows/parallel-workflow.md#choosing-the-next-assignment) for the blocked part. A failed search alone does not establish a blocker.
 
 ## Search by mathematical premise
 
 The repository names below are discovery leads from a December 2026 contributor survey and the Hub index. Verify availability at a specific revision. No live branch, roadmap or registry result establishes compatibility.
 
-| Need | Start with | Check before reuse |
-| --- | --- | --- |
-| Chapter 7 topology, proper maps, compact-open topology | Pinned Mathlib under `Topology`. Search `IsProperMap`, `IsClosedMap`, `ContinuousMap.curry` and the Book's topological pullbacks. | Separation assumptions, direction of base change and which projection is closed. |
-| Covering and inductive dimension | Book §7.2.3 and Mathlib `smallInductiveDimension`. Search for the precise inequality under the required separation and countability hypotheses. | Distinguish covering dimension, small ind and large Ind, including the empty space convention. |
-| Ordinary sites, sheafification and geometric examples | Mathlib `CategoryTheory/Sites` and `Topology/Sheaves`, then [Stacks](https://github.com/AxiomMath/Stacks), [Stacks and Moduli](https://github.com/JarodAlper/stacks-and-moduli) or [proétale](https://github.com/chrisflav/proetale) for the specific site. | Value category, topology, size and actual adjunction. An ordinary sheaf result alone cannot supply space-valued descent. |
-| Space-valued descent and point sheaves | [Pinned Chapter 7 examples](lean-infty-prior-art.md#htt-search-order), then [SerrePositivity](https://github.com/unaoya/SerrePositivity) by number and [Tau Ceti](https://github.com/TauCetiProject/TauCeti) by construction. | Compare restriction maps, fibrancy and descent versus hyperdescent. Check the declaration behind each coverage label. |
-| Joins, nerves, fibrations and model structures | [lean4-simplicial](https://github.com/yun2liu3/lean4-simplicial), [atoms-formal](https://github.com/Shamrock-Frost/atoms-formal), [Reedy](https://github.com/joelriou/reedy), [topological models](https://github.com/joelriou/topcat-model-category). | Variance, marked edges, lifting class and model structure. A Reedy lemma alone does not interpret C1. |
-| Adjunctions, presentability, straightening | [Indexed declarations](lean-infty-prior-art.md), including SerrePositivity, Tau Ceti and [infinity-cosmos](https://github.com/emilyriehl/infinity-cosmos). | Check universe changes, finite versus general bases, mapping objects and the specified unit or counit. |
-| Homological algebra, dg categories, derived examples | Mathlib, Stacks, [dg-lean](https://github.com/apellis/dg-lean) and [LeanCondensed](https://github.com/dagurtomas/LeanCondensed). | Grading, differentials, localization and the comparison to the chosen nerve. |
-| HA leads | [lean-operads](https://github.com/landonfox00/lean-operads), [ainfinity-lean](https://github.com/marco-david/ainfinity-lean), Tau Ceti and [formal-papers](https://github.com/google-deepmind/formal-papers) at an identified historical revision. | Check colors, coherence, symmetric actions and whether the result concerns chain complexes or infinity-operads. |
+**Chapter 7 topology, proper maps, compact-open topology**
+
+- **Start with** — Pinned Mathlib under `Topology`. Search `IsProperMap`, `IsClosedMap`, `ContinuousMap.curry` and the Book's topological pullbacks.
+- **Check before reuse** — Separation assumptions, direction of base change and which projection is closed.
+
+**Covering and inductive dimension**
+
+- **Start with** — Book §7.2.3 and Mathlib `smallInductiveDimension`. Search for the precise inequality under the required separation and countability hypotheses.
+- **Check before reuse** — Distinguish covering dimension, small ind and large Ind, including the empty space convention.
+
+**Ordinary sites, sheafification and geometric examples**
+
+- **Start with** — Mathlib `CategoryTheory/Sites` and `Topology/Sheaves`, then [Stacks](https://github.com/AxiomMath/Stacks), [Stacks and Moduli](https://github.com/JarodAlper/stacks-and-moduli) or [proétale](https://github.com/chrisflav/proetale) for the specific site.
+- **Check before reuse** — Value category, topology, size and actual adjunction. An ordinary sheaf result alone cannot supply space-valued descent.
+
+**Space-valued descent and point sheaves**
+
+- **Start with** — [Pinned Chapter 7 examples](lean-infty-prior-art.md#htt-search-order), then [SerrePositivity](https://github.com/unaoya/SerrePositivity) by number and [Tau Ceti](https://github.com/TauCetiProject/TauCeti) by construction.
+- **Check before reuse** — Compare restriction maps, fibrancy and descent versus hyperdescent. Check the declaration behind each coverage label.
+
+**Joins, nerves, fibrations and model structures**
+
+- **Start with** — [lean4-simplicial](https://github.com/yun2liu3/lean4-simplicial), [atoms-formal](https://github.com/Shamrock-Frost/atoms-formal), [Reedy](https://github.com/joelriou/reedy), [topological models](https://github.com/joelriou/topcat-model-category).
+- **Check before reuse** — Variance, marked edges, lifting class and model structure. A Reedy lemma alone does not interpret C1.
+
+**Adjunctions, presentability, straightening**
+
+- **Start with** — [Indexed declarations](lean-infty-prior-art.md), including SerrePositivity, Tau Ceti and [infinity-cosmos](https://github.com/emilyriehl/infinity-cosmos).
+- **Check before reuse** — Check universe changes, finite versus general bases, mapping objects and the specified unit or counit.
+
+**Homological algebra, dg categories, derived examples**
+
+- **Start with** — Mathlib, Stacks, [dg-lean](https://github.com/apellis/dg-lean) and [LeanCondensed](https://github.com/dagurtomas/LeanCondensed).
+- **Check before reuse** — Grading, differentials, localization and the comparison to the chosen nerve.
+
+**HA leads**
+
+- **Start with** — [lean-operads](https://github.com/landonfox00/lean-operads), [ainfinity-lean](https://github.com/marco-david/ainfinity-lean), Tau Ceti and [formal-papers](https://github.com/google-deepmind/formal-papers) at an identified historical revision.
+- **Check before reuse** — Check colors, coherence, symmetric actions and whether the result concerns chain complexes or infinity-operads.
 
 For a specific unresolved statement, try [Loogle](https://loogle.lean-lang.org/) for type search and [Reservoir](https://reservoir.lean-lang.org/) for package discovery. Check a paper's own formalization or search [openai/math](https://github.com/openai/math) and [atlas-lean](https://github.com/facebookresearch/atlas-lean) by theorem name if relevant. Verify use restrictions before handling external code. Distinguish statements, roadmaps and proof ideas from checked proofs. Omit size rankings and unrelated flagship projects.
 

@@ -33,6 +33,26 @@ class Passages(unittest.TestCase):
         self.assertEqual(bare, [2761])
 
 
+class Markdown(unittest.TestCase):
+    def test_chapters_keep_ledger_order_and_separate_appendices(self):
+        rows = [{"ref": ref} for ref in ("3.1.1", "3.1.2", "10.1.1", "A.1.1")]
+        self.assertEqual(list(sc.chapters("riehl-verity", rows)), [
+            ("Riehl–Verity · Chapter 3", rows[:2]),
+            ("Riehl–Verity · Chapter 10", rows[2:3]),
+            ("Riehl–Verity · Appendix A", rows[3:]),
+        ])
+
+    def test_checked_in_snapshot_preserves_all_ledger_links(self):
+        data = json.loads(sc.OUT_JSON.read_text(encoding="utf-8"))
+        page = sc.markdown(data)
+        self.assertEqual(page, sc.OUT_MD.read_text(encoding="utf-8"))
+        self.assertEqual(page.count("<details>"), page.count("</details>"))
+        for items in data["items"].values():
+            for item in items:
+                self.assertEqual(page.count(f"]({item['ledger']})"),
+                                 1 + len(item.get("recorded_evidence", [])), item["ref"])
+
+
 class Evidence(unittest.TestCase):
     RECORD = {
         "source": "htt", "ref": "5.4.7.12",

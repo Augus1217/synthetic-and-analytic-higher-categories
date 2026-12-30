@@ -29,6 +29,7 @@ import re
 import subprocess
 import sys
 from collections import Counter, defaultdict
+from itertools import groupby
 from pathlib import Path
 
 from lean_scan import IDENT as LEAN_NAME, lean_code
@@ -545,6 +546,18 @@ def short(url):
     return f"[{name} #{number}]({url})"
 
 
+def quantity(n, noun):
+    return f"{n} {noun}" if n == 1 else f"{n} {noun}s"
+
+
+def chapters(source, items):
+    """The ledger lists items in source order, including lettered appendices."""
+    title = {"htt": "HTT", "cisinski": "Cisinski", "riehl-verity": "Riehl–Verity"}[source]
+    for key, group in groupby(items, key=lambda item: item["ref"].split(".", 1)[0]):
+        section = "Chapter" if key.isdigit() else "Appendix"
+        yield f"{title} · {section} {key}", list(group)
+
+
 def markdown(data):
     rev, summary, unmatched = data["revisions"], data["summary"], data["unmatched"]
     names = {"book_pin": "Book at the Hub pin", "book_main": "Book main", "shared": "Shared library at the Hub pin",
@@ -560,6 +573,10 @@ def markdown(data):
         "candidates for classification under Hub #4978.",
         "tags:", "  - generated", "  - source-corrections", "---", "",
         "# Source correction inventory", "",
+        "[Revisions](#revisions-checked) · [Sources](#sources) · [History](#changed-counts-in-the-htt-ledger) · "
+        "[Refutations](#htt-rows-refuted-at-the-pin) · [Repairs](#recorded-repair-evidence) · "
+        "[Other reports](#reported-items-outside-the-refuted-rows) · [Unmatched](#unmatched-records) · "
+        "[Limits](#limits)", "",
         "Do **not** edit this page or [`source-corrections.json`](source-corrections.json) by hand. "
         "Regenerate both with a clone of the organization `.github` repository:", "",
         "```sh", "python3 scripts/source_corrections.py --profile ../.github --fetch", "```", "",
@@ -570,33 +587,34 @@ def markdown(data):
         "**Every link is a textual candidate.** A ledger note, a matching name or an unchanged file "
         "classifies nothing and grants no credit. The JSON file holds the full records, "
         "including declaration files, note links and candidate consumers.", "",
-        "## Revisions checked", "", "| Input | Revision | Committed |", "| --- | --- | --- |",
+        "## Revisions checked", "",
     ]
     for key, label in names.items():
         sha = rev[key]["sha"]
-        out.append(f"| {label} | [`{sha[:8]}`]({BASE}{repos.get(key, 'higher-topos-theory')}/tree/{sha}) "
-                   f"| {rev[key].get('committed', '—')} |")
-    out += ["", "## Sources", "", "| Source | Ledger rows | Refuted | Passage reports |", "| --- | ---: | ---: | ---: |"]
+        url = f"{BASE}{repos.get(key, 'higher-topos-theory')}/tree/{sha}"
+        out.append(f"- {label} · [`{sha[:8]}`]({url}) · {rev[key].get('committed', '—')}")
+    out += ["", "## Sources", ""]
     for s in data["sources"]:
-        ledger = f"[{s['rows']:,}]({s['ledger']})" if s["ledger"] else "no ledger"
-        out.append(f"| [{s['title']}]({s['guide']}) | {ledger} | "
-                   f"{s['counts'].get('refuted', 0) if s['ledger'] else '—'} | {s['reports']} |")
+        ledger = "no ledger"
+        if s["ledger"]:
+            ledger = f"[{s['rows']:,} ledger rows]({s['ledger']}) · {s['counts'].get('refuted', 0)} refuted"
+        out.append(f"- [{s['title']}]({s['guide']}) · {ledger} · {quantity(s['reports'], 'passage report')}")
     out += ["", f"{summary['reports_total']} passage reports in total, {summary['reports_checked']} with a recorded check. "
             "Reports on sources without a ledger are listed in the JSON file and matched to nothing.", "",
             "### Exclusions", ""]
     out += [f"- `{e['path']}`: {e['reason']}" for e in data["exclusions"]]
 
-    out += ["", "## Changed counts in the HTT ledger", "",
-            "| Revision | SHA | Proved | Reused | Refuted | Planned | Newly refuted | No longer refuted |",
-            "| --- | --- | ---: | ---: | ---: | ---: | --- | --- |"]
+    out += ["", "## Changed counts in the HTT ledger", ""]
     for h in data["htt_ledger_history"]:
         c = h["counts"]
         gone = ", ".join(f"{r} ({s})" for r, s in h.get("refuted_removed", {}).items()) or "—"
-        out.append(f"| {names[h['revision']]} | `{h['sha'][:8]}` | {c.get('proved', 0)} | {c.get('reused', 0)} | "
-                   f"{c.get('refuted', 0)} | {c.get('planned', 0) + c.get('blocked', 0)} | "
-                   f"{', '.join(h.get('refuted_added', [])) or '—'} | {gone} |")
+        out += [f"**{names[h['revision']]}** · `{h['sha'][:8]}`", "",
+                f"- {c.get('proved', 0)} proved · {c.get('reused', 0)} reused · {c.get('refuted', 0)} refuted"
+                f" · {c.get('planned', 0) + c.get('blocked', 0)} planned",
+                f"- Newly refuted · {', '.join(h.get('refuted_added', [])) or '—'}",
+                f"- No longer refuted · {gone}", ""]
     anchor = summary["htt_refuted_survey_anchor"]
-    out += ["", f"At the pin {summary['htt_refuted_at_pin']} rows are refuted and at Book main "
+    out += [f"At the pin {summary['htt_refuted_at_pin']} rows are refuted and at Book main "
             f"{summary['htt_refuted_at_main']}. {summary['htt_refuted_with_report']} have a passage report, "
             f"{summary['htt_refuted_with_recorded_evidence']} have recorded repair evidence, "
             f"{summary['htt_refuted_with_declarations']} record declarations and "
@@ -605,52 +623,60 @@ def markdown(data):
             f"{anchor.get('unchanged', 0)} cite an unchanged file, {anchor.get('changed', 0)} a changed file and "
             f"{anchor.get('absent', 0)} an absent file. {anchor.get('none', 0)} rows have no anchor.", "",
             "## HTT rows refuted at the pin", "",
-            "Since: first listed revision with the refuted status. Declarations: recorded on the row, with the "
-            "number found in exactly one Lean file at the pin. Survey: state of the file cited by `corrections.js`. "
-            "Consumers: other ledger rows citing the item or sharing a declaration, then Lean files naming a "
-            "located declaration.", "",
-            "| Item | Kind | Page | Since | Reports | Links in notes | Declarations | Survey | Consumers |",
-            "| --- | --- | ---: | --- | --- | --- | ---: | --- | ---: |"]
-    since = {"chart_baseline": "≤ baseline", "report_coordinates": "coordinates", "correction_survey": "survey",
-             "book_pin": "pin", "book_main": "main"}
-    for e in data["items"]["htt"]:
-        if e["status"] != "refuted":
-            continue
-        rows = sorted(set(e["consumers"]["ledger_rows_citing_item"])
-                      | set(e["consumers"]["ledger_rows_sharing_declarations"]))
-        extra = [u for u in e["note_links"] if u not in e["reports"]]
-        out.append(
-            f"| [{e['ref']}]({e['ledger']}) | {e['kind']} | {e['printed_page']} | {since[e['first_refuted_revision']]} "
-            f"| {', '.join(short(u) for u in e['reports']) or '—'} | {', '.join(short(u) for u in extra) or '—'} "
-            f"| {len(e['declarations'])} ({len(e['declaration_files'])}) "
-            f"| {(e['correction_survey'] or {}).get('state', '—')} "
-            f"| {len(rows)} + {len(e['consumers']['lean_files_naming_declarations'])} |")
+            "Each item gives the earliest checked revision listing it as refuted. "
+            "Declaration counts show the total recorded and the number found in exactly one Lean file. "
+            "The survey checks the file cited by `corrections.js`. Consumer counts include other ledger rows "
+            "citing the item or sharing a declaration and Lean files naming a located declaration."]
+    since = {"chart_baseline": "by the baseline", "report_coordinates": "at the report coordinates",
+             "correction_survey": "at the survey", "book_pin": "at the pin", "book_main": "on Book main"}
+    refuted = (e for e in data["items"]["htt"] if e["status"] == "refuted")
+    for chapter, items in chapters("htt", refuted):
+        out += ["", "<details>", f"<summary>{chapter} · {len(items)} refuted</summary>", ""]
+        for e in items:
+            rows = (set(e["consumers"]["ledger_rows_citing_item"])
+                    | set(e["consumers"]["ledger_rows_sharing_declarations"]))
+            extra = [u for u in e["note_links"] if u not in e["reports"]]
+            out += [
+                f"**[{e['kind']} {e['ref']}]({e['ledger']})** · p. {e['printed_page']}"
+                f" · Refuted {since[e['first_refuted_revision']]}", "",
+                f"- Reports · {', '.join(short(u) for u in e['reports']) or '—'}",
+                f"- Links in notes · {', '.join(short(u) for u in extra) or '—'}",
+                f"- Declarations · {len(e['declarations'])} ({len(e['declaration_files'])} uniquely located)"
+                f" · Survey · {(e['correction_survey'] or {}).get('state', '—')}",
+                f"- Consumers · {quantity(len(rows), 'ledger row')} "
+                f"· {quantity(len(e['consumers']['lean_files_naming_declarations']), 'Lean file')}",
+                "",
+            ]
+        out.append("</details>")
 
     out += ["", "## Recorded repair evidence", "",
             "Refuted rows that no passage report names, with the repair recorded by hand in "
             f"`{data['evidence_records']['path']}`. Each file exists at the pin, and each declaration is "
             "recorded on the ledger row and declared in the linked file. The pull request heads and the "
-            "integration commit are recorded, not checked by the script.", "",
-            "| Item | Work unit | Erratum | Repair | Integration | Printed statement | Refutation | Corrected statement |",
-            "| --- | --- | --- | --- | --- | --- | --- | --- |"]
+            "integration commit are included for reference. The script does not verify them."]
     blob = f"{BASE}higher-topos-theory/blob/{rev['book_pin']['sha']}/"
     for e in data["items"]["htt"]:
         for r in e.get("recorded_evidence", ()):
-            cells = [f"[`{r[k].split('.', 1)[1]}`]({blob}{r['declaration_files'][r[k]]})" for k in EVIDENCE_ROLES]
-            out.append(
-                f"| [{e['ref']}]({e['ledger']}) | {short(r['work_unit'])} | {short(r['erratum'])} "
-                f"| {short(r['repair_pr'])} at `{r['repair_pr_head'][:8]}` "
-                f"| {short(r['integration_pr'])}, merged as `{r['integration_commit'][:8]}` | {' | '.join(cells)} |")
+            out += ["", f"**[HTT {e['ref']}]({e['ledger']})** · Work unit {short(r['work_unit'])}"
+                    f" · Erratum {short(r['erratum'])}", "",
+                    f"- Repair · {short(r['repair_pr'])} at `{r['repair_pr_head'][:8]}`",
+                    f"- Integration · {short(r['integration_pr'])}, merged as `{r['integration_commit'][:8]}`"]
+            for role in EVIDENCE_ROLES:
+                label = role.replace("_", " ").capitalize()
+                name = r[role].split(".", 1)[1]
+                out.append(f"- **{label}** · [`{name}`]({blob}{r['declaration_files'][r[role]]})")
 
     out += ["", "## Reported items outside the refuted rows", "",
             "A passage report on a row with another status is a candidate for the proof-only or clarification "
-            "categories of #4978. The printed verdict stays as recorded.", "",
-            "| Source | Item | Status | Reports |", "| --- | --- | --- | --- |"]
+            "categories of #4978. The printed verdict stays as recorded."]
     for source, items in data["items"].items():
-        for e in items:
-            if e["status"] != "refuted":
-                out.append(f"| {source} | [{e['ref']}]({e['ledger']}) | {e['status']} "
-                           f"| {', '.join(short(u) for u in e['reports']) or '— (formerly refuted)'} |")
+        other = (e for e in items if e["status"] != "refuted")
+        for chapter, group in chapters(source, other):
+            out += ["", "<details>", f"<summary>{chapter} · {quantity(len(group), 'item')}</summary>", ""]
+            for e in group:
+                reports = ", ".join(short(u) for u in e["reports"]) or "— (formerly refuted)"
+                out.append(f"- [{e['ref']}]({e['ledger']}) · {e['status']} · {reports}")
+            out += ["", "</details>"]
 
     recorded = [r for r in data["reports"] if "recorded_category" in r]
     if recorded:

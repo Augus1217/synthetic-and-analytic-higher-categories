@@ -9,16 +9,14 @@ tags:
   - normalization
   - tope-conversion
   - palomar-hygiene
-updated: "2026-12-14"
-rzk_refs: []
-lean_refs:
-  - external/rzk-lean-core/RzkCore/Tope.lean::verifyTopeCert_sound
-  - external/rzk-lean-core/RzkCore/Judgment.lean::CertifyingChecker
-  - external/rzk-lean-core/Semantics/Soundness.lean::IsSoundModel
+updated: "2026-12-30"
+refs_file: normalization-and-tope-conversion.refs.yml
 target_repo: rzk-lean-core
 ---
 
 # Multi-Layer Normalization, Boundary Conversion & Injectivity Without Axioms
+
+[Subproblems](#open-subproblems) · [Proof boundary](#current-proof-boundary) · [Blueprint](#blueprint-links) · [Declaration list](normalization-and-tope-conversion.refs.yml)
 
 ## Context
 

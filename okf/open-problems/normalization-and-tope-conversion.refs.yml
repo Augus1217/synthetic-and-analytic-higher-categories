@@ -1,0 +1,5 @@
+rzk_refs: []
+lean_refs:
+  - external/rzk-lean-core/RzkCore/Tope.lean::verifyTopeCert_sound
+  - external/rzk-lean-core/RzkCore/Judgment.lean::CertifyingChecker
+  - external/rzk-lean-core/Semantics/Soundness.lean::IsSoundModel

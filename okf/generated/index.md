@@ -18,13 +18,15 @@ python scripts/sync_inventory.py
 
 Full per-file and per-declaration index for LLM/script lookup: [`inventory.json`](inventory.json).
 
-| Submodule (`external/`) | `.rzk.md` files | Rzk decls | `.lean` files | Lean decls |
-|---|---:|---:|---:|---:|
-| `directed-type-theory` | 0 | 0 | 0 | 0 |
-| `higher-algebra` | 0 | 0 | 977 | 5739 |
-| `higher-topos-theory` | 0 | 0 | 9895 | 138560 |
-| `lean-formalizations` | 0 | 0 | 1615 | 17511 |
-| `rzk-formalizations` | 250 | 2162 | 0 | 0 |
-| `rzk-lean-core` | 6 | 0 | 518 | 13132 |
-| `rzk-shott` | 33 | 1784 | 0 | 0 |
-| **Total** | **289** | **3946** | **13005** | **174942** |
+Each submodule under `external/` lists file and declaration counts for Rzk (`.rzk.md`) and Lean (`.lean`).
+
+| Submodule | Files / declarations |
+| --- | --- |
+| directed-type-theory | Rzk · 0 / 0<br>Lean · 0 / 0 |
+| higher-algebra | Rzk · 0 / 0<br>Lean · 977 / 5739 |
+| higher-topos-theory | Rzk · 0 / 0<br>Lean · 9895 / 138560 |
+| lean-formalizations | Rzk · 0 / 0<br>Lean · 1615 / 17511 |
+| rzk-formalizations | Rzk · 250 / 2162<br>Lean · 0 / 0 |
+| rzk-lean-core | Rzk · 6 / 0<br>Lean · 518 / 13132 |
+| rzk-shott | Rzk · 33 / 1784<br>Lean · 0 / 0 |
+| **Total** | **Rzk · 289 / 3946**<br>**Lean · 13005 / 174942** |

@@ -1,0 +1,11 @@
+rzk_refs:
+  - external/rzk-shott/src/triangulated/01-tiny.rzk.md::rar
+  - external/rzk-shott/src/triangulated/04-amazing-covariant.rzk.md::is-a-cov
+  - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::S
+  - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::dirglue
+  - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::dua
+  - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::S-is-rezk-II
+  - external/rzk-shott/src/triangulated/06-simpliciality.rzk.md::simp-monad
+lean_refs:
+  - external/rzk-lean-core/RzkCore/Syntax.lean::Modality
+  - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes

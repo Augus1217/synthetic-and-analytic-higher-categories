@@ -19,9 +19,13 @@ END = datetime(2026, 12, 11, 18, tzinfo=timezone.utc)
 class BookCoverageTest(unittest.TestCase):
     def test_refuted_is_separate_from_coverage(self):
         counts = Counter(["proved", "reused", "planned", "refuted"])
-        self.assertEqual(report.chapter_row("A", counts), "| Appendix A | 2/4 (50.0%) | 1 | 1 | 1 | 3 / 4 (75.0%) | 1 |")
+        self.assertEqual(report.chapter_row("A", counts),
+                         "| Appendix A | **2/4 (50.0%) covered** · 1 proved · 1 reused"
+                         "<br>3 / 4 (75.0%) assessed · 1 refuted · 1 unresolved |")
         del counts["refuted"]
-        self.assertEqual(report.chapter_row("1", counts), "| Chapter 1 | 2/3 (66.7%) | 1 | 1 | 0 | 2 / 3 (66.7%) | 1 |")
+        self.assertEqual(report.chapter_row("1", counts),
+                         "| Chapter 1 | **2/3 (66.7%) covered** · 1 proved · 1 reused"
+                         "<br>2 / 3 (66.7%) assessed · 0 refuted · 1 unresolved |")
 
 
 def unit(n, lane="rzk", name="HTT-R3", tags=(), hours=None):
@@ -84,6 +88,13 @@ class QueueTest(unittest.TestCase):
         for n in range(2000, 2020):
             self.assertNotIn(queue.link(n), summary)
             self.assertIn(queue.link(n), details)
+
+    def test_lane_counts_retain_their_labels_and_windows(self):
+        snap = read()
+        snap["lanes"]["lean"] = dict(zip((*queue.STATES, "day", "week"), range(1, 7)))
+        row = next(line for line in queue.render(snap) if line.startswith("| [B · Lean]"))
+        self.assertEqual(row.split(" | ")[1], "1 ready · 2 claimed · 3 in review · 4 blocked"
+                         "<br>5 done in 24h · 6 done in 7d |")
 
     def test_unmatched_and_paused(self):
         snap = read([unit(2, "lean", "Standalone"), unit(549, name="HA-W2"),
@@ -242,6 +253,7 @@ class QueueTest(unittest.TestCase):
                 self.assertIn("Higher Algebra in Lean", summary)
                 active, paused = page.split("## Paused tracks")
                 self.assertIn("Higher Algebra in Lean", active)
+                self.assertIn(f"lean-formalizations/tree/{report.hub_pins()['lean-formalizations']}", active)
                 self.assertIn(f"higher-algebra/tree/{report.hub_pins()['higher-algebra']}/catalog", active)
                 self.assertNotIn("Higher Algebra", paused.split("## Paper-level research tracks")[0])
                 self.assertIn("Synthetic Rzk", paused)

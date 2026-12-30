@@ -1,0 +1,6 @@
+rzk_refs: []
+lean_refs:
+  - external/rzk-lean-core/RzkCore/Syntax.lean::Expr
+  - external/rzk-lean-core/RzkCore/Judgment.lean::Derivable
+  - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
+  - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes

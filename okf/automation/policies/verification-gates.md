@@ -8,7 +8,7 @@ tags:
   - verification
   - ci
   - palomar
-updated: "2026-12-28"
+updated: "2026-12-30"
 ---
 
 # Mechanical Verification Gates
@@ -30,7 +30,7 @@ rzk typecheck
 
 ## Lane B — Analytic Lean (`lean-formalizations`, `higher-topos-theory`, `higher-algebra`)
 
-For HTT follow the [Book checks](../../../external/higher-topos-theory/AGENTS.md) on its own lock, including ledger verification and public root import regressions. Verify shared declarations at the Book revision.
+For HTT follow the [Book checks](https://github.com/higher-category-formalization/higher-topos-theory/blob/main/AGENTS.md) in `external/higher-topos-theory/AGENTS.md` on the Book’s own lock, including ledger verification and public root import regressions. Verify shared declarations at the Book revision.
 
 For Shared run `lake build` on its own lock.
 

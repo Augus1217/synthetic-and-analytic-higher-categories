@@ -6,10 +6,12 @@ tags:
   - automation
   - blueprint
   - book-proposals
-updated: "2026-12-24"
+updated: "2026-12-30"
 ---
 
 # Planning the Main Blueprint and Cross-Lane Issues
+
+[Project goals](#from-a-project-goal-to-a-blueprint-draft-and-lane-issues) · [HTT eligibility](#htt-book-eligibility) · [Completion](#what-counts-as-reaching-the-goal) · [Proposals](#existing-proposals-as-consumers-of-results) · [Planning](#decision-procedure-for-planners) · [Queue](#maintaining-the-queue) · [Examples](#worked-routing-decisions)
 
 ## From a project goal to a Blueprint draft and lane Issues
 
@@ -17,11 +19,20 @@ Apply [the current Hub priorities](parallel-workflow.md#choosing-the-next-assign
 
 Start each planning run at [Tracks 00–05](../../blueprint/index.md). Identify a missing milestone or prerequisite for HTT/HA, the type theory, or the theorem prover. Each is an independent source of work. A book or paper can supply a mathematical reference, another use of the result, or a book-specific downstream goal.
 
-| What the planner finds | What the planner drafts on the Hub | Who carries it forward |
-|---|---|---|
-| A project goal lacks a milestone with a checkable conclusion, or a cross-track dependency is unclear | A `kind:work-unit` / `lane:blueprint` Issue under the relevant track. Name the target OKF section and include a draft conclusion, source, model and hypotheses, immediate dependencies, consuming tracks and evidence that would establish completion. Identify the specific question if a field is unresolved. | D checks the sources and declarations and drafts the capstone or model/hypotheses change. Integration applies the Hub update. |
-| An existing milestone already specifies the result | One Issue per missing, independently reviewable result in its owning repository. Link the milestone, prerequisites and the downstream proof step. Mark a unit ready when its direct prerequisites are available. | A owns synthetic Rzk proofs, B owns analytic Lean mathematics, C owns core judgments, checking and semantics. Independent branches can proceed together. |
-| A child PR has merged | Its handoff identifies the existing milestone and the declaration that now satisfies a prerequisite. | Hub integrations the pin and inventory, updates the relevant Blueprint and log, and runs the Hub checks. Dot then re-evaluates the dependent Issues. |
+**A project goal lacks a milestone with a checkable conclusion, or a cross-track dependency is unclear**
+
+- **Hub draft** — A `kind:work-unit` / `lane:blueprint` Issue under the relevant track. Name the target OKF section and include a draft conclusion, source, model and hypotheses, immediate dependencies, consuming tracks and evidence that would establish completion. Identify the specific question if a field is unresolved.
+- **Responsibility** — D checks the sources and declarations and drafts the capstone or model/hypotheses change. Integration applies the Hub update.
+
+**An existing milestone already specifies the result**
+
+- **Hub draft** — One Issue per missing, independently reviewable result in its owning repository. Link the milestone, prerequisites and the downstream proof step. Mark a unit ready when its direct prerequisites are available.
+- **Responsibility** — A owns synthetic Rzk proofs, B owns analytic Lean mathematics, C owns core judgments, checking and semantics. Independent branches can proceed together.
+
+**A child PR has merged**
+
+- **Hub draft** — Its handoff identifies the existing milestone and the declaration that now satisfies a prerequisite.
+- **Responsibility** — Hub integrations the pin and inventory, updates the relevant Blueprint and log, and runs the Hub checks. Dot then re-evaluates the dependent Issues.
 
 For example, transporting covariant Yoneda into complete Segal spaces spans Tracks 00, 02 and 05. D compares the source and target evaluation maps and their hypotheses. The existing synthetic proof in A supplies the source. B supplies the CSS definitions (see #3) and the analytic evaluation map. C supplies verification and a sound interpretation of the fragment used by that proof (see #5 for part of the core rules). The transport theorem needs these results **and** an identification of the interpreted map with the analytic one. Check the actual declarations before issuing any of these tasks. A lane whose contribution is already available can be cited directly.
 
@@ -35,12 +46,10 @@ Check each Book reference before filing or marking work ready, including every r
 2. Search open and closed Hub Issues by exact reference and theorem name. Follow errata, linked PRs and handoffs. Compare acceptance criteria and outstanding premises even when status labels are stale.
 3. Record the Book revision, reference, prior Issues or search result, and precise remaining claim in the Issue body or handoff. Reuse current evidence on recheck. If evidence is unavailable or conflicting, defer that row for investigation and continue with independent candidates.
 
-| Finding | Action |
-| --- | --- |
-| Status is `refuted` or a counterexample refutes a printed clause | Exclude it from ordinary proof work. Link the counterexample and correction. Never credit a corrected theorem as proof of the printed statement. |
-| A correction or partial proof exists | Reuse it. Scope any distinct missing result explicitly, including changed hypotheses and the intended consumer. Skip completed work. |
-| An existing unit covers the same obligation | Use that unit. For blocked work, verify the named prerequisites before proposing release. Preserve active claims and coordinate any handoff with the owner. |
-| A distinct printed obligation remains with prerequisites met | Apply the usual readiness, ownership and review rules. |
+- **Status is `refuted` or a counterexample refutes a printed clause** — Exclude it from ordinary proof work. Link the counterexample and correction. Never credit a corrected theorem as proof of the printed statement.
+- **A correction or partial proof exists** — Reuse it. Scope any distinct missing result explicitly, including changed hypotheses and the intended consumer. Skip completed work.
+- **An existing unit covers the same obligation** — Use that unit. For blocked work, verify the named prerequisites before proposing release. Preserve active claims and coordinate any handoff with the owner.
+- **A distinct printed obligation remains with prerequisites met** — Apply the usual readiness, ownership and review rules.
 
 For automated candidate lists, select only `planned` rows for further review. A `refuted` row counts once toward assessment of the printed statements, alongside `proved` and `reused`. It stays in the proof coverage denominator and adds nothing to its numerator. Never close an Issue based on this count. Check its acceptance criteria, including any requested corrections or unaffected clauses. Keep its counterexample, any corrected theorem and unaffected clauses distinct. Identify which evidence is formalized. A typo or a gap in the printed proof alone cannot justify `refuted`.
 
@@ -54,10 +63,15 @@ Inspect the actual dependency chain, including closed Issues and the [open-probl
 
 ## What counts as reaching the goal?
 
-| Goal | Evidence of completion | Work backwards through |
-|---|---|---|
-| HTT, HA and other adopted books or papers | The default scope is the entire work. Every definition and construction has a formal counterpart, and every stated result (including lemmas, propositions and corollaries) has a machine-checked proof with its original hypotheses and size bounds. For bilingual milestones, identify both formulations and prove the promised correspondence. | For Giraud, relate descent conditions to left-exact accessible localization of a presheaf category. For relative tensor products, construct the two-sided bar object and establish its universal property under the required colimit hypotheses. Finite limits and colimits already support early stability results independently of Giraud. |
-| Soundness claim for a fragment | For the fragment used by a target proof, each derivable judgment has its intended interpretation in a constructed model. For a surface rule with implicit coercions, the interpretation is independent of the elaboration choices it permits. | Identify the actual rules, universe levels and semantic assumptions of the proof. Establish substitution stability, boundary computation and coercion coherence for that fragment. A proof using directed univalence adds modal and interval requirements. See the [research questions](../../open-problems/index.md). |
+**HTT, HA and other adopted books or papers**
+
+- **Evidence of completion** — The default scope is the entire work. Every definition and construction has a formal counterpart, and every stated result (including lemmas, propositions and corollaries) has a machine-checked proof with its original hypotheses and size bounds. For bilingual milestones, identify both formulations and prove the promised correspondence.
+- **Work backwards through** — For Giraud, relate descent conditions to left-exact accessible localization of a presheaf category. For relative tensor products, construct the two-sided bar object and establish its universal property under the required colimit hypotheses. Finite limits and colimits already support early stability results independently of Giraud.
+
+**Soundness claim for a fragment**
+
+- **Evidence of completion** — For the fragment used by a target proof, each derivable judgment has its intended interpretation in a constructed model. For a surface rule with implicit coercions, the interpretation is independent of the elaboration choices it permits.
+- **Work backwards through** — Identify the actual rules, universe levels and semantic assumptions of the proof. Establish substitution stability, boundary computation and coercion coherence for that fragment. A proof using directed univalence adds modal and interval requirements. See the [research questions](../../open-problems/index.md).
 
 Record major outcomes, models and hypotheses in the [Blueprint](../../blueprint/index.md). Keep a proposal's book-specific milestones on its Issue. Shared results live in their foundational library; book repositories import that library. A result in another model supplies a candidate comparison theorem until its hypotheses and interpretation have been matched.
 
@@ -65,15 +79,32 @@ Track coverage by edition and section in the book or paper project, linked from 
 
 ## Existing proposals as consumers of results
 
-These are planning examples from the five proposal bodies. Re-read the live proposal, decisions and linked work on each run. Each row describes possible demand; acceptance and current implementation status are checked separately.
+These are planning examples from the five proposal bodies. Re-read the live proposal, decisions and linked work on each run. Each example describes possible demand. Check acceptance and current implementation status separately.
 
-| Proposal and target | Shared prerequisites to look up | Additional work particular to the proposal |
-|---|---|---|
-| [#6 Higher Algebra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6), HA-1 through HA-4 | Finite limits/colimits and adjunctions for stability. Cocartesian fibrations for operads. Geometric realizations for relative tensor products. Presentability for the universal property of spectra. | Verify the specific stabilization or operadic universal property. Treat algebras, modules, monadicity and higher commutative algebra as distinct milestones. |
-| [#7 Condensed Mathematics](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/7), CM-1 through CM-3 | Audit the pinned Mathlib declarations for profinite/light profinite sites and condensed sets, abelian groups and modules. Space-valued sheaves enter for condensed anima. Derived algebra and tensor products enter later. | Identify the chosen site, size convention and an actual missing statement. For example, solidification needs a specified reflective subcategory; gaseous modules require the chosen analytic ring. Liquid is an explicitly deferred option. |
-| [#8 Riehl–Verity](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8), RV-1 through RV-4 | Simplicial enrichment, isofibrations, cotensors and weighted limits for an ∞-cosmos; comma constructions for adjunctions and Yoneda. | Build the homotopy 2-category, then the relevant model instances and cosmological comparison. [#3](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3) supplies CSS definitions to the CSS branch. The abstract work has separate prerequisites. |
-| [#9 Cisinski](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9), CIS-1 through CIS-4 | Inner anodyne maps, joins/slices, cofinality, fibrations, Kan extensions and localization in quasicategories. | Route the common Theorem A statement through [#2](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2). Identify the precise extra result before issuing work on Cisinski's proof route or calculus of fractions. |
-| [#10 Martini–Wolf / Weinberger](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/10), MW-1 through MW-4 | Synthetic Yoneda, cartesian and two-sided fibrations, pointwise Kan extensions, universes and presentability. | Internal Yoneda requires a specified ambient ∞-topos and the appropriate change-of-base behavior. MW-4 requires an interpretation in that setting. A single external CSS model supplies a different conclusion. |
+**[#6 Higher Algebra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6), HA-1 through HA-4**
+
+- **Shared prerequisites** — Finite limits/colimits and adjunctions for stability. Cocartesian fibrations for operads. Geometric realizations for relative tensor products. Presentability for the universal property of spectra.
+- **Additional work** — Verify the specific stabilization or operadic universal property. Treat algebras, modules, monadicity and higher commutative algebra as distinct milestones.
+
+**[#7 Condensed Mathematics](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/7), CM-1 through CM-3**
+
+- **Shared prerequisites** — Audit the pinned Mathlib declarations for profinite/light profinite sites and condensed sets, abelian groups and modules. Space-valued sheaves enter for condensed anima. Derived algebra and tensor products enter later.
+- **Additional work** — Identify the chosen site, size convention and an actual missing statement. For example, solidification needs a specified reflective subcategory; gaseous modules require the chosen analytic ring. Liquid is an explicitly deferred option.
+
+**[#8 Riehl–Verity](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8), RV-1 through RV-4**
+
+- **Shared prerequisites** — Simplicial enrichment, isofibrations, cotensors and weighted limits for an ∞-cosmos; comma constructions for adjunctions and Yoneda.
+- **Additional work** — Build the homotopy 2-category, then the relevant model instances and cosmological comparison. [#3](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3) supplies CSS definitions to the CSS branch. The abstract work has separate prerequisites.
+
+**[#9 Cisinski](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9), CIS-1 through CIS-4**
+
+- **Shared prerequisites** — Inner anodyne maps, joins/slices, cofinality, fibrations, Kan extensions and localization in quasicategories.
+- **Additional work** — Route the common Theorem A statement through [#2](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2). Identify the precise extra result before issuing work on Cisinski's proof route or calculus of fractions.
+
+**[#10 Martini–Wolf / Weinberger](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/10), MW-1 through MW-4**
+
+- **Shared prerequisites** — Synthetic Yoneda, cartesian and two-sided fibrations, pointwise Kan extensions, universes and presentability.
+- **Additional work** — Internal Yoneda requires a specified ambient ∞-topos and the appropriate change-of-base behavior. MW-4 requires an interpretation in that setting. A single external CSS model supplies a different conclusion.
 
 ## Decision procedure for planners
 

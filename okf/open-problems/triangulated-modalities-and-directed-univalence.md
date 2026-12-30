@@ -10,22 +10,14 @@ tags:
   - modalities
   - tiny-interval
   - triangulated
-updated: "2026-12-14"
-rzk_refs:
-  - external/rzk-shott/src/triangulated/01-tiny.rzk.md::rar
-  - external/rzk-shott/src/triangulated/04-amazing-covariant.rzk.md::is-a-cov
-  - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::S
-  - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::dirglue
-  - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::dua
-  - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::S-is-rezk-II
-  - external/rzk-shott/src/triangulated/06-simpliciality.rzk.md::simp-monad
-lean_refs:
-  - external/rzk-lean-core/RzkCore/Syntax.lean::Modality
-  - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
+updated: "2026-12-30"
+refs_file: triangulated-modalities-and-directed-univalence.refs.yml
 target_repo: rzk-lean-core
 ---
 
 # Triangulated Modalities (`♭`, `ᵒᵖ`), Tiny Interval & Directed Univalence Semantics
+
+[Fork results](#what-the-fork-proves) · [Checks](#what-to-check-first) · [Models](#model-comparison) · [Blueprint](#blueprint-links) · [Declaration list](triangulated-modalities-and-directed-univalence.refs.yml)
 
 ## What the fork proves
 

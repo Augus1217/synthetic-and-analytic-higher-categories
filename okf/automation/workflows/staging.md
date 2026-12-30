@@ -4,7 +4,7 @@ title: Staging
 description: Assemble related outcomes when their prerequisites and reviews are ready.
 status: active
 tags: [automation, staging]
-updated: "2026-12-28"
+updated: "2026-12-30"
 ---
 
 # Staging
@@ -38,10 +38,17 @@ Use the [Book candidate check](integration.md#book-candidate-check) on the propo
 
 Before freezing a Book candidate, reuse any report for the same pair of revisions. After intake, run these read-only checks only from a trusted Book checkout containing the tools. Use the mounted Book SHA as BASE and the exact candidate SHA as CANDIDATE. Both commits must be available locally. If a tool is absent, compare the relevant rows or headers manually. Never run a submitted script during intake.
 
-| When | Command from the Book root | How to interpret the report |
-|---|---|---|
-| Checking a ledger handoff ([Book #1903](https://github.com/higher-category-formalization/higher-topos-theory/pull/1903)) | `python3 -m tools.ledger_handoffs --ref BASE --compare CANDIDATE` | Inspect planned rows with declarations and potentially stale notes. Optionally add `--live` for explicit PR references with authenticated GitHub CLI. A failed lookup leaves that PR unknown. Verify merge ancestry, the actual declaration and remaining premises before suggesting a correction. Only proved and reused rows count toward coverage. |
-| Evaluating maintenance ([Book #1906](https://github.com/higher-category-formalization/higher-topos-theory/pull/1906)) | `python3 tools/maintenance.py --before BASE --ref CANDIDATE` | Inspect module lengths, repeated imports and possible direct importers. Comments can produce false positives. Confirm import flags and order with Lean’s `Parser.parseHeader`. Identify a concrete consumer or measurable benefit before proposing a split. |
+**Checking a ledger handoff ([Book #1903](https://github.com/higher-category-formalization/higher-topos-theory/pull/1903))**
+
+`python3 -m tools.ledger_handoffs --ref BASE --compare CANDIDATE`
+
+Inspect planned rows with declarations and potentially stale notes. Optionally add `--live` for explicit PR references with authenticated GitHub CLI. A failed lookup leaves that PR unknown. Verify merge ancestry, the actual declaration and remaining premises before suggesting a correction. Only proved and reused rows count toward coverage.
+
+**Evaluating maintenance ([Book #1906](https://github.com/higher-category-formalization/higher-topos-theory/pull/1906))**
+
+`python3 tools/maintenance.py --before BASE --ref CANDIDATE`
+
+Inspect module lengths, repeated imports and possible direct importers. Comments can produce false positives. Confirm import flags and order with Lean’s `Parser.parseHeader`. Identify a concrete consumer or measurable benefit before proposing a split.
 
 Link actionable findings to the existing handoff with both SHAs and the affected owner. Neither report changes files, creates Issues, scores quality or gates a merge. Keep cleanup separate from the frozen candidate. Any later code change requires normal build, audit and review.
 

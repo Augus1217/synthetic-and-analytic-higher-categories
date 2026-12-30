@@ -8,10 +8,12 @@ tags:
   - adversarial-review
   - statement-fidelity
   - palomar
-updated: "2026-12-24"
+updated: "2026-12-30"
 ---
 
 # Adversarial Statement-Fidelity Reviewer Protocol
+
+[Setup](#1-review-setup-and-independent-judgment) · [Judgments](#two-independent-judgments) · [Checks](#2-five-mandatory-adversarial-attack-vectors) · [Output](#3-structured-reviewer-output--verdicts) · [Lane C](#4-lane-c-repository-review) · [Verdicts](#5-verdict-actions-and-external-approvals)
 
 [Launch prompt](../prompts/reviewer.txt)
 
@@ -138,11 +140,17 @@ Agents decide Lane C repository work, including the initial fragment in Hub #5 a
 
 For Lane C, apply these actions to the combined decision in §4. Public Palomar submission is a separate action. Its approval never gates an internal Lane C merge.
 
-| Verdict | Labels Applied | Next Action | Human Needed? |
-|---|---|---|---|
-| **`PASS`** | `review:adversarial-passed` | For `kind:work-unit`: [Staging](staging.md) → [Integration](integration.md) by an authorized maintainer → verify the Hub pin → close Issue (`status:done`). Label engineering follow-ups `kind:debt` and suspected errors in the cited source `source:erratum`. | **No** |
-| **`CHANGES_REQUESTED`** | `review:changes-requested` | Worker agent fixes all blocking findings, re-runs gates, and requests re-review of the updated head (max 3 rounds). | **No** |
-| **`ESCALATE_TO_HUMAN`** (cases below only) | `review:needs-human` | Pause only the affected action (publication for Palomar) and ping maintainers (`@Yonoha` / `@kotonagusi`) with a concise 5-line decision brief. | **Yes** |
+**`PASS`** · `review:adversarial-passed` · Human needed? **No**
+
+For `kind:work-unit`: [Staging](staging.md) → [Integration](integration.md) by an authorized maintainer → verify the Hub pin → close Issue (`status:done`). Label engineering follow-ups `kind:debt` and suspected errors in the cited source `source:erratum`.
+
+**`CHANGES_REQUESTED`** · `review:changes-requested` · Human needed? **No**
+
+Worker agent fixes all blocking findings, re-runs gates, and requests re-review of the updated head (max 3 rounds).
+
+**`ESCALATE_TO_HUMAN`** (cases below only) · `review:needs-human` · Human needed? **Yes**
+
+Pause only the affected action (publication for Palomar) and ping maintainers (`@Yonoha` / `@kotonagusi`) with a concise 5-line decision brief.
 
 ### Scope of a pass
 

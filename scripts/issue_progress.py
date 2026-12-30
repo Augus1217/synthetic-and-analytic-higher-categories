@@ -201,22 +201,26 @@ def render(data):
         "## Work queues", "",
         f"**{stamp:%Y-%m-%d %H:%M JST}** · Issue labels by lane. Done counts use rolling windows. "
         "Ready can include paused work. Staging and Integration use batch records.", "",
-        "| Lane | Ready | Claimed | In review | Blocked | Done 24h | Done 7d |",
-        "| --- | ---: | ---: | ---: | ---: | ---: | ---: |",
+        "| Lane | Work units |",
+        "| --- | --- |",
     ]
     for key, name in LANES.items():
         row = data["lanes"][key]
-        values = " | ".join(str(row[k]) for k in (*STATES, "day", "week"))
-        lines.append(f"| [{name}]({URL}?q=is%3Aissue+is%3Aopen+label%3Alane%3A{key}+label%3Akind%3Awork-unit) | {values} |")
+        search = f"{URL}?q=is%3Aissue+is%3Aopen+label%3Alane%3A{key}+label%3Akind%3Awork-unit"
+        lines.append(
+            f"| [{name}]({search}) | {row['ready']} ready · {row['claimed']} claimed"
+            f" · {row['in-review']} in review · {row['blocked']} blocked"
+            f"<br>{row['day']} done in 24h · {row['week']} done in 7d |"
+        )
     for key, heading in (("unmatched", "Outside the tracked projects"),
                          ("paused_ready", "Ready label on paused work — check before claiming")):
         if data.get(key):
             lines.extend(["", f"**{heading}** " + ", ".join(map(link, data[key]))])
     lines += ["", "### Long-term projects", "",
-              "Checked = top-level tracker boxes. Projects can share open units. "
+              "Boxes show checked / total at the top level of each tracker. Projects can share open units. "
               "See the [integration log](../log.md) for milestones.", "",
-              "| Tracker | Checked | Open units | Focus |",
-              "| --- | ---: | ---: | --- |"]
+              "| Tracker and focus | Boxes | Open units |",
+              "| --- | ---: | ---: |"]
     details = []
     for n, name in TRACKERS.items():
         if n in REFERENCE_ONLY:
@@ -228,7 +232,7 @@ def render(data):
         if n in PAUSES:
             pause = f"[**Paused**]({URL}/{n}{PAUSES[n]})"
             focus = f"Library {pause} · {focus}" if n == 30 else pause
-        lines.append(f"| [{name} #{n}]({URL}/{n}) | {checked} | {total} | {focus} |")
+        lines.append(f"| [{name} #{n}]({URL}/{n})<br>{focus} | {checked} | {total} |")
 
         details.extend(["", f"**{name}** · {group['progress']}", ""])
         if group["discrepancies"]:
