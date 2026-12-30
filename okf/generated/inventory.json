@@ -15387,7 +15387,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 10227,
-      "lean_decl_count": 145412,
+      "lean_decl_count": 145409,
       "rzk_files": [],
       "lean_files": [
         {
@@ -141934,9 +141934,6 @@
             "isNCategory_one_nerve_discreteObjectsCategory",
             "truncatedObjects_zero_equiv_oneCategory",
             "isNTopos_one_truncatedObjects_zero",
-            "isIso_homMk_of_invStruct",
-            "isIso_homMk_of_eq",
-            "range_core_homotopy_le_equivalenceCore",
             "isHomotopyTruncated_equivalenceCore_truncatedObjects",
             "isHomotopyTruncated_one_equivalenceCore_truncatedObjects_zero",
             "boolSpace",
