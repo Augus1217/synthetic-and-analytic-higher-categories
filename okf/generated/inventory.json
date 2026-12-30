@@ -197887,8 +197887,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1615,
-      "lean_decl_count": 17511,
+      "lean_file_count": 1617,
+      "lean_decl_count": 17527,
       "rzk_files": [],
       "lean_files": [
         {
@@ -216098,6 +216098,32 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations.lean",
           "decls": []
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/CategoryTheory/GenericBrownPathFactorization.lean",
+          "decls": [
+            "PathFactorization",
+            "ofPath",
+            "exists_pathFactorization"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/CategoryTheory/GenericBrownPathFactorizationTests.lean",
+          "decls": [
+            "build",
+            "boolSwap",
+            "swap",
+            "collapse",
+            "movingSwap",
+            "movingSection",
+            "movingEndpointPullback",
+            "positiveTrivialProjection",
+            "negativeCollapse",
+            "negativeProjection",
+            "negativeFibrationProjection",
+            "trivialRetractionForCollapse",
+            "collapseFromPathObjects"
+          ]
         },
         {
           "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/AbsoluteLiftingAdjunction.lean",
