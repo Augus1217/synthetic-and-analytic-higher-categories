@@ -11,6 +11,8 @@ updated: "2026-12-30"
 
 [Earlier entries](#archive) · [Formalization progress](generated/progress.md) · [OKF index](index.md)
 
+- 2026-12-30 - Mounted [Core #287](https://github.com/higher-category-formalization/rzk-lean-core/pull/287) at b97a7bf3. The two checked Yoneda applications in the supplied bisimplicial displays agree with evaluation of the single dependent product at the specified identity and commute with restriction. [Verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5740#issuecomment-8196277758).
+
 - 2026-12-30 - Mounted [Shared Lean #1095](https://github.com/higher-category-formalization/lean-formalizations/pull/1095) at 50ba8bc9. RV 1.3.2 proves preservation of equivalences and trivial fibrations by every cosmological functor on its actual underlying maps. [Independent verification](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4586#issuecomment-8210868143).
 
 - 2026-12-30 - Mounted [Shared Lean #1348](https://github.com/higher-category-formalization/lean-formalizations/pull/1348) at 5c7d49e7. RV C.1.9 proves two-out-of-six for equivalences in every ∞-cosmos using the mounted C.1.8 theorem and the existing Brown factorization. [Independent verification](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5840#issuecomment-8210346508).
