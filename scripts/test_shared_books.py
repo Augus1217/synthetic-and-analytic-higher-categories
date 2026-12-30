@@ -14,8 +14,8 @@ class SharedHistoryTests(unittest.TestCase):
         self.assertEqual(window, (datetime(2026, 12, 10, tzinfo=JST), 13))
         self.assertIn("11.30%", " ".join(lines))
         self.assertIn("5.19%", " ".join(lines))
-        self.assertIn("| 72 | 52 | 124 / 1,097 | 11.3% |", table[0])
-        self.assertIn("| 2 | 42 | 44 / 848 | 5.2% |", table[1])
+        self.assertIn("| **11.3%** · 124 / 1,097 covered<br>72 proved in Lean · 52 reused |", table[0])
+        self.assertIn("| **5.2%** · 44 / 848 covered<br>2 proved in Lean · 42 reused |", table[1])
         self.assertEqual(set(charts), {"rv.svg", "cisinski.svg"})
         for name, svg in charts.items():
             root = ElementTree.fromstring(svg)
