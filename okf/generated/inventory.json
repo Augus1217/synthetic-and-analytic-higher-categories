@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1329,
-      "lean_decl_count": 8433,
+      "lean_file_count": 1341,
+      "lean_decl_count": 8527,
       "rzk_files": [],
       "lean_files": [
         {
@@ -344,6 +344,12 @@
           "path": "external/higher-algebra/HABook/Ch01/S02/S01/I017.lean",
           "decls": [
             "leftCompletion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S01/I018.lean",
+          "decls": [
+            "leftBoundedLeftComplete"
           ]
         },
         {
@@ -11206,6 +11212,18 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/DiagramsInFullSubcategory.lean",
+          "decls": [
+            "isIso_diagrams_fullSubcategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/DirectedUnions.lean",
+          "decls": [
+            "exists_categoricalEquivalences_directedUnion"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategories/ExtensionAlongEquivalence.lean",
           "decls": [
             "exists_extension_along_categoricalEquivalence",
@@ -13374,6 +13392,54 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/BoundedCompleteComparison.lean",
+          "decls": [
+            "categoricalEquivalences_of_comp_comp",
+            "exists_conjugation",
+            "areHomotopic_conjugation",
+            "categoricalEquivalences_iff_of_conjugate",
+            "quasicategory_leftCompletion",
+            "quasicategory_tExactFunctors",
+            "isIso_ι_of_forall",
+            "IsBoundedRestriction.categoricalEquivalences_of_bounded",
+            "IsCompletionFunctor.categoricalEquivalences_of_isLeftComplete",
+            "categoricalEquivalences_restriction_comp_iff",
+            "categoricalEquivalences_completion_comp_iff",
+            "IsBoundedRestriction.categoricalEquivalences_of_isLeftComplete",
+            "IsCompletionFunctor.categoricalEquivalences_of_bounded"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/BoundedObjects.lean",
+          "decls": [
+            "bounded",
+            "isClosedUnderIsomorphisms_bounded",
+            "IsTStructure.isClosedUnderFiberSequences_bounded_right",
+            "IsTStructure.isClosedUnderFiberSequences_bounded_left",
+            "IsTStructure.isTStructure_bounded_right",
+            "IsTStructure.isTStructure_bounded_left",
+            "IsClosedUnderFiberSequences.bounded_inverseImage"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/ClosedUnderFiberSequences.lean",
+          "decls": [
+            "IsClosedUnderFiberSequences",
+            "isClosedUnderFiberSequences_iff_mem",
+            "restrictClass",
+            "isClosedUnderFibers",
+            "isClosedUnderIsomorphisms",
+            "prop_of_isZero",
+            "isClosedUnderCofibers",
+            "isStable_fullSubcategory",
+            "inf",
+            "exists_lift_isFiberSequence",
+            "isExact_ι",
+            "IsExact.of_comp_fullSubcategory_ι",
+            "IsTStructure.restrict"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/CofiberFunctor.lean",
           "decls": [
             "exists_section",
@@ -13892,6 +13958,17 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/LeftCompletionBounded.lean",
+          "decls": [
+            "isTExact",
+            "exists_categoricalEquivalences_bounded",
+            "prop_of_leftCompletionClass",
+            "restrictClass_iff_of_comp_ι_eq",
+            "IsExact.isTower_comp_iff",
+            "IsTStructure.isIso_leftCompletion_bounded"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/LeftCompletionComparison.lean",
           "decls": [
             "IsLeftCompletionFunctor.exists_homotopy",
@@ -13924,6 +14001,37 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/LeftCompletionIdempotent.lean",
+          "decls": [
+            "isLocalizationMorphism_towerEdge",
+            "reindexDiagram_max_mem",
+            "isIso_homMk_map_evalAtVertex",
+            "categoricalEquivalences_of_comp_ι_eq",
+            "exists_homotopy_homEdge",
+            "areHomotopic_lift_comp",
+            "areHomotopic_uncurry_ι",
+            "IsTStructure.isLeftComplete_leftCompletion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/LeftCompletionMap.lean",
+          "decls": [
+            "functionSpaceVertexEquiv_symm_ihom_map",
+            "IsTExact.isTower",
+            "IsTExact.exists_leftCompletion",
+            "towerValue_of_comp_ι_eq",
+            "leftCompletionClass_inverseImage_iff",
+            "IsLeftCompletionFunctor.areHomotopic_comp",
+            "IsTExact.areHomotopic_leftCompletion",
+            "IsExact.ihom_map",
+            "areHomotopic_ihom_map",
+            "areHomotopic_of_comp_ι_eq",
+            "IsTExact.isTExact_leftCompletion",
+            "IsTExact.categoricalEquivalences_leftCompletion",
+            "IsTExact.isLeftComplete_iff"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/LeftCompletionTStructure.lean",
           "decls": [
             "advance",
@@ -13950,6 +14058,12 @@
             "stableCatSubcategory",
             "stableCatSubcategory_obj_iff",
             "stableCatSubcategory_mor_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/LocalizedCofiberFunctors.lean",
+          "decls": [
+            "IsExact.of_localizedCofibers"
           ]
         },
         {
@@ -14474,6 +14588,25 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/TExact.lean",
+          "decls": [
+            "IsTExact",
+            "exists_edge",
+            "of_vertices",
+            "left",
+            "right",
+            "comp",
+            "of_comp_ι",
+            "ι",
+            "shift_left",
+            "shift_right",
+            "isLocalizationMorphism",
+            "of_isFullyFaithful",
+            "exists_inverse",
+            "IsExact.isLocalizationMorphism_iff"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/TExactFunctor.lean",
           "decls": [
             "restrictsTo_iff_map_objects",
@@ -14484,6 +14617,27 @@
             "sequenceThrough",
             "restrictsTo_suspension_shifts_iff",
             "IsExact.maps_degree_bounds"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/TExactFunctorCategory.lean",
+          "decls": [
+            "tExactFunctors",
+            "tExactEval",
+            "IsBoundedRestriction",
+            "IsCompletionFunctor",
+            "isTExact_uncurry",
+            "isTExact_tExactEval",
+            "exists_uncurry_comp_ι_eq",
+            "tExactFunctors_ext",
+            "areHomotopic_of_uncurry",
+            "isBoundedRestriction_iff",
+            "isCompletionFunctor_iff",
+            "exists_bounded_family",
+            "existsUnique_isBoundedRestriction",
+            "exists_completion_family",
+            "existsUnique_isCompletionFunctor",
+            "IsCompletionFunctor.areHomotopic"
           ]
         },
         {
