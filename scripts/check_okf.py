@@ -33,7 +33,6 @@ LEAN_SORRY_RE = re.compile(r"\bsorry\b")
 
 
 def parse_frontmatter(text: str) -> Tuple[Dict[str, object], str, List[str]]:
-    errors: List[str] = []
     lines = text.splitlines()
     if not lines or lines[0].strip() != "---":
         return {}, text, ["missing opening YAML frontmatter delimiter '---'"]
@@ -46,12 +45,17 @@ def parse_frontmatter(text: str) -> Tuple[Dict[str, object], str, List[str]]:
     if end_idx is None:
         return {}, text, ["missing closing YAML frontmatter delimiter '---'"]
 
-    fm_lines = lines[1:end_idx]
+    data, errors = parse_fields(lines[1:end_idx])
     body = "\n".join(lines[end_idx + 1 :])
+    return data, body, errors
+
+
+def parse_fields(lines: List[str]) -> Tuple[Dict[str, object], List[str]]:
+    errors: List[str] = []
     data: Dict[str, object] = {}
     current_list_key: str | None = None
 
-    for raw in fm_lines:
+    for raw in lines:
         stripped = raw.strip()
         if not stripped or stripped.startswith("#"):
             continue
@@ -70,6 +74,8 @@ def parse_frontmatter(text: str) -> Tuple[Dict[str, object], str, List[str]]:
         key, rest = raw.split(":", 1)
         key = key.strip()
         val = rest.strip()
+        if key in data:
+            errors.append(f"duplicate key '{key}'")
         if val == "[]":
             data[key] = []
             current_list_key = None
@@ -80,6 +86,29 @@ def parse_frontmatter(text: str) -> Tuple[Dict[str, object], str, List[str]]:
             data[key] = val.strip('"').strip("'")
             current_list_key = None
 
+    return data, errors
+
+
+def load_document(path: pathlib.Path) -> Tuple[Dict[str, object], str, List[str]]:
+    """Large declaration lists can live beside the page in <stem>.refs.yml."""
+    data, body, errors = parse_frontmatter(path.read_text(encoding="utf-8"))
+    if "refs_file" not in data:
+        return data, body, errors
+
+    refs_path = path.with_suffix(".refs.yml")
+    if data["refs_file"] != refs_path.name or not refs_path.is_file():
+        errors.append(f"refs_file must name the adjacent file '{refs_path.name}'")
+        return data, body, errors
+
+    refs, ref_errors = parse_fields(refs_path.read_text(encoding="utf-8").splitlines())
+    errors.extend(f"{refs_path.name}: {err}" for err in ref_errors)
+    for key in ("rzk_refs", "lean_refs"):
+        if key in data:
+            errors.append(f"duplicate {key} in frontmatter and {refs_path.name}")
+        elif not isinstance(refs.get(key), list):
+            errors.append(f"{refs_path.name}: missing or invalid {key} list")
+        else:
+            data[key] = refs[key]
     return data, body, errors
 
 
@@ -139,8 +168,7 @@ def main() -> int:
     for md_path in sorted(OKF_ROOT.rglob("*.md")):
         checked_okf += 1
         rel_md = md_path.relative_to(REPO_ROOT).as_posix()
-        text = md_path.read_text(encoding="utf-8")
-        fm, body, fm_errors = parse_frontmatter(text)
+        fm, body, fm_errors = load_document(md_path)
         for err in fm_errors:
             errors.append(f"{rel_md}: {err}")
 

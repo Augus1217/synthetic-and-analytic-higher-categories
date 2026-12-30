@@ -1,7 +1,7 @@
 ---
 type: blueprint-topic
 title: 04. Stable ∞-Categories, ∞-Operads & Higher Algebra (HA)
-description: Roadmap for Lurie's Higher Algebra (Ch. 1–7): stable ∞-categories, t-structures, spectra, ∞-operads, symmetric monoidal ∞-categories, algebras, modules, Barr–Beck–Lurie monadicity, and Day convolution.
+description: "Roadmap for Lurie's Higher Algebra (Ch. 1–7): stable ∞-categories, t-structures, spectra, ∞-operads, symmetric monoidal ∞-categories, algebras, modules, Barr–Beck–Lurie monadicity, and Day convolution."
 track: ha
 status: in-progress
 tags:
@@ -10,638 +10,13 @@ tags:
   - infty-operads
   - symmetric-monoidal
   - monadicity
-updated: "2026-12-28"
-rzk_refs:
-  - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::zero-morphism
-  - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::precompose-zero-morphism
-  - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::postcompose-zero-morphism
-  - external/rzk-formalizations/src/categories/99u-zero-objects.rzk.md::is-zero-object-final-iso-initial
-  - external/rzk-formalizations/src/categories/99u-zero-objects.rzk.md::iso-initial-zero-object
-  - external/rzk-formalizations/src/categories/99v-fiber-squares.rzk.md::is-fiber-square-with-zero-object
-  - external/rzk-formalizations/src/categories/99v-fiber-squares.rzk.md::equiv-hom-fiber-is-fiber-square
-  - external/rzk-formalizations/src/categories/99w-cofiber-squares.rzk.md::is-cofiber-square-with-zero-object
-  - external/rzk-formalizations/src/categories/99w-cofiber-squares.rzk.md::equiv-hom-cofiber-is-cofiber-square
-  - external/rzk-formalizations/src/categories/99x-suspension-loop.rzk.md::is-transposing-adj-suspension-loop
-  - external/rzk-formalizations/src/categories/99y-stable-structures.rzk.md::has-chosen-stable-structure
-  - external/rzk-formalizations/src/categories/99y-stable-structures.rzk.md::extend-morphism-to-exact-triangles
-  - external/rzk-formalizations/src/categories/99z-loop-of-suspension.rzk.md::iso-to-loop-of-suspension
-  - external/rzk-formalizations/src/categories/99za-suspension-of-loop.rzk.md::iso-from-suspension-of-loop
-  - external/rzk-formalizations/src/categories/99zb-stable-suspension-equivalence.rzk.md::is-equiv-suspension-chosen-stable-rezk
-  - external/rzk-formalizations/src/categories/99zc-pointed-functors.rzk.md::ap-hom-zero-morphism
-  - external/rzk-formalizations/src/categories/99zd-pointed-nullhomotopies.rzk.md::ap-hom-nullhomotopy
-  - external/rzk-formalizations/src/categories/99ze-preservation-of-exact-triangles.rzk.md::preserves-fiber-squares-with-zero-object
-  - external/rzk-formalizations/src/categories/99ze-preservation-of-exact-triangles.rzk.md::preserves-cofiber-squares-with-zero-object
-  - external/rzk-formalizations/src/categories/99ze-preservation-of-exact-triangles.rzk.md::preserves-exact-triangles
-  - external/rzk-formalizations/src/categories/99ze-preservation-of-exact-triangles.rzk.md::iff-preserves-fiber-squares-exact-triangles
-  - external/rzk-formalizations/src/categories/99ze-preservation-of-exact-triangles.rzk.md::iff-preserves-cofiber-squares-exact-triangles
-  - external/rzk-formalizations/src/categories/99zf-stability-of-zero-corner-squares.rzk.md::iff-pullback-pushout-at-zero-corner
-  - external/rzk-formalizations/src/categories/99zg-bicartesian-square-structures.rzk.md::has-chosen-pullback-squares
-  - external/rzk-formalizations/src/categories/99zg-bicartesian-square-structures.rzk.md::has-chosen-pushout-squares
-  - external/rzk-formalizations/src/categories/99zg-bicartesian-square-structures.rzk.md::has-chosen-bicartesian-square-structure
-  - external/rzk-formalizations/src/categories/99zg-bicartesian-square-structures.rzk.md::has-chosen-stable-structure-from-bicartesian-squares
-  - external/rzk-formalizations/src/categories/99zh-chosen-suspension-and-loop.rzk.md::chosen-suspension-square-from-stability
-  - external/rzk-formalizations/src/categories/99zh-chosen-suspension-and-loop.rzk.md::chosen-loop-square-from-stability
-  - external/rzk-formalizations/src/categories/99zh-chosen-suspension-and-loop.rzk.md::chosen-suspension-equivalence-from-stability
-  - external/rzk-formalizations/src/categories/99zi-products-and-coproducts.rzk.md::equiv-homotopy-pullback-over-contractible
-  - external/rzk-formalizations/src/categories/99zi-products-and-coproducts.rzk.md::has-binary-product-hom-mapping-property
-  - external/rzk-formalizations/src/categories/99zi-products-and-coproducts.rzk.md::has-binary-coproduct-hom-mapping-property
-  - external/rzk-formalizations/src/categories/99zi-products-and-coproducts.rzk.md::has-binary-product-from-pullback-over-final
-  - external/rzk-formalizations/src/categories/99zi-products-and-coproducts.rzk.md::has-binary-coproduct-from-pushout-under-initial
-  - external/rzk-formalizations/src/categories/99zj-coproduct-to-product.rzk.md::restrict-to-binary-coproduct-legs
-  - external/rzk-formalizations/src/categories/99zj-coproduct-to-product.rzk.md::coproduct-to-product-comparison
-  - external/rzk-formalizations/src/categories/99zk-product-coordinate-pullbacks.rzk.md::is-contr-homotopy-pullback-of-coordinate-inclusions
-  - external/rzk-formalizations/src/categories/99zk-product-coordinate-pullbacks.rzk.md::is-contr-homotopy-pullback-from-coordinate-inclusions
-  - external/rzk-formalizations/src/categories/99zl-product-coordinate-squares.rzk.md::product-coordinate-square-is-pullback-and-stable-pushout
-  - external/rzk-formalizations/src/categories/99zm-binary-semiadditivity.rzk.md::is-iso-coproduct-to-product-comparison
-  - external/rzk-formalizations/src/categories/99zn-exact-functors.rzk.md::ap-hom-square-path
-  - external/rzk-formalizations/src/categories/99zn-exact-functors.rzk.md::preserves-square-property
-  - external/rzk-formalizations/src/categories/99zn-exact-functors.rzk.md::preserves-zero-objects-segal-map
-  - external/rzk-formalizations/src/categories/99zn-exact-functors.rzk.md::preserves-pullback-squares-segal-map
-  - external/rzk-formalizations/src/categories/99zn-exact-functors.rzk.md::preserves-pushout-squares-segal-map
-  - external/rzk-formalizations/src/categories/99zn-exact-functors.rzk.md::is-square-exact-segal-map
-  - external/rzk-formalizations/src/categories/99zn-exact-functors.rzk.md::iff-preserves-pullback-pushout-squares-segal-map
-  - external/rzk-formalizations/src/categories/99zn-exact-functors.rzk.md::iff-square-exact-preserves-pullbacks-segal-map
-  - external/rzk-formalizations/src/categories/99zn-exact-functors.rzk.md::iff-square-exact-preserves-pushouts-segal-map
-  - external/rzk-formalizations/src/categories/99zo-homotopy-pullback-pasting.rzk.md::left-pasting-homotopy-pullback-comparison
-  - external/rzk-formalizations/src/categories/99zo-homotopy-pullback-pasting.rzk.md::outer-pasting-homotopy-pullback-comparison
-  - external/rzk-formalizations/src/categories/99zo-homotopy-pullback-pasting.rzk.md::change-right-pasting-homotopy-pullback
-  - external/rzk-formalizations/src/categories/99zo-homotopy-pullback-pasting.rzk.md::factor-outer-pasting-homotopy-pullback-comparison
-  - external/rzk-formalizations/src/categories/99zo-homotopy-pullback-pasting.rzk.md::is-equiv-change-right-pasting-homotopy-pullback
-  - external/rzk-formalizations/src/categories/99zo-homotopy-pullback-pasting.rzk.md::iff-is-equiv-left-outer-pasting-homotopy-pullback-comparison
-  - external/rzk-formalizations/src/categories/99zh-chosen-suspension-and-loop.rzk.md::chosen-suspension-square-from-cofibers
-  - external/rzk-formalizations/src/categories/99zh-chosen-suspension-and-loop.rzk.md::chosen-loop-square-from-fibers
-  - external/rzk-formalizations/src/categories/99zh-chosen-suspension-and-loop.rzk.md::is-transposing-adj-chosen-suspension-loop
-  - external/rzk-formalizations/src/categories/99zp-left-and-right-exact.rzk.md::preserves-initial-objects-segal-map
-  - external/rzk-formalizations/src/categories/99zp-left-and-right-exact.rzk.md::preserves-final-objects-segal-map
-  - external/rzk-formalizations/src/categories/99zp-left-and-right-exact.rzk.md::is-right-square-exact-segal-map
-  - external/rzk-formalizations/src/categories/99zp-left-and-right-exact.rzk.md::is-left-square-exact-segal-map
-  - external/rzk-formalizations/src/categories/99zp-left-and-right-exact.rzk.md::iff-square-exact-right-square-exact-segal-map
-  - external/rzk-formalizations/src/categories/99zp-left-and-right-exact.rzk.md::iff-square-exact-left-square-exact-segal-map
-  - external/rzk-formalizations/src/categories/99zq-homotopy-pullback-equivalences.rzk.md::map-fiber-of-cospan
-  - external/rzk-formalizations/src/categories/99zq-homotopy-pullback-equivalences.rzk.md::map-homotopy-pullback-of-cospans
-  - external/rzk-formalizations/src/categories/99zq-homotopy-pullback-equivalences.rzk.md::is-equiv-map-fiber-of-equivalent-cospan
-  - external/rzk-formalizations/src/categories/99zq-homotopy-pullback-equivalences.rzk.md::is-equiv-map-homotopy-pullback-of-equivalent-cospans
-  - external/rzk-formalizations/src/categories/99zr-zero-objects-under-equivalences.rzk.md::iff-is-initial-image-is-equiv
-  - external/rzk-formalizations/src/categories/99zr-zero-objects-under-equivalences.rzk.md::iff-is-final-image-is-equiv
-  - external/rzk-formalizations/src/categories/99zr-zero-objects-under-equivalences.rzk.md::iff-is-zero-object-image-is-equiv
-  - external/rzk-formalizations/src/categories/99zs-pullback-cones-under-equivalences.rzk.md::ap-hom-pullback-cone-composition
-  - external/rzk-formalizations/src/categories/99zs-pullback-cones-under-equivalences.rzk.md::pullback-hom-cones-image
-  - external/rzk-formalizations/src/categories/99zs-pullback-cones-under-equivalences.rzk.md::ap-pullback-hom-cones
-  - external/rzk-formalizations/src/categories/99zs-pullback-cones-under-equivalences.rzk.md::is-equiv-ap-pullback-hom-cones-is-equiv
-  - external/rzk-formalizations/src/categories/99zt-segal-comparison-naturality.rzk.md::naturality-uniqueness-comp-is-segal
-  - external/rzk-formalizations/src/categories/99zu-tetrahedron-associators.rzk.md::uniqueness-comp-is-segal-chosen-is-refl
-  - external/rzk-formalizations/src/categories/99zu-tetrahedron-associators.rzk.md::spine-left-bracketing
-  - external/rzk-formalizations/src/categories/99zu-tetrahedron-associators.rzk.md::spine-right-bracketing
-  - external/rzk-formalizations/src/categories/99zu-tetrahedron-associators.rzk.md::associativity-path-from-tetrahedron
-  - external/rzk-formalizations/src/categories/99zu-tetrahedron-associators.rzk.md::eq-associativity-path-from-tetrahedron
-  - external/rzk-formalizations/src/categories/99zv-segal-associator-naturality.rzk.md::segal-associator-naturality
-  - external/rzk-formalizations/src/categories/99zw-homotopy-pullback-paths.rzk.md::compatible-homotopy-pullback-leg-paths
-  - external/rzk-formalizations/src/categories/99zw-homotopy-pullback-paths.rzk.md::homotopy-pullback-path-with-leg-paths
-  - external/rzk-formalizations/src/categories/99zw-homotopy-pullback-paths.rzk.md::construct-homotopy-pullback-path-with-leg-paths
-  - external/rzk-formalizations/src/categories/99zx-pullback-restriction-naturality.rzk.md::restrict-hom-to-pullback-cone-natural
-  - external/rzk-formalizations/src/categories/99zy-pullbacks-under-equivalences.rzk.md::image-pullback-restriction
-  - external/rzk-formalizations/src/categories/99zy-pullbacks-under-equivalences.rzk.md::iff-is-equiv-pullback-restriction-at-image
-  - external/rzk-formalizations/src/categories/99zy-pullbacks-under-equivalences.rzk.md::iff-has-pullback-hom-mapping-property-image-is-equiv
-  - external/rzk-formalizations/src/categories/99zz-pasting-representable-cones.rzk.md::right-pasting-restriction-path
-  - external/rzk-formalizations/src/categories/99zz-pasting-representable-cones.rzk.md::outer-pasting-composed-cone-type
-  - external/rzk-formalizations/src/categories/99zz-pasting-representable-cones.rzk.md::reassociate-outer-pasting-cone
-  - external/rzk-formalizations/src/categories/99zz-pasting-representable-cones.rzk.md::map-left-to-outer-pasting-cones
-  - external/rzk-formalizations/src/categories/99zz-pasting-representable-cones.rzk.md::is-equiv-map-left-to-outer-pasting-cones
-  - external/rzk-formalizations/src/categories/99zza-segal-four-simplex.rzk.md::four-simplices-on-spine
-  - external/rzk-formalizations/src/categories/99zza-segal-four-simplex.rzk.md::four-simplex-on-spine-is-segal
-  - external/rzk-formalizations/src/categories/99zzb-segal-associator-spine-comparisons.rzk.md::compare-composite-with-triangle
-  - external/rzk-formalizations/src/categories/99zzb-segal-associator-spine-comparisons.rzk.md::zig-zag-with-comparison-prefixes
-  - external/rzk-formalizations/src/categories/99zzb-segal-associator-spine-comparisons.rzk.md::tetrahedron-long-edge
-  - external/rzk-formalizations/src/categories/99zzb-segal-associator-spine-comparisons.rzk.md::compare-left-bracketing-to-tetrahedron
-  - external/rzk-formalizations/src/categories/99zzb-segal-associator-spine-comparisons.rzk.md::compare-right-bracketing-to-tetrahedron
-  - external/rzk-formalizations/src/categories/99zzb-segal-associator-spine-comparisons.rzk.md::associator-via-tetrahedron-with-spine-comparisons
-  - external/rzk-formalizations/src/categories/99zzc-segal-associator-pentagon.rzk.md::fourfold-left-association
-  - external/rzk-formalizations/src/categories/99zzc-segal-associator-pentagon.rzk.md::fourfold-right-association
-  - external/rzk-formalizations/src/categories/99zzc-segal-associator-pentagon.rzk.md::segal-pentagon-short-path
-  - external/rzk-formalizations/src/categories/99zzc-segal-associator-pentagon.rzk.md::segal-pentagon-long-path
-  - external/rzk-formalizations/src/categories/99zzc-segal-associator-pentagon.rzk.md::segal-associator-pentagon
-  - external/rzk-formalizations/src/categories/99zzd-representable-pullback-pasting.rzk.md::horizontal-pasting-square-path
-  - external/rzk-formalizations/src/categories/99zzd-representable-pullback-pasting.rzk.md::horizontal-pasting-restriction-path
-  - external/rzk-formalizations/src/categories/99zzd-representable-pullback-pasting.rzk.md::horizontal-pasting-restrictions-with-leg-paths
-  - external/rzk-formalizations/src/categories/99zzd-representable-pullback-pasting.rzk.md::iff-left-outer-representable-pullbacks
-  - external/rzk-formalizations/src/categories/99zze-pullback-square-recovery.rzk.md::is-equiv-map-left-pasting-data-over-leg
-  - external/rzk-formalizations/src/categories/99zze-pullback-square-recovery.rzk.md::paste-left-data-agrees-with-cone-comparison
-  - external/rzk-formalizations/src/categories/99zze-pullback-square-recovery.rzk.md::recover-left-representable-pullback
-  - external/rzk-formalizations/src/categories/99zzf-fibers-of-composites.rzk.md::transpose-representable-pullback-square
-  - external/rzk-formalizations/src/categories/99zzf-fibers-of-composites.rzk.md::chosen-fibers-of-composite-pullback
-  - external/rzk-formalizations/src/categories/99zzg-loop-of-fiber-inclusion.rzk.md::chosen-loop-is-fiber-of-fiber-inclusion
-  - external/rzk-formalizations/src/categories/99zzh-span-fiber-corners.rzk.md::chosen-span-fiber-corners
-  - external/rzk-formalizations/src/categories/99zzg-loop-of-fiber-inclusion.rzk.md::chosen-loop-is-fiber-of-supplied-fiber-inclusion
-  - external/rzk-formalizations/src/categories/99zzi-span-loop-corners.rzk.md::chosen-span-loop-corners
-  - external/rzk-formalizations/src/categories/99zzj-span-apex-loop.rzk.md::chosen-span-apex-loop-corner
-  - external/rzk-formalizations/src/categories/99zzk-span-loop-pullback.rzk.md::chosen-span-loop-pullback
-  - external/rzk-formalizations/src/categories/99zzl-loop-nullhomotopy-naturality.rzk.md::chosen-loop-zero-naturality-path
-  - external/rzk-formalizations/src/categories/99zzl-loop-nullhomotopy-naturality.rzk.md::chosen-loop-nullhomotopy-naturality
-  - external/rzk-formalizations/src/categories/99zzm-represented-loop-path.rzk.md::represented-path-in-loop-square
-  - external/rzk-formalizations/src/categories/99zzm-represented-loop-path.rzk.md::represented-path-in-loop-square-computation
-  - external/rzk-formalizations/src/categories/99zzm-represented-loop-path.rzk.md::is-equiv-represented-path-in-loop-square
-  - external/rzk-formalizations/src/categories/99zzm-represented-loop-path.rzk.md::eq-of-represented-paths-in-loop-square
-  - external/rzk-formalizations/src/categories/99zzn-represented-path-loop-map.rzk.md::chosen-loop-map-zero-comparison
-  - external/rzk-formalizations/src/categories/99zzn-represented-path-loop-map.rzk.md::represented-path-of-chosen-loop-map
-  - external/rzk-formalizations/src/categories/99zzo-lift-span-pullback.rzk.md::span-cocone-data
-  - external/rzk-formalizations/src/categories/99zzo-lift-span-pullback.rzk.md::ap-span-cocone
-  - external/rzk-formalizations/src/categories/99zzo-lift-span-pullback.rzk.md::is-equiv-ap-span-cocone
-  - external/rzk-formalizations/src/categories/99zzo-lift-span-pullback.rzk.md::lift-pullback-span-cocone
-  - external/rzk-formalizations/src/categories/99zzp-tetrahedron-long-diagonal.rzk.md::tetrahedron-left-comparison-to-long-diagonal
-  - external/rzk-formalizations/src/categories/99zzp-tetrahedron-long-diagonal.rzk.md::tetrahedron-right-comparison-to-long-diagonal
-  - external/rzk-formalizations/src/categories/99zzp-tetrahedron-long-diagonal.rzk.md::tetrahedron-comparisons-agree-along-associator
-  - external/rzk-formalizations/src/categories/99zzq-naturality-prism.rzk.md::prism-square-path-02
-  - external/rzk-formalizations/src/categories/99zzq-naturality-prism.rzk.md::prism-pasting-path
-  - external/rzk-formalizations/src/categories/99zzq-naturality-prism.rzk.md::prism-square-path-agrees-with-pasting
-  - external/rzk-formalizations/src/categories/99zzr-zero-naturality-factorization.rzk.md::zero-composition-prism
-  - external/rzk-formalizations/src/categories/99zzr-zero-naturality-factorization.rzk.md::zero-naturality-path-from-contractions
-  - external/rzk-formalizations/src/categories/99zzr-zero-naturality-factorization.rzk.md::zero-naturality-path-agrees-with-contractions
-  - external/rzk-formalizations/src/categories/99zzs-zero-naturality-absorption.rzk.md::segal-associator-middle-identity-coherence
-  - external/rzk-formalizations/src/categories/99zzs-zero-naturality-absorption.rzk.md::zero-naturality-path-agrees-with-absorption
-  - external/rzk-formalizations/src/categories/99zzt-loop-map-by-absorption.rzk.md::chosen-loop-map-zero-comparison-is-reverse-absorption
-  - external/rzk-formalizations/src/categories/99zzt-loop-map-by-absorption.rzk.md::represented-path-of-chosen-loop-map-via-absorption
-  - external/rzk-formalizations/src/categories/99zzu-pointed-boundary-fiber.rzk.md::pointed-fiber-boundary
-  - external/rzk-formalizations/src/categories/99zzu-pointed-boundary-fiber.rzk.md::equiv-pointed-fiber-boundary-to-source-loops
-  - external/rzk-formalizations/src/categories/99zzu-pointed-boundary-fiber.rzk.md::source-loop-to-pointed-fiber-boundary-fiber
-  - external/rzk-formalizations/src/categories/99zzu-pointed-boundary-fiber.rzk.md::is-equiv-source-loop-to-pointed-fiber-boundary-fiber
-  - external/rzk-formalizations/src/categories/99zzv-actual-loop-second-fiber.rzk.md::represented-chosen-loop-map-second-fiber
-  - external/rzk-formalizations/src/categories/99zzw-loop-arrow-by-absorption.rzk.md::represented-path-loop-arrow-basepoint-is-reverse-absorption
-  - external/rzk-formalizations/src/categories/99zzw-loop-arrow-by-absorption.rzk.md::represented-path-in-loop-square-via-precomposition-absorption
-  - external/rzk-formalizations/src/categories/99zzx-composite-precomposition-absorption.rzk.md::zero-factorization-at-canonical-initial-leg
-  - external/rzk-formalizations/src/categories/99zzx-composite-precomposition-absorption.rzk.md::whisker-zero-factorization-at-canonical-initial-leg
-  - external/rzk-formalizations/src/categories/99zzx-composite-precomposition-absorption.rzk.md::precompose-zero-morphism-composite
-  - external/rzk-formalizations/src/categories/99zzy-represented-loop-precomposition.rzk.md::ap-conjugate-loop-along-path
-  - external/rzk-formalizations/src/categories/99zzy-represented-loop-precomposition.rzk.md::represented-path-in-loop-square-precomposition
-  - external/rzk-formalizations/src/categories/99zzz-zero-absorption-interchange.rzk.md::zero-factorization-at-canonical-terminal-leg
-  - external/rzk-formalizations/src/categories/99zzz-zero-absorption-interchange.rzk.md::compare-whiskered-absorption-routes
-  - external/rzk-formalizations/src/categories/99zzz-zero-absorption-interchange.rzk.md::zero-absorption-interchange
-  - external/rzk-formalizations/src/categories/99zzza-loop-action-at-test.rzk.md::compose-conjugated-ap-loops
-  - external/rzk-formalizations/src/categories/99zzza-loop-action-at-test.rzk.md::conjugated-ap-loops-agree-for-homotopy
-  - external/rzk-formalizations/src/categories/99zzza-loop-action-at-test.rzk.md::represented-path-of-chosen-loop-map-at-test
-  - external/rzk-formalizations/src/categories/99zzzb-realize-pointed-fiber-boundary.rzk.md::first-transport-fiber-over-target
-  - external/rzk-formalizations/src/categories/99zzzb-realize-pointed-fiber-boundary.rzk.md::first-equiv-hom-fiber-is-postcomposition
-  - external/rzk-formalizations/src/categories/99zzzb-realize-pointed-fiber-boundary.rzk.md::realize-pointed-boundary-in-fiber
-  - external/rzk-formalizations/src/categories/99zzzb-realize-pointed-fiber-boundary.rzk.md::realize-chosen-loop-boundary-in-fiber
-  - external/rzk-formalizations/src/categories/99zzzc-fiber-classifier-computation.rzk.md::transport-fiber-over-target-computation
-  - external/rzk-formalizations/src/categories/99zzzc-fiber-classifier-computation.rzk.md::equiv-hom-fiber-computation-by-absorption
-  - external/rzk-formalizations/src/categories/99zzzd-fiber-classifier-precomposition.rzk.md::path-in-homotopy-fiber-from-source-path
-  - external/rzk-formalizations/src/categories/99zzzd-fiber-classifier-precomposition.rzk.md::precompose-representable-fiber-data
-  - external/rzk-formalizations/src/categories/99zzzd-fiber-classifier-precomposition.rzk.md::equiv-hom-fiber-precomposition
-  - external/rzk-formalizations/src/categories/99zzze-boundary-at-test.rzk.md::append-loop-before-basepoint-change
-  - external/rzk-formalizations/src/categories/99zzze-boundary-at-test.rzk.md::precompose-pointed-fiber-boundary
-  - external/rzk-formalizations/src/categories/99zzze-boundary-at-test.rzk.md::represented-chosen-loop-boundary-at-test
-  - external/rzk-formalizations/src/categories/99zzzf-actual-loop-boundary-null.rzk.md::conjugate-reflexive-loop
-  - external/rzk-formalizations/src/categories/99zzzf-actual-loop-boundary-null.rzk.md::equiv-hom-fiber-classifies-zero
-  - external/rzk-formalizations/src/categories/99zzzf-actual-loop-boundary-null.rzk.md::chosen-loop-map-followed-by-boundary-is-zero
-  - external/rzk-formalizations/src/categories/99v-fiber-squares.rzk.md::fiber-square-cone-contraction
-  - external/rzk-formalizations/src/categories/99v-fiber-squares.rzk.md::classify-hom-of-zero-square
-  - external/rzk-formalizations/src/categories/99v-fiber-squares.rzk.md::iff-fiber-square-and-classifier-equiv
-  - external/rzk-formalizations/src/categories/99zzzc-fiber-classifier-computation.rzk.md::classify-hom-of-zero-square-by-absorption
-  - external/rzk-formalizations/src/categories/99zzzg-loop-boundary-fiber-tests.rzk.md::equiv-boundary-test-fiber-to-second-fiber
-  - external/rzk-formalizations/src/categories/99zzzg-loop-boundary-fiber-tests.rzk.md::equiv-hom-chosen-loop-to-boundary-test-fiber
-  - external/rzk-formalizations/src/categories/99zzzg-loop-boundary-fiber-tests.rzk.md::equiv-hom-chosen-loop-to-boundary-test-fiber-projection
-  - external/rzk-formalizations/src/categories/99zzzd-fiber-classifier-precomposition.rzk.md::classify-hom-of-zero-square-precomposition
-  - external/rzk-formalizations/src/categories/99zzzd-fiber-classifier-precomposition.rzk.md::classify-hom-of-zero-square-from-identity
-  - external/rzk-formalizations/src/categories/99zzzd-fiber-classifier-precomposition.rzk.md::is-fiber-square-from-representable-comparison-at-identity
-  - external/rzk-formalizations/src/categories/99zzzh-zero-square-identity-pair.rzk.md::segal-associator-left-identity-coherence
-  - external/rzk-formalizations/src/categories/99zzzh-zero-square-identity-pair.rzk.md::precompose-zero-morphism-at-identity
-  - external/rzk-formalizations/src/categories/99zzzh-zero-square-identity-pair.rzk.md::classify-hom-of-zero-square-at-identity
-  - external/rzk-formalizations/src/categories/99zzzi-chosen-loop-boundary-generator.rzk.md::chosen-loop-boundary-identity-data
-  - external/rzk-formalizations/src/categories/99zzzi-chosen-loop-boundary-generator.rzk.md::chosen-loop-boundary-square-from-identity-determined-tests
-  - external/rzk-formalizations/src/categories/99zzzi-chosen-loop-boundary-generator.rzk.md::chosen-loop-boundary-tests-are-identity-determined
-  - external/rzk-formalizations/src/categories/99zzzi-chosen-loop-boundary-generator.rzk.md::chosen-loop-boundary-fiber-square
-  - external/rzk-formalizations/src/categories/99zzzj-actual-boundary-test-inclusion.rzk.md::equiv-family-to-first-projection-fiber
-  - external/rzk-formalizations/src/categories/99zzzj-actual-boundary-test-inclusion.rzk.md::equiv-fiber-inclusion-at-test-to-first-projection
-  - external/rzk-formalizations/src/categories/99zzzj-actual-boundary-test-inclusion.rzk.md::equiv-hom-chosen-loop-to-inclusion-test-fiber
-  - external/rzk-formalizations/src/categories/99zzzj-actual-boundary-test-inclusion.rzk.md::equiv-hom-chosen-loop-to-inclusion-test-fiber-projection
-  - external/rzk-formalizations/src/categories/99zzzk-boundary-fiber-of-inclusion.rzk.md::zero-square-test-fiber
-  - external/rzk-formalizations/src/categories/99zzzk-boundary-fiber-of-inclusion.rzk.md::zero-square-test-equivalence-identity-data
-  - external/rzk-formalizations/src/categories/99zzzk-boundary-fiber-of-inclusion.rzk.md::zero-square-test-equivalence-determined-by-identity
-  - external/rzk-formalizations/src/categories/99zzzk-boundary-fiber-of-inclusion.rzk.md::fiber-square-from-test-equivalence-with-actual-leg
-  - external/rzk-formalizations/src/categories/99zzzk-boundary-fiber-of-inclusion.rzk.md::realized-chosen-loop-boundary-is-fiber-of-inclusion
-  - external/rzk-formalizations/src/categories/99zzzl-contravariant-pullback-cones.rzk.md::is-right-fibration-total-map-between-contravariant-families
-  - external/rzk-formalizations/src/categories/99zzzl-contravariant-pullback-cones.rzk.md::is-contravariant-fibers-of-right-fibration
-  - external/rzk-formalizations/src/categories/99zzzl-contravariant-pullback-cones.rzk.md::is-contravariant-fiberwise-fibers-over-total-type
-  - external/rzk-formalizations/src/categories/99zzzl-contravariant-pullback-cones.rzk.md::is-contravariant-sum-over-contravariant-family
-  - external/rzk-formalizations/src/categories/99zzzl-contravariant-pullback-cones.rzk.md::is-contravariant-pullback-hom-cones
-  - external/rzk-formalizations/src/categories/99zzzm-pullback-cone-at-identity.rzk.md::path-in-homotopy-pullback-from-leg-paths
-  - external/rzk-formalizations/src/categories/99zzzm-pullback-cone-at-identity.rzk.md::restrict-hom-to-pullback-cone-at-identity
-  - external/rzk-formalizations/src/categories/99zzzn-recognize-actual-pullbacks.rzk.md::pullback-test-equivalence-identity-data
-  - external/rzk-formalizations/src/categories/99zzzn-recognize-actual-pullbacks.rzk.md::pullback-square-from-test-equivalence-with-actual-legs
-  - external/rzk-formalizations/src/categories/99zzzo-simultaneous-span-fiber.rzk.md::simultaneous-zero-fiber-tests
-  - external/rzk-formalizations/src/categories/99zzzo-simultaneous-span-fiber.rzk.md::equiv-hom-mixed-span-fiber-to-simultaneous-tests
-  - external/rzk-formalizations/src/categories/99zzzo-simultaneous-span-fiber.rzk.md::equiv-hom-mixed-span-fiber-first-projection
-  - external/rzk-formalizations/src/categories/99zzzp-mixed-span-loop-boundaries.rzk.md::realize-family-in-representable-test-equivalences
-  - external/rzk-formalizations/src/categories/99zzzp-mixed-span-loop-boundaries.rzk.md::first-mixed-span-boundary-test
-  - external/rzk-formalizations/src/categories/99zzzp-mixed-span-loop-boundaries.rzk.md::second-mixed-span-boundary-test
-  - external/rzk-formalizations/src/categories/99zzzp-mixed-span-loop-boundaries.rzk.md::realized-first-mixed-span-boundary
-  - external/rzk-formalizations/src/categories/99zzzp-mixed-span-loop-boundaries.rzk.md::realized-second-mixed-span-boundary
-  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::equiv-component-paths-of-product
-  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::equiv-transport-component-paths-of-product
-  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::transport-fiber-source-with-trailing-loop
-  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::simultaneous-pointed-fiber
-  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::first-simultaneous-loop-boundary
-  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::second-simultaneous-loop-boundary
-  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::simultaneous-loop-boundary-cones
-  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::simultaneous-loop-first-coordinate
-  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::simultaneous-loop-second-coordinate
-  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::equiv-simultaneous-boundary-path-to-coordinates
-  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::equiv-simultaneous-loop-boundary-cones-to-loops
-  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::simultaneous-source-loop-coordinate-data
-  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::source-loop-to-simultaneous-boundary-cone
-  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::simultaneous-boundary-cone-source-loop-roundtrip
-  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::is-equiv-source-loop-to-simultaneous-boundary-cone
-  - external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md::equiv-hom-to-chosen-loop-path-at-test
-  - external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md::actual-loop-span-test-equivalence
-  - external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md::actual-chosen-loop-span-pullback
-  - external/rzk-formalizations/src/categories/99zzzs-span-completion-from-loop-equivalence.rzk.md::chosen-span-pullback-completion-from-loop-equivalence
-  - external/rzk-formalizations/src/categories/99zzzt-mixed-fiber-recovery.rzk.md::equiv-simultaneous-fiber-of-pullback-to-base-path
-  - external/rzk-formalizations/src/categories/99zzzt-mixed-fiber-recovery.rzk.md::equiv-hom-mixed-span-fiber-to-loop-tests-of-pullback
-  - external/rzk-formalizations/src/categories/99zzzu-mixed-fiber-recovery-isomorphism.rzk.md::isomorphism-from-contravariant-representable-equivalences
-  - external/rzk-formalizations/src/categories/99zzzu-mixed-fiber-recovery-isomorphism.rzk.md::mixed-span-fiber-loop-of-pullback-target-isomorphism
-  - external/rzk-formalizations/src/categories/99zzzv-postcompose-zero-coherence.rzk.md::postcompose-zero-morphism-by-initial-contraction
-  - external/rzk-formalizations/src/categories/99zzzv-postcompose-zero-coherence.rzk.md::postcompose-zero-morphism-path-naturality
-  - external/rzk-formalizations/src/categories/99zzzv-postcompose-zero-coherence.rzk.md::postcompose-zero-morphism-composite
-  - external/rzk-formalizations/src/categories/99zzzw-pullback-cone-at-zero.rzk.md::concat-zig-zag-with-right-leg
-  - external/rzk-formalizations/src/categories/99zzzw-pullback-cone-at-zero.rzk.md::compare-cone-path-along-zero-absorptions
-  - external/rzk-formalizations/src/categories/99zzzw-pullback-cone-at-zero.rzk.md::restrict-hom-to-pullback-cone-at-zero
-  - external/rzk-formalizations/src/categories/99zzzx-simultaneous-base-path.rzk.md::simultaneous-fiber-to-base-path-computation
-  - external/rzk-formalizations/src/categories/99zzzx-simultaneous-base-path.rzk.md::recovered-loop-of-simultaneous-test
-  - external/rzk-formalizations/src/categories/99zzzx-simultaneous-base-path.rzk.md::recovered-loop-of-simultaneous-test-agrees
-  - external/rzk-formalizations/src/categories/99zzzx-simultaneous-base-path.rzk.md::recovered-loop-of-zero-test
-  - external/rzk-formalizations/src/categories/99zzzx-simultaneous-base-path.rzk.md::recovered-loop-of-first-mixed-span-boundary-test
-  - external/rzk-formalizations/src/categories/99zzzx-simultaneous-base-path.rzk.md::recovered-loop-of-second-mixed-span-boundary-test
-  - external/rzk-formalizations/src/categories/99zzzy-oriented-loop-recovery.rzk.md::reverse-conjugate-of-reversed-loop
-  - external/rzk-formalizations/src/categories/99zzzy-oriented-loop-recovery.rzk.md::oriented-mixed-span-fiber-loop-of-pullback-target-isomorphism
-  - external/rzk-formalizations/src/categories/99zzzy-oriented-loop-recovery.rzk.md::oriented-loop-recovery-agrees-with-leg-at-identity
-  - external/rzk-formalizations/src/categories/99zzzy-oriented-loop-recovery.rzk.md::oriented-mixed-span-fiber-loop-of-pullback-target-isomorphism-on-legs
-  - external/rzk-formalizations/src/categories/99zzzz-completion-cospan-recovery.rzk.md::path-of-dependent-product-elements
-  - external/rzk-formalizations/src/categories/99zzzz-completion-cospan-recovery.rzk.md::transport-hom-along-rezk-isomorphism
-  - external/rzk-formalizations/src/categories/99zzzz-completion-cospan-recovery.rzk.md::outgoing-cospan
-  - external/rzk-formalizations/src/categories/99zzzz-completion-cospan-recovery.rzk.md::equiv-outgoing-cospan-is-equiv
-  - external/rzk-formalizations/src/categories/99zzzz-completion-cospan-recovery.rzk.md::actual-outgoing-cospan-of-chosen-completion-agrees
-  - external/rzk-formalizations/src/categories/99zzzzz-completion-equivalence.rzk.md::is-prop-bi-invertibility
-  - external/rzk-formalizations/src/categories/99zzzzz-completion-equivalence.rzk.md::actual-pullback-completion-type
-  - external/rzk-formalizations/src/categories/99zzzzz-completion-equivalence.rzk.md::is-prop-is-pullback-span-cocone
-  - external/rzk-formalizations/src/categories/99zzzzz-completion-equivalence.rzk.md::equiv-actual-pullback-completion-types
-  - external/rzk-formalizations/src/categories/99zzzzzz-square-target-transport.rzk.md::segal-associator-right-identity-coherence
-  - external/rzk-formalizations/src/categories/99zzzzzz-square-target-transport.rzk.md::postcompose-span-cocone-with-arrow
-  - external/rzk-formalizations/src/categories/99zzzzzz-square-target-transport.rzk.md::postcompose-span-cocone-with-identity
-  - external/rzk-formalizations/src/categories/99zzzzzz-square-target-transport.rzk.md::transport-span-cocone-along-target-path
-  - external/rzk-formalizations/src/categories/99zzzzzz-square-target-transport.rzk.md::transport-span-cocone-along-rezk-isomorphism
-  - external/rzk-formalizations/src/categories/99zzzzzz-square-target-transport.rzk.md::is-pullback-postcompose-span-cocone-along-rezk-isomorphism
-  - external/rzk-formalizations/src/categories/99zzzzzzz-normalized-loop-cocone.rzk.md::span-cocone-with-prescribed-transported-legs
-  - external/rzk-formalizations/src/categories/99zzzzzzz-normalized-loop-cocone.rzk.md::normalized-supplied-looped-pullback-cocone
-  - external/rzk-formalizations/src/categories/99zzzm-pullback-cone-at-identity.rzk.md::restrict-hom-to-pullback-cone-at-identity-commutes
-  - external/rzk-formalizations/src/categories/99zzzzzzzz-marked-cocone-recognition.rzk.md::square-path-of-marked-pullback-identity-cone
-  - external/rzk-formalizations/src/categories/99zzzzzzzz-marked-cocone-recognition.rzk.md::square-path-of-actual-marked-pullback-identity-cone
-  - external/rzk-formalizations/src/categories/99zzzzzzzz-marked-cocone-recognition.rzk.md::eq-square-path-of-eq-actual-marked-pullback-identity-cones
-  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::simultaneous-boundary-cone-decoder-is-source-projection
-  - external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md::equiv-actual-loop-span-test-to-simultaneous-boundary-cones
-  - external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md::equiv-actual-loop-span-test-cones-to-source-loop
-  - external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md::actual-loop-span-test-cone-source-path-computation
-  - external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md::actual-loop-span-test-equivalence-source-loop
-  - external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md::eq-actual-loop-span-test-cones-of-eq-source-loop
-  - external/rzk-formalizations/src/categories/99zzzzzzzzz-loop-span-whiskered-projection.rzk.md::project-concatenated-path-through-homotopic-function
-  - external/rzk-formalizations/src/categories/99zzzzzzzzz-loop-span-whiskered-projection.rzk.md::actual-loop-span-source-path-through-mixed-inclusion
-  - external/rzk-formalizations/src/categories/99zzzzzzzzzz-simultaneous-original-cone-inverse.rzk.md::simultaneous-fiber-witness-from-classifier-path
-  - external/rzk-formalizations/src/categories/99zzzzzzzzzz-simultaneous-original-cone-inverse.rzk.md::simultaneous-fiber-decode-of-classifier-path
-  - external/rzk-formalizations/src/categories/99zzzzzzzzzz-simultaneous-original-cone-inverse.rzk.md::simultaneous-fiber-over-original-cone
-  - external/rzk-formalizations/src/categories/99zzzzzzzzzz-simultaneous-original-cone-inverse.rzk.md::inverse-simultaneous-fiber-decoder-is-original-cone-recovery
-  - external/rzk-formalizations/src/categories/99zzzn-recognize-actual-pullbacks.rzk.md::test-equivalence-agrees-with-actual-pullback-classifier
-  - external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md::chosen-loop-span-test-identity-marks
-  - external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md::actual-chosen-loop-span-pullback-classifier-comparison
-  - external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md::actual-chosen-loop-span-pullback-classifier-source-loop
-  - external/rzk-formalizations/src/categories/99zzzzzzzzzzz-marked-source-loop-reflection.rzk.md::lift-marked-cone-path-from-coherent-leg-projections
-  - external/rzk-formalizations/src/categories/99zzzzzzzzzzz-marked-source-loop-reflection.rzk.md::coherent-leg-projections-from-lifted-marked-cone-path
-  - external/rzk-formalizations/src/categories/99zzzzzzzzzzz-marked-source-loop-reflection.rzk.md::eq-loop-span-square-paths-from-marked-source-loops
-  - external/rzk-formalizations/src/categories/99zzzzzzzzzzzz-reflect-normalized-completion.rzk.md::eq-actual-pullback-completions-from-carried-cocone
-  - external/rzk-formalizations/src/categories/99zzzzzzzzzzzz-reflect-normalized-completion.rzk.md::eq-actual-completions-from-normalized-looped-square-path
-  - external/rzk-formalizations/src/categories/99zzzzzzzzzzzzz-loop-square-represented-path-action.rzk.md::represented-action-on-actual-looped-square-path
-  - external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzz-original-pullback-based-loop-classifier.rzk.md::equiv-based-loops-of-original-pullback-classifier
-  - external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzz-original-pullback-based-loop-classifier.rzk.md::projections-of-original-pullback-based-loop-classifier
-  - external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzu-actual-looped-square-recovery.rzk.md::normalized-supplied-looped-square-equals-chosen
-  - external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzu-actual-looped-square-recovery.rzk.md::chosen-pullback-completion-equals-supplied
-lean_refs:
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/InternalHomPushout.lean::isPullback_pre_of_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/InternalHomPushout.lean::quasicategoryIsofibrations_pre_of_mono
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCorePullbacks.lean::isPullback_equivalenceCoreMap_of_fibration
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCorePullbacks.lean::isPullback_equivalenceCoreMap_of_quasicategoryIsofibrations
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreIsoClasses.lean::bijective_hoIsoClasses_equivalenceCore_inclusion
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreIsoClasses.lean::bijective_hoIsoClasses_of_rlp_equivalenceCoreMap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreCategoricalEquivalence.lean::exists_coherentCylinder_of_functionSpaceIsoClass_eq
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreCategoricalEquivalence.lean::homotopy_equivalenceCoreMap_of_coherentCylinder
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreCategoricalEquivalence.lean::hasSimplicialHomotopyInverse_equivalenceCoreMap_of_categoricalEquivalences
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreCategoricalEquivalence.lean::rlp_monomorphisms_equivalenceCoreMap_of_categoricalEquivalences
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinAdjunction.lean::pointFatJoinUnderLeft
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinAdjunction.lean::fixedSourceArrowsMap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinAdjunction.lean::fixedSourceArrowsMap_onCylinder
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinAdjunction.lean::fixedSourceArrowsFunctor
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinAdjunction.lean::pointFatJoinUnderHomEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinAdjunction.lean::pointFatJoinUnderHomEquiv_onCylinder
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinAdjunction.lean::pointFatJoinUnderAdjunction
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinAdjunction.lean::pointFatJoinUnderAdjunction_homEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinAdjunction.lean::pointFatJoinUnderLeft_preservesColimits
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardFatPointJoinEquivalence.lean::categoricalEquivalences_of_vertex_constant_deformation
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardFatPointJoinEquivalence.lean::categoricalEquivalences_pointFatJoinComparison_stdSimplex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/VertexConstantInverseTriangle.lean::exists_leftInverseTriangle_of_vertex_constant_homotopy
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FirstOuterHornPrismAttachment.lean::firstOuterTwoHornPrismHornCorner_snd
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/VertexConstantFirstOuterHorn.lean::exists_firstOuterTwoHorn_extension_of_vertex_constant
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FirstOuterHornRelativeSkeleton.lean::exists_firstOuterTwoHorn_extension_of_mono_surjective_vertices
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FirstOuterHornSkeletalStage.lean::exists_firstOuterTwoHorn_extension_of_attach_family
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FirstOuterHornPrismAttachment.lean::firstOuterTwoHornPrismHornCorner
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FirstOuterHornPrismAttachment.lean::exists_firstOuterTwoHorn_extension_of_attach
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::prefixCylinderDeformation_fst
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinDeformation.lean::pointFatJoinStdSection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinDeformation.lean::pointFatJoinStdSection_comp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinDeformation.lean::pointFatJoinStdDeformation
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinDeformation.lean::pointFatJoinStdDeformation_onCylinder
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinDeformation.lean::pointFatJoinStdDeformation_onPoint
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinDeformation.lean::pointFatJoinStdDeformation_onVertex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::prefixPointJoinCylinderSection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::prefixPointJoinCylinderSection_comp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::prefixCylinderDeformation
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::upper_prefixCylinderDeformation
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::cylinderToPrefixJoin
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::leftCylinderEndpoint_zero_cylinderToPrefixJoin
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::leftCylinderEndpoint_one_cylinderToPrefixJoin
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::cylinderToPrefixJoin_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::cylinderToPrefixJoin_stdSimplex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::pointFatJoin
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::pointFatJoinComparison
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::pointFatJoinCylinder
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::pointFatJoinPoint
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::pointFatJoinComparison_onCylinder
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::pointFatJoinComparison_onPoint
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::pointFatJoinMap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::pointFatJoinComparison_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiber.lean::cylinderMappingFiberHomEquiv_uncurry
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::fixedSourceArrowsHomEquiv_uncurry
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::pointUndercategoryToFixedSourceArrows
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::pointUndercategoryToFixedSourceArrows_computation
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::pointUndercategoryToFixedSourceArrows_target
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::fixedSourceTargetFiberIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::pointUndercategoryToFixedSourceArrowsFiber
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::pointUndercategoryToFixedSourceArrowsFiber_comp_iso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiberKan.lean::exists_cylinder_firstHornExtension_fixedSource
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::fixedSourceArrows
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::fixedSourceArrowsInclusion
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::fixedSourceArrowsTarget
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::fixedSourceArrowsHomEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::fixedSourceArrowsHomEquiv_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::fixedSourceArrowsHomEquiv_target
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::isPullback_fixedSourceArrowsTarget
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::leftFibrations_fixedSourceArrowsTarget
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiberKan.lean::cylinderMappingFiber_kanComplex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::isSplitEpi_cylinderToSuffixPointJoin
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::isSplitEpi_cylinderToPrefixPointJoin
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::mono_rightMappingSpaceToCylinderFiber
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::mono_leftMappingSpaceToCylinderFiber
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderEndpointInnerFibration.lean::innerFibration_arrowEndpoints
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderEndpointInnerFibration.lean::cylinderMappingFiber_quasicategory
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::leftMappingSpaceHomEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::leftMappingSpaceHomEquiv_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::rightMappingSpaceToCylinderFiber
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::leftMappingSpaceToCylinderFiber
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::rightMappingSpaceToCylinderFiber_computation
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::leftMappingSpaceToCylinderFiber_computation
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::cylinderToJoinBlocks
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::leftCylinderEndpoint_zero_cylinderToJoinBlocks
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::leftCylinderEndpoint_one_cylinderToJoinBlocks
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::cylinderToJoinBlocks_precomp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::cylinderToJoinBlocks_postcomp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::cylinderToSuffixPointJoin
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::cylinderToPrefixPointJoin
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::cylinderToSuffixPointJoin_endpoints
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::cylinderToPrefixPointJoin_endpoints
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::cylinderToSuffixPointJoin_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::cylinderToPrefixPointJoin_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiber.lean::leftCylinderEndpoint
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiber.lean::arrowEndpoint
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiber.lean::curry_arrowEndpoint
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiber.lean::arrowEndpoints
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiber.lean::cylinderMappingFiber
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiber.lean::cylinderMappingFiberHomEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiber.lean::cylinderMappingFiberHomEquiv_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpaceOverEdgeToTarget_eq_coneFiberRestrictTo
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LoopCospanConeFibers.lean::loopCospanConeFiber
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LoopCospanConeFibers.lean::loopCospanConeFiberToFirst
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LoopCospanConeFibers.lean::loopCospanConeFiberToSecond
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LoopCospanConeFibers.lean::isPullback_loopCospanConeFiber
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LoopCospanConeFibers.lean::fibration_loopCospanConeFiberToFirst
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LoopCospanConeFibers.lean::fibration_loopCospanConeFiberToSecond
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LoopCospanConeFibers.lean::rightMappingSpaceOverEdge_kanComplex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LoopCospanConeFibers.lean::loopCospanConeFiber_kanComplex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LoopCospanConeFibers.lean::exists_loopConeRepresentableKanPullback
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftAnodyneOvercategoryRestriction.lean::rightFibrations_leftJoinExtensionsRestrict_of_mono
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightFibrations_rightMappingSpaceOverEdgeToTarget
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpaceOverEdge_terminal_rlp_of_isFinal
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightEdgeConeFibrations.lean::fibration_rightMappingSpaceOverEdgeToTarget
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeFibersPushouts.lean::leftJoinExtensionsRestrictTo
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeFibersPushouts.lean::leftJoinExtensionsRestrictTo_app_right
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeFibersPushouts.lean::leftJoinExtensionsRestrictTo_projection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeFibersPushouts.lean::isPullback_leftJoinExtensionsRestrictTo_of_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeFibersPushouts.lean::coneFiberRestrictTo
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeFibersPushouts.lean::coneFiberRestrictTo_fst
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeFibersPushouts.lean::coneFiberRestrictTo_snd
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeFibersPushouts.lean::isPullback_coneFiberRestrictTo_of_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::fibration_suspensionSpanCoconeFiberToFirst
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::fibration_suspensionSpanCoconeFiberToSecond
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::leftMappingSpaceOverEdge_kanComplex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::suspensionSpanCoconeFiber_kanComplex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::exists_suspensionCoconeRepresentableKanPullback
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftAnodyneOvercategoryRestriction.lean::rlp_monomorphisms_joinExtensionsRestrict_of_rightAnodyne
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::leftMappingSpaceOverEdgeToTarget
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::rlp_monomorphisms_leftMappingSpaceOverEdgeToTarget
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::leftMappingSpaceOverEdge_terminal_rlp_of_isInitial
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftMappingSpaceContractions.lean::leftMappingSpace_terminal_rlp_of_isInitial
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftMappingSpaceContractions.lean::leftMappingSpace_terminal_rlp_of_isFinal
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::leftMappingSpaceOverEdge
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::leftMappingSpaceOverEdgeToSource
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::fibration_leftMappingSpaceOverEdgeToSource
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::suspensionSpanCoconeFiber
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::suspensionSpanCoconeFiberToFirst
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::suspensionSpanCoconeFiberToSecond
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::isPullback_suspensionSpanCoconeFiber
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoconeFibersPushouts.lean::isPullback_joinExtensionsRestrictTo_of_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoconeFibersPushouts.lean::coconeFiberRestrictTo_fst
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoconeFibersPushouts.lean::coconeFiberRestrictTo_snd
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoconeFibersPushouts.lean::isPullback_coconeFiberRestrictTo_of_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpacesKan.lean::rightMappingSpace_kanComplex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpacesKan.lean::leftMappingSpace_kanComplex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceDuality.lean::oppositePointUndercategoryIso_projection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceDuality.lean::leftMappingSpaceOpIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceDuality.lean::leftMappingSpaceOpIso_hom_fst
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceDuality.lean::leftMappingSpaceOpIso_hom_snd
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableColimitCocones.lean::leftMappingSpace
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableColimitCocones.lean::colimitCoconeRestrictionAtVertex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableColimitCocones.lean::colimitCoconeApexRestrictionAtVertex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableColimitCocones.lean::rlp_colimitCoconeRestrictionAtVertex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableColimitCocones.lean::rlp_colimitCoconeApexRestrictionAtVertex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableColimitCocones.lean::exists_colimitCoconeRepresentableComparison
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::undercategoryCoconeDiagram
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::simplicialJoinInl_undercategoryCoconeDiagram
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::simplicialJoinInr_undercategoryCoconeDiagram
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::oppositeConeOfCocone_wholeDiagram
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryOpposite.lean::joinExtensionsOpIso_hom_app_right
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryOpposite.lean::joinExtensionsOpIso_restrict
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryOpposite.lean::rlp_monomorphisms_joinExtensionsRestrict_of_op
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OppositeCoconeFibers.lean::oppositeVertexFiberIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OppositeCoconeFibers.lean::oppositeVertexFiberIso_hom_fst
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OppositeCoconeFibers.lean::oppositeVertexFiberIso_hom_snd
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OppositeCoconeFibers.lean::oppositeCoconeFiberIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OppositeCoconeFibers.lean::oppositeCoconeFiberIso_hom_fst
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OppositeCoconeFibers.lean::oppositeCoconeFiberIso_hom_snd
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::colimitCoconeApex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::oppositeConeOfCocone
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::isLimitCone_oppositeConeOfCocone
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::limitConeApex_oppositeConeOfCocone
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryOpposite.lean::joinExtensionsOpIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryOpposite.lean::joinExtensionsOpIso_projection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableLimitCones.lean::limitConeApex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableLimitCones.lean::limitConeApexRestriction
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableLimitCones.lean::rlp_limitConeApexRestriction
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableLimitCones.lean::limitConeApexRestrictionAtVertex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableLimitCones.lean::rlp_limitConeApexRestrictionAtVertex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableLimitCones.lean::exists_limitConeRepresentableComparison
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftAnodyneOvercategoryRestriction.lean::leftFibrations_joinExtensionsRestrict_of_mono
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftAnodyneOvercategoryRestriction.lean::rlp_monomorphisms_leftJoinExtensionsRestrict_of_leftAnodyne
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinedRestrictionLifting.lean::hasLiftingProperty_leftJoinExtensionsRestrict_of_joinExtensionsRestrict
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeApexLeftAnodyne.lean::rlp_joinExtensionsPostcomp_point_of_leftFibration
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeApexLeftAnodyne.lean::leftAnodyneExtensions_simplicialJoinInl_point
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PrefixPointJoinHorn.lean::prefixPointJoinBoundaryIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean::limitConeRestriction
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean::limitConeRestriction_projection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean::rlp_limitConeRestriction
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean::limitConeRestrictionAtVertex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean::rlp_limitConeRestrictionAtVertex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/IteratedOvercategory.lean::overcategoryConeDiagram
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/IteratedOvercategory.lean::simplicialJoinInr_overcategoryConeDiagram
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/IteratedOvercategory.lean::iteratedOvercategoryIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/IteratedOvercategory.lean::iteratedOvercategoryIso_hom_comp_restrict
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rlp_leftJoinExtensionsProjection_of_isFinal
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpaceOverEdge
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpaceOverEdgeToSource
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpaceOverEdgeToTarget
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rlp_rightMappingSpaceOverEdgeToSource
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpaceOverEdgeSection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpaceOverEdgeSection_comp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpacePostcompose
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpaceOverEdgeTriangle
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpacePostcompose_triangle
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceZeroContraction.lean::exists_pointedContraction_of_terminal_rlp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceZeroContraction.lean::rightMappingSpace_pointedContraction_fromZero
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceZeroContraction.lean::rightMappingSpace_pointedContraction_toZero
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rightMappingSpace_boundaryFilling_of_isInitial
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rightMappingSpace_terminal_rlp_of_isInitial
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rightMappingSpace_boundaryFilling_of_isFinal
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rightMappingSpace_terminal_rlp_of_isFinal
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinBoundaryPushout.lean::suffixPointJoinBoundaryToBoundary
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinBoundaryPushout.lean::suffixPointJoinBaseToBoundary
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinBoundaryPushout.lean::suffixPointJoinBoundary_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceEdgeInverses.lean::rightMappingSpaceEdgeInvStruct
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceHorns.lean::rightMappingSpace_rightHornFilling
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinHornPushout.lean::suffixPointJoinHornToHorn
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinHornPushout.lean::suffixPointJoinBaseToHorn
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinHornPushout.lean::suffixPointJoinHorn_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinHorn.lean::suffixPointJoinStdIso_base
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinHorn.lean::suffixPointJoinStdIso_map_delta
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinHorn.lean::suffixPointJoinHorn_image
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinHorn.lean::suffixPointJoinHorn_sup_base
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroEdges.lean::ZeroEdgeFactorization
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroEdges.lean::zeroEdgeFactorization
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroEdges.lean::rightMappingSpaceZeroVertex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroEdges.lean::rightMappingSpaceVertexEquiv_zeroVertex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceProducts.lean::rightMappingSpaceProductIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceProducts.lean::rightMappingSpaceProductIso_hom_fst
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceProducts.lean::rightMappingSpaceProductIso_hom_snd
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceMap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceMap_homEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceMap_id
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceMap_comp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceHomEquiv_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceVertexEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpace
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::homFiberAtVertexEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceHomEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionLoopSquares.lean::loopCospan_legs
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionLoopSquares.lean::suspensionSpan_legs
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionLoopSquares.lean::IsStableQuasicategory.exists_loopSquare
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionLoopSquares.lean::IsStableQuasicategory.exists_suspensionSquare
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ExactFunctors.lean::PreservesZeroVertices
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ExactFunctors.lean::PreservesPullbackSquares
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ExactFunctors.lean::PreservesPushoutSquares
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ExactFunctors.lean::IsExactFunctor
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ExactFunctors.lean::isExactFunctor_iff_preservesPullbacks
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ExactFunctors.lean::isExactFunctor_iff_preservesPushouts
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StableQuasicategories.lean::IsStableQuasicategory
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StableQuasicategories.lean::IsStableQuasicategory.exists_bicartesianCone
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StableQuasicategories.lean::IsStableQuasicategory.exists_bicartesianCocone
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean::squareConeEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean::squareCoconeEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean::IsPullbackSquare
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean::IsPushoutSquare
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean::isPullbackSquare_iff_isLimitCone
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean::isPushoutSquare_iff_isColimitCocone
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareShapes.lean::isPushout_cospanCone
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareShapes.lean::isPushout_spanCocone
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareShapes.lean::fiberCofiberSquareShapeIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareShapes.lean::fiberCofiberSquareShapeIso_first_triangle
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareShapes.lean::fiberCofiberSquareShapeIso_second_triangle
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDiagonals.lean::simplicialJoinPoint_target_diagonal
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDiagonals.lean::simplicialJoinSource_point_diagonal
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinPushouts.lean::simplicialJoinRight_preservesPushouts
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinPushouts.lean::simplicialJoinLeft_preservesPushouts
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::IsInitial
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::isInitial_iff_boundary
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::IsZero
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::IsPointed
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitCones.lean::IsLimitCone
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitCones.lean::IsColimitCocone
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FiberSquares.lean::IsFiberSquare
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FiberSquares.lean::IsCofiberSquare
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalAnodynePushouts.lean::categoricalAnodyneExtensions_of_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiberKan.lean::exists_cylinderExtension_of_anodyne
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiberKan.lean::exists_relativeDeformationRetraction_of_anodyne
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PullbackRelativeDeformation.lean::exists_pullback_relativeDeformationRetraction
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PullbackRelativeDeformation.lean::anodyneExtensions_pullback_snd_of_relativeDeformation
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanPullbackHomotopyEquivalence.lean::hasSimplicialHomotopyInverse_of_rlp_monomorphisms
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanPullbackHomotopyEquivalence.lean::hasSimplicialHomotopyInverse_pullback_snd_of_fibration
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalGluing.lean::bijective_hoIsoClasses_of_kanHomotopyInverse
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalGluing.lean::categoricalEquivalences_of_isPushout_of_mono
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinMono.lean::mono_pointFatJoinMap_of_mono
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalPushoutSpanEquivalences.lean::categoricalEquivalences_pushout_changeLeft
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalPushoutSpanEquivalences.lean::categoricalEquivalences_pushout_changeRight
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalPushoutSpanEquivalences.lean::categoricalEquivalences_pushout_map_of_mono
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalPushoutSpanEquivalences.lean::categoricalEquivalences_pushout_map_of_mono_left
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinConnectedColimits.lean::pointFatJoinFunctor
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinConnectedColimits.lean::pointFatJoinFunctor_preservesConnectedColimits
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinConnectedColimits.lean::isPushout_pointFatJoinMap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinConnectedColimits.lean::pointFatJoinComparisonUnderNatTrans
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinAttachment.lean::categoricalEquivalences_pointFatJoinComparison_of_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/GeneralFatPointJoinEquivalence.lean::categoricalEquivalences_pointFatJoinComparison
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalenceSequential.lean::categoricalEquivalences_colimMap_of_sequence
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalenceCoproducts.lean::categoricalEquivalences_sigmaMap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointedCoproductComparison.lean::categoricalEquivalences_underPointCoproductMap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredColimitMonoLifting.lean::rlp_monomorphisms_colimitMap_of_filtered
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointUndercategoryEquivalence.lean::categoricalEquivalences_pointUndercategoryToFixedSourceArrows
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanFiberEquivalence.lean::hasSimplicialHomotopyInverse_leftMappingSpaceToCylinderFiber
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderOpposite.lean::hasSimplicialHomotopyInverse_rightMappingSpaceToCylinderFiber
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/BasedKanMappingLoops.lean::exists_suspension_loop_basedMappingSpaceEquivalences
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/NaturalBasedMappingLoops.lean::representedMappingDiagramsIsoOfCommonBasedLoop
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/NaturalBasedMappingLoops.lean::basedLoopDiagram_map_onCylinder
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentZeroTriangles.lean::rlp_monomorphisms_zeroFactorizationTrianglesEndpoints
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FiberwiseBasedLoops.lean::leftFibrations_fiberwiseBasedLoopsProjection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FiberwiseBasedLoops.lean::fiberwiseBasedLoopsVertexFiberIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowHorn.lean::rightFibrations_twistedArrowProjection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowZeroSection.lean::exists_twistedArrowZeroSection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FiberwiseBasedLoops.lean::rightFibrations_fiberwiseBasedLoopsProjection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowBasedLoops.lean::exists_twistedArrowZeroBasedLoops
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowCenteredFibers.lean::pointOvercategoryToTwistedArrowAtTarget_source
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowCenteredFibers.lean::hasSimplicialHomotopyInverse_rightMappingSpaceToTwistedArrowFiber
+updated: "2026-12-30"
+refs_file: 04-higher-algebra.refs.yml
 ---
 
 # 04. Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)
+
+[Scope](#mathematical-scope-lurie-ha-ch-17) · [Milestones](#milestone-staging) · [Model correspondence](#ha-1-model-correspondence) · [Rzk](#synthetic-rzk) · [Lean](#analytic-lean) · [K-theory](#exact-categories-and-waldhausen-k-theory-ha-w5) · [Dependencies](#dependencies)
 
 **[Track 04 is active in Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-8136716961).** The [Higher Algebra package](https://github.com/higher-category-formalization/higher-algebra) separates reusable Lean code, source statements and their proofs. Its [catalog](https://github.com/higher-category-formalization/higher-algebra/tree/main/catalog) indexes 2,866 numbered items from the September 2017 edition. The initial mount adds infrastructure only and credits no book results.
 
@@ -659,26 +34,26 @@ The roadmap covers analytic Lean (`higher-algebra` and `lean-formalizations`) an
    - Triangulated structure on the homotopy category $\mathrm{h}\mathcal{C}$
    - $t$-structures and hearts $\mathcal{C}^\heartsuit$, stabilization $\mathrm{Sp}(\mathcal{C})$ and the $\infty$-category of Spectra $\mathrm{Sp}$
 2. **$\infty$-Operads & Symmetric Monoidal $\infty$-Categories (HA Ch. 2)**:
-   - $\mathrm{Fin}_*$-fibrations, inert/active factorization system, Segal condition over $\mathrm{Fin}_*$
-   - Symmetric monoidal $\infty$-categories as cocartesian fibrations over $N(\mathrm{Fin}_*)$
+   - $`\mathrm{Fin}_*`$-fibrations, inert/active factorization system, Segal condition over $`\mathrm{Fin}_*`$
+   - Symmetric monoidal $\infty$-categories as cocartesian fibrations over $`N(\mathrm{Fin}_*)`$
    - Cartesian & cocartesian symmetric monoidal structures, Day convolution
    - Tensor product on $\mathrm{Pr}^L$ (HA §4.8)
 3. **Algebras, Modules & Operadic Kan Extensions (HA Ch. 3–4)**:
    - $\mathrm{Alg}_{\mathcal{O}}(\mathcal{C})$, free algebras, limits/colimits of algebras
-   - $\mathrm{LMod}_A(\mathcal{M})$, $\mathrm{BMod}_{A,B}(\mathcal{M})$, relative tensor product $M \otimes_A N$
+   - $`\mathrm{LMod}_A(\mathcal{M})`$, $`\mathrm{BMod}_{A,B}(\mathcal{M})`$, relative tensor product $`M \otimes_A N`$
    - **Barr–Beck–Lurie Monadicity Theorem** (HA §4.7)
 4. **$\mathbb{E}_k$-Algebras & Higher Commutative Algebra (HA Ch. 5–7)**:
-   - Little cubes operads $\mathbb{E}_k$, Dunn additivity ($\mathbb{E}_m \otimes \mathbb{E}_n \simeq \mathbb{E}_{m+n}$)
+   - Little cubes operads $`\mathbb{E}_k`$, Dunn additivity ($`\mathbb{E}_m \otimes \mathbb{E}_n \simeq \mathbb{E}_{m+n}`$)
    - Cotangent complex, Goodwillie calculus (HA Ch. 6)
 
 ## Milestone Staging
 
-| Stage | Target Theorems | Key Prerequisites |
-|---|---|---|
-| **HA-1** | Pointed & stable $\infty$-categories, fiber/cofiber, $\mathrm{h}\mathcal{C}$ triangulated, $t$-structures | Track 01 (finite limits/colimits, adjunctions) — **can start early in parallel with HTT!** |
-| **HA-2** | $\infty$-Operads & symmetric monoidal $\infty$-categories over $\mathrm{Fin}_*$ | Track 02 (cocartesian fibrations, Straightening/Unstraightening) |
-| **HA-3** | Barr–Beck–Lurie monadicity, $\mathrm{Alg}_{\mathcal{O}}$, $\mathrm{LMod}_A$, relative tensor products | Track 01 (sifted colimits / geometric realizations) + HA-2 |
-| **HA-4** | $\mathrm{Pr}^L$ tensor product, $\mathrm{Sp}$ as universal presentable stable $\infty$-category, $\mathbb{E}_k$-algebras | Track 03 (Presentability) + HA-1 + HA-3 |
+| Stage | Target theorems and prerequisites |
+|---|---|
+| **HA-1** | Pointed & stable $\infty$-categories, fiber/cofiber, $\mathrm{h}\mathcal{C}$ triangulated, $t$-structures<br>**Prerequisites** — Track 01 (finite limits/colimits, adjunctions) — **can start early in parallel with HTT!** |
+| **HA-2** | $\infty$-Operads & symmetric monoidal $\infty$-categories over $`\mathrm{Fin}_*`$<br>**Prerequisites** — Track 02 (cocartesian fibrations, Straightening / Unstraightening) |
+| **HA-3** | Barr–Beck–Lurie monadicity, $\mathrm{Alg}_{\mathcal{O}}$, $\mathrm{LMod}_A$, relative tensor products<br>**Prerequisites** — Track 01 (sifted colimits / geometric realizations) + HA-2 |
+| **HA-4** | $\mathrm{Pr}^L$ tensor product, $\mathrm{Sp}$ as universal presentable stable $\infty$-category, $\mathbb{E}_k$-algebras<br>**Prerequisites** — Track 03 (Presentability) + HA-1 + HA-3 |
 
 For HA-1 in synthetic Rzk, a Segal type with a chosen initial and final object has zero morphisms. Every factorization through that object gives the specified zero morphism. Precomposition and postcomposition preserve zero, using extension extensionality for Segal associativity. These maps supply the legs for the fiber and cofiber squares in HA-W1. [rzk-formalizations#2](https://github.com/higher-category-formalization/rzk-formalizations/pull/2)
 
@@ -686,16 +61,48 @@ An isomorphism from a chosen initial object to a chosen final object makes the f
 
 ## HA-1 Model Correspondence
 
+The [Rzk and Lean declaration list](04-higher-algebra.refs.yml) gives the source file and name of each declaration checked against the pinned revisions.
+
 For the narrower [zero-morphism unit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/42), a Segal type and specified zero object give the factorization through zero. The two absorption laws use ExtExt ([independent review](https://github.com/higher-category-formalization/rzk-formalizations/pull/2#issuecomment-7594906158)). This scope does not require general stability.
 
 **Conditional** for results using `has-chosen-stable-structure`. A chosen zero object and chosen fibers and cofibers supply operations. The step from the existence assumptions in HA 1.1.1.9 remains open in [#104](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/104). New Rzk library work remains paused under [#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30).
 
-| Mathematical input | Synthetic Rzk | Analytic Lean 4 | Hypotheses |
-|---|---|---|---|
-| Initial, final and zero objects. Lurie, *Higher Algebra*, Definition 1.1.1.1 and *Higher Topos Theory*, Definition 1.2.12.3 and Proposition 1.2.12.4. Cnossen, *Stable Homotopy Theory and Higher Algebra*, Definition 4.1.1. | `is-zero-object` packages contractible hom types in both directions. The zero-morphism laws use a chosen zero object. [rzk-formalizations#2](https://github.com/higher-category-formalization/rzk-formalizations/pull/2) | `IsInitial` applies `IsFinal` to the simplicial opposite. `isInitial_iff_boundary` gives the first-vertex boundary-filling condition, and `IsInitial.exists_hom` gives an outgoing edge to each vertex. `IsZero` conjoins initiality and finality, and `IsPointed` asserts existence of a zero vertex. [lean-formalizations#22](https://github.com/higher-category-formalization/lean-formalizations/pull/22) | The Lean predicates and results apply to arbitrary simplicial sets in a single universe, with the categorical interpretation on quasicategories. The synthetic zero-object predicate is defined on types. Its zero-morphism laws use the Segal condition and extension extensionality. |
-| Universal cones and cocones. Lurie, *Higher Topos Theory*, Definition 1.2.13.4. Cnossen, *Stable Homotopy Theory and Higher Algebra*, Definition 1.7.1. | The square cases use the representable hom comparisons in `has-pullback-hom-mapping-property` and `has-pushout-hom-mapping-property`. | `IsLimitCone` and `IsColimitCocone` use finality and initiality in the existing join slices. Both `exists_comparison` theorems produce a simplex in the corresponding slice with its endpoints specified. [lean-formalizations#45](https://github.com/higher-category-formalization/lean-formalizations/pull/45) | The Lean diagram and ambient simplicial set share a universe. The intended interpretation is on quasicategories. The Rzk square comparisons use a Segal type and `ExtExt`. |
-| Fiber squares and the representable fiber condition. Lurie, *Higher Algebra*, Definitions 1.1.1.4 and 1.1.1.6. Cnossen, *Stable Homotopy Theory and Higher Algebra*, Definition 4.1.5. | `is-fiber-square-with-zero-object` tests the pullback against all representables. `equiv-hom-fiber-is-fiber-square` identifies each hom type into the fiber with the homotopy fiber of postcomposition over the canonical zero morphism. [rzk-formalizations#4](https://github.com/higher-category-formalization/rzk-formalizations/pull/4) | `IsFiberSquare` specializes `IsLimitCone` to the outer horn with common target and fixes the lower-left vertex to be zero. `IsFiberSquare.exists_comparison` produces an edge to the fiber cone in the slice. [lean-formalizations#51](https://github.com/higher-category-formalization/lean-formalizations/pull/51) | Rzk uses a Segal type, explicit `ExtExt`, a chosen zero object, a specified nullhomotopy and the pullback condition for the square. Lean uses the coherent join cone of a horn in the same universe as the ambient simplicial set, with the categorical interpretation on quasicategories. |
-| Cofiber squares. Lurie, *Higher Algebra*, Definitions 1.1.1.4 and 1.1.1.6. Cnossen, *Stable Homotopy Theory and Higher Algebra*, Definition 4.1.5. | `is-cofiber-square-with-zero-object` uses the shared representable pushout condition. `equiv-hom-cofiber-is-cofiber-square` identifies each hom type out of the cofiber with the homotopy fiber of precomposition over the canonical zero morphism. [rzk-formalizations#6](https://github.com/higher-category-formalization/rzk-formalizations/pull/6) | `IsCofiberSquare` specializes `IsColimitCocone` to the outer horn with common source and fixes the lower-left vertex to be zero. `IsCofiberSquare.exists_comparison` produces an edge from the cofiber cocone in the slice. [lean-formalizations#51](https://github.com/higher-category-formalization/lean-formalizations/pull/51) | Rzk uses a Segal type, explicit `ExtExt`, a chosen zero object, a specified nullhomotopy and the pushout condition for the square. Lean uses the dual join cocone formulation with the same universe convention. |
+### Initial, final and zero objects
+
+Lurie, *Higher Algebra*, Definition 1.1.1.1 and *Higher Topos Theory*, Definition 1.2.12.3 and Proposition 1.2.12.4. Cnossen, *Stable Homotopy Theory and Higher Algebra*, Definition 4.1.1.
+
+- **Synthetic Rzk** — `is-zero-object` packages contractible hom types in both directions. The zero-morphism laws use a chosen zero object. [rzk-formalizations#2](https://github.com/higher-category-formalization/rzk-formalizations/pull/2)
+- **Analytic Lean 4** — `IsInitial` applies `IsFinal` to the simplicial opposite. `isInitial_iff_boundary` gives the first-vertex boundary-filling condition, and `IsInitial.exists_hom` gives an outgoing edge to each vertex. `IsZero` conjoins initiality and finality, and `IsPointed` asserts existence of a zero vertex. [lean-formalizations#22](https://github.com/higher-category-formalization/lean-formalizations/pull/22)
+- **Hypotheses** — The Lean predicates and results apply to arbitrary simplicial sets in a single universe, with the categorical interpretation on quasicategories. The synthetic zero-object predicate is defined on types. Its zero-morphism laws use the Segal condition and extension extensionality.
+
+### Universal cones and cocones
+
+Lurie, *Higher Topos Theory*, Definition 1.2.13.4. Cnossen, *Stable Homotopy Theory and Higher Algebra*, Definition 1.7.1.
+
+- **Synthetic Rzk** — The square cases use the representable hom comparisons in `has-pullback-hom-mapping-property` and `has-pushout-hom-mapping-property`.
+- **Analytic Lean 4** — `IsLimitCone` and `IsColimitCocone` use finality and initiality in the existing join slices. Both `exists_comparison` theorems produce a simplex in the corresponding slice with its endpoints specified. [lean-formalizations#45](https://github.com/higher-category-formalization/lean-formalizations/pull/45)
+- **Hypotheses** — The Lean diagram and ambient simplicial set share a universe. The intended interpretation is on quasicategories. The Rzk square comparisons use a Segal type and `ExtExt`.
+
+### Fiber squares and the representable fiber condition
+
+Lurie, *Higher Algebra*, Definitions 1.1.1.4 and 1.1.1.6. Cnossen, *Stable Homotopy Theory and Higher Algebra*, Definition 4.1.5.
+
+- **Synthetic Rzk** — `is-fiber-square-with-zero-object` tests the pullback against all representables. `equiv-hom-fiber-is-fiber-square` identifies each hom type into the fiber with the homotopy fiber of postcomposition over the canonical zero morphism. [rzk-formalizations#4](https://github.com/higher-category-formalization/rzk-formalizations/pull/4)
+- **Analytic Lean 4** — `IsFiberSquare` specializes `IsLimitCone` to the outer horn with common target and fixes the lower-left vertex to be zero. `IsFiberSquare.exists_comparison` produces an edge to the fiber cone in the slice. [lean-formalizations#51](https://github.com/higher-category-formalization/lean-formalizations/pull/51)
+- **Hypotheses** — Rzk uses a Segal type, explicit `ExtExt`, a chosen zero object, a specified nullhomotopy and the pullback condition for the square. Lean uses the coherent join cone of a horn in the same universe as the ambient simplicial set, with the categorical interpretation on quasicategories.
+
+### Cofiber squares
+
+Lurie, *Higher Algebra*, Definitions 1.1.1.4 and 1.1.1.6. Cnossen, *Stable Homotopy Theory and Higher Algebra*, Definition 4.1.5.
+
+- **Synthetic Rzk** — `is-cofiber-square-with-zero-object` uses the shared representable pushout condition. `equiv-hom-cofiber-is-cofiber-square` identifies each hom type out of the cofiber with the homotopy fiber of precomposition over the canonical zero morphism. [rzk-formalizations#6](https://github.com/higher-category-formalization/rzk-formalizations/pull/6)
+- **Analytic Lean 4** — `IsCofiberSquare` specializes `IsColimitCocone` to the outer horn with common source and fixes the lower-left vertex to be zero. `IsCofiberSquare.exists_comparison` produces an edge from the cofiber cocone in the slice. [lean-formalizations#51](https://github.com/higher-category-formalization/lean-formalizations/pull/51)
+- **Hypotheses** — Rzk uses a Segal type, explicit `ExtExt`, a chosen zero object, a specified nullhomotopy and the pushout condition for the square. Lean uses the dual join cocone formulation with the same universe convention.
+
+### Synthetic Rzk
+
+<details>
+<summary>Suspension, loops and chosen stable structures</summary>
 
 For chosen suspension and loop squares at every object, `is-transposing-adj-suspension-loop` identifies the two hom types by reducing both to the loops at the canonical zero morphism. Its inputs are a Segal type, `ExtExt`, a chosen zero object and both families of square witnesses, including their specified nullhomotopies. Cnossen, Definition 4.1.6 and Lemmas 2.4.8 and 4.1.7. [rzk-formalizations#7](https://github.com/higher-category-formalization/rzk-formalizations/pull/7)
 
@@ -717,6 +124,11 @@ For the exactness part of HA-W2, `ap-hom-zero-morphism` shows that a map of Sega
 
 `chosen-suspension-square-from-stability` and `chosen-loop-square-from-stability` use the canonical arrows into and out of the chosen zero and transport the dependent coherence and universal property to the other canonical leg. For a Rezk type with `ExtExt` and chosen stability, `chosen-suspension-equivalence-from-stability` constructs both functions and proves suspension is an equivalence. Its two inverse maps are the constructed loop. Cnossen, Definition 4.1.6 and Theorem 4.2.2. Lurie HA §1.1.2. [rzk-formalizations#17](https://github.com/higher-category-formalization/rzk-formalizations/pull/17)
 
+</details>
+
+<details>
+<summary>Semiadditivity and exact functors</summary>
+
 For the HA-W2 semiadditivity prerequisites, `has-binary-product-from-pullback-over-final` and `has-binary-coproduct-from-pushout-under-initial` identify the actual projection and inclusion comparisons on hom types. In a Segal type with `ExtExt`, the common terminal or initial corner gives contractible equality fibers, and forgetting the supplied path recovers the binary product or coproduct property. Both apply at the chosen zero. Cnossen, Lemma 4.2.17. Lurie HA, Proposition 1.1.3.4. [rzk-formalizations#18](https://github.com/higher-category-formalization/rzk-formalizations/pull/18)
 
 `coproduct-to-product-comparison` constructs the comparison in a Segal type with a chosen zero and supplied binary product and coproduct hom comparisons. The section homotopies identify the diagonal components with identity morphisms and the off-diagonal components with the canonical zero morphisms. Cnossen, Definition 4.2.15 and Lemma 4.2.17. [rzk-formalizations#19](https://github.com/higher-category-formalization/rzk-formalizations/pull/19)
@@ -734,6 +146,11 @@ The Rzk homotopy pullback pasting comparison factors the outer rectangle through
 `chosen-loop-square-from-fibers` uses chosen fibers and `chosen-suspension-square-from-cofibers` uses chosen cofibers in a Segal type with `ExtExt` and a chosen zero. With both types of data, `is-transposing-adj-chosen-suspension-loop` gives the hom equivalence for the two actual selected object maps and coherent squares. The stability constructors recover these same definitions by projection. This gives the loop map used in the weaker hypothesis of Cnossen, Definition 4.1.6, Lemma 4.1.7 and Theorem 4.2.2(3). Lurie HA §1.1.2. [rzk-formalizations#26](https://github.com/higher-category-formalization/rzk-formalizations/pull/26)
 
 `iff-square-exact-right-square-exact-segal-map` and `iff-square-exact-left-square-exact-segal-map` give the initial-object and pushout criterion and the final-object and pullback criterion for square exactness. The source and target are Segal types in the same universe with `ExtExt`, chosen zeros and chosen bicartesian square structures. Zero and initial/final preservation are related by transporting along the actual isomorphisms supplied by the chosen zeros. Cnossen, Proposition 4.2.5. Lurie HA, Proposition 1.1.4.1 for the finite-limit and finite-colimit context. [rzk-formalizations#27](https://github.com/higher-category-formalization/rzk-formalizations/pull/27)
+
+</details>
+
+<details>
+<summary>Equivalences, associativity and pasting of pullbacks</summary>
 
 `map-homotopy-pullback-of-cospans` maps the actual nested fiber description of a pullback along maps of all three corners. Its path is the specified left comparison, the image of the input path, and the specified right comparison in that order. If the three corner maps are equivalences, the induced map is an equivalence by the fiberwise and total-space comparisons. This is a result for types in one universe. Cnossen, Exercise 1.3.11, Definition 1.3.13 and Theorem 4.2.2. [rzk-formalizations#28](https://github.com/higher-category-formalization/rzk-formalizations/pull/28)
 
@@ -765,6 +182,11 @@ Horizontal pasting of representable pullback squares compares the actual restric
 
 For a Segal type with explicit extension extensionality, the actual horizontal cone comparison is an equivalence on the fiber over the fixed left leg when the right square is a representable pullback. Its inverse recovers the left representable pullback from specified right and outer ones. Pasting returns the original outer arrow and path as a dependent pair. Cnossen Exercise 1.7.17, Lemma 1.3.15 and Theorem 4.2.2. [rzk-formalizations#42](https://github.com/higher-category-formalization/rzk-formalizations/pull/42)
 
+</details>
+
+<details>
+<summary>Fibers of composites and loops of spans</summary>
+
 The actual chosen fibers of a composite and its second arrow form a representable pullback over the first arrow. Transposition reverses the supplied square path and preserves its representable property. Pasting and restoring the original orientation recovers the chosen zero leg and nullhomotopy as a pair. The assumptions are a chosen zero object and fibers in a Segal type with explicit extension extensionality. Cnossen Definition 4.1.5, Exercise 1.7.17, Lemma 1.3.15 and Theorem 4.2.2. [rzk-formalizations#43](https://github.com/higher-category-formalization/rzk-formalizations/pull/43)
 
 For a chosen fiber inclusion, the actual chosen loop of the target is a fiber of that inclusion. The construction transports the selected map, nullhomotopy and representable pullback property together along the initial-arrow comparison and the terminal-arrow comparison. It assumes a Segal type with explicit extension extensionality, a chosen zero object and chosen fibers. Cnossen Definitions 4.1.5 and 4.1.6 and Theorem 4.2.2. [rzk-formalizations#44](https://github.com/higher-category-formalization/rzk-formalizations/pull/44)
@@ -778,6 +200,11 @@ The chosen loop objects of the two targets of a span give fibers of the two actu
 Pasting the left loop corner of a span with its mixed-fiber pullback gives the actual composite from the chosen loop of the first target through the mixed fiber into the first fiber as a fiber of its inclusion into the span apex. The same composite and the chosen loop square at the span apex then recover the comparison from the loop of the apex as a representable fiber. The construction uses a chosen zero object and chosen fibers in a Segal type with explicit extension extensionality. Cnossen Definitions 4.1.5 and 4.1.6, Exercise 1.7.17, Lemma 1.3.15 and Theorem 4.2.2. [rzk-formalizations#48](https://github.com/higher-category-formalization/rzk-formalizations/pull/48)
 
 The chosen span data gives an actual representable pullback whose upper, left, and right vertices are the three chosen loop objects and whose lower-right vertex is the chosen mixed fiber. The left leg and the two legs into the mixed fiber are the previously constructed maps. Transposing the actual right and outer squares and invoking fixed-leg recovery supplies the top map and its path. Comparison with the action of the loop functor is a subsequent obligation. Cnossen Definitions 4.1.5 and 4.1.6, Exercise 1.7.17, Lemma 1.3.15 and Theorem 4.2.2. [rzk-formalizations#49](https://github.com/higher-category-formalization/rzk-formalizations/pull/49)
+
+</details>
+
+<details>
+<summary>Naturality of loop maps and zero morphisms</summary>
 
 For HA-W2, `chosen-loop-zero-naturality-path` is the actual Segal naturality square of the canonical zero maps from the chosen loops. `chosen-loop-nullhomotopy-naturality` uses extension extensionality on the specified edge to identify the two ways of whiskering the supplied loop nullhomotopies around that square. The assumptions are a Segal type, explicit extension extensionality, a chosen zero object and chosen fibers. Riehl–Shulman, Proposition 6.6. Cnossen, Definition 4.1.6 and Theorem 4.2.2. [Hub #322](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/322) · [rzk-formalizations#50](https://github.com/higher-category-formalization/rzk-formalizations/pull/50)
 
@@ -796,6 +223,11 @@ For HA-W2, `zero-naturality-path-agrees-with-contractions` computes the actual n
 For HA-W2, `zero-naturality-path-agrees-with-absorption` identifies the actual naturality square of the canonical zero maps with precomposition absorption followed by the inverse of postcomposition absorption. `segal-associator-middle-identity-coherence` compares the actual unit paths and associator via a degenerate tetrahedron. The assumptions are Segal structure, explicit extension extensionality, a chosen zero, two object maps and the specified edge. Lurie HA, Definition 1.1.1.1 and Remark 1.1.1.3. Riehl–Shulman, Propositions 5.8–5.9 and 6.6. Cnossen, Definition 4.1.1 and Theorem 4.2.2. [Hub #348](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/348) · [rzk-formalizations#57](https://github.com/higher-category-formalization/rzk-formalizations/pull/57)
 
 For HA-W2, `chosen-loop-map-zero-comparison-is-reverse-absorption` calculates the actual loop-map basepoint comparison as the inverse of the standard postcomposition absorption path. `represented-path-of-chosen-loop-map-via-absorption` uses it to conjugate the postcomposed chosen nullhomotopy, retaining the actual `ap-hom` loop action. The assumptions are Segal structure, explicit extension extensionality, a chosen zero and chosen fibers. Cnossen, Definition 4.1.6, Lemma 4.1.7 and Theorem 4.2.2. [Hub #354](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/354) · [rzk-formalizations#58](https://github.com/higher-category-formalization/rzk-formalizations/pull/58)
+
+</details>
+
+<details>
+<summary>Representable fibers and boundary maps</summary>
 
 For HA-W2, `equiv-pointed-fiber-boundary-to-source-loops` identifies the second fiber of the actual pointed boundary over its distinguished pair with the loops of the source. `source-loop-to-pointed-fiber-boundary-fiber` is the explicit inverse comparison with the loop conjugated by the actual supplied basepoint path and the dependent equation from path induction. This is a type-level result for two types in a common universe with a map and a specified basepoint path. HoTT Book, §2.7. Cnossen, Definition 1.3.13 and Theorem 4.2.2. [Hub #357](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/357) · [rzk-formalizations#59](https://github.com/higher-category-formalization/rzk-formalizations/pull/59)
 
@@ -819,6 +251,11 @@ For HA-W2, `equiv-hom-fiber-precomposition` identifies the classifier of the com
 
 For HA-W2, `represented-chosen-loop-boundary-at-test` computes the full representable pair for the composite of an arbitrary test arrow and the realized boundary into the supplied fiber. The canonical precomposition absorption transports the actual chosen loop nullhomotopy to the new basepoint. The proof uses a Segal type with explicit extension extensionality, a chosen zero, chosen fibers and a supplied fiber square. Cnossen, Definitions 1.3.13, 4.1.5 and 4.1.6 and Theorem 4.2.2. HoTT Book, §2.7. Riehl–Shulman, Proposition 5.9. [Hub #399](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/399) · [rzk-formalizations#69](https://github.com/higher-category-formalization/rzk-formalizations/pull/69)
 
+</details>
+
+<details>
+<summary>Zero squares and fibers of inclusions</summary>
+
 For HA-W2, `equiv-hom-fiber-classifies-zero` identifies the actual zero arrow with the canonical basepoint pair of an actual representable fiber. `chosen-loop-map-followed-by-boundary-is-zero` uses the exact second-fiber witness to prove that the actual chosen loop map followed by the realized boundary is a zero arrow. This gives the specified nullhomotopy in a Segal type with explicit extension extensionality, a chosen zero, chosen fibers and a supplied fiber square. Cnossen, Definitions 1.3.13, 4.1.5 and 4.1.6 and Theorem 4.2.2. [Hub #403](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/403) · [rzk-formalizations#70](https://github.com/higher-category-formalization/rzk-formalizations/pull/70)
 
 For HA-W2, `classify-hom-of-zero-square` is defined for a specified nullhomotopy before assuming the zero-corner square is a pullback. `iff-fiber-square-and-classifier-equiv` tests the pullback property by asking that this actual comparison be an equivalence at every object. `classify-hom-of-zero-square-by-absorption` computes its path coordinate by associativity, whiskering and zero absorption. The type is Segal with explicit extension extensionality and a chosen zero. Lurie HA, Definitions 1.1.1.4 and 1.1.1.6. Cnossen, Definitions 1.3.13 and 4.1.5. [Hub #406](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/406) · [rzk-formalizations#71](https://github.com/higher-category-formalization/rzk-formalizations/pull/71)
@@ -834,6 +271,11 @@ For HA-W2, `chosen-loop-boundary-fiber-square` makes the actual `ap-hom` loop ma
 For HA-W2, `equiv-hom-chosen-loop-to-inclusion-test-fiber` identifies arrows into the chosen target loop with the actual test fiber of postcomposition by the supplied fiber inclusion over the zero arrow. It uses the actual representable classifier, its first projection and canonical absorption. Its first projection agrees with postcomposition by the actual realized boundary. The assumptions are a Segal type, explicit extension extensionality, a chosen zero, chosen fibers and a supplied fiber square. Cnossen, Definitions 1.3.13, 4.1.5 and 4.1.6 and Theorem 4.2.2. HoTT Book, §2.7. [Hub #425](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/425) · [rzk-formalizations#76](https://github.com/higher-category-formalization/rzk-formalizations/pull/76)
 
 For HA-W2, `realized-chosen-loop-boundary-is-fiber-of-inclusion` proves the representable fiber square with top leg the actual realized boundary and right leg the actual supplied inclusion. It extracts the specified nullhomotopy from the test equivalence at the identity and uses pointwise contravariant Yoneda to identify the entire comparison. It assumes a Segal type with extension extensionality, a chosen zero and chosen fibers, and the supplied fiber square. Cnossen, Definitions 1.3.13, 4.1.5 and 4.1.6 and Theorem 4.2.2. [Hub #429](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/429) · [rzk-formalizations#77](https://github.com/higher-category-formalization/rzk-formalizations/pull/77)
+
+</details>
+
+<details>
+<summary>Pullbacks of looped spans and mixed fibers</summary>
 
 For HA-W2, `is-contravariant-pullback-hom-cones` proves that the actual test cone family of any Segal cospan is contravariant. It keeps both legs and the path between their composites, with explicit function and extension extensionality and no representing object required. This supports the pointwise Yoneda argument for the loop-span comparison. Cnossen, Definition 1.3.13 and Theorem 4.2.2. Riehl–Shulman, §§8–9. [Hub #432](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/432) · [rzk-formalizations#78](https://github.com/higher-category-formalization/rzk-formalizations/pull/78)
 
@@ -855,6 +297,11 @@ For HA-W2, `equiv-hom-mixed-span-fiber-to-loop-tests-of-pullback` recovers the l
 
 For HA-W2, `mixed-span-fiber-loop-of-pullback-target-isomorphism` realizes those tests by an actual Segal isomorphism from the mixed fiber to the chosen loop of the fourth vertex. Its displayed formula computes postcomposition by the isomorphism at every test arrow. The generic representable criterion uses pointwise contravariant Yoneda and fixes the common inverse at the identity. The specialization takes extension extensionality, chosen zero and fibers and the supplied pullback witness. Cnossen, Definition 1.3.13 and Theorem 4.2.2. Riehl–Shulman, §9 and Proposition 10.11 by duality. [Hub #465](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/465) · [rzk-formalizations#87](https://github.com/higher-category-formalization/rzk-formalizations/pull/87)
 
+</details>
+
+<details>
+<summary>Transport and normalization of pullback completions</summary>
+
 For HA-W2, `postcompose-zero-morphism-composite` equates the absorption paths along two actual postcompositions with absorption along the composite through the actual Segal associator. `postcompose-zero-morphism-path-naturality` computes the effect of a specified path between postcomposing arrows. The proofs take a Segal type, extension extensionality and a chosen zero, and use the hom contraction from zero and the Segal pentagon. Cnossen, Definition 4.1.1 and Theorem 4.2.2. Riehl–Shulman, Proposition 5.9. HoTT Book, §§2.1–2.2 and Lemma 2.4.3. [Hub #468](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/468) · [rzk-formalizations#88](https://github.com/higher-category-formalization/rzk-formalizations/pull/88)
 
 For HA-W2, `restrict-hom-to-pullback-cone-at-zero` computes the full actual restriction of the zero arrow to a supplied Segal square. The two coordinates are the canonical zero arrows and the path is absorption along the right leg followed by inverse absorption along the bottom leg. The calculation uses the actual two Segal associators and the specified square path. Its assumptions are Segal structure, extension extensionality, a chosen zero and the supplied square. Cnossen, Definitions 1.3.13 and 4.1.1 and Theorem 4.2.2. Riehl–Shulman, Proposition 5.9. HoTT Book, §§2.1–2.2 and 2.7. [Hub #472](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/472) · [rzk-formalizations#89](https://github.com/higher-category-formalization/rzk-formalizations/pull/89)
@@ -872,6 +319,11 @@ For HA-W2, `transport-span-cocone-along-target-path` computes transport of the e
 For HA-W2, `normalized-supplied-looped-pullback-cocone` computes the actual loop image of the supplied pullback square at the two specified mixed-fiber boundaries. The two comparisons identify the entire normalized cocone with the actual image under target transport and under postcomposition by the oriented apex isomorphism. The original representable pullback witness transfers to the normalized cocone. The construction uses extension extensionality, a Rezk Segal type with chosen zero and fibers, and equivalence of its actual loop function. Cnossen, Definitions 1.7.1 and 1.7.16 and Theorem 4.2.2. Riehl–Shulman, Propositions 5.8–5.9 and 10.7. [Hub #494](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/494) · [rzk-formalizations#95](https://github.com/higher-category-formalization/rzk-formalizations/pull/95)
 
 For HA-W2, `square-path-of-actual-marked-pullback-identity-cone` recovers the supplied commutation path from the actual representable classifier at the identity together with the two Segal unit paths. Equality of the entire marked dependent data therefore gives equality of the supplied square paths. The generic decoder uses Segal structure, and the actual classifier uses extension extensionality. Cnossen, Definition 1.3.13 and Theorem 4.2.2. Riehl–Shulman, Propositions 5.8–5.9. HoTT Book, §2.7. [Hub #497](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/497) · [rzk-formalizations#96](https://github.com/higher-category-formalization/rzk-formalizations/pull/96)
+
+</details>
+
+<details>
+<summary>Recovery of a supplied pullback from its loop square</summary>
 
 For HA-W2, `equiv-actual-loop-span-test-cones-to-source-loop` identifies the whole dependent test cone of the chosen loop span with its source loop. The decoder projects the actual mapped commutation path in the simultaneous fiber. The canonical test of a supplied arrow decodes to its represented loop, and equality of decoded loops implies equality of the whole test cones. The calculation uses a pointed Segal type with chosen zero and fibers and extension extensionality. Cnossen, Definitions 1.3.13 and 4.1.5 and Theorem 4.2.2. HoTT Book, §§2.7 and 4.7. [Hub #502](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/502) · [rzk-formalizations#97](https://github.com/higher-category-formalization/rzk-formalizations/pull/97)
 
@@ -891,6 +343,13 @@ For HA-W2, `equiv-based-loops-of-original-pullback-classifier` identifies based 
 
 For HA-W2, in the specified Rezk model with extensionality, zero, chosen fibers and an equivalence on objects given by the loop operation, the normalized supplied loop square agrees with the chosen one, including the commutation path corrected at both endpoints. Reflection recovers the entire supplied pullback completion of the fixed span. This proves the recovery step of Cnossen, Theorem 4.2.2, p. 112. The full stability criterion remains open. [Hub #549](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/549) · [rzk-formalizations#113](https://github.com/higher-category-formalization/rzk-formalizations/pull/113)
 
+</details>
+
+### Analytic Lean
+
+<details>
+<summary>Coherent squares, stability and exact functors</summary>
+
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
 For the two cone shapes, `simplicialJoinPoint_target_diagonal` and `simplicialJoinSource_point_diagonal` identify both joined edges with the standard face $\delta_1\colon\Delta[1]\to\Delta[2]$ in same-universe simplicial sets. The endpoints are the first and last vertices. This makes the gluing spans agree. [lean-formalizations#69](https://github.com/higher-category-formalization/lean-formalizations/pull/69)
@@ -904,6 +363,11 @@ Lean's `IsPullbackSquare` and `IsPushoutSquare` evaluate the two universal prope
 `isExactFunctor_iff_preservesPullbacks` and `isExactFunctor_iff_preservesPushouts` show that, for a map between same-universe stable quasicategories, preserving zero vertices and either kind of square gives square exactness. Each property uses the actual image of every coherent square. This is the square-based criterion from Cnossen, Proposition 4.2.5, and Lurie HA, Proposition 1.1.4.1, with explicit zero preservation. [lean-formalizations#82](https://github.com/higher-category-formalization/lean-formalizations/pull/82)
 
 `IsStableQuasicategory.exists_loopSquare` and `IsStableQuasicategory.exists_suspensionSquare` construct bicartesian squares for every vertex and a specified zero vertex in a same-universe stable quasicategory. Both legs of the loop cospan are the chosen edge out of zero. Both legs of the suspension span are the chosen edge into zero. The two completions have the required fiber and cofiber properties and the opposite universal properties on the same squares. Cnossen, Definition 4.1.6 and Lemma 4.1.7. Lurie HA §1.1.2. [lean-formalizations#86](https://github.com/higher-category-formalization/lean-formalizations/pull/86)
+
+</details>
+
+<details>
+<summary>Right mapping spaces, horns and zero edges</summary>
 
 `rightMappingSpace` defines the right mapping simplicial set as the fiber of the overcategory projection at its source vertex. `rightMappingSpaceHomEquiv` gives the join interpretation for maps from any test simplicial set, with constant restrictions at the source on the first factor and the target on the second factor. These constructions use same-universe simplicial sets. Lurie HTT §1.2.2 and Proposition 1.2.9.2. The stable application is Cnossen, Lemma 4.1.7. [lean-formalizations#91](https://github.com/higher-category-formalization/lean-formalizations/pull/91)
 
@@ -923,6 +387,11 @@ Lean's `IsPullbackSquare` and `IsPushoutSquare` evaluate the two universal prope
 
 `rightMappingSpaceEdgeInvStruct` constructs a reverse edge and both composition triangles for any edge of a right mapping simplicial set in an ambient quasicategory. The right 2-horn with identity diagonal gives a left inverse. Repeating the construction and calculating in the 2-truncated homotopy category yields the other triangle with the same reverse edge. This supplies edge invertibility for the Kan characterization in Lurie HTT Proposition 1.2.5.1. [lean-formalizations#131](https://github.com/higher-category-formalization/lean-formalizations/pull/131)
 
+</details>
+
+<details>
+<summary>Boundary fillers and extensions of limit cones</summary>
+
 `suffixPointJoinBoundary_isPushout` presents the next standard-simplex boundary as the pushout of the appended-point join of the previous boundary and the full positive-dimensional base. The ambient equations `suffixPointJoinBoundaryToBoundary_ι` and `suffixPointJoinBaseToBoundary_ι` preserve the joined inclusion and last coface. This supplies the boundary gluing for right mapping simplicial sets into a final vertex. Lurie HTT §1.2.2, Proposition 1.2.12.4 and Definition 1.2.8.1. Cnossen, Definition 1.7.7. [lean-formalizations#134](https://github.com/higher-category-formalization/lean-formalizations/pull/134)
 
 `rightMappingSpace_boundaryFilling_of_isFinal` shows that the actual right mapping simplicial set toward a final vertex fills all standard boundaries, including the empty boundary. The ambient simplex uses the actual last vertex and retains the source and target restrictions. The terminal map then lifts against Mathlib's generating boundary inclusions. The proof uses the final-vertex condition on the ambient simplicial set. Lurie HTT Definition 1.2.12.3 and Proposition 1.2.12.4. Cnossen, Definition 1.7.7. [lean-formalizations#139](https://github.com/higher-category-formalization/lean-formalizations/pull/139)
@@ -938,6 +407,11 @@ The actual overcategory projection at a final vertex lifts against all simplicia
 For an arbitrary diagram of simplicial sets and a chosen cone vertex, the iterated overcategory is simplicially isomorphic to extensions of the whole cone. Its projection to the original overcategory is restriction along the diagram inclusion into the join after the proved diagram equality. The construction uses the actual join associator and assumes only a common universe. Lurie HTT Proposition 1.2.9.2 and Definition 1.2.13.4, and Cnossen Definition 1.7.1. [lean-formalizations#166](https://github.com/higher-category-formalization/lean-formalizations/pull/166)
 
 Extensions of a chosen limit cone restrict to the original overcategory with the right lifting property against all simplicial monomorphisms. The restriction preserves the ambient source projection. Its base change to any specified source vertex has the same lifting property on the strict simplicial fibers. The maps require only the cone data, while the lifting theorems use its finality in the overcategory. Lurie HTT Proposition 1.2.9.2, Proposition 1.2.12.4 and Definition 1.2.13.4, and Cnossen Definition 1.7.1. [lean-formalizations#169](https://github.com/higher-category-formalization/lean-formalizations/pull/169)
+
+</details>
+
+<details>
+<summary>Undercategories, opposite diagrams and colimit cocones</summary>
 
 Prepending a point to a standard boundary gives the left horn at index zero under the actual prefix-point comparison with the standard simplex. The result covers the empty boundary case. The theorem `prefixPointJoinBoundaryIso_hom_ι` identifies the actual inclusions. These are the generating shapes for lifting at the apex of a cone. Lurie HTT Definition 1.2.8.1 and §2.1.2, with Cnossen Definition 1.7.1 for the limit comparison. [lean-formalizations#171](https://github.com/higher-category-formalization/lean-formalizations/pull/171)
 
@@ -961,6 +435,11 @@ For HA-W4, `undercategoryCoconeDiagram` is the actual whole join extension of a 
 
 For HA-W4, `rlp_colimitCoconeRestrictionAtVertex` and `rlp_colimitCoconeApexRestrictionAtVertex` prove lifting against all simplicial monomorphisms for the actual restrictions of the whole cocone with any fixed target. Diagram restriction uses initiality of the specified colimit cocone and apex restriction uses the ambient quasicategory. Under both hypotheses, `exists_colimitCoconeRepresentableComparison` gives a section of the apex restriction whose composite with diagram restriction is a categorical equivalence from `leftMappingSpace` to the strict cocone fiber. Lurie HTT, Propositions 1.2.9.2 and 1.2.12.4 and Definition 1.2.13.4. Cnossen, Definition 1.7.1 and Observation 1.7.2. [Hub #339](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/339) · [lean-formalizations#209](https://github.com/higher-category-formalization/lean-formalizations/pull/209)
 
+</details>
+
+<details>
+<summary>Mapping spaces for suspension and loop squares</summary>
+
 For HA-W4, `leftMappingSpaceOpIso` identifies the opposite of the actual left mapping simplicial set with the right mapping simplicial set in the opposite with the endpoints reversed. The two projection equations retain the actual opposite point slice and the standard point isomorphism. The comparison works in any common universe of simplicial sets. Lurie HTT, Remark 1.2.2.5, Proposition 1.2.9.2 and Remark 1.2.9.5. Cnossen, Definition 1.7.1 and Observation 1.7.2. [Hub #343](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/343) · [lean-formalizations#212](https://github.com/higher-category-formalization/lean-formalizations/pull/212)
 
 For HA-W4, `rightMappingSpace_kanComplex` and `leftMappingSpace_kanComplex` prove the full Kan property of the actual strict slice fibers between any two vertices of a quasicategory. The right theorem uses positive-index horns and the right-horn Kan criterion. The left theorem uses the actual opposite mapping-space isomorphism. Lurie HTT, Proposition 1.2.2.3, Remark 1.2.2.5 and Proposition 1.2.5.1. Cnossen, Proposition 1.4.24 and Lemma 4.1.7. [Hub #349](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/349) · [lean-formalizations#215](https://github.com/higher-category-formalization/lean-formalizations/pull/215)
@@ -980,6 +459,11 @@ For HA-W4, `isPullback_leftJoinExtensionsRestrictTo_of_isPushout` computes the a
 For HA-W4, `rightFibrations_leftJoinExtensionsRestrict_of_mono` gives the right fibration of actual overcategories along a monomorphic shape map in a quasicategory. The fixed-source edge cone restriction to the last vertex is a Kan fibration by `fibration_rightMappingSpaceOverEdgeToTarget`. If the first vertex is final, `rightMappingSpaceOverEdge_terminal_rlp_of_isFinal` gives terminal lifting for the entire edge cone fiber. Lurie HTT, Propositions 2.1.2.1 and 2.1.2.5 and Lemma 2.1.3.3, using duality. Cnossen, Definition 4.1.6 and Lemma 4.1.7. [Hub #377](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/377) · [lean-formalizations#233](https://github.com/higher-category-formalization/lean-formalizations/pull/233)
 
 For HA-W4, `isPullback_loopCospanConeFiber` gives the pullback of the two actual fixed-source cone restrictions over the common target of the repeated edge. The Kan results use a quasicategory. `exists_loopConeRepresentableKanPullback` adds finality of the edge's first vertex and a specified limit cone to identify the actual right mapping space into the limit by a categorical equivalence to this Kan pullback of two contractible edge cones, through the section of the actual apex restriction. Lurie HTT, Proposition 1.2.2.3, Definition 1.2.13.4 and Proposition 2.1.2.5. Cnossen, Definitions 1.7.1 and 4.1.6 and Lemmas 2.4.8 and 4.1.7. [Hub #380](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/380) · [lean-formalizations#236](https://github.com/higher-category-formalization/lean-formalizations/pull/236)
+
+</details>
+
+<details>
+<summary>Cylinder fibers, fixed endpoints and fat joins</summary>
 
 For HA-W4, `cylinderMappingFiber` is the strict fiber of the two actual endpoint evaluations on the internal hom out of the standard edge. The two braided endpoint identities compare with Mathlib's standard inclusions. `cylinderMappingFiberHomEquiv` identifies maps into the fiber with actual cylinder maps with their two endpoint restrictions, naturally in any test simplicial set. The construction works for arbitrary same-universe simplicial sets and vertices. Lurie HTT, §1.2.2 and Notation 1.2.7.2. Cnossen, Lemma 4.1.7. [Hub #387](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/387) · [lean-formalizations#239](https://github.com/higher-category-formalization/lean-formalizations/pull/239)
 
@@ -1003,6 +487,11 @@ For HA-W4, `prefixPointJoinCylinderSection` is the concrete section of the actua
 
 For HA-W4, the actual standard fat point join comparison has the strict section `pointFatJoinStdSection`. The cylinder homotopy descends through its defining pushout, using preservation by right tensor. The endpoint declarations `ι₀_pointFatJoinStdDeformation` and `ι₁_pointFatJoinStdDeformation` identify comparison followed by section and the identity. The homotopy is constant at every vertex by `pointFatJoinStdDeformation_onVertex`. These are simplicial-set statements in a common universe. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2. [Hub #443](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/443) · [lean-formalizations#276](https://github.com/higher-category-formalization/lean-formalizations/pull/276)
 
+</details>
+
+<details>
+<summary>Outer horns, deformations and equivalence cores</summary>
+
 For HA-W4, `exists_firstOuterTwoHorn_extension_of_attach` extends the actual first outer two-horn across a supplied positive-dimensional simplex attachment into a quasicategory. The indicated initial corner edge has an inverse with both triangles. The result preserves the old triangle and the entire given horn under the actual restriction maps. Lurie HTT, Proposition 4.2.1.2. Riehl–Verity, Proposition D.4.6 and Corollary D.4.16. [Hub #446](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/446) · [lean-formalizations#279](https://github.com/higher-category-formalization/lean-formalizations/pull/279)
 
 For HA-W4, `exists_firstOuterTwoHorn_extension_of_attach_family` glues the entire positive-dimensional stage of a simplicial skeletal attachment. For each cell its actual corner edge is invertible in the target quasicategory. The extension preserves the whole prior triangle and the supplied horn via the actual tensor and coproduct maps. Lurie HTT, Proposition 4.2.1.2. Riehl–Verity, Proposition D.4.6 and Corollary D.4.16. [Hub #450](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/450) · [lean-formalizations#281](https://github.com/higher-category-formalization/lean-formalizations/pull/281)
@@ -1022,6 +511,11 @@ For HA-W4, `hasSimplicialHomotopyInverse_equivalenceCoreMap_of_categoricalEquiva
 For HA-W4, `bijective_hoIsoClasses_equivalenceCore_inclusion` identifies the actual equivalence core isomorphism classes with the ambient quasicategory isomorphism classes. The two lifts are the original point and coherent interval with both specified endpoints. `bijective_hoIsoClasses_of_rlp_equivalenceCoreMap` transfers monomorphism lifting on the actual core map to a bijection on ambient isomorphism classes. Riehl–Verity, Corollary 1.1.16 and the maximal Kan subcomplex discussion in §1.1. [Hub #479](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/479) · [lean-formalizations#304](https://github.com/higher-category-formalization/lean-formalizations/pull/304)
 
 For HA-W4, `isPullback_equivalenceCoreMap_of_fibration` shows that the actual equivalence cores of a supplied simplicial pullback form a pullback when one core map is a Kan fibration and the opposite source is a quasicategory. The comparison retains both given projections. `isPullback_equivalenceCoreMap_of_quasicategoryIsofibrations` specializes this to an isofibration with quasicategory base. Riehl–Verity, Corollary 1.1.16 and §§1.1, 1.3.7. [Hub #482](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/482) · [lean-formalizations#307](https://github.com/higher-category-formalization/lean-formalizations/pull/307)
+
+</details>
+
+<details>
+<summary>Pushouts, lifting and the fat join comparison</summary>
 
 For HA-W4, `isPullback_pre_of_isPushout` sends a supplied simplicial pushout to the actual pullback of the four internal hom restrictions into an arbitrary fixed simplicial target. The proof uses tensoring the pushout and uncurrying, with both actual projections. `quasicategoryIsofibrations_pre_of_mono` gives the isofibration condition for restriction along a monomorphism into a quasicategory. Lurie HTT, Proposition 4.2.1.2. Riehl–Verity, Proposition D.5.2(ii). [Hub #486](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/486) · [lean-formalizations#310](https://github.com/higher-category-formalization/lean-formalizations/pull/310)
 
@@ -1043,6 +537,11 @@ For HA-W4, `pointFatJoinFunctor_preservesConnectedColimits` proves that the actu
 
 For HA-W4, `categoricalEquivalences_pointFatJoinComparison_of_isPushout` proves that the fat point join comparison on the fourth object of a supplied pushout is a categorical equivalence when its designated attaching map is monic and the other three comparisons are categorical equivalences. The proof preserves the specified pushout maps. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2. [Hub #521](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/521) · [lean-formalizations#333](https://github.com/higher-category-formalization/lean-formalizations/pull/333)
 
+</details>
+
+<details>
+<summary>Mapping space comparisons and the suspension–loop adjunction</summary>
+
 For HA-W4, `categoricalEquivalences_pointFatJoinComparison` proves the actual map from the fat join with a prefixed point to the ordinary join is a categorical equivalence for every simplicial set in the supported universe. The proof uses simultaneous boundary attachments via coproducts under the point, Mathlib’s skeletal cell decomposition, and categorical equivalence of the actual sequential colimit map. It includes the empty simplicial set and requires neither a fibrancy nor a finiteness hypothesis. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2, specialized to the prefixed point. [Hub #559](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/559) · [lean-formalizations#338](https://github.com/higher-category-formalization/lean-formalizations/pull/338)
 
 For HA-W4, `categoricalEquivalences_pointUndercategoryToFixedSourceArrows` proves the vertex case of Lurie HTT Proposition 4.2.1.5. For every quasicategory and vertex, the ordinary undercategory maps by a categorical equivalence to the actual fixed-source cylinder model. The proof identifies the actual comparison on every test object and transfers coherent cylinders with their prescribed endpoints. The map respects the existing projection to the varying target. Lurie HTT, Definition 4.2.1.1 and Propositions 4.2.1.2 and 4.2.1.5. [Hub #566](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/566) · [lean-formalizations#344](https://github.com/higher-category-formalization/lean-formalizations/pull/344)
@@ -1057,6 +556,11 @@ For HA-W4, `representedMappingDiagramsIsoOfCommonBasedLoop` compares two supplie
 
 For an index arrow in a diagram of pointed simplicial sets, `basedLoopDiagram_map_onCylinder` identifies the map on based loops with postcomposition on cylinders under the canonical object isomorphisms. Both endpoints remain at the target basepoint for every simplicial probe. This computation requires no Kan hypothesis.
 
+</details>
+
+<details>
+<summary>Coherent zero sections and twisted arrows</summary>
+
 For HA-W4, `rlp_monomorphisms_zeroFactorizationTrianglesEndpoints` proves that the actual endpoint projection of the simplicial set of triangles with constant middle vertex at a given zero lifts against every simplicial monomorphism in any quasicategory. Both endpoint diagrams can vary, and the relative lift retains the entire given triangle. The section theorem chooses coherent zero triangles over all pairs of endpoints, with the long edge computed from the actual triangle and the same two endpoints. This supplies the zero basepoint data for the varying mapping-space diagrams. Lurie HA Definition 1.1.1.1 and Remark 1.1.2.8, and HTT Lemma 2.1.3.4 and Proposition 4.2.1.5. [Hub #603](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/603) · [lean-formalizations#368](https://github.com/higher-category-formalization/lean-formalizations/pull/368)
 
 For HA-W4, `leftFibrations_fiberwiseBasedLoopsProjection` constructs a left fibration of actual vertical based loops from any left fibration of simplicial sets with a specified simplicial section. The base is arbitrary, the base path is constant, and both endpoints are the actual section. `fiberwiseBasedLoopsVertexFiberIso` identifies every strict vertex fiber with the strict cylinder loop space of the original vertex fiber at the section value. The computation theorem retains the entire vertical path. This supplies the based loop family for the varying mapping spaces. Lurie HA Remark 1.1.2.8 and HTT Corollaries 2.1.2.7 and 2.1.2.9. [Hub #608](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/608) · [lean-formalizations#373](https://github.com/higher-category-formalization/lean-formalizations/pull/373)
@@ -1069,27 +573,58 @@ For HA-W4, `exists_twistedArrowZeroBasedLoops` constructs the right fibration of
 
 For HA-W4, collapsing the entire reversed target block gives a fixed-target comparison over the source. For a quasicategory the induced map from the right mapping space to the ordered strict twisted-arrow fiber preserves the underlying edge on vertices and admits a simplicial homotopy inverse. Classification via the Yoneda embedding is a separate problem. Lurie HA, pp. 808–810, 812. [Hub #634](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/634) · [lean-formalizations#504](https://github.com/higher-category-formalization/lean-formalizations/pull/504)
 
+</details>
+
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
-| Stage | Statement and hypotheses | Dependencies for formalization |
-|---|---|---|
-| Stable categories and exact functors | For a fixed size bound, use essentially small stable ∞-categories and exact functors in $\mathrm{Cat}^{\mathrm{ex}}_\infty$. Between stable categories, exactness agrees with preservation of finite limits and with preservation of finite colimits. Lurie HA, Proposition 1.1.4.1. Cnossen, Proposition 4.2.5 and Definition 4.2.7. | The HA-1 declarations above supply the zero-object and square inputs. The stability characterization and exactness criteria belong to HA-W2 and HA-W4. |
-| Waldhausen structure (KT-2) | Use the maximal ingressives, consisting of all arrows, on an essentially small stable category. An exact functor preserves zero and pushouts and therefore gives a Waldhausen exact functor for these structures. General Waldhausen categories instead require a subcategory of ingressives containing the equivalences and arrows from zero, with pushouts of ingressives existing and remaining ingressive. Barwick (2016), Definitions 1.11 and 2.7 and Example 2.11. | The stable input uses finite pushouts and the exact-functor criterion. The model also needs the category of pairs and functorial pushouts. |
-| The simplicial construction and connective K-theory (KT-2) | The degree-$m$ data are totally filtered objects, chains of $m$ ingressives starting at zero. A simplicial operator selects the corresponding subchain and takes the successive objects modulo the newly selected starting object. The Waldhausen cocartesian fibration assembles these choices coherently. For a Waldhausen category $C$, taking the cores degreewise gives $K(C)\simeq\Omega\lvert S_\bullet(C)^\simeq\rvert$ as a space. Barwick (2016), Definitions 5.1 and 5.14, Notation 5.15, Theorem 5.21 and Corollary 10.9 with its subsequent specialization. | Requires quotient pushouts, cocartesian transport over $N(\Delta^{\mathrm{op}})$, cores, realization in spaces and based loops. |
-| Additivity (KT-3) | Barwick defines connective K-theory by additivizing the core functor $\iota$. For an additive space-valued theory $\phi$, precomposing with $\iota\to K$ identifies the spaces of natural transformations $\mathrm{Map}(K,\phi)$ and $\mathrm{Map}(\iota,\phi)$. Barwick (2016), Theorem 7.4, Corollaries 7.7 and 7.14, Proposition 7.11, Definition 10.1 and Proposition 10.2. | Requires the Waldhausen theories and their additivization. [Hub #26](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/26) also tracks the BGT exact-sequence and corepresentability milestones. |
+### Stable categories and exact functors
+
+For a fixed size bound, use essentially small stable ∞-categories and exact functors in $\mathrm{Cat}^{\mathrm{ex}}_\infty$. Between stable categories, exactness agrees with preservation of finite limits and with preservation of finite colimits. Lurie HA, Proposition 1.1.4.1. Cnossen, Proposition 4.2.5 and Definition 4.2.7.
+
+**Formalization** — The HA-1 declarations above supply the zero-object and square inputs. The stability characterization and exactness criteria belong to HA-W2 and HA-W4.
+
+### Waldhausen structure (KT-2)
+
+Use the maximal ingressives, consisting of all arrows, on an essentially small stable category. An exact functor preserves zero and pushouts and therefore gives a Waldhausen exact functor for these structures. General Waldhausen categories instead require a subcategory of ingressives containing the equivalences and arrows from zero, with pushouts of ingressives existing and remaining ingressive. Barwick (2016), Definitions 1.11 and 2.7 and Example 2.11.
+
+**Formalization** — The stable input uses finite pushouts and the exact-functor criterion. The model also needs the category of pairs and functorial pushouts.
+
+### The simplicial construction and connective K-theory (KT-2)
+
+In degree $m$, the data are totally filtered objects, chains of $m$ ingressives starting at zero. A simplicial operator selects the corresponding subchain and takes the successive objects modulo the newly selected starting object. The Waldhausen cocartesian fibration assembles these choices coherently. For a Waldhausen category $C$, taking the cores degreewise gives $K(C)\simeq\Omega\lvert S_\bullet(C)^\simeq\rvert$ as a space. Barwick (2016), Definitions 5.1 and 5.14, Notation 5.15, Theorem 5.21 and Corollary 10.9 with its subsequent specialization.
+
+**Formalization requires** quotient pushouts, cocartesian transport over $N(\Delta^{\mathrm{op}})$, cores, realization in spaces and based loops.
+
+### Additivity (KT-3)
+
+Barwick defines connective K-theory by additivizing the core functor $\iota$. For an additive space-valued theory $\phi$, precomposing with $\iota\to K$ identifies the spaces of natural transformations $\mathrm{Map}(K,\phi)$ and $\mathrm{Map}(\iota,\phi)$. Barwick (2016), Theorem 7.4, Corollaries 7.7 and 7.14, Proposition 7.11, Definition 10.1 and Proposition 10.2.
+
+**Formalization requires** the Waldhausen theories and their additivization. [Hub #26](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/26) also tracks the BGT exact-sequence and corepresentability milestones.
 
 [Barwick (2016), published version](https://raw.githubusercontent.com/clarkbar/clarkbar.github.io/98f299fbb29ebbd58593ad7d288d90aaad39a956/papers/OnthealgebraicKtheoryofhighercategories.pdf) · [Cnossen, Chapters 1 and 4](https://raw.githubusercontent.com/BastiaanCnossen/bastiaancnossen.github.io/62afa22d6bab4759eed317c60a7a3dca78f2502c/notes/stable-homotopy-higher-algebra.pdf)
 
 ### BGT exact sequences and additive invariants
 
-| Stage | Statement and hypotheses | Dependencies for formalization |
-|---|---|---|
-| Exact and split-exact sequences (KT-1) | For small stable categories with exact functors $A\to B\to C$, exactness is defined by the Ind-completed sequence. It amounts to a zero composite, a fully faithful first functor and an equivalence $\mathrm{Idem}(B/A)\simeq\mathrm{Idem}(C)$ induced by the quotient. Split exactness also specifies exact right adjoints to the two functors, with the unit on $A$ and the counit on $C$ equivalences. BGT (2013), Definitions 5.12 and 5.18 and Proposition 5.13, at $\kappa=\omega$. | Requires the HA-1 exact-functor API, Ind-completion, Verdier quotients and idempotent completion. The idempotent-complete domain $\mathrm{Cat}^{\mathrm{perf}}_\infty$ uses the same exact functors. |
-| Universal additive invariant (KT-3) | BGT's additive invariants take values in a stable presentable ∞-category $D$, invert Morita equivalences, preserve filtered colimits, and carry split-exact sequences to direct sums via the splitting maps. Morita equivalences induce equivalences on idempotent completions. Precomposition with $\mathcal U_{\mathrm{add}}$ identifies colimit-preserving functors out of $\mathcal M_{\mathrm{add}}$ with these additive invariants. BGT (2013), Definitions 2.14 and 6.1 and Theorem 6.10. | Requires the Morita localization of the small stable domain and the stable presentable category of additive motives. Barwick's universal property above uses additive theories on Waldhausen categories, with the core functor as its input. |
-| Connective corepresentability (KT-3) | For $A$ small stable and $B$ a compact object of $\mathrm{Cat}^{\mathrm{perf}}_\infty$, the mapping spectrum from $\mathcal U_{\mathrm{add}}(B)$ to $\mathcal U_{\mathrm{add}}(A)$ is $K(\mathrm{Fun}^{\mathrm{ex}}(B,\mathrm{Idem}(A)))$. For $B=\mathrm{Sp}^{\omega}$ this is $K(\mathrm{Idem}(A))$, and for idempotent-complete $A$ it is $K(A)$. BGT (2013), Theorem 7.13. | Requires the connective K-theory construction, mapping spectra of motives and the compact spectrum object $\mathrm{Sp}^{\omega}$. Comparing with the Waldhausen route uses the maximal Waldhausen pair on stable categories and compatible coherent $S_\bullet$ constructions. |
+#### Exact and split-exact sequences (KT-1)
+
+For small stable categories with exact functors $A\to B\to C$, exactness is defined by the Ind-completed sequence. It amounts to a zero composite, a fully faithful first functor and an equivalence $\mathrm{Idem}(B/A)\simeq\mathrm{Idem}(C)$ induced by the quotient. Split exactness also specifies exact right adjoints to the two functors, with the unit on $A$ and the counit on $C$ equivalences. BGT (2013), Definitions 5.12 and 5.18 and Proposition 5.13, at $\kappa=\omega$.
+
+**Formalization requires** the HA-1 exact-functor API, Ind-completion, Verdier quotients and idempotent completion. The idempotent-complete domain $\mathrm{Cat}^{\mathrm{perf}}_\infty$ uses the same exact functors.
+
+#### Universal additive invariant (KT-3)
+
+BGT's additive invariants take values in a stable presentable ∞-category $D$, invert Morita equivalences, preserve filtered colimits, and carry split-exact sequences to direct sums via the splitting maps. Morita equivalences induce equivalences on idempotent completions. Precomposition with $\mathcal U_{\mathrm{add}}$ identifies colimit-preserving functors out of $\mathcal M_{\mathrm{add}}$ with these additive invariants. BGT (2013), Definitions 2.14 and 6.1 and Theorem 6.10.
+
+**Formalization requires** the Morita localization of the small stable domain and the stable presentable category of additive motives. Barwick's universal property above uses additive theories on Waldhausen categories, with the core functor as its input.
+
+#### Connective corepresentability (KT-3)
+
+For $A$ small stable and $B$ a compact object of $`\mathrm{Cat}^{\mathrm{perf}}_\infty`$, the mapping spectrum from $`\mathcal U_{\mathrm{add}}(B)`$ to $`\mathcal U_{\mathrm{add}}(A)`$ is $K(\mathrm{Fun}^{\mathrm{ex}}(B,\mathrm{Idem}(A)))$. For $B=\mathrm{Sp}^{\omega}$ this is $K(\mathrm{Idem}(A))$, and for idempotent-complete $A$ it is $K(A)$. BGT (2013), Theorem 7.13.
+
+**Formalization requires** the connective K-theory construction, mapping spectra of motives and the compact spectrum object $\mathrm{Sp}^{\omega}$. Comparing with the Waldhausen route uses the maximal Waldhausen pair on stable categories and compatible coherent $`S_\bullet`$ constructions.
 
 [BGT (2013), published citation](https://doi.org/10.2140/gt.2013.17.733) · [BGT paper source](https://github.com/kirill-kondrashov/raw/blob/f2e9d34b988732d789fdb7a9321b13ddacc6fca7/refs/blumberg-gepner-tabuada-universal-characterization-higher-algebraic-k-theory-1001.2282.tex)
 
 ## Dependencies
 
-- **Depends on**: [01. Basic $(\infty,1)$-Categories](01-infty-categories-basics.md), [02. Fibrations & Straightening](02-fibrations-and-straightening.md), [03. Presentability & HTT](03-presentability-and-htt.md)
+[01. Basic (∞,1)-Categories](01-infty-categories-basics.md) · [02. Fibrations & Straightening](02-fibrations-and-straightening.md) · [03. Presentability & HTT](03-presentability-and-htt.md)
