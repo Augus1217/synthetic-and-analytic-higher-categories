@@ -1591,7 +1591,7 @@ For [#1037](https://github.com/higher-category-formalization/synthetic-and-analy
 
 **Book `Chapter1.SimplicialNerve`**
 
-`cosimplicialThickening`, `thickeningFunctor_endpointVertex`, `simplicialNerveHomSimplexEquiv` (object and hom universes $u,v$, simplices in $\max(u,v)$).
+`cosimplicialThickening`, `thickeningFunctor_endpointVertex`, `simplicialNerveHomSimplexEquiv` (object and hom universes $u,v$, simplices in $`\max(u,v)`$).
 
 **Book `Chapter1.CoherentRealization`**
 
