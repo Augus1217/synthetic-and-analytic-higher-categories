@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1370,
-      "lean_decl_count": 8668,
+      "lean_file_count": 1372,
+      "lean_decl_count": 8728,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1543,6 +1543,12 @@
         {
           "path": "external/higher-algebra/HABook/Ch02/S03/S01/I005.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S01/I006.lean",
+          "decls": [
+            "pointedOperadTensorSquare"
+          ]
         },
         {
           "path": "external/higher-algebra/HABook/Ch02/S04/S01/I002.lean",
@@ -10221,6 +10227,70 @@
           "path": "external/higher-algebra/HigherAlgebra/Operad/PointedOperadArrow.lean",
           "decls": [
             "simplicialGeometricWeakEquivalences_precomp_pointedArrow"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/PointedOperadTensorSquare.lean",
+          "decls": [
+            "atMostOnePreimage_smash",
+            "pointedSmashFunctor",
+            "pointedSmashBase",
+            "pointedOperadSmash",
+            "IsPointedBifunctor",
+            "PointedArity",
+            "pointedArityObj",
+            "pointedIncl",
+            "nerveMap_comp",
+            "nerveMap_id",
+            "nerveProdComparison_naturality",
+            "nerveProdComparisonIso",
+            "lift_nerveEdge_comp_nerveProdComparison",
+            "hom_ext_toFun",
+            "eq_none_of_arity_zero",
+            "hom_ext_zero",
+            "isInertEdge_pointedIncl_of_isInert",
+            "pointedOperadSmash_comp_incl",
+            "isPointedBifunctor_pointedOperadSmash",
+            "pointedArrow",
+            "arrowFunctor",
+            "legTarget",
+            "leg",
+            "isInert_leg",
+            "leg_none_comp_toFun",
+            "existsUnique_leg_comp",
+            "exists_leg_comp_eq_id",
+            "pointedBaseFunctor",
+            "pointedBaseFunctor_eq",
+            "pairLeg",
+            "isInert_pointedBaseFunctor_pairLeg",
+            "pointedBaseFunctor_pairLeg_some",
+            "pairLegEquiv",
+            "pointedBaseFunctor_pairLeg_equiv",
+            "existsUnique_pairLeg_comp",
+            "exists_pairLeg_comp_eq_id",
+            "categoricalFibrations_of_isInfinityOperad",
+            "isEquivalenceEdge_of_edgeOver_zero",
+            "isCocartesianEdge_pullback_iff",
+            "categoricalEquivalences_restriction_pointedAlgebras",
+            "isRelativeLimitDiagram_of_pairLeg",
+            "exists_edges_over_pairLeg",
+            "isPointedBifunctor_iff_forall_pairLeg",
+            "categoricalEquivalences_restriction_bifunctors",
+            "Fin2",
+            "diagFunctor",
+            "minFunctor",
+            "diagRetractCylinder",
+            "sqBaseFunctor",
+            "arrowBase_obj",
+            "sqBaseFunctor_obj",
+            "eq_one_of_min_ne_zero",
+            "finitePointed_hom_ext_of_target_zero",
+            "finitePointed_hom_ext_of_source_zero",
+            "diagRetractCylinder_comp_sqBase",
+            "diagFunctor_comp_minFunctor",
+            "minFunctor_comp_arrowBase",
+            "categoricalEquivalences_restriction_diagonal",
+            "exists_categoricalEquivalences_pointedOperadTensorSquare"
           ]
         },
         {
