@@ -205,11 +205,11 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Dec 31, 2026, 02:28 JST*
+*Updated Dec 31, 2026, 04:31 JST*
 
 **Higher Algebra / stable foundations and spectral sequences**
 
-Ext groups, triangulation, cubical cofibers, truncation, the abelian heart and gapped objects advanced. [Skeletal realization and filtered spectral sequence proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5894) cover 1.2.4.2 and five numbered results in §1.2.2; [localization and generator orthogonality](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5900) supports 1.2.1.16 and subsequent t-structure comparisons. The mounted catalog has 244 verified proofs and 32 statement-only reviews.
+Ext groups, triangulation, cubical cofibers, truncation, the abelian heart and gapped objects advanced. [Skeletal realization and filtered spectral sequence proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5894) cover 1.2.4.2 and five numbered results in §1.2.2; [localization and generator orthogonality](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5900) supports 1.2.1.16 and subsequent t-structure comparisons. The right-completion proof (1.2.1.20), truncation comparison (1.2.1.18–19) and monoidal truncation proofs (2.2.1.8 and 2.2.1.10) are now mounted.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
@@ -221,19 +221,19 @@ The derived t-structure and right t-exact connective restriction were mounted fo
 
 **Higher Algebra / ∞-operads and tensor products**
 
-Operadic slices, Quillen equivalences, fibrant replacements, finality and inert monoid cones advanced. [Monoidal localization and pointed smash proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5882) cover 2.2.1.7, corrected 2.2.1.9 and 2.2.5.2; [unital-operad statements and providers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5896) include five independently reviewed statements and three library modules, with their numbered proofs still open.
+Operadic slices, Quillen equivalences, fibrant replacements, finality and inert monoid cones advanced. [The pointedness criterion for unital ∞-operads](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5919) (2.3.1.4) and [the bifunctor comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5921) (2.2.5.3) are mounted as verified proofs; localization and tensor-product prerequisites were also integrated. Tensor existence remains separate.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
 **Higher Algebra / finite spaces, excision and spectra**
 
-Finite spaces, compact-generation prerequisites and the full Warning 1.4.2.7 statement were mounted (its Wall proof remains deferred). [Excision and pullback comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5879) covers 1.4.2.4 and 1.4.2.12. [The spectrum batch](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5897) proves 1.4.2.18; 1.4.2.20 remains statement-only.
+Finite spaces, compact-generation prerequisites and the full Warning 1.4.2.7 statement were mounted (its Wall proof remains deferred). [Excision and pullback comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5879) covers 1.4.2.4 and 1.4.2.12. [The spectrum batch](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5897) proves 1.4.2.18; 1.4.2.20 remains statement-only. The pointed-presheaf statement (1.4.2.26) and its singleton-locality and restriction providers were also mounted; the full proof remains separate.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
 **Higher Topos Theory / Book integration and ledger resolution**
 
-The étale colimit chain, specified-band gerbe section criterion and Wall finiteness criterion were mounted. [The final 44 ledger dispositions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5893) resolve 1,713/1,730 (99.0%) with 1,620 proved or reused (93.6%); five blocked rows retain their outstanding mathematical prerequisites. [The revised dashboard](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5887) distinguishes resolution from proof coverage.
+The étale colimit chain, specified-band gerbe section criterion and Wall finiteness criterion were mounted. [The final 44 ledger dispositions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5893) resolve 1,713/1,730 (99.0%) with 1,620 proved or reused (93.6%); five blocked rows retain their outstanding mathematical prerequisites. [The Kan core truncation comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5922) consolidates the downstream level shift without changing the ledger.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
