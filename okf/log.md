@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted HA 8bf7bd18 ([HA #527](https://github.com/higher-category-formalization/higher-algebra/pull/527), inputs #524 and #522), verifying the operad tensor product characterization and existence in HA 2.2.5.5 and 2.2.5.6. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/527#issuecomment-8233156427) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5916#issuecomment-8233104178)
+
 - 2026-12-30 - Mounted HA 06b6e485 ([HA #525](https://github.com/higher-category-formalization/higher-algebra/pull/525), inputs #372, #473 and #478), adding the tower projection and loop colimit library for HA 1.4.3.9. The numbered proof remains open. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/525#issuecomment-8232837950) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5884#issuecomment-8232812736)
 
 - 2026-12-30 - Mounted HA 582ad96c ([HA #523](https://github.com/higher-category-formalization/higher-algebra/pull/523), inputs #390 and #403), adding joint right-adjoint detection and the reviewed statement of HA 1.4.4.4. The numbered proof remains open. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/523#issuecomment-8232631430) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5784#issuecomment-8232589020)

@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1381,
-      "lean_decl_count": 8758,
+      "lean_file_count": 1385,
+      "lean_decl_count": 8784,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1524,6 +1524,18 @@
           "path": "external/higher-algebra/HABook/Ch02/S02/S05/I003.lean",
           "decls": [
             "operadBifunctorsAndTensorProduct"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S05/I005.lean",
+          "decls": [
+            "preoperadSmashAndTensorProduct"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S05/I006.lean",
+          "decls": [
+            "existsOperadTensorProduct"
           ]
         },
         {
@@ -10433,6 +10445,28 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/PreoperadSmashCharacterization.lean",
+          "decls": [
+            "const_comp_nerveEdge",
+            "whiskerLeft_ι₀_associator_inv",
+            "whiskerLeft_ι₁_associator_inv",
+            "lift_const_associator_inv",
+            "isFiberTransport_proj_of_isInert",
+            "categoricalEquivalences_lift_ihom",
+            "IsInfinityOperad.fiberwiseDiagrams_proj",
+            "eqToIso_subcomplex_ι",
+            "eqToIso_subcomplex_inv_ι",
+            "sharpMapOverPrecomp_comp_iso_iff",
+            "mem_marked_preoperadProductOver_iff",
+            "isBifunctorOfOperads",
+            "exists_precomp_bifunctor",
+            "arrowIso_sharpMapOverPrecomp_equivalenceCoreMap",
+            "mapsOverPointwise_bifunctor_eq",
+            "mapsOverPointwise_isOperadMap_eq",
+            "preoperadSmash_tensorProduct_characterization"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/Product.lean",
           "decls": [
             "IsInfinityOperad.of_isPullback_nerve",
@@ -10616,6 +10650,18 @@
             "IsStableUnderOperations.of_exists",
             "isStableUnderOperations_iff_exists",
             "isStableUnderOperations_iff_forall"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/TensorProductExistence.lean",
+          "decls": [
+            "categoricalEquivalences_lift_ihom",
+            "whiskerLeft_ι₀_associator_inv",
+            "whiskerLeft_ι₁_associator_inv",
+            "lift_const_associator_inv",
+            "const_comp_nerveEdge",
+            "IsInfinityOperad.fiberwiseDiagrams_inert",
+            "exists_operadTensorProduct"
           ]
         },
         {
