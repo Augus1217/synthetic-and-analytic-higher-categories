@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1456,
-      "lean_decl_count": 9668,
+      "lean_file_count": 1463,
+      "lean_decl_count": 9676,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3527,6 +3527,42 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch07/S03/S01/I001.lean",
+          "decls": [
+            "stableEnvelope"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch07/S03/S01/I007.lean",
+          "decls": [
+            "stableEnvelopeExistence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch07/S03/S01/I010.lean",
+          "decls": [
+            "excisiveTangentBundle"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch07/S03/S01/I011.lean",
+          "decls": [
+            "tangentBundlePresentable"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch07/S03/S02/I001.lean",
+          "decls": [
+            "relativeAdjointEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch07/S03/S02/I006.lean",
+          "decls": [
+            "relativeLeftAdjointCriterion"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec.lean",
           "decls": []
         },
@@ -3715,6 +3751,13 @@
             "mul_comm_of_comp",
             "nonempty_preadditive_of_groups",
             "mul_eq_add_of_comp"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Adjunction/RelativeUnit.lean",
+          "decls": [
+            "lift_composite_over",
+            "verticalize"
           ]
         },
         {
