@@ -11,6 +11,8 @@ updated: "2026-12-30"
 
 [Earlier entries](#archive) · [Formalization progress](generated/progress.md) · [OKF index](index.md)
 
+- 2026-12-30 - Mounted [Shared Lean #1095](https://github.com/higher-category-formalization/lean-formalizations/pull/1095) at 50ba8bc9. RV 1.3.2 proves preservation of equivalences and trivial fibrations by every cosmological functor on its actual underlying maps. [Independent verification](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4586#issuecomment-8210868143).
+
 - 2026-12-30 - Mounted [Shared Lean #1348](https://github.com/higher-category-formalization/lean-formalizations/pull/1348) at 5c7d49e7. RV C.1.9 proves two-out-of-six for equivalences in every ∞-cosmos using the mounted C.1.8 theorem and the existing Brown factorization. [Independent verification](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5840#issuecomment-8210346508).
 
 - 2026-12-30 - Mounted [HA #444](https://github.com/higher-category-formalization/higher-algebra/pull/444) at 05694d51. The full statement of Warning 1.4.2.7 was independently reviewed and [verified as a statement](https://github.com/higher-category-formalization/higher-algebra/pull/444#issuecomment-8210336513). The strict inclusion and idempotent completion have a compiled client. The componentwise Wall proof remains open in [#5785](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5785).

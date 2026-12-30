@@ -198392,8 +198392,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1623,
-      "lean_decl_count": 17576,
+      "lean_file_count": 1625,
+      "lean_decl_count": 17585,
       "rzk_files": [],
       "lean_files": [
         {
@@ -217935,6 +217935,25 @@
             "coherent",
             "negative",
             "walking"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CosmologicalEquivalencePreservation.lean",
+          "decls": [
+            "mapEnrichedInversePair",
+            "preservesRepresentableEquivalence_of_enriched",
+            "preservesRepresentableEquivalence",
+            "preservesTrivialFibration"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/CosmologicalEquivalencePreservationTests.lean",
+          "decls": [
+            "A",
+            "toggle",
+            "movingIso",
+            "EId",
+            "underlyingIdentity_map"
           ]
         },
         {
