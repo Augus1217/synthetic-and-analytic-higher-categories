@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1341,
-      "lean_decl_count": 8527,
+      "lean_file_count": 1349,
+      "lean_decl_count": 8548,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1474,9 +1474,25 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S01/I008.lean",
+          "decls": [
+            "truncationsCompatible"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S02/S01/I009.lean",
           "decls": [
             "monoidalLocalization"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S01/I010.lean",
+          "decls": [
+            "connective_iff",
+            "reflection",
+            "over_iff",
+            "cocartesian_iff",
+            "truncatedConnectiveMonoidal"
           ]
         },
         {
@@ -8458,6 +8474,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Localization/FullyFaithfulRestriction.lean",
+          "decls": [
+            "isLocalizationEndofunctor_of_comp_isFullyFaithful"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Localization/InvertedEdges.lean",
           "decls": [
             "IsQuasisaturated.mem_of_comp_eq",
@@ -9733,6 +9755,15 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/FullSubcategoryFiber.lean",
+          "decls": [
+            "strictFiber_hom_ext",
+            "strictFiber_vertex_ext",
+            "isLocalObject_fullSubcategory_iff",
+            "exists_isPullback_directSums"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/HomotopySymmetricMonoidal.lean",
           "decls": [
             "IsInfinityOperad.isSymmetricMonoidalFibration",
@@ -10320,6 +10351,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/TensorFunctorComparison.lean",
+          "decls": [
+            "IsTensorFunctor.areHomotopic_comp_baseChangeMap"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/TensorFunctorStability.lean",
           "decls": [
             "isTensorFunctor_iff",
@@ -10400,6 +10437,15 @@
           "path": "external/higher-algebra/HigherAlgebra/Operad/TrivialOperadSlice.lean",
           "decls": [
             "isEquivalence_leftDerived_mapPullbackAdj_trivialOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/TruncationCompatibility.lean",
+          "decls": [
+            "exists_comp_baseChangeMap_ι_eq_truncation",
+            "isLocalizationEndofunctor_of_truncation",
+            "exists_section",
+            "isCompatibleFamily_of_truncation"
           ]
         },
         {
@@ -11887,6 +11933,15 @@
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/FiberEquivalences.lean",
           "decls": [
             "isIso_homMk_of_isPullback_point"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/FiberFullSubcategory.lean",
+          "decls": [
+            "exists_comp_baseChangeMap_ι",
+            "prop_baseChangeMap_ι",
+            "isFullyFaithful_baseChangeMap_ι",
+            "isEquivalenceEdge_comp_baseChangeMap_ι_iff"
           ]
         },
         {
@@ -13638,6 +13693,12 @@
             "IsExactInEachVariable",
             "exists_section",
             "IsExactInEachVariable.shift_sum"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/ExactTruncation.lean",
+          "decls": [
+            "IsExact.isEquivalenceEdge_comp_leftAdjoint"
           ]
         },
         {
