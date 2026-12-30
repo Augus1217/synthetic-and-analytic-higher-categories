@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1086,
-      "lean_decl_count": 6460,
+      "lean_file_count": 1089,
+      "lean_decl_count": 6471,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4973,6 +4973,16 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/FilteredColimits.lean",
+          "decls": [
+            "leftExactOfSmallFiltered",
+            "hasFilteredColimits",
+            "isSmallKappaContinuous_reducedExcisiveFunctors_ι",
+            "isSmallKappaContinuous_eval_reducedExcisiveFunctors",
+            "isCompactObject_leftAdjoint_eval_reducedExcisiveFunctors"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Excision/FunctorCategory.lean",
           "decls": [
             "isExcisive_iff_evalAtVertex",
@@ -8789,6 +8799,22 @@
             "exists_leftAdjoint_pointedObjectsTarget_iff",
             "exists_leftAdjoint_pointedObjectsTarget",
             "nonempty_iso_leftAdjoint_coproductPointing"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Presentable/CompactGeneration.lean",
+          "decls": [
+            "bijective_postcomp_iff",
+            "bijective_postcomp_counit",
+            "compactModel",
+            "inClosure",
+            "isKappaCompactlyGenerated_of_jointlyConservative"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Presentable/CompactlyGeneratedFilteredColimits.lean",
+          "decls": [
+            "hasLeftExactFilteredColimits_of_preservingRightAdjoint"
           ]
         },
         {
