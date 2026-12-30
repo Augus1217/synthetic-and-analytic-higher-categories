@@ -14,7 +14,7 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1113,
+      "lean_file_count": 1114,
       "lean_decl_count": 6698,
       "rzk_files": [],
       "lean_files": [
@@ -835,6 +835,10 @@
           "decls": [
             "reducedExcisiveIffExact"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S02/I003.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HABook/Ch02/S01/S01/I001.lean",
