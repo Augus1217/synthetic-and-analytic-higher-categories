@@ -198362,8 +198362,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1620,
-      "lean_decl_count": 17564,
+      "lean_file_count": 1622,
+      "lean_decl_count": 17575,
       "rzk_files": [],
       "lean_files": [
         {
@@ -216650,6 +216650,27 @@
           "path": "external/lean-formalizations/RiehlVerity/CategoryTheory/KenBrownFibrantObjects.lean",
           "decls": [
             "map_weakEquivalence_of_map_trivialFibration"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/CategoryTheory/TwoOfSixBrown.lean",
+          "decls": [
+            "HasTrivialPullbacks",
+            "HasSectionTrivialFactorizations",
+            "compositionRetract",
+            "twoOfSix_of_hasPullbacks",
+            "twoOfSix"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/CategoryTheory/TwoOfSixBrownTests.lean",
+          "decls": [
+            "W",
+            "F",
+            "typeFactorizations",
+            "swapEquiv",
+            "swap",
+            "collapse"
           ]
         },
         {
