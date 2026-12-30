@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1259,
-      "lean_decl_count": 7903,
+      "lean_file_count": 1277,
+      "lean_decl_count": 8096,
       "rzk_files": [],
       "lean_files": [
         {
@@ -875,6 +875,24 @@
           "path": "external/higher-algebra/HABook/Ch01/S03/S02/I021.lean",
           "decls": [
             "discreteMappingSpace"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S02/I022.lean",
+          "decls": [
+            "connectiveDerivedSimplicial"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S02/I023.lean",
+          "decls": [
+            "doldKanWeakEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S02/I024.lean",
+          "decls": [
+            "doldKanFullyFaithful"
           ]
         },
         {
@@ -3750,6 +3768,17 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/ChainComplexesSimplicial.lean",
+          "decls": [
+            "IsChainSimplicial",
+            "exists_simplicialCategory_chainComplexes",
+            "IsChainSimplicial.model",
+            "IsChainSimplicial.chain_model",
+            "eHomEquiv_enrichedFunctor_chainModel",
+            "doldKanFormula_iff"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DGCategory/CoherentEquivalence.lean",
           "decls": [
             "CoherentEquivalence",
@@ -4321,6 +4350,14 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/ConnectiveComplexes.lean",
+          "decls": [
+            "Homology.nonnegative_le_boundedBelow",
+            "exists_comparison_connective",
+            "exists_equivalence_simplicialObject"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/CubeBoundary.lean",
           "decls": [
             "restrict",
@@ -4625,6 +4662,13 @@
             "inRange",
             "exists_mono_of_injective",
             "nonempty_iso_fullSubcategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/InducedComparison.lean",
+          "decls": [
+            "eq_ofInduced_coherentFamily_iff",
+            "exists_comparison_fullSubcategory"
           ]
         },
         {
@@ -4993,6 +5037,19 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/UnderlyingSimplicialCategory.lean",
+          "decls": [
+            "DoldKan.normalizedFamilies_point_app",
+            "DoldKan.cyclesEquiv",
+            "DGCategory.SimplicialModel.gammaChain_σ",
+            "simplicialCategory",
+            "exists_simplicialCategory",
+            "simplicialModel",
+            "chain_simplicialModel",
+            "_root_.HigherAlgebra.DGCategory.SimplicialModel.iso_eHomEquiv"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DGCategory/UniverseLift.lean",
           "decls": [
             "ulift",
@@ -5212,6 +5269,125 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DoldKan/EilenbergZilberChains.lean",
+          "decls": [
+            "hom_ext",
+            "ezChain",
+            "boundary_ezChain_zero",
+            "boundary_ezChain",
+            "σ_zero",
+            "exists_eq_succ",
+            "map_ezChain_mem_left_of",
+            "map_ezChain_mem_right_of",
+            "map_σ_ezChain_mem_left",
+            "map_σ_ezChain_mem_right",
+            "map_ezChain_mem_left",
+            "map_ezChain_mem_right",
+            "IsStaircase",
+            "shift_δ_succ_ne",
+            "shift_δ_zero_succ",
+            "isStaircase_shift_zero",
+            "isStaircase_shift_succ",
+            "eval_ezChain",
+            "cutChain",
+            "diagonalChain",
+            "diagonalBoundary",
+            "diagonalBoundary_apply",
+            "diagonalBoundary_diagonalBoundary",
+            "boundary_diagonalBoundary",
+            "boundary_diagonalChain",
+            "map_congr",
+            "map_rightBoundary",
+            "boundary_cutChain",
+            "diagonalHomotopy",
+            "cutChain_zero",
+            "boundary_diagonalHomotopy_succ",
+            "map_σ_cutChain_mem",
+            "map_σ_diagonalHomotopy_mem"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DoldKan/EnrichedFunctor.lean",
+          "decls": [
+            "objectMaps",
+            "objectMapsPairing",
+            "isLeibniz_objectMapsPairing",
+            "nonnegativeΓ₀",
+            "projection",
+            "σ_projection",
+            "projectionFamily",
+            "isNormalized_projectionFamily",
+            "map_prod_projectionFamily",
+            "enrichedFamily",
+            "enrichedMap",
+            "enrichedMap_app_id",
+            "enrichedMap_app_app",
+            "enrichedMap_app_map",
+            "enrichedFunctor",
+            "enrichedFunctor_map_app",
+            "eq_enrichedFunctor_map",
+            "eHomEquiv_enrichedFunctor_map"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DoldKan/EnrichedFunctorEquivalence.lean",
+          "decls": [
+            "isEssentiallySurjective_of_iso",
+            "isEquivalence_nonnegativeΓ₀",
+            "enrichedFunctor_map_mem_weakEquivalences",
+            "isFullyFaithful_enrichedFunctor",
+            "kanComplex_nonnegative_hom",
+            "isFullyFaithful_simplicialNerve_enrichedFunctor",
+            "isEssentiallySurjective_enrichedFunctor",
+            "isGeometricEquivalence_enrichedFunctor",
+            "isCategoricalEquivalence_simplicialNerve_enrichedFunctor",
+            "enrichedMap_app_eq",
+            "exists_not_isIso_enrichedMap",
+            "exists_not_isIso_enrichedFunctor_map"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DoldKan/EnrichedFunctorInverse.lean",
+          "decls": [
+            "family_ext_nat",
+            "act",
+            "act_single",
+            "act_map_left",
+            "map_act",
+            "act_eq_zero",
+            "act_d",
+            "act_diagonalChain",
+            "act_diagonalHomotopy_d",
+            "homotopyOfCutChain",
+            "ezTerm",
+            "ezTerm_eq_zero",
+            "ezTerm_d",
+            "ezTerm_leftBoundary",
+            "ezTerm_rightBoundary",
+            "ezTerm_map",
+            "r_comp_ezTerm",
+            "ezFamily",
+            "entry_ezFamily",
+            "ezTerm_rightBoundary_eq",
+            "entry_sum",
+            "isNormalized_ezFamily",
+            "ezFamily_map",
+            "toFamilies",
+            "toFamilies_map",
+            "enrichedFamily_map_toFamilies",
+            "not_injective_of_lt",
+            "val_of_injective",
+            "apply_eq_of_eq",
+            "toFamilies_aux",
+            "act_enrichedFamily",
+            "toFamilies_enrichedFamily",
+            "enrichedInverse",
+            "enrichedMap_enrichedInverse",
+            "nonempty_homotopy_enrichedInverse",
+            "enrichedMap_mem_weakEquivalences"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DoldKan/FullyFaithful.lean",
           "decls": [
             "full_and_faithful_gamma",
@@ -5235,6 +5411,35 @@
             "laxMonoidal",
             "gammaFunctorIso",
             "exists_laxMonoidal_gamma"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DoldKan/MappingSpaceFamilies.lean",
+          "decls": [
+            "MapFamily",
+            "MapFamily.map",
+            "N₁_full_faithful",
+            "hom_Γ₀_ext",
+            "exists_hom_Γ₀",
+            "MapFamily.ofHomObj",
+            "MapFamily.ofHomObj_map",
+            "ofHomObj_bijective_of_finite",
+            "MapFamily.ofHomObj_bijective",
+            "mapFamilyEquiv",
+            "mappingSpace_hom_ext",
+            "mapFamilyEquiv_comp"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DoldKan/MappingSpaceHomotopy.lean",
+          "decls": [
+            "Homotopy",
+            "correction",
+            "σ_correction",
+            "sum_correction_of_eq_one",
+            "sum_correction_of_eq_zero",
+            "cylinder",
+            "exists_homotopy"
           ]
         },
         {
@@ -5314,6 +5519,51 @@
             "gammaIso_naturality",
             "fibration_normalizedFamiliesFunctor_map",
             "isPullback_normalizedFamiliesFunctor_map"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DoldKan/ProductSimplexChains.lean",
+          "decls": [
+            "ProductSimplex",
+            "ProductChains",
+            "map",
+            "map_single",
+            "map_map",
+            "map_id",
+            "boundary",
+            "boundary_single",
+            "boundary_map",
+            "cone",
+            "cone_single",
+            "shift_comp",
+            "map_cone",
+            "δ_zero_shift",
+            "δ_succ_shift",
+            "boundary_cone",
+            "leftBoundary",
+            "rightBoundary",
+            "totalBoundary",
+            "sum_sum_eq_zero",
+            "leftBoundary_leftBoundary",
+            "rightBoundary_rightBoundary",
+            "leftBoundary_rightBoundary",
+            "totalBoundary_totalBoundary",
+            "totalBoundary_congr",
+            "boundary_totalBoundary",
+            "degenerate",
+            "single_mem_degenerate",
+            "map_mem_degenerate",
+            "shift_σ_comp",
+            "cone_mem_degenerate",
+            "sum_δ_σ_mem",
+            "eval",
+            "eval_single",
+            "eval_map",
+            "eval_cone",
+            "apply_eval",
+            "eval_zero",
+            "eval_eq_zero",
+            "eval_boundary"
           ]
         },
         {
@@ -7098,6 +7348,15 @@
             "reindex",
             "reindex_ι",
             "reindex_π"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/NonnegativeComplexes.lean",
+          "decls": [
+            "nonnegative",
+            "restrictNat",
+            "embeddingNat",
+            "isEquivalence_restrictNat"
           ]
         },
         {
@@ -10635,6 +10894,13 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/ExtensionAlongEquivalence.lean",
+          "decls": [
+            "exists_extension_along_categoricalEquivalence",
+            "categoricalEquivalences_of_areHomotopic_comp"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategories/FunctorPowers.lean",
           "decls": [
             "functorPow",
@@ -12155,6 +12421,10 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/AdditiveMappingSpaces.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/Cotensor.lean",
           "decls": [
             "eComp_whiskerLeft",
@@ -12367,6 +12637,18 @@
             "modelCategory_eq_of_cofibrations_weakEquivalences",
             "exists_modelCategory",
             "rlp_of_isLocal"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/SimplicialObjectTensor.lean",
+          "decls": [
+            "IsSimplicialTensor",
+            "hom_ext",
+            "desc",
+            "ι_desc",
+            "homObjEquiv",
+            "ι_homObjEquiv",
+            "exists_isSimplicialTensor"
           ]
         },
         {
