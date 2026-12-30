@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 931,
-      "lean_decl_count": 5407,
+      "lean_file_count": 934,
+      "lean_decl_count": 5411,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2060,6 +2060,10 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I011.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I012.lean",
           "decls": []
         },
@@ -2505,6 +2509,12 @@
           "path": "external/higher-algebra/HASpec/Ch02/S02/S01/I011.lean",
           "decls": [
             "localizationCocartesianFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S01/I005.lean",
+          "decls": [
+            "finalObjectsOfOperad"
           ]
         },
         {
@@ -5108,6 +5118,14 @@
             "IsFiniteSpace",
             "finiteSpaces",
             "pointedFiniteSpaces"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FiniteSpaces/Smallness.lean",
+          "decls": [
+            "isEssentiallySmallQuasicategory_of_finiteColimitGeneration",
+            "isEssentiallySmallQuasicategory_finiteSpaces",
+            "isEssentiallySmallQuasicategory_pointedFiniteSpaces"
           ]
         },
         {
