@@ -205,7 +205,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Dec 31, 2026, 07:33 JST*
+*Updated Dec 31, 2026, 08:31 JST*
 
 **Higher Algebra / stable foundations and spectral sequences**
 
@@ -227,13 +227,19 @@ Operadic slices, fibrant replacements, pointedness, tensor-product characterizat
 
 **Higher Algebra / finite spaces, excision and spectra**
 
-Finite spaces, compact-generation prerequisites and the full Warning 1.4.2.7 statement are mounted; its Wall proof is deferred. [Spectrum stability](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5945) (1.4.2.17), shifted evaluation (1.4.2.20), all eight pointed-presheaf properties (1.4.2.26), and [presentability and the evaluation adjoint criterion](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5953) (1.4.4.4) are verified proofs. Coproduct lifting, homotopy-group providers and stable localization advanced; 1.4.4.3 is reviewed statement only and 1.4.4.5 retains a lifted-equivalence requirement.
+Finite spaces, compact-generation prerequisites and Warning 1.4.2.7 are mounted; its Wall proof remains deferred. [Free finite cocompletion of the point](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5965) proves 1.4.2.6; the functor-category spectrum comparison (1.4.2.9), reduced excisive finite limits (1.4.2.10), spectrum stability (1.4.2.17), shifted evaluation (1.4.2.20), pointed presheaves (1.4.2.26), and [spectrum presentability and the evaluation adjoint criterion](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5953) (1.4.4.4) are verified. The numbered 1.4.4.3 proof remains open.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
 **Higher Algebra / relative tensor products and twisted-arrow pairings**
 
-[Cat∞ and relative tensor statements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5952) cover 4.8.1.1 and five items in §4.8.4. [Twisted-arrow pairing statements](https://github.com/higher-category-formalization/higher-algebra/pull/552) merged into the child repository during the window. These are statement reviews, not proofs.
+[Cat∞ and relative tensor statements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5952) cover 4.8.1.1 and five items in §4.8.4. [Twisted-arrow pairing statements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5955) cover six items in §5.2.1. These remain statement reviews, not proofs.
+
+**Contributors** — [ochachacha](https://github.com/ochachacha)
+
+**Higher Algebra / relative adjunctions and tangent categories**
+
+[Relative adjunction unit strictification and cotangent-complex statements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5956) are mounted, including six reviewed statements from §7.3.1–2. The library comparison is verified; the numbered proofs remain open.
 
 **Contributors** — [ochachacha](https://github.com/ochachacha)
 
