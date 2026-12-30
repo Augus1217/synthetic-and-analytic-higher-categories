@@ -20,7 +20,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580))
 
 - **Evidence** — Book ledger, 1,550 proved · 60 reused / 1,730 · 65 refuted at [`0ef0420`](https://github.com/higher-category-formalization/higher-topos-theory/blob/0ef0420d45a2560fcd63c9d6fa4873bdd263eee2/docs/ledger.csv)
-- **Next steps** — Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](https://github.com/higher-category-formalization/lean-formalizations/tree/70b33152ebd82692f60e7687538fe86f7e714637)
+- **Next steps** — Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](https://github.com/higher-category-formalization/lean-formalizations/tree/781354f0849cb8260f88e362ec6ca51b3defd7f0)
 
 **[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29))
 
@@ -103,11 +103,11 @@ Each numbered item counts once per book. Partial results are excluded. The initi
 
 ![Riehl–Verity source coverage in Lean](rv.svg)
 
-[Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/70b33152ebd82692f60e7687538fe86f7e714637/docs/ledgers/rv.csv) — 204 proved · 56 reused / 1,097 (23.70%)
+[Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/781354f0849cb8260f88e362ec6ca51b3defd7f0/docs/ledgers/rv.csv) — 204 proved · 56 reused / 1,097 (23.70%)
 
 ![Cisinski source coverage in Lean](cisinski.svg)
 
-[Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/70b33152ebd82692f60e7687538fe86f7e714637/docs/ledgers/cisinski.csv) — 93 proved · 48 reused / 848 (16.63%)
+[Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/781354f0849cb8260f88e362ec6ca51b3defd7f0/docs/ledgers/cisinski.csv) — 93 proved · 48 reused / 848 (16.63%)
 
 [Baseline at `05b4a78`](https://github.com/higher-category-formalization/lean-formalizations/tree/05b4a782f43c75a47ae8a27453577f41edb3960a) · [Ledger methodology and initial review](https://github.com/higher-category-formalization/lean-formalizations/pull/807)
 

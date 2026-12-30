@@ -200383,8 +200383,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1627,
-      "lean_decl_count": 17597,
+      "lean_file_count": 1628,
+      "lean_decl_count": 17601,
       "rzk_files": [],
       "lean_files": [
         {
@@ -209128,6 +209128,15 @@
             "select_fac",
             "incl",
             "lift_relative"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/InvertibleDiagramFullness.lean",
+          "decls": [
+            "transpose_functionSpaceVertexEquiv_evaluation",
+            "functionSpaceVertexEquiv_mem_invertibleDiagramIhom_iff",
+            "mem_invertibleDiagramIhom_iff_vertices",
+            "mem_invertibleDiagramIhom_iff_vertices_map_edges"
           ]
         },
         {
