@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1398,
-      "lean_decl_count": 8920,
+      "lean_file_count": 1406,
+      "lean_decl_count": 8939,
       "rzk_files": [],
       "lean_files": [
         {
@@ -11978,6 +11978,27 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/SmallColimitClosure.lean",
+          "decls": [
+            "generators",
+            "generators_small",
+            "shape",
+            "shape_mem",
+            "exists_shape"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/SmallKan.lean",
+          "decls": [
+            "extendAtOne",
+            "invertible",
+            "smallVertices",
+            "pointed_eq",
+            "smallFillers",
+            "smallMinimal"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategories/TransformationComponents.lean",
           "decls": [
             "map_evalAtVertex_obj",
@@ -14083,6 +14104,21 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/CompactClosure.lean",
+          "decls": [
+            "compactObjects",
+            "compactOfClosure",
+            "smallPresentation"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/CompactGenerators.lean",
+          "decls": [
+            "isStableUnderFiniteLimits_opposite_kappaCompact",
+            "IsStable.isZero_of_unique_from_kappaCompact"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/CompleteTStructure.lean",
           "decls": [
             "reindexDiagram_id_app",
@@ -14372,6 +14408,10 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/GeneratorDetection.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/HeartAbelian.lean",
           "decls": [
             "right_iff_of_isSuspension",
@@ -14502,6 +14542,10 @@
             "isIdempotentCompletion_ulift",
             "IsStable.of_isIdempotentCompletion"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/IndGeneration.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HigherAlgebra/Stable/IndObjects.lean",
@@ -14667,6 +14711,10 @@
             "stableCatSubcategory_obj_iff",
             "stableCatSubcategory_mor_iff"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/LocalSmallness.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HigherAlgebra/Stable/LocalizedCofiberFunctors.lean",
@@ -15002,6 +15050,14 @@
             "oppositeDiagramIso_constantDiagrams",
             "exists_edge_of_isColimitDiagram",
             "IsTStructure.exists_edge_constantDiagrams"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/ShiftClosure.lean",
+          "decls": [
+            "shiftEquiv",
+            "shiftTerm",
+            "closedCofibers"
           ]
         },
         {
