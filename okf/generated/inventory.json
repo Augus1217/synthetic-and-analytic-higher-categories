@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1467,
-      "lean_decl_count": 9697,
+      "lean_file_count": 1469,
+      "lean_decl_count": 9715,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1027,6 +1027,12 @@
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I004.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S02/I006.lean",
+          "decls": [
+            "finiteSpacesUniversalProperty"
+          ]
         },
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I009.lean",
@@ -7353,6 +7359,28 @@
             "mateEquation",
             "lowerStage",
             "finiteRepresentative"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FiniteSpaces/UniversalProperty.lean",
+          "decls": [
+            "finiteShapes",
+            "basePoint0",
+            "pointPresheafIso",
+            "evalAtVertex_pre",
+            "isIso_evalAtVertex_point",
+            "uliftPointIso",
+            "stableUnderColimitsOfShape_comap_iso",
+            "onePointSpaceVertex_app",
+            "uliftPoint_vertex_eq",
+            "generatedPresheafObjects_iff_isFiniteSpace",
+            "generatedPointSpacesIso",
+            "generatedPointSpacesIso_hom_ι",
+            "areHomotopic_of_point_iso",
+            "isFreeCocompletion_precomp_iso",
+            "isFreeCocompletion_finiteSpaces",
+            "isKappaClosed_finiteSpaces",
+            "isCategoricalEquivalence_evalAtPoint_rightExact"
           ]
         },
         {
