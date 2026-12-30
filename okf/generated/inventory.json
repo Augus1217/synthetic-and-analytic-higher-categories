@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1446,
-      "lean_decl_count": 9634,
+      "lean_file_count": 1450,
+      "lean_decl_count": 9668,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1054,6 +1054,10 @@
         },
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I026.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S04/I004.lean",
           "decls": []
         },
         {
@@ -7211,6 +7215,33 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/FiniteSpaces/PointedInduction.lean",
+          "decls": [
+            "isFinal_finiteSpaces_pt",
+            "nonempty_zeroSphere",
+            "nonempty_iso_of_isZeroSphere",
+            "exists_horn20_vertex",
+            "colimitConeApex_horn20",
+            "cofiber_rotate",
+            "stableUnderPushouts_of_pullbackPushout_and_suspension",
+            "yonedaEquiv_symm_eq_const",
+            "exists_edge_mk",
+            "map_homMk_comp_eqToHom",
+            "undercategoryArrow_src",
+            "undercategoryArrow_tgt",
+            "undercategoryVertexOfEdge",
+            "undercategoryArrow_vertexOfEdge",
+            "projection_vertexOfEdge",
+            "exists_pushoutSquare_of_span",
+            "nonempty_iso_pointed_of_homMk_comp",
+            "nonempty_isColimit_binaryCofan_of_isInfinityColimit",
+            "nonempty_iso_free_of_isPushoutSquare_initial",
+            "exists_pushout_from_free_pointed",
+            "horn20_vertex_cases",
+            "forall_pointedFiniteSpaces_of_pushouts"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/FiniteSpaces/Smallness.lean",
           "decls": [
             "isEssentiallySmallQuasicategory_of_finiteColimitGeneration",
@@ -12360,6 +12391,18 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Presentable/PullbackRightAdjoints.lean",
+          "decls": [
+            "isFinal_functionSpace_of_all_isFinal",
+            "areHomotopic_const_of_all_isFinal",
+            "exists_leftAdjoint_of_all_isFinal",
+            "isColimitDiagram_of_fullyFaithful",
+            "exists_finiteLimitDiagram",
+            "isLimitDiagram_pullback_of_vertices",
+            "exists_leftAdjoint_of_isPullbackSquare"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Projective/RightExactExtension.lean",
           "decls": [
             "Proj",
@@ -14822,6 +14865,16 @@
           "decls": [
             "IsZeroSphere",
             "omegaInfinity"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Spectra/Presentable.lean",
+          "decls": [
+            "Q",
+            "areHomotopic_evalAtVertex_of_iso",
+            "areHomotopic_loopFamily",
+            "areHomotopic_eval_suspension",
+            "exists_leftAdjoint_iff_comp_omegaInfinity"
           ]
         },
         {
