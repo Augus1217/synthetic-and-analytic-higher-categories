@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1039,
-      "lean_decl_count": 6220,
+      "lean_file_count": 1043,
+      "lean_decl_count": 6229,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1229,6 +1229,12 @@
           "path": "external/higher-algebra/HABook/Ch02/S02/S01/I011.lean",
           "decls": [
             "localizationCocartesianFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S05/I001.lean",
+          "decls": [
+            "lexicographicSmashFunctor"
           ]
         },
         {
@@ -2636,6 +2642,12 @@
           "path": "external/higher-algebra/HASpec/Ch02/S02/S05/I001.lean",
           "decls": [
             "lexicographicSmashFunctor"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S05/I002.lean",
+          "decls": [
+            "strictSmashSimplicialMonoid"
           ]
         },
         {
@@ -5257,6 +5269,14 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/FinitePointed/Smash.lean",
+          "decls": [
+            "smashPair",
+            "smashFunctor",
+            "smashFunctor_map_pair"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/FinitePointed/Square.lean",
           "decls": [
             "triangleLeg",
@@ -7670,6 +7690,15 @@
             "hasLiftingProperty_pushoutTensor_coneFamily",
             "localizationData",
             "exists_modelCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/PreoperadSmash.lean",
+          "decls": [
+            "isInert_of_transport",
+            "isInert_map_of_smash",
+            "preoperadProductOver",
+            "exists_markedOperad_replacement"
           ]
         },
         {
