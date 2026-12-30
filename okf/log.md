@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted the [approved HTT ledger dispositions](https://github.com/higher-category-formalization/higher-topos-theory/pull/2746) at `02b83b6a`. The ledger records 1,620 proofs or reuses, 66 refutations, 27 excluded, 9 deferred, 3 external, and 5 blocked rows across 1,730 items, with zero planned rows. [Exact Book verification](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4117#issuecomment-8226829944).
+
 - 2026-12-30: Mounted the verified Higher Algebra spectrum statements 1.4.2.17–18 and unshifted spectrum evaluation from [HA #481](https://github.com/higher-category-formalization/higher-algebra/pull/481). The two numbered proofs remain open.
 
 - 2026-12-30 - Mounted [HA #477](https://github.com/higher-category-formalization/higher-algebra/pull/477) at 83074ece with spectral sequence and Dold–Kan proofs for 1.2.2.6–8 and 1.2.4.1. [Exact integration verification](https://github.com/higher-category-formalization/higher-algebra/pull/477#issuecomment-8226103664) passed.

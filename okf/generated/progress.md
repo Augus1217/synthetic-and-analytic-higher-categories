@@ -19,7 +19,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 
 **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580))
 
-- **Evidence** — Book ledger, 1,560 proved · 60 reused / 1,730 · 66 refuted at [`915c8ef`](https://github.com/higher-category-formalization/higher-topos-theory/blob/915c8eff3d27dc7584b1dd732fe93bba6cb40ec3/docs/ledger.csv)
+- **Evidence** — Book ledger, 1,560 proved · 60 reused / 1,730 · 66 refuted at [`02b83b6`](https://github.com/higher-category-formalization/higher-topos-theory/blob/02b83b6a26d6e78d545f935fe19aea5cac65304f/docs/ledger.csv)
 - **Next steps** — Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](https://github.com/higher-category-formalization/lean-formalizations/tree/781354f0849cb8260f88e362ec6ca51b3defd7f0)
 
 **[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29))
@@ -65,11 +65,11 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 **HTT source statements assessed** — 1,686 / 1,730 (97.5%), including 66 refuted. Only proofs and reuse count toward coverage.
 
-**HTT rows outside assessment** — 0 excluded · 0 deferred · 0 external · 0 blocked · 44 planned. The [scope register](https://github.com/higher-category-formalization/higher-topos-theory/blob/915c8eff3d27dc7584b1dd732fe93bba6cb40ec3/docs/scope-decisions.csv) lists 44 clause decisions covering all 44 rows outside assessment (29 excluded · 11 deferred · 4 external). One row can have multiple decisions or still be blocked on another clause.
+**HTT rows outside assessment** — 27 excluded · 9 deferred · 3 external · 5 blocked · 0 planned. The [scope register](https://github.com/higher-category-formalization/higher-topos-theory/blob/02b83b6a26d6e78d545f935fe19aea5cac65304f/docs/scope-decisions.csv) lists 44 clause decisions covering all 44 rows outside assessment (29 excluded · 11 deferred · 4 external). One row can have multiple decisions or still be blocked on another clause.
 
 ![HTT proof coverage rises from below. Refutations and unassessed rows with clause decisions extend down from above.](htt.svg)
 
-1,560 proved · 60 reused · 66 refuted · [HTT ledger at `915c8ef`](https://github.com/higher-category-formalization/higher-topos-theory/blob/915c8eff3d27dc7584b1dd732fe93bba6cb40ec3/docs/ledger.csv)
+1,560 proved · 60 reused · 66 refuted · [HTT ledger at `02b83b6`](https://github.com/higher-category-formalization/higher-topos-theory/blob/02b83b6a26d6e78d545f935fe19aea5cac65304f/docs/ledger.csv)
 
 <details>
 <summary>Coverage by chapter and appendix</summary>
@@ -78,13 +78,13 @@ Refuted items have a counterexample to at least one printed claim. A corrected s
 
 | Scope | Coverage and assessment |
 | --- | --- |
-| Chapter 1 | **99/110 (90.0%) covered** · 86 proved · 13 reused<br>101 / 110 (91.8%) assessed · 2 refuted<br>9 planned · 9 of 9 with clause decisions |
-| Chapter 2 | **172/177 (97.2%) covered** · 152 proved · 20 reused<br>174 / 177 (98.3%) assessed · 2 refuted<br>3 planned · 3 of 3 with clause decisions |
+| Chapter 1 | **99/110 (90.0%) covered** · 86 proved · 13 reused<br>101 / 110 (91.8%) assessed · 2 refuted<br>8 excluded · 1 deferred · 9 of 9 with clause decisions |
+| Chapter 2 | **172/177 (97.2%) covered** · 152 proved · 20 reused<br>174 / 177 (98.3%) assessed · 2 refuted<br>3 excluded · 3 of 3 with clause decisions |
 | Chapter 3 | **125/128 (97.7%) covered** · 125 proved · 0 reused<br>128 / 128 (100.0%) assessed · 3 refuted |
-| Chapter 4 | **153/162 (94.4%) covered** · 143 proved · 10 reused<br>158 / 162 (97.5%) assessed · 5 refuted<br>4 planned · 4 of 4 with clause decisions |
-| Chapter 5 | **406/427 (95.1%) covered** · 396 proved · 10 reused<br>422 / 427 (98.8%) assessed · 16 refuted<br>5 planned · 5 of 5 with clause decisions |
-| Chapter 6 | **284/297 (95.6%) covered** · 284 proved · 0 reused<br>290 / 297 (97.6%) assessed · 6 refuted<br>7 planned · 7 of 7 with clause decisions |
-| Chapter 7 | **176/203 (86.7%) covered** · 176 proved · 0 reused<br>187 / 203 (92.1%) assessed · 11 refuted<br>16 planned · 16 of 16 with clause decisions |
+| Chapter 4 | **153/162 (94.4%) covered** · 143 proved · 10 reused<br>158 / 162 (97.5%) assessed · 5 refuted<br>3 excluded · 1 deferred · 4 of 4 with clause decisions |
+| Chapter 5 | **406/427 (95.1%) covered** · 396 proved · 10 reused<br>422 / 427 (98.8%) assessed · 16 refuted<br>3 excluded · 1 deferred · 1 blocked · 5 of 5 with clause decisions |
+| Chapter 6 | **284/297 (95.6%) covered** · 284 proved · 0 reused<br>290 / 297 (97.6%) assessed · 6 refuted<br>5 excluded · 2 blocked · 7 of 7 with clause decisions |
+| Chapter 7 | **176/203 (86.7%) covered** · 176 proved · 0 reused<br>187 / 203 (92.1%) assessed · 11 refuted<br>5 excluded · 6 deferred · 3 external · 2 blocked · 16 of 16 with clause decisions |
 | Appendix A | **205/226 (90.7%) covered** · 198 proved · 7 reused<br>226 / 226 (100.0%) assessed · 21 refuted |
 
 </details>
