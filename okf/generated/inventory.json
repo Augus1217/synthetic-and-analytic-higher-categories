@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1296,
-      "lean_decl_count": 8229,
+      "lean_file_count": 1308,
+      "lean_decl_count": 8313,
       "rzk_files": [],
       "lean_files": [
         {
@@ -589,6 +589,12 @@
           "path": "external/higher-algebra/HABook/Ch01/S02/S04/I002.lean",
           "decls": [
             "doldKanSkeleta"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S04/I005.lean",
+          "decls": [
+            "connectiveSpectralSequenceConverges"
           ]
         },
         {
@@ -6055,6 +6061,20 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/FilteredObjects/ConnectiveColimit.lean",
+          "decls": [
+            "nerveEdge_coe_comp",
+            "comp_eq_of_represents",
+            "pairFromBot",
+            "pairFromBot_mono",
+            "represents_pairsFromBot",
+            "shift_cofiber_to_colimit",
+            "isIso_heartFunctor_map_to_colimit",
+            "existsUnique_heartFunctor_iso",
+            "heartFunctor_map_comp_to_cone_point"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/FilteredObjects/ConstantFunctors.lean",
           "decls": [
             "toSimplex",
@@ -6063,6 +6083,18 @@
             "simplicialToConstant_ι",
             "categoricalEquivalences_of_trivialKanFibrations",
             "categoricalEquivalences_simplicialToConstant"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FilteredObjects/ExtensionByZero.lean",
+          "decls": [
+            "sequenceToInt",
+            "IsExtensionByZero",
+            "IsExtensionByZero.nerveEdge_comp",
+            "hasConnectiveLayers_of_isExtensionByZero",
+            "_root_.HigherAlgebra.Stable.HasConnectiveLayers.shift_cofiber_sequence",
+            "hasConnectiveLayers_of_isSkeletal",
+            "hasConnectiveLayers_of_simplicialObject"
           ]
         },
         {
@@ -6128,6 +6160,14 @@
             "trivialKanFibrations_restrict_lastStage",
             "trivialKanFibrations_restrict_finitePairs",
             "isConstantTop_toSimplexTop"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FilteredObjects/RealizationExistence.lean",
+          "decls": [
+            "arrowsToStar",
+            "exists_isRealization_of_isColimitDiagram",
+            "exists_isRealization_of_isLeftComplete"
           ]
         },
         {
@@ -6299,6 +6339,30 @@
             "homMk_eq_of_edge_eq",
             "star",
             "IsAssociated.exists_edge"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FilteredObjects/SkeletonLayers.lean",
+          "decls": [
+            "succPair",
+            "rowCylinder",
+            "ι₀_rowCylinder",
+            "ι₁_rowCylinder",
+            "sliceRight_rowCylinder",
+            "truncatedInclusion",
+            "truncatedArrows",
+            "hasInitialFactorizations_truncatedArrows",
+            "costructuredCone_inl",
+            "costructuredCone_inr",
+            "sliceRight_whiskerRight_comp",
+            "ι₀_whiskerRight_comp",
+            "ι₁_whiskerRight_comp",
+            "isEquivalenceEdge_nerveEdge_comp_iff",
+            "isColimitDiagram_row",
+            "sliceRight_cylinder",
+            "nonempty_iso_skeletonLayer",
+            "connective_of_isSkeletalFiltration",
+            "shift_skeletonLayer"
           ]
         },
         {
@@ -7023,6 +7087,26 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/FirstQuadrantSpectralObject.lean",
+          "decls": [
+            "comp_eq_zero_iff_of_mono",
+            "isZero_H_of_eq",
+            "IsConnectiveFiltration",
+            "of_layers",
+            "epi_column_map",
+            "isIso_column_map",
+            "comp_column_map_eq_iff",
+            "imageSubobject_eq_bot",
+            "_root_.CategoryTheory.Abelian.SpectralObject.imageSubobject_column_le",
+            "imageSubobject_eq_top",
+            "isZero_page",
+            "d_eq_zero_of_lt",
+            "d_eq_zero_of_add_one_lt",
+            "existsUnique_cokernel_iso",
+            "SpectralSequence.IsNextPageMap.isIso"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Homology/HomComplexQuasiIso.lean",
           "decls": [
             "exists_δ_eq_of_isKProjective",
@@ -7710,6 +7794,13 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/ConstantSequences.lean",
+          "decls": [
+            "isEventuallyConstantFrom_ofSequence",
+            "existsUnique_iso_of_isIso"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Limits/ConstantTransformations.lean",
           "decls": [
             "_root_.HigherAlgebra.SimplicialSet.IsRightConePoint.isCofinal",
@@ -8079,6 +8170,16 @@
             "arrowDown",
             "isLimitDiagram_iff_isIso",
             "isLimitDiagram_inducedRightCommaCone_iff_isIso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/SequentialColimits.lean",
+          "decls": [
+            "countable_smallNerve_nat",
+            "isFullInclusion_natToTop",
+            "natArrowsToTop",
+            "hasInitialFactorizations_natArrowsToTop",
+            "exists_isPointwiseLeftKan_withTop"
           ]
         },
         {
@@ -13145,6 +13246,15 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/CofiberOfTruncatedColimits.lean",
+          "decls": [
+            "isZero_cofiber_of_isEquivalenceEdge",
+            "IsStable.exists_isColimitConeAt_cofiber",
+            "nonempty_iso_gridVertex",
+            "nonempty_iso_cofiber_truncatedColimit"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/CoherentIdempotents.lean",
           "decls": [
             "small_nerve_discrete",
@@ -13190,6 +13300,24 @@
             "isRightExact_iff_preservesFiniteColimits_comp_ι",
             "hasColimitsOfShape_fullSubcategory_shift_left",
             "preservesColimitsOfShape_shift_left_ι"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/ConnectiveFilteredObjects.lean",
+          "decls": [
+            "IsDoubleTruncation.isZero_heartFunctor",
+            "IsDoubleTruncation.isIso_heartFunctor_map",
+            "HasConnectiveLayers",
+            "HasConnectiveLayers.shift_value",
+            "HasConnectiveLayers.shift_cofiber_of_le",
+            "HasConnectiveLayers.isConnectiveFiltration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/ConnectiveKanExtensions.lean",
+          "decls": [
+            "isClosedUnderCofibers_left",
+            "left_of_isPointwiseLeftKan"
           ]
         },
         {
@@ -13846,6 +13974,22 @@
           "path": "external/higher-algebra/HigherAlgebra/Stable/SeparatedTStructure.lean",
           "decls": [
             "IsTStructure.isZero_of_forall_shift"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/SequentialCofibers.lean",
+          "decls": [
+            "last",
+            "isRightConePoint_last",
+            "isPointwiseLeftKan_iff",
+            "isPointwiseLeftKan_const",
+            "addLeft",
+            "isPointwiseLeftKan_addLeft",
+            "addCylinder",
+            "ι₀_addCylinder",
+            "ι₁_addCylinder",
+            "sliceRight_addCylinder",
+            "IsTruncationPair.left_cofiber_to_top"
           ]
         },
         {

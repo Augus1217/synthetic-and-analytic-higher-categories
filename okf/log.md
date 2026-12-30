@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted [HA #507](https://github.com/higher-category-formalization/higher-algebra/pull/507) at `c2a2a555` with the verified convergence of the spectral sequence of a connective simplicial object (1.2.4.5). [Exact integration verification](https://github.com/higher-category-formalization/higher-algebra/pull/507#issuecomment-8229344459).
+
 - 2026-12-30 - Mounted [HA #490](https://github.com/higher-category-formalization/higher-algebra/pull/490) at `80d90bc5` with the verified forgetful equivalence for spectrum objects (1.4.2.18) and the reviewed statement on shifted sphere evaluation (1.4.2.20). [Exact integration verification](https://github.com/higher-category-formalization/higher-algebra/pull/490#issuecomment-8227473840).
 
 - 2026-12-30 - Mounted [HA #488](https://github.com/higher-category-formalization/higher-algebra/pull/488) at `da92914` with five reviewed statements and three unital-operad library providers. [Exact integration verification](https://github.com/higher-category-formalization/higher-algebra/pull/488#issuecomment-8227210761).
