@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 985,
-      "lean_decl_count": 5889,
+      "lean_file_count": 1020,
+      "lean_decl_count": 6138,
       "rzk_files": [],
       "lean_files": [
         {
@@ -133,6 +133,30 @@
             "triangle10_eq",
             "triangle01_eq",
             "transposedSquareNegative"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S01/S02/I011.lean",
+          "decls": [
+            "distinguishedTriangle"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S01/S02/I013.lean",
+          "decls": [
+            "verticalTriangleDistinguished"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S01/S02/I014.lean",
+          "decls": [
+            "homotopyCategoryTriangulated"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S01/S02/I015.lean",
+          "decls": [
+            "stableHomotopyCategoryTriangulated"
           ]
         },
         {
@@ -476,6 +500,24 @@
         {
           "path": "external/higher-algebra/HABook/Ch01/S02/S04/I008.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S04/I013.lean",
+          "decls": [
+            "colimitCubeIffLimitCube"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S04/I014.lean",
+          "decls": [
+            "pullbackIffCofiberEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S04/I015.lean",
+          "decls": [
+            "colimitTransformationCofiber"
+          ]
         },
         {
           "path": "external/higher-algebra/HABook/Ch01/S02/S04/I016.lean",
@@ -5981,6 +6023,21 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/ColimitConeAt.lean",
+          "decls": [
+            "IsColimitConeAt",
+            "comp_iff",
+            "isColimitConeAt_iff",
+            "isColimitConeAt_simplicialJoinInr_iff",
+            "isColimitConeAt_iso_comp_iff",
+            "isColimitConeAt_iff_isInitial",
+            "isRightConePoint_square",
+            "isPushoutSquare_iff_isColimitConeAt",
+            "isColimitConeAt_const_one_iff",
+            "isLimitDiagram_iff_isColimitConeAt_opposite"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Limits/ColimitCones.lean",
           "decls": [
             "isPointwiseLeftKan_iff_isColimitDiagram",
@@ -6007,6 +6064,22 @@
             "colimitComparison_eq",
             "colimitComparison_change",
             "isIso_colimitComparison_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/ConstantTransformations.lean",
+          "decls": [
+            "_root_.HigherAlgebra.SimplicialSet.IsRightConePoint.isCofinal",
+            "isColimitConeAt_comp_of_isCofinal",
+            "cylinderPoint",
+            "mem_puncture_cylinderPoint_iff",
+            "inl_mem_puncture",
+            "cylinderInclusion",
+            "objEquiv_eq_zero",
+            "isPushout_cylinder",
+            "isCofinal_fst",
+            "isCofinal_puncture_fst",
+            "isColimitConeAt_fst_comp"
           ]
         },
         {
@@ -6042,6 +6115,15 @@
             "range_intersection",
             "exists_limit_of_closed_intersection",
             "isLimitDiagram_iff_of_closed_intersection"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/InitialPart.lean",
+          "decls": [
+            "exists_lift",
+            "isColimitDiagram_map_comp_iff",
+            "isColimitConeAt_comp_iff_of_isInitial",
+            "isColimitConeAt_of_forall_isInitial"
           ]
         },
         {
@@ -6102,6 +6184,21 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/OppositeFamilies.lean",
+          "decls": [
+            "oppositeFamily",
+            "opTensorIso_hom_fst",
+            "opTensorIso_hom_snd",
+            "lift_opTensorIso_inv",
+            "opFunctor_map_const",
+            "sliceRight_oppositeFamily",
+            "sliceLeft_oppositeFamily",
+            "tensorHom_oppositeFamily",
+            "squareOpposite",
+            "sliceRight_oppositeFamily_squareOpposite"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Limits/OppositeSquares.lean",
           "decls": [
             "shapeOpIso",
@@ -6139,6 +6236,23 @@
             "const_app_zero",
             "isLimitDiagram_const",
             "HasLimitBelow.of_isEmpty"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/ProductDiagrams.lean",
+          "decls": [
+            "const_app_zero",
+            "sliceRight_app_zero",
+            "sliceLeft_app_zero",
+            "sliceRight_tensorHom_comp",
+            "sliceLeft_tensorHom_comp",
+            "transpose",
+            "transpose_bijective",
+            "comp_transpose",
+            "transpose_pre",
+            "transpose_evalAtVertex",
+            "functionSpaceVertexEquiv_symm_transpose_app",
+            "isColimitConeAt_sliceLeft"
           ]
         },
         {
@@ -6196,6 +6310,24 @@
             "finite_composableArrows",
             "hasColimitsOfShape_simplicialObjectShape_of_finite",
             "preservesColimitsOfShape_simplicialObjectShape_of_finite"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/Rectangles.lean",
+          "decls": [
+            "comp_eq_comp_of_homotopy",
+            "represents_map_iff",
+            "hasSquareMap_iff_exists_represents",
+            "HasSquareMap.transpose",
+            "exists_rectangle",
+            "firstFixed",
+            "lastFixed",
+            "hom_ext_interval",
+            "represents_lift_const",
+            "move",
+            "comp_move",
+            "hasSquareMap_left_outer",
+            "hasSquareMap_outer_right"
           ]
         },
         {
@@ -7774,6 +7906,15 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/CofiberRotation.lean",
+          "decls": [
+            "areHomotopic_of_three_cofiberSequences",
+            "categoricalEquivalences_of_comp_comp",
+            "swapFamily_comp_map",
+            "categoricalEquivalences_rightEdge"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Pointed/CofiberSequences.lean",
           "decls": [
             "IsCofiberSequence",
@@ -7785,6 +7926,25 @@
             "leg_end",
             "isZero_of_isFinal",
             "exists_trivialKanFibrations_topEdge"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/DistinguishedTriangles.lean",
+          "decls": [
+            "exists_edge_lift",
+            "exists_vertex",
+            "exists_homotopy",
+            "existsUnique_hasSquareMap",
+            "RepresentsCofiberSequence",
+            "IsBoundaryMap",
+            "IsBoundaryMap.comp_eq_comp",
+            "app_zero_zero",
+            "app_one_one",
+            "existsUnique_isBoundaryMap",
+            "exists_hasSquareMap",
+            "IsDistinguishedTriangle",
+            "exists_isDistinguishedTriangle",
+            "IsDistinguishedTriangle.exists_map"
           ]
         },
         {
@@ -7843,6 +8003,18 @@
             "IsFiberSequence.nonempty_iso",
             "avoidZero",
             "exists_square_of_isZero"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/FunctorCofibers.lean",
+          "decls": [
+            "isZero_of_evalAtVertex",
+            "isCofiberSequence_of_evalAtVertex",
+            "isCofiberSequence_swapFamily",
+            "squareTopEdge_swapFamily",
+            "squareRightEdge_swapFamily",
+            "hasCofiber_functorCategory",
+            "exists_hasSquareMap_functorCategory"
           ]
         },
         {
@@ -7945,6 +8117,20 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/Octahedron.lean",
+          "decls": [
+            "exists_paste",
+            "topEdge_braiding",
+            "bottomEdge_braiding",
+            "leftEdge_braiding",
+            "rightEdge_braiding",
+            "exists_paste_vertical",
+            "isZero_zero_one_of_leftEdge",
+            "isZero_zero_one_of_bottomEdge",
+            "exists_octahedron"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Pointed/SquareHomotopies.lean",
           "decls": [
             "exists_edge_curry",
@@ -8023,6 +8209,42 @@
           "decls": [
             "isQuasicategoryLeftAdjoint_evalAtVertex",
             "isQuasicategoryLeftAdjoint_suspension_loopFunctor"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/TriangleHomotopies.lean",
+          "decls": [
+            "isSuspensionSquare_functionSpaceVertexEquiv_iff",
+            "hasSquareMap_iff_exists_homotopy_represents",
+            "isDistinguishedTriangle_iff_exists_homotopy"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/TriangleRectangles.lean",
+          "decls": [
+            "isIso_of_hasSquareMap",
+            "isSuspensionSquare_outer",
+            "IsCofiberSequence.isBoundaryMap_iff_exists_rectangle",
+            "isDistinguishedTriangle_iff_exists_rectangle"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/TriangleRotation.lean",
+          "decls": [
+            "exists_of_isIso",
+            "RepresentsCofiberSequence.exists_isIso",
+            "of_isIso",
+            "rotate",
+            "exists_representsCofiberSequence_id"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/VerticalTriangles.lean",
+          "decls": [
+            "left_transpose",
+            "right_transpose",
+            "outer_transpose",
+            "exists_isDistinguishedTriangle_of_vertical"
           ]
         },
         {
@@ -8385,6 +8607,31 @@
             "functionSpaceIso_vertex",
             "functionSpaceIso_pre",
             "exists_section_of_opposite"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/ReplaceVertices.lean",
+          "decls": [
+            "vertexSet",
+            "vertexInclusion",
+            "exists_homotopy_of_equivalences"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/RepresentedMorphisms.lean",
+          "decls": [
+            "Represents",
+            "exists_represents",
+            "exists_arrow_represents",
+            "represents_const",
+            "app_zero",
+            "app_one",
+            "unique",
+            "isEquivalenceEdge_iff",
+            "comp_eq",
+            "exists_triangle",
+            "comp_eq_comp",
+            "exists_square"
           ]
         },
         {
@@ -9795,6 +10042,60 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialSet/ConePoint.lean",
+          "decls": [
+            "puncture",
+            "mem_puncture_iff",
+            "IsRightConePoint",
+            "isRightConePoint_simplicialJoinInr",
+            "IsRightConePoint.comp_iso",
+            "toPoint",
+            "toPoint_ext",
+            "eq_const_iff",
+            "ne_one_iff",
+            "ConeVertex",
+            "precomp",
+            "ConeVertex.mixed",
+            "ConeVertex.comp_iso",
+            "coordinate_eq_one_iff",
+            "ConeVertex.existsUnique_iso",
+            "restrict_eq_self",
+            "projection_eq_one_iff",
+            "collapse",
+            "inl'_collapse",
+            "projection_eq_const_one_iff",
+            "exists_eq_comp_concreteJoinInl",
+            "coneVertex_concreteJoinInr",
+            "coneVertex_simplicialJoinInr",
+            "IsRightConePoint.coneVertex",
+            "IsRightConePoint.existsUnique_iso",
+            "IsRightConePoint.hom_ext",
+            "IsRightConePoint.exists_extension",
+            "eq_point_of_notMem_range",
+            "IsRightConePoint.prod",
+            "IsRightConePoint.map_last_eq",
+            "isRightConePoint_id",
+            "simplicialJoinInr_simplicialJoinStdIso",
+            "isRightConePoint_const_one",
+            "app_mem_puncture_iff",
+            "mem_puncture_simplicialJoinInr_iff",
+            "exists_base_mono",
+            "exists_base_iso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialSet/Cube.lean",
+          "decls": [
+            "cube",
+            "cubeVertex",
+            "cubeSuccIso",
+            "cubeVertex_cubeSuccIso_hom",
+            "cubeZeroIso",
+            "isRightConePoint_cubeVertex",
+            "isLeftConePoint_cubeVertex"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/SimplicialSet/DisjointUnion.lean",
           "decls": [
             "mem_of_vertex",
@@ -9845,6 +10146,16 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialSet/JoinSimplices.lean",
+          "decls": [
+            "uniqueMixedSimplices_simplicialJoin",
+            "JoinCases",
+            "joinCases",
+            "exists_vertex_zero_of_notMem_range",
+            "exists_of_simplicialJoin_map_eq"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/SimplicialSet/KanSigmaPi.lean",
           "decls": [
             "sigmaFamily",
@@ -9856,6 +10167,31 @@
             "kanComplex_piFamily",
             "exists_index_of_compatibleFaces",
             "kanComplex_sigmaFamily_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialSet/LeftConePoint.lean",
+          "decls": [
+            "oppositeVertex",
+            "yonedaEquiv_oppositeVertex",
+            "oppositeVertex_comp",
+            "oppositeJoinPointIso",
+            "simplicialJoinInl_oppositeJoinPointIso_inv",
+            "oppositeVertex_simplicialJoinInl",
+            "IsLeftConePoint",
+            "oppositeConeIso",
+            "simplicialJoinInr_oppositeConeIso",
+            "simplicialJoinInl_oppositeConeIso",
+            "IsLeftConePoint.oppositeVertex",
+            "puncture_oppositeVertex",
+            "exists_iso",
+            "isLeftConePoint_of_oppositeVertex",
+            "IsLeftConePoint.existsUnique_iso",
+            "IsLeftConePoint.comp_iso",
+            "lift_oppositeVertex_comp_inv",
+            "IsLeftConePoint.prod",
+            "isLeftConePoint_id",
+            "isLeftConePoint_const_zero"
           ]
         },
         {
@@ -9997,6 +10333,34 @@
             "small_nerve_discrete",
             "IsStable.isCoherentIdempotent",
             "IsStable.isIdempotentComplete_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/ColimitsOfCofiberSequences.lean",
+          "decls": [
+            "isColimitConeAt_sliceLeft_of_isZero",
+            "isColimitConeAt_corner",
+            "isColimitConeAt_middle_iff",
+            "slideMap",
+            "sliceLeft_slideMap",
+            "sliceRight_slideMap",
+            "isCofiberSequence_slideMap",
+            "isColimitConeAt_topEdges_iff",
+            "isColimitConeAt_iff_of_squareTopEdge_eq",
+            "isPullbackSquare_topEdges_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/Cubes.lean",
+          "decls": [
+            "const_one_comp_opIso_inv",
+            "isColimitConeAt_opposite_prod_iff",
+            "ι₀_comp_squareOpposite",
+            "isColimitConeAt_prod_interval_iff",
+            "isColimitConeAt_point_iff",
+            "isColimitConeAt_iff_of_iso",
+            "isColimitConeAt_cube_iff",
+            "isColimitDiagram_cube_iff_isLimitDiagram"
           ]
         },
         {
@@ -10300,6 +10664,15 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/PointwiseSquares.lean",
+          "decls": [
+            "isZero_functor_iff",
+            "isCofiberSequence_functor_iff",
+            "isCofiberSequence_iff_sliceRight_uncurry",
+            "IsStable.exists_family_isCofiberSequence"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/PointwiseSuspension.lean",
           "decls": [
             "isZero_of_forall_evalAtVertex",
@@ -10339,6 +10712,13 @@
             "isFiberSequence_pi_iff",
             "IsStable.pi",
             "isExact_pi_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/Rotation.lean",
+          "decls": [
+            "IsStable.exists_rotation",
+            "IsStable.exists_family_rotation"
           ]
         },
         {
@@ -10450,6 +10830,23 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/SuspensionEquivalence.lean",
+          "decls": [
+            "unfold",
+            "forall_vertex",
+            "hom_ext_square",
+            "const_unfold",
+            "unfold_const",
+            "unfold_one_one",
+            "exists_cone",
+            "isPullbackSquare_of_isCofiberSequence",
+            "exists_isCofiberSequence_squareRightEdge_eq",
+            "IsStable.categoricalEquivalences_suspension",
+            "isStable_of_categoricalEquivalences_suspension",
+            "isStable_iff_categoricalEquivalences_suspension"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/SuspensionLoopClass.lean",
           "decls": [
             "IsStable.hasFiniteProducts_and_nonempty_preadditive",
@@ -10527,6 +10924,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/SuspensionSquares.lean",
+          "decls": [
+            "isColimitConeAt_iff_of_isSuspensionSquare"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/TExactFunctor.lean",
           "decls": [
             "restrictsTo_iff_map_objects",
@@ -10546,6 +10949,15 @@
             "IsSuspensionFamily.nonempty_iso_shift",
             "shift_eq_map",
             "isTStructure_iff_exists_tStructure"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/Triangulated.lean",
+          "decls": [
+            "IsTriangle",
+            "exists_isPushoutSquare",
+            "IsStable.triangulationAxioms",
+            "exists_triangulationAxioms"
           ]
         },
         {
@@ -10660,6 +11072,18 @@
           "decls": [
             "TriangulationAxioms",
             "triangulationAxioms_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Triangulated/ForwardRotation.lean",
+          "decls": [
+            "ForwardAxioms",
+            "exists_eq_comp",
+            "isIso_of_comp_eq",
+            "exists_iso",
+            "of_rotate",
+            "contractible",
+            "triangulationAxioms_of_forward_rotation"
           ]
         },
         {
