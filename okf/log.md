@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted HA 582ad96c ([HA #523](https://github.com/higher-category-formalization/higher-algebra/pull/523), inputs #390 and #403), adding joint right-adjoint detection and the reviewed statement of HA 1.4.4.4. The numbered proof remains open. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/523#issuecomment-8232631430) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5784#issuecomment-8232589020)
+
 - 2026-12-30 - Mounted HA 72a7cd67 ([HA #521](https://github.com/higher-category-formalization/higher-algebra/pull/521), input #517), verifying the pointed operad tensor square in HA 2.3.1.6. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/521#issuecomment-8232380339) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5908#issuecomment-8232345829)
 
 - 2026-12-30 - Mounted HA ef343f54 ([HA #520](https://github.com/higher-category-formalization/higher-algebra/pull/520), inputs #361, #363 and #364), adding the reviewed statement and pointed Yoneda, locality and restriction library for HA 1.4.2.26. The numbered proof remains open. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/520#issuecomment-8232013020) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5739#issuecomment-8231951210)
