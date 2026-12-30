@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1020,
-      "lean_decl_count": 6138,
+      "lean_file_count": 1033,
+      "lean_decl_count": 6218,
       "rzk_files": [],
       "lean_files": [
         {
@@ -296,6 +296,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S01/I009.lean",
+          "decls": [
+            "HABook.truncatedObjects"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S02/S01/I010.lean",
           "decls": [
             "truncationsCommute"
@@ -308,6 +314,12 @@
             "areHomotopic_of_exchange",
             "existsUnique_lift",
             "heart"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S01/I012.lean",
+          "decls": [
+            "HABook.heartAbelian"
           ]
         },
         {
@@ -2652,6 +2664,12 @@
             "Criterion",
             "criterion_of_eq",
             "nonempty_abelian_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Additive/AbelianFullSubcategory.lean",
+          "decls": [
+            "nonempty_abelian_fullSubcategory"
           ]
         },
         {
@@ -8406,6 +8424,33 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/CompositePointedSimplices.lean",
+          "decls": [
+            "IsPointedComposite",
+            "collapse",
+            "prism",
+            "prism_naturality",
+            "hom_ext_triangle",
+            "endpoint_zero_comp_prism",
+            "endpoint_one_comp_prism",
+            "whiskerLeft_endpoint_zero_comp_prism",
+            "whiskerLeft_endpoint_one_comp_prism",
+            "uncurry_const_arrowVertexOfEdge",
+            "arrowFamily",
+            "homEquiv_arrowFamily",
+            "homEquiv_comp_arrowFamily",
+            "homEquiv_arrowFamily_comp",
+            "ι_comp_map",
+            "IsPointedComposite.exists_ptSimplex",
+            "edge_interval_eq",
+            "intervalFamily",
+            "const_intervalFamily",
+            "homEquiv_const",
+            "lift_comp_homEquiv",
+            "IsPointedComposite.homMk_comp"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategories/ConstantArrows.lean",
           "decls": [
             "TwoOp",
@@ -8674,6 +8719,24 @@
             "bijective_natTransComponent_unit_comp",
             "bijective_comp_natTransComponent_counit",
             "bijective_natTransWhiskerRight_comp_counit"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/TruncatedHomotopyGroups.lean",
+          "decls": [
+            "subsingleton_homotopyGroup_of_isHomotopyTruncated",
+            "isHomotopyTruncated_iff_subsingleton",
+            "nonempty_relStruct_iff",
+            "homotopyGroupZeroEquiv",
+            "homotopyGroupZeroEquiv_mk"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/TruncatedKanComplexes.lean",
+          "decls": [
+            "isHomotopyTruncated_of_subsingleton",
+            "isHomotopyTruncated_fullSubcategory_iff",
+            "categoricalEquivalences_nerveAdjunction_unit"
           ]
         },
         {
@@ -10523,6 +10586,39 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/HeartAbelian.lean",
+          "decls": [
+            "right_iff_of_isSuspension",
+            "right_fiber",
+            "left_cofiber",
+            "exists_heart_fiberSequence_right",
+            "exists_heart_fiberSequence_left",
+            "eq_zero_of_left",
+            "eq_zero_of_right",
+            "exists_kernel",
+            "exists_cokernel",
+            "right_cofiber_iff",
+            "left_fiber_iff",
+            "isClosedUnderFiniteProducts",
+            "nonempty_abelian_fullSubcategory",
+            "nonempty_abelian_heart",
+            "mono_iff",
+            "epi_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/HeartExactness.lean",
+          "decls": [
+            "bijective_comp_counit",
+            "bijective_unit_comp",
+            "mapHomotopyCategory_comp",
+            "IsDoubleTruncation.exists_roof",
+            "IsTStructure.exists_lift",
+            "IsTStructure.exists_comp_eq_zero",
+            "IsDoubleTruncation.exact"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/HeartFunctors.lean",
           "decls": [
             "IsDoubleTruncation",
@@ -10552,6 +10648,25 @@
             "areHomotopic",
             "isZero_of_lt",
             "isZero_of_gt"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/HeartNerve.lean",
+          "decls": [
+            "IsTStructure.subsingleton_hom_of_pos",
+            "IsTStructure.isHomotopyTruncated_zero",
+            "IsTStructure.categoricalEquivalences_nerveAdjunction_unit"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/HomExactness.lean",
+          "decls": [
+            "exists_comp_eq_of_factors",
+            "comp_eq_zero",
+            "exists_comp_eq",
+            "exists_eq_comp",
+            "eq_zero_of_comp_homMk_eq_zero",
+            "eq_zero_of_homMk_comp_eq_zero"
           ]
         },
         {
@@ -10786,6 +10901,15 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/ShiftedMappingSpaces.lean",
+          "decls": [
+            "suspensionPowEquiv_symm_comp_of_eq",
+            "suspensionPowEquiv_symm_comp_homMk",
+            "nonempty_iso_functorPow",
+            "IsSuspensionFamily.exists_homotopyGroupEquiv"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/SplitIdempotents.lean",
           "decls": [
             "IsStable.hasComplementsOfSections",
@@ -10958,6 +11082,27 @@
             "exists_isPushoutSquare",
             "IsStable.triangulationAxioms",
             "exists_triangulationAxioms"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/TruncatedMappingSpaces.lean",
+          "decls": [
+            "IsSuspension.exists_isSuspensionSquare",
+            "nonempty_equiv_homotopyGroup_of_eq",
+            "IsSuspensionFamily.nonempty_equiv_homotopyGroup",
+            "IsSuspensionFamily.isHomotopyTruncated"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/TruncatedObjects.lean",
+          "decls": [
+            "IsSuspensionFamily.isHomotopyTruncated_iff",
+            "IsStable.isTruncatedObject_iff_isZero",
+            "isTruncatedObject_fullSubcategory_iff",
+            "IsTruncationPair.exists_isQuasicategoryLeftAdjoint_restrict",
+            "shift_right_iff_isHomotopyTruncated",
+            "isTruncatedObject_iff",
+            "exists_isQuasicategoryLeftAdjoint_truncatedObjects"
           ]
         },
         {
