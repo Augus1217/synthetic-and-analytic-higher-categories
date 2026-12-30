@@ -12,6 +12,7 @@ import ha_chart
 import htt_chart
 import shared_books
 import issue_progress
+from htt_ledger import ASSESSED, OUTSIDE_ASSESSMENT, STATUSES
 from rzk_progress import rzk_evidence
 
 
@@ -177,45 +178,49 @@ def hub_pins():
 
 def disposition(counts):
     total = sum(counts.values())
-    assessed = counts["proved"] + counts["reused"] + counts["refuted"]
+    assessed = sum(counts[status] for status in ASSESSED)
     return f"{assessed:,} / {total:,} ({assessed / total:.1%})", total - assessed
 
 
 def scope_breakdown(rows, decisions):
-    """Count unresolved references once even if several clauses have decisions."""
-    unresolved = {row["ref"] for row in rows
-                  if row["status"] not in {"proved", "reused", "refuted"}}
-    scoped = defaultdict(set)
+    """Count distinct unassessed rows by chapter and individual clauses by decision."""
+    unassessed = {row["ref"] for row in rows if row["status"] not in ASSESSED}
+    scoped = set()
+    kinds = Counter()
     for row in decisions:
-        if row["edition"] == "April 2017" and row["ref"] in unresolved:
-            scoped[row["ref"]].add(row["decision"])
-    chapters = Counter(ref.split(".", 1)[0] for ref in scoped)
-    kinds = Counter(kind for kinds_at_ref in scoped.values() for kind in kinds_at_ref)
-    return chapters, kinds
+        if row["edition"] == "April 2017" and row["ref"] in unassessed:
+            scoped.add(row["ref"])
+            kinds[row["decision"]] += 1
+    return Counter(ref.split(".", 1)[0] for ref in scoped), kinds
 
 
-def scope_summary(total, remaining, scoped, kinds, url):
-    recorded = total - remaining + scoped
+def status_detail(counts, *, include_zero=True):
+    return " · ".join(f"{counts[k]:,} {k}" for k in OUTSIDE_ASSESSMENT if include_zero or counts[k])
+
+
+def scope_summary(counts, scoped, kinds, url):
+    _, remaining = disposition(counts)
+    span = f"all {remaining:,}" if scoped == remaining else f"{scoped:,} of {remaining:,}"
     return (
-        f"**HTT ledger** — {recorded:,} / {total:,} ({recorded / total:.1%}) entries have "
-        f"a proof, reuse, refutation or [scope decision]({url}). "
-        f"The {remaining:,} unresolved entries include {remaining - scoped:,} without a scope decision "
-        f"and {scoped:,} with decisions on specific clauses "
+        f"**HTT rows outside assessment** — {status_detail(counts)}. "
+        f"The [scope register]({url}) lists {sum(kinds.values()):,} clause decisions "
+        f"covering {span} rows outside assessment "
         f"({kinds['excluded']} excluded · {kinds['deferred']} deferred · {kinds['external']} external). "
-        "Decisions can overlap and leave other clauses open. They grant no proof credit."
+        "One row can have multiple decisions or still be blocked on another clause."
     )
 
 
 def chapter_row(key, counts, scoped=0):
     label = f"Chapter {key}" if key.isdigit() else f"Appendix {key}"
     assessed, remaining = disposition(counts)
-    detail = f" ({scoped} with scope decisions, {remaining - scoped} without)" if scoped else ""
+    detail = ""
+    if remaining:
+        detail = f"<br>{status_detail(counts, include_zero=False)} · {scoped} of {remaining} with clause decisions"
     done = counts["proved"] + counts["reused"]
     total = sum(counts.values())
     return (
         f"| {label} | **{done}/{total} ({done / total:.1%}) covered** · {counts['proved']} proved"
-        f" · {counts['reused']} reused<br>{assessed} assessed · {counts['refuted']} refuted"
-        f" · {remaining} unresolved{detail} |"
+        f" · {counts['reused']} reused<br>{assessed} assessed · {counts['refuted']} refuted{detail} |"
     )
 
 
@@ -229,6 +234,8 @@ def book_coverage(pin):
     decisions = csv.DictReader(git_book("show", f"{revision}:{SCOPE}").splitlines(keepends=True))
     chapters = defaultdict(Counter)
     for row in rows:
+        if row["status"] not in STATUSES:
+            raise SystemExit(f"Unknown HTT ledger status at {row['ref']}: {row['status']!r}")
         chapters[row["ref"].split(".", 1)[0]][row["status"]] += 1
     if not chapters:
         raise SystemExit("The HTT source ledger has no entries.")
@@ -268,16 +275,15 @@ def main():
     ha_lines, shared_charts["ha.svg"] = ha_chart.dashboard(pins["higher-algebra"])
     chart = htt_chart.render(
         history, window=window,
-        caption="Each point marks a ledger or scope-decision revision at its commit time.")
+        caption=f"Revisions by commit time · Rows at pin · {status_detail(book_total)}")
     total = sum(book_total.values())
     counts = f"{book_total['proved']:,} proved · {book_total['reused']:,} reused / {total:,} · {book_total['refuted']:,} refuted"
     pin = f"at [`{revision[:7]}`]({ledger_url})"
     page = "okf/generated/progress.md"
-    assessed, remaining = disposition(book_total)
-    assessment = (f"**HTT source statements assessed** — {assessed} · "
-                  f"{book_total['refuted']:,} refuted · {remaining:,} unresolved. "
-                  "Refutations count toward assessment only, never proof coverage.")
-    scope = scope_summary(total, remaining, sum(scoped.values()), kinds,
+    assessed, _ = disposition(book_total)
+    assessment = (f"**HTT source statements assessed** — {assessed}, including "
+                  f"{book_total['refuted']:,} refuted. Only proofs and reuse count toward coverage.")
+    scope = scope_summary(book_total, sum(scoped.values()), kinds,
                           ledger_url.removesuffix(LEDGER) + SCOPE)
     summary = [
         "",
@@ -335,7 +341,7 @@ def main():
         "",
         scope,
         "",
-        "![HTT proof coverage rises from below; refutations and clause-level scope decisions extend down from above](htt.svg)",
+        "![HTT proof coverage rises from below. Refutations and unassessed rows with clause decisions extend down from above.](htt.svg)",
         "",
         f"{book_total['proved']:,} proved · {book_total['reused']:,} reused · {book_total['refuted']:,} refuted · [HTT ledger at `{revision[:7]}`]({ledger_url})",
         "",

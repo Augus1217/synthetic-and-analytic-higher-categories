@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Inventory refuted source items and existing repair evidence (Hub #4981).
 
-Reads committed files only, at the revisions fixed in REVISIONS, from local
-clones. Nothing is fetched from live Issues, so a rerun gives the same bytes.
+Reproduces a historical snapshot from local clones at the revisions fixed in
+REVISIONS. It does not follow the current Hub pin or fetch live Issues.
 Repair evidence that no passage report names is read from the pinned records
 in `source_corrections_evidence.json` and checked against the Book pin.
 
@@ -32,6 +32,7 @@ from collections import Counter, defaultdict
 from itertools import groupby
 from pathlib import Path
 
+from htt_ledger import ASSESSED, STATUSES
 from lean_scan import IDENT as LEAN_NAME, lean_code
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -57,7 +58,7 @@ EVIDENCE_ROLES = ("printed_statement", "refutation", "corrected_statement")
 
 FIELDS = ["ref", "kind", "subsection", "pdf_page", "printed_page",
           "status", "lean_declarations", "notes"]
-STATUSES = ("proved", "reused", "refuted", "planned", "blocked")
+SHARED_STATUSES = ("proved", "reused", "refuted", "planned", "blocked")
 
 # repo: book, shared or None. `ref` matches one numbered item of the ledger.
 SOURCES = [
@@ -127,7 +128,9 @@ class Git:
         return self.run("cat-file", "blob", f"{sha}:{path}").decode("utf-8-sig")
 
     def date(self, sha):
-        return self.run("log", "-1", "--format=%cI", sha).decode().strip()
+        # Git versions differ on whether a zero offset is printed as Z or +00:00.
+        stamp = self.run("log", "-1", "--format=%cI", sha).decode().strip()
+        return stamp.removesuffix("+00:00") + "Z" if stamp.endswith("+00:00") else stamp
 
     def tree(self, sha, *paths):
         out = {}
@@ -147,14 +150,14 @@ class Git:
             pos = end + 2 + size
 
 
-def read_ledger(text):
+def read_ledger(text, *, statuses=STATUSES):
     reader = csv.reader(io.StringIO(text, newline=""), strict=True)
     if next(reader, None) != FIELDS:
         raise ValueError("Unexpected ledger columns")
     rows, line = {}, reader.line_num + 1
     for values in reader:
         row = dict(zip(FIELDS, values, strict=True))
-        if row["ref"] in rows or row["status"] not in STATUSES:
+        if row["ref"] in rows or row["status"] not in statuses:
             raise ValueError(f"Invalid or duplicate ledger entry at line {line}")
         rows[row["ref"]] = dict(row, line=line)
         line = reader.line_num + 1
@@ -433,7 +436,8 @@ def build(book, shared, profile, evidence_text=None):
     for source in SOURCES:
         git = gits[source["repo"]]
         sha = rev["book_pin"] if source["repo"] == "book" else rev["shared"]
-        rows = pin if source["id"] == "htt" else read_ledger(git.text(sha, source["ledger"]))
+        rows = pin if source["id"] == "htt" else read_ledger(
+            git.text(sha, source["ledger"]), statuses=SHARED_STATUSES)
         guide = read_guide(profile.text(rev["profile"], source["guide"]), source["guide"], rev["profile"])
         items = htt_items if source["id"] == "htt" else {}
         for report in guide:
@@ -608,9 +612,10 @@ def markdown(data):
     for h in data["htt_ledger_history"]:
         c = h["counts"]
         gone = ", ".join(f"{r} ({s})" for r, s in h.get("refuted_removed", {}).items()) or "—"
+        counts = " · ".join(f"{c.get(status, 0)} {status}" for status in STATUSES
+                            if status in ASSESSED or status == "planned" or c.get(status))
         out += [f"**{names[h['revision']]}** · `{h['sha'][:8]}`", "",
-                f"- {c.get('proved', 0)} proved · {c.get('reused', 0)} reused · {c.get('refuted', 0)} refuted"
-                f" · {c.get('planned', 0) + c.get('blocked', 0)} planned",
+                f"- {counts}",
                 f"- Newly refuted · {', '.join(h.get('refuted_added', [])) or '—'}",
                 f"- No longer refuted · {gone}", ""]
     anchor = summary["htt_refuted_survey_anchor"]
@@ -738,7 +743,8 @@ def main():
                  if not p.is_file() or p.read_text(encoding="utf-8") != text]
         if stale:
             sys.exit("Stale: " + ", ".join(stale))
-        print("Source correction inventory is current.")
+        pin = data["revisions"]["book_pin"]
+        print(f"Source correction inventory matches the snapshot at Book {pin['sha'][:8]} ({pin['committed']}).")
         return
     for path, text in outputs.items():
         path.write_text(text, encoding="utf-8")

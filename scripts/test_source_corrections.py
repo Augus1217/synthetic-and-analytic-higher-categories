@@ -1,3 +1,4 @@
+from collections import Counter
 import json
 import unittest
 
@@ -34,6 +35,23 @@ class Passages(unittest.TestCase):
 
 
 class Markdown(unittest.TestCase):
+    def test_htt_history_separates_row_dispositions(self):
+        statuses = ("proved", "reused", "refuted", "blocked", "blocked", "excluded", "deferred", "external")
+        header = ",".join(sc.FIELDS) + "\n"
+        ledger = header + "".join(f"1.1.1.{i},Lemma,1.1.1,1,1,{status},,Note\n"
+                                  for i, status in enumerate(statuses, 1))
+        data = json.loads(sc.OUT_JSON.read_text(encoding="utf-8"))
+        for planned in (0, 1):
+            rows = sc.read_ledger(ledger + "1.1.1.9,Lemma,1.1.1,1,1,planned,,Note\n" * planned)
+            counts = Counter(row["status"] for row in rows.values())
+            data["htt_ledger_history"][-1].update(rows=len(rows), counts=dict(counts))
+            self.assertIn("- 1 proved · 1 reused · 1 refuted · 1 excluded · 1 deferred · 1 external"
+                          f" · 2 blocked · {planned} planned\n", sc.markdown(data))
+        with self.assertRaises(ValueError):
+            sc.read_ledger(ledger.replace("external", "unknown"))
+        with self.assertRaises(ValueError):
+            sc.read_ledger(ledger, statuses=sc.SHARED_STATUSES)
+
     def test_chapters_keep_ledger_order_and_separate_appendices(self):
         rows = [{"ref": ref} for ref in ("3.1.1", "3.1.2", "10.1.1", "A.1.1")]
         self.assertEqual(list(sc.chapters("riehl-verity", rows)), [

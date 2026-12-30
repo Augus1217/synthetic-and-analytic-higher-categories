@@ -3,6 +3,8 @@ import csv
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 
+from htt_ledger import ASSESSED
+
 JST = timezone(timedelta(hours=9))
 
 
@@ -37,9 +39,11 @@ def revision_counts(git, revision, ledger, *, with_refutations=False, scope_deci
                     row["ref"] for row in csv.DictReader(scope_data.splitlines(True))
                     if row["edition"] == "April 2017"
                 }
-            unresolved = {row["ref"] for row in ledger_rows
-                          if row["status"] not in {"proved", "reused", "refuted"}}
-            point = (*point, len(current_scoped & unresolved))
+            # The scope register can cover several clauses of a single row,
+            # including rows whose other clauses are still blocked.
+            unassessed = {row["ref"] for row in ledger_rows
+                          if row["status"] not in ASSESSED}
+            point = (*point, len(current_scoped & unassessed))
         rows.append(point)
     if not rows:
         raise SystemExit(f"No history found for {ledger}")
@@ -122,15 +126,16 @@ def render(rows, *, window=None, title="Higher Topos Theory in Lean", ceiling=1,
                 scoped_svg.append(f'<polyline points="{" ".join(bot)}" stroke="{neutral}" '
                                   'stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>')
             svg += [
-                '<desc>Coverage rises from zero. Refutations and clause-level scope decisions extend '
-                'down from 100% without granting proof credit. The remaining gap has no scope decision yet.</desc>',
+                '<desc>Coverage rises from zero. Refutations and unassessed rows with clause decisions '
+                'extend down from 100% without granting proof credit. Each row counts once, even when '
+                'another clause remains blocked. The gap shows other unassessed rows.</desc>',
                 f'<polygon points="{area}" fill="#ffdab7"/>',
                 f'<polyline points="{" ".join(edge)}" stroke="{orange}" stroke-width="2" fill="none"/>',
                 *scoped_svg,
                 f'<text x="32" y="99" fill="{orange}" font-weight="bold">↓ Refuted {latest[4]/latest[3]:.1%}</text>',
                 f'<path d="M168 94 h22" stroke="{neutral}" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>',
-                f'<text x="196" y="99" fill="{neutral}">Scope decision (clause-level) {latest[5]/latest[3]:.1%}</text>',
-                f'<text x="500" y="99">No decision {(latest[3]-latest[2]-latest[4]-latest[5])/latest[3]:.1%}</text>',
+                f'<text x="196" y="99" fill="{neutral}">Unassessed with clause decisions {latest[5]/latest[3]:.1%}</text>',
+                f'<text x="518" y="99">Unassessed without clause decisions {(latest[3]-latest[2]-latest[4]-latest[5])/latest[3]:.1%}</text>',
             ]
         else:
             svg += [
