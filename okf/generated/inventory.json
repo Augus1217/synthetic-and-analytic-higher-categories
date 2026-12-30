@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 953,
-      "lean_decl_count": 5525,
+      "lean_file_count": 961,
+      "lean_decl_count": 5611,
       "rzk_files": [],
       "lean_files": [
         {
@@ -263,6 +263,21 @@
           "path": "external/higher-algebra/HABook/Ch01/S02/S01/I008.lean",
           "decls": [
             "truncationPreserves"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S01/I010.lean",
+          "decls": [
+            "truncationsCommute"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S01/I011.lean",
+          "decls": [
+            "isDoubleTruncation_iff",
+            "areHomotopic_of_exchange",
+            "existsUnique_lift",
+            "heart"
           ]
         },
         {
@@ -2533,6 +2548,12 @@
           "path": "external/higher-algebra/HASpec/Ch02/S02/S05/I001.lean",
           "decls": [
             "lexicographicSmashFunctor"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S01/I001.lean",
+          "decls": [
+            "unitalInfinityOperad"
           ]
         },
         {
@@ -4817,6 +4838,23 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/LoopComparison.lean",
+          "decls": [
+            "hasFiber_of_admitsPullbacks",
+            "Q",
+            "loopTests",
+            "loopFamily",
+            "evaluated",
+            "evaluated_vertex",
+            "evaluated_corner",
+            "comparison",
+            "restrictMap",
+            "restrictSuspension",
+            "preSuspension_postLoop",
+            "exists_equivalence_preSuspension"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Excision/PointedTarget.lean",
           "decls": [
             "isLimitDiagram_of_pointedObjectsTarget",
@@ -4992,6 +5030,19 @@
             "allInputs_projection",
             "nerveMap_allInputs_projection",
             "sectionEquations"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FinitePointed/ChosenSubsetFiber.lean",
+          "decls": [
+            "fiberInclusion",
+            "inputs",
+            "mk_inputs",
+            "subset_of_vertical",
+            "liftDiagram",
+            "isPullback_nerveMap_fiberInclusion",
+            "fiberIso",
+            "fiberIso_hom_ι"
           ]
         },
         {
@@ -8158,6 +8209,26 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/TransformationComponents.lean",
+          "decls": [
+            "map_evalAtVertex_obj",
+            "natTransComponent",
+            "natTransComponent_natTransHom",
+            "natTransComponent_id",
+            "natTransComponent_comp",
+            "natTransComponent_whiskerRight",
+            "natTransComponent_whiskerRight_eq",
+            "natTransComponent_whiskerLeft",
+            "natTransComponent_naturality",
+            "isIso_iff_isIso_natTransComponent",
+            "natTransComponent_unit_naturality",
+            "exists_adjunction_natTransComponent",
+            "bijective_natTransComponent_unit_comp",
+            "bijective_comp_natTransComponent_counit",
+            "bijective_natTransWhiskerRight_comp_counit"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/ArrowAdjunctionUnit.lean",
           "decls": [
             "yonedaEquiv_symm_opEdge",
@@ -9807,6 +9878,38 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/HeartFunctors.lean",
+          "decls": [
+            "IsDoubleTruncation",
+            "IsHomotopyObjectFunctor",
+            "prop_app",
+            "nonempty_iso_app",
+            "areHomotopic_of_iso",
+            "areHomotopic_ι_comp_rightAdjoint",
+            "range_rightAdjoint_comp_leftAdjoint_le",
+            "range_leftAdjoint_comp_rightAdjoint_le",
+            "areHomotopic_exchange",
+            "exists_isDoubleTruncation",
+            "isZero_of_mem",
+            "areHomotopic",
+            "areHomotopic_of_exchange",
+            "areHomotopic_ι_comp",
+            "isZero_of_left",
+            "isZero_of_right",
+            "isSuspension_of_isSuspensionSquare",
+            "isSuspension_of_isSuspensionSection",
+            "isSuspension_of_isLoopSection",
+            "IsStable.shift_shiftFunctor_app",
+            "shift_left_antitone",
+            "isTruncationPair_left",
+            "isTruncationPair_right",
+            "exists_isHomotopyObjectFunctor",
+            "areHomotopic",
+            "isZero_of_lt",
+            "isZero_of_gt"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/HomotopyPullback.lean",
           "decls": [
             "isInitial_iff",
@@ -10047,6 +10150,29 @@
             "IsSuspensionFamily.nonempty_iso_shift",
             "shift_eq_map",
             "isTStructure_iff_exists_tStructure"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/TruncationExchange.lean",
+          "decls": [
+            "HasFiberSequence.exists_of_isPullbackSquare_right",
+            "HasFiberSequence.exists_of_isPullbackSquare_left",
+            "isIso_of_bijective_comp",
+            "exists_iso_of_bijective_comp",
+            "exists_iso_of_comp_bijective",
+            "isIso_of_eqToHom_comp",
+            "left_of_hasFiberSequence",
+            "left_of_bijective_comp",
+            "right_of_bijective_comp",
+            "bijective_comp_of_square",
+            "bijective_unit_comp",
+            "bijective_comp_counit",
+            "left_app_leftAdjoint",
+            "right_app_rightAdjoint",
+            "existsUnique_restrict_leftAdjoint",
+            "isFullyFaithful_of_comp_ι",
+            "exists_restrict_rightAdjoint",
+            "exists_exchangeIso"
           ]
         },
         {
