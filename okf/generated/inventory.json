@@ -14,7 +14,7 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1364,
+      "lean_file_count": 1365,
       "lean_decl_count": 8647,
       "rzk_files": [],
       "lean_files": [
@@ -1529,6 +1529,10 @@
           "decls": [
             "unitalOperadExamples"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S01/I004.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HABook/Ch02/S03/S01/I005.lean",
