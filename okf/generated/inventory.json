@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1385,
-      "lean_decl_count": 8784,
+      "lean_file_count": 1388,
+      "lean_decl_count": 8803,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2539,6 +2539,10 @@
         },
         {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I020.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I021.lean",
           "decls": []
         },
         {
@@ -5956,6 +5960,35 @@
             "reducedExcisiveFunctorCategoryIso",
             "reducedExcisiveFunctorCategoryIso_hom_ι",
             "reducedExcisiveFunctorCategoryIso_hom_evalAtVertex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/Interchange.lean",
+          "decls": [
+            "isLimitDiagram_iff_comp_reducedExcisiveFunctors_ι",
+            "isReduced_iff_comp_reducedExcisiveFunctors_ι",
+            "isExcisive_iff_comp_reducedExcisiveFunctors_ι",
+            "preimage_reducedExcisiveFunctors",
+            "ambient",
+            "exists_transpose",
+            "reducedExcisiveSwapIso",
+            "reducedExcisiveSwapIso_hom_ι",
+            "reducedExcisiveSwapIso_hom_evalAtVertex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/IntrinsicLoops.lean",
+          "decls": [
+            "zeroCorner",
+            "cornerMap",
+            "ambientSquares",
+            "ambient_corner",
+            "liftSquares",
+            "ambient_eval",
+            "intrinsicCorners",
+            "loopAt",
+            "preSuspension_comp_loopFunctor",
+            "loopEquivalence_reducedExcisiveFunctors"
           ]
         },
         {
