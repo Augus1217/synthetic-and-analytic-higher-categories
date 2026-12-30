@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1227,
-      "lean_decl_count": 7700,
+      "lean_file_count": 1235,
+      "lean_decl_count": 7707,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2869,9 +2869,39 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S01/I004.lean",
+          "decls": [
+            "pointedIffUnitalOperad"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch02/S03/S01/I005.lean",
           "decls": [
             "finalObjectsOfOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S01/I006.lean",
+          "decls": [
+            "pointedOperadTensorSquare"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S01/I007.lean",
+          "decls": [
+            "pointedOperadTensorUnit"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S01/I008.lean",
+          "decls": [
+            "unitalOperadLocalization"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S01/I009.lean",
+          "decls": [
+            "unitalOperadEssentialImage"
           ]
         },
         {
@@ -7878,6 +7908,10 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Localization/SplitUnit.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/AbsoluteEquivalences.lean",
           "decls": [
             "vertex",
@@ -9073,6 +9107,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/InitialObjects.lean",
+          "decls": [
+            "isWeaklyContractible_pi"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/MarkedElements.lean",
           "decls": [
             "Marked",
@@ -9877,6 +9917,12 @@
             "IsFiberSequence.nonempty_iso",
             "avoidZero",
             "exists_square_of_isZero"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/FinalCylinder.lean",
+          "decls": [
+            "initial_of_section"
           ]
         },
         {
