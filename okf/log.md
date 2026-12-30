@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted [HA #510](https://github.com/higher-category-formalization/higher-algebra/pull/510) at `36677694` with five reviewed tensor-product statements (2.2.5.3–7) and their three diagram comparisons. [Exact integration verification](https://github.com/higher-category-formalization/higher-algebra/pull/510#issuecomment-8229906759).
+
 - 2026-12-30 - Mounted [HA #509](https://github.com/higher-category-formalization/higher-algebra/pull/509) at `8e6577a9` with the verified criterion for left completeness of a t-structure (1.2.1.19). [Exact integration verification](https://github.com/higher-category-formalization/higher-algebra/pull/509#issuecomment-8229578249).
 
 - 2026-12-30 - Mounted [HA #507](https://github.com/higher-category-formalization/higher-algebra/pull/507) at `c2a2a555` with the verified convergence of the spectral sequence of a connective simplicial object (1.2.4.5). [Exact integration verification](https://github.com/higher-category-formalization/higher-algebra/pull/507#issuecomment-8229344459).
