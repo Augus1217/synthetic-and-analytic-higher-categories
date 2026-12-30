@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1375,
-      "lean_decl_count": 8730,
+      "lean_file_count": 1381,
+      "lean_decl_count": 8758,
       "rzk_files": [],
       "lean_files": [
         {
@@ -8223,6 +8223,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/PullbackColimits.lean",
+          "decls": [
+            "colimitDiagrams_homotopyPullback"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Limits/PushoutCoproduct.lean",
           "decls": [
             "isSquareWithSides_oppositeSquare",
@@ -8472,6 +8478,37 @@
             "app_vertex",
             "existsUnique_square_of_compStruct",
             "exists_compStruct_of_square"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/TowerColimits.lean",
+          "decls": [
+            "pairColimit",
+            "J",
+            "endpoints",
+            "level",
+            "productColimit",
+            "diagShiftColimit"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/TowerProjection.lean",
+          "decls": [
+            "J",
+            "start",
+            "finish",
+            "step",
+            "step_fibration",
+            "step_trivial",
+            "tr",
+            "coord",
+            "extend",
+            "path_ext",
+            "paths",
+            "compatible",
+            "points",
+            "comparisons",
+            "lift_head"
           ]
         },
         {
@@ -11303,6 +11340,10 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/PointedObjects/ConnectedColimits.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/PointedObjects/Free.lean",
           "decls": [
             "pair_pullback",
@@ -11312,6 +11353,22 @@
             "exists_leftAdjoint_pointedObjectsTarget_iff",
             "exists_leftAdjoint_pointedObjectsTarget",
             "nonempty_iso_leftAdjoint_coproductPointing"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/PointedObjects/GroupColimits.lean",
+          "decls": [
+            "stableUnderColimitsOfShape_groupObjectProperty"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/PointedObjects/SiftedLoops.lean",
+          "decls": [
+            "colimit_arrow",
+            "cech_target",
+            "colimit_connected",
+            "loopSectionPullback",
+            "loopComparison"
           ]
         },
         {
