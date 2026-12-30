@@ -18,7 +18,7 @@ The tracks follow the mathematical dependencies across repositories. Keep each b
 
 ## Mathematical Tracks
 
-Use the [current queues](../generated/progress.md#work-queues) for assignments and the [Book ledger](../generated/progress.md#higher-topos-theory-in-lean) for source coverage. A checked result in one model still needs a comparison before it can be used in another.
+Use the [current queues](../generated/progress.md#work-queues) for assignments. The [HTT progress report](../generated/progress.md#higher-topos-theory-in-lean) shows ledger resolution and Lean proof coverage. A checked result in one model still needs a comparison before it can be used in another.
 
 **00** · **[Foundations & Models of (∞,1)-Categories](00-foundations-and-models.md)**
 

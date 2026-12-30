@@ -1,12 +1,12 @@
 ---
 type: progress-dashboard
 title: Formalization Progress
-description: Active priorities, book coverage, project queues, proof advice and Rzk verification evidence.
+description: Active priorities, book ledger resolution, Lean proof coverage, project queues and verification evidence.
 ---
 
 # Formalization Progress
 
-[Active priorities](#active-priorities) · [Paused tracks](#paused-tracks) · [Paper tracks](#paper-level-research-tracks) · [HTT ledger](#higher-topos-theory-in-lean) · [Work queues](#work-queues) · [Research notes](#informal-mathematical-research) · [Rzk evidence](#rzk-verification-evidence) · [Book roadmaps](#book-and-source-roadmaps)
+[Active priorities](#active-priorities) · [Paused tracks](#paused-tracks) · [Paper tracks](#paper-level-research-tracks) · [HTT progress](#higher-topos-theory-in-lean) · [Work queues](#work-queues) · [Research notes](#informal-mathematical-research) · [Rzk evidence](#rzk-verification-evidence) · [Book roadmaps](#book-and-source-roadmaps)
 
 ## Active priorities
 
@@ -19,7 +19,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 
 **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580))
 
-- **Evidence** — Book ledger, 1,560 proved · 60 reused / 1,730 · 66 refuted at [`915c8ef`](https://github.com/higher-category-formalization/higher-topos-theory/blob/915c8eff3d27dc7584b1dd732fe93bba6cb40ec3/docs/ledger.csv)
+- **Evidence** — Book ledger, 1,686 / 1,730 resolved · 1,620 covered in Lean at [`915c8ef`](https://github.com/higher-category-formalization/higher-topos-theory/blob/915c8eff3d27dc7584b1dd732fe93bba6cb40ec3/docs/ledger.csv)
 - **Next steps** — Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](https://github.com/higher-category-formalization/lean-formalizations/tree/781354f0849cb8260f88e362ec6ca51b3defd7f0)
 
 **[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29))
@@ -61,33 +61,42 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 ## Higher Topos Theory in Lean
 
-**HTT ledger resolution** — **97.5%** · 1,686 / 1,730 items resolved
+**HTT ledger resolution** `███████████████████▍` **97.5%** · 1,686 / 1,730 items resolved
 
-**Proof coverage** `██████████████████▋░` **93.6%** (1,620 / 1,730)
+**Lean proof coverage** — **93.6%** (1,620 / 1,730)
 
-![HTT ledger resolution over time with refutations and whole-item exclusions below proofs and reuse](htt.svg)
+![HTT ledger resolution over time with separate bands for Lean proof coverage and other resolved items](htt.svg)
 
-**HTT ledger outcomes** — 66 refuted · 0 whole-item exclusions · 44 open. Resolution counts proofs, reuse, refutations and approved whole-item exclusions.
+**HTT items still open** — 44
 
-The [scope register](https://github.com/higher-category-formalization/higher-topos-theory/blob/915c8eff3d27dc7584b1dd732fe93bba6cb40ec3/docs/scope-decisions.csv) has clause decisions for all 44 open items (29 clause exclusions · 11 deferrals · 4 external inputs). Each decision applies to its specified clause.
-
-1,560 proved · 60 reused · [HTT ledger at `915c8ef`](https://github.com/higher-category-formalization/higher-topos-theory/blob/915c8eff3d27dc7584b1dd732fe93bba6cb40ec3/docs/ledger.csv)
+1,560 proved · 60 reused · 66 refuted · [HTT ledger at `915c8ef`](https://github.com/higher-category-formalization/higher-topos-theory/blob/915c8eff3d27dc7584b1dd732fe93bba6cb40ec3/docs/ledger.csv)
 
 <details>
-<summary>Coverage and resolution by chapter and appendix</summary>
+<summary>How ledger resolution is counted</summary>
+
+Each item counts once when it is proved, reused, refuted or approved as out of scope. An exclusion must apply to the entire item. Lean proof coverage counts proofs and reuse.
+
+The [scope register](https://github.com/higher-category-formalization/higher-topos-theory/blob/915c8eff3d27dc7584b1dd732fe93bba6cb40ec3/docs/scope-decisions.csv) lists 44 clause decisions for all 44 open items (29 clause exclusions · 11 deferrals · 4 external inputs). Each decision applies to its specified clause.
+
+</details>
+
+<a id="htt-by-chapter"></a>
+
+<details>
+<summary>HTT progress by chapter and appendix</summary>
 
 Refuted items have a counterexample to at least one printed claim. Track work on corrected statements or remaining clauses in the corresponding Issues.
 
-| Scope | Coverage and resolution |
+| Scope | Progress |
 | --- | --- |
-| Chapter 1 | **99/110 (90.0%) covered** · 86 proved · 13 reused<br>101/110 (91.8%) resolved · 2 refuted · 9 open (9 with clause decisions) |
-| Chapter 2 | **172/177 (97.2%) covered** · 152 proved · 20 reused<br>174/177 (98.3%) resolved · 2 refuted · 3 open (3 with clause decisions) |
-| Chapter 3 | **125/128 (97.7%) covered** · 125 proved · 0 reused<br>128/128 (100%) resolved · 3 refuted · 0 open |
-| Chapter 4 | **153/162 (94.4%) covered** · 143 proved · 10 reused<br>158/162 (97.5%) resolved · 5 refuted · 4 open (4 with clause decisions) |
-| Chapter 5 | **406/427 (95.1%) covered** · 396 proved · 10 reused<br>422/427 (98.8%) resolved · 16 refuted · 5 open (5 with clause decisions) |
-| Chapter 6 | **284/297 (95.6%) covered** · 284 proved · 0 reused<br>290/297 (97.6%) resolved · 6 refuted · 7 open (7 with clause decisions) |
-| Chapter 7 | **176/203 (86.7%) covered** · 176 proved · 0 reused<br>187/203 (92.1%) resolved · 11 refuted · 16 open (16 with clause decisions) |
-| Appendix A | **205/226 (90.7%) covered** · 198 proved · 7 reused<br>226/226 (100%) resolved · 21 refuted · 0 open |
+| Chapter 1 | **91.8% resolved** · 101 / 110<br>**90.0% Lean proof coverage** · 99 / 110 |
+| Chapter 2 | **98.3% resolved** · 174 / 177<br>**97.2% Lean proof coverage** · 172 / 177 |
+| Chapter 3 | **100% resolved** · 128 / 128<br>**97.7% Lean proof coverage** · 125 / 128 |
+| Chapter 4 | **97.5% resolved** · 158 / 162<br>**94.4% Lean proof coverage** · 153 / 162 |
+| Chapter 5 | **98.8% resolved** · 422 / 427<br>**95.1% Lean proof coverage** · 406 / 427 |
+| Chapter 6 | **97.6% resolved** · 290 / 297<br>**95.6% Lean proof coverage** · 284 / 297 |
+| Chapter 7 | **92.1% resolved** · 187 / 203<br>**86.7% Lean proof coverage** · 176 / 203 |
+| Appendix A | **100% resolved** · 226 / 226<br>**90.7% Lean proof coverage** · 205 / 226 |
 
 </details>
 
