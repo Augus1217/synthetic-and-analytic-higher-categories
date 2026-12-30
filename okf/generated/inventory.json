@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1245,
-      "lean_decl_count": 7758,
+      "lean_file_count": 1249,
+      "lean_decl_count": 7796,
       "rzk_files": [],
       "lean_files": [
         {
@@ -332,6 +332,12 @@
           "path": "external/higher-algebra/HABook/Ch01/S02/S01/I015.lean",
           "decls": [
             "closedUnderExtensions"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S01/I016.lean",
+          "decls": [
+            "tLocalizations"
           ]
         },
         {
@@ -7913,6 +7919,17 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Localization/InvertedEdges.lean",
+          "decls": [
+            "IsQuasisaturated.mem_of_comp_eq",
+            "isQuasisaturated_arrowsInvertedBy",
+            "invertedEdges",
+            "invertedEdges_eq_arrowsInvertedBy",
+            "isQuasisaturated_invertedEdges",
+            "tfae_essentialImageProperty"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Localization/InvertingEdges.lean",
           "decls": []
         },
@@ -12894,6 +12911,15 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/GeneratedOrthogonality.lean",
+          "decls": [
+            "rightOrthogonal_limits",
+            "leftOrthogonal",
+            "closedExtensions",
+            "closedColimits"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/HeartAbelian.lean",
           "decls": [
             "right_iff_of_isSuspension",
@@ -13520,6 +13546,38 @@
             "isSuspension_of_isSuspensionSquare",
             "stableUnderColimitsOfShape_shift",
             "IsTStructure.hasColimitsOfShape_fullSubcategory_shift"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/TStructureLocalization.lean",
+          "decls": [
+            "kernelProperty",
+            "isStableUnderFiniteLimits_of_subsingleton_hom",
+            "essentialImageProperty_app",
+            "bijective_comp",
+            "kernelProperty_iff",
+            "kernelProperty_of_isZero",
+            "isClosedUnderIsomorphisms_kernelProperty",
+            "mem_invertedEdges_iff",
+            "exists_edges_of_hasFiberSequence",
+            "isLocalizationEndofunctor",
+            "isQuasisaturated",
+            "app_mem_invertedEdges",
+            "kernelProperty_of_hasFiberSequence",
+            "mem_of_isZero_right",
+            "kernelProperty_of_isSuspension",
+            "isClosedUnderIsomorphisms_essentialImageProperty",
+            "isTruncationPair",
+            "isTStructure_of_isTruncationPair",
+            "exists_hasFiberSequence_of_extensions",
+            "extensions_iff",
+            "injective_map_comp_iff",
+            "injective_loop_iff",
+            "kernelEdges",
+            "mem_invertedEdges_iff_mem_kernelEdges",
+            "invertedEdges_subset",
+            "extensions_of_generates",
+            "tfae_isTStructure_kernelProperty"
           ]
         },
         {
