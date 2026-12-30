@@ -11,6 +11,8 @@ updated: "2026-12-30"
 
 [Earlier entries](#archive) · [Formalization progress](generated/progress.md) · [OKF index](index.md)
 
+- 2026-12-30 - Mounted [Core #290](https://github.com/higher-category-formalization/rzk-lean-core/pull/290) at cabcb2e3. In the selected ordinal Reedy displays, ordinary based transport is joined to the far endpoint of a lift of the specified cylinder by a vertical path over the actual endpoint that is constant on the reflexive locus. [Verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5757#issuecomment-8211709058).
+
 - 2026-12-30 - Mounted [Shared Lean #1115](https://github.com/higher-category-formalization/lean-formalizations/pull/1115) at 70b33152. RV 1.4.8 proves a categorical equivalence of the actual functor spaces induced by equivalences in both variables. [Independent verification](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4637#issuecomment-8211439783).
 
 - 2026-12-30 - Mounted [Core #288](https://github.com/higher-category-formalization/rzk-lean-core/pull/288) at 0b675077. Under the specified relative Reedy lifting hypothesis, the chosen dependent lift and its vertical contraction commute with restriction of the base context. [Verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5745#issuecomment-8211434695).
