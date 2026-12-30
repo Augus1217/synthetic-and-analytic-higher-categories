@@ -205,7 +205,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Dec 31, 2026, 05:34 JST*
+*Updated Dec 31, 2026, 06:32 JST*
 
 **Higher Algebra / stable foundations and spectral sequences**
 
@@ -221,13 +221,13 @@ The derived t-structure and right t-exact connective restriction were mounted fo
 
 **Higher Algebra / ∞-operads and tensor products**
 
-Operadic slices, Quillen equivalences, fibrant replacements, finality and inert monoid cones advanced. The pointedness criterion (2.3.1.4), [pointed operad tensor square](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5925) (2.3.1.6), bifunctor comparison (2.2.5.3), and [tensor-product characterization and existence](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5931) (2.2.5.5–6) are mounted as verified proofs. Joined-prism and marked-smash library results are mounted with their explicit hypotheses; the full monoidal model result remains open.
+Operadic slices, Quillen equivalences, fibrant replacements, finality and inert monoid cones advanced. The pointedness criterion (2.3.1.4), pointed operad tensor square (2.3.1.6), bifunctor comparison (2.2.5.3), [tensor-product characterization and existence](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5931) (2.2.5.5–6), and [the core criterion and corrected arity-one unit comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5939) (2.2.5.4 and 2.3.1.7) are mounted as verified proofs. Joined-prism and marked-smash library results are mounted with their explicit hypotheses; the full monoidal model result remains open.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
 **Higher Algebra / finite spaces, excision and spectra**
 
-Finite spaces, compact-generation prerequisites and the full Warning 1.4.2.7 statement were mounted (its Wall proof remains deferred). [Excision and pullback comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5879) covers 1.4.2.4 and 1.4.2.12. The spectrum batch proves 1.4.2.18; 1.4.2.20 remains statement-only. Pointed presheaves (1.4.2.26), spectrum presentability (1.4.4.4) and [stability by evaluation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5932) (1.4.2.21) have reviewed statements and supporting library results. The sifted loop tower library advances 1.4.3.9 under connectedness and level-identification premises; the numbered proofs remain open.
+Finite spaces, compact-generation prerequisites and the full Warning 1.4.2.7 statement were mounted (its Wall proof remains deferred). The loop and suspension criteria (1.4.2.11), stability of reduced excisive functors (1.4.2.16), [shifted spectrum evaluation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5944) (1.4.2.20) and [all eight pointed-presheaf properties](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5936) (1.4.2.26) are verified proofs. Tower limits and the one-generator compact-generation library are mounted; the numbered 1.4.4.2 proof remains open. Spectrum presentability (1.4.4.4), stability by evaluation (1.4.2.21) and sifted tower colimits (1.4.3.9) retain outstanding proof obligations.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
@@ -251,7 +251,7 @@ The étale colimit chain, specified-band gerbe section criterion and Wall finite
 
 **Shared Lean / Riehl–Verity**
 
-[Cosmological preservation 1.3.2](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5843), [functor-space equivalences 1.4.8](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5847), Brown C.1.6/C.1.8/C.1.9 and fibrant slices were mounted. 260/1,097 covered; optional-library drafts for inverse degrees, adjoints, unit embeddings, currying and Cat enrichment were refreshed.
+[Cosmological preservation 1.3.2](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5843), [functor-space equivalences 1.4.8](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5847), Brown C.1.6/C.1.8/C.1.9 and fibrant slices were mounted. 260/1,097 covered; related optional-library and source-comparison drafts were refreshed.
 
 **Contributors** — [Keima](https://github.com/Yonoha)
 
