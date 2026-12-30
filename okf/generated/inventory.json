@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1321,
-      "lean_decl_count": 8404,
+      "lean_file_count": 1329,
+      "lean_decl_count": 8433,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2922,6 +2922,36 @@
           "path": "external/higher-algebra/HASpec/Ch02/S02/S05/I002.lean",
           "decls": [
             "strictSmashSimplicialMonoid"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S05/I003.lean",
+          "decls": [
+            "operadBifunctorsAndTensorProduct"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S05/I004.lean",
+          "decls": [
+            "operadTensorProductCoreCriterion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S05/I005.lean",
+          "decls": [
+            "preoperadSmashAndTensorProduct"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S05/I006.lean",
+          "decls": [
+            "existsOperadTensorProduct"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S05/I007.lean",
+          "decls": [
+            "preoperadMonoidalModelCategory"
           ]
         },
         {
@@ -9659,6 +9689,21 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/FiberwiseInertEdges.lean",
+          "decls": [
+            "lifts_flatExpMap",
+            "inertBase",
+            "lifts_iff",
+            "lifts_diagrams",
+            "diagram_criterion",
+            "HasInertLifts.innerFibration_proj",
+            "HasInertLifts.fiberwiseDiagrams",
+            "isInertEdge_fiberwiseDiagrams_iff",
+            "inertMaps_fiberwiseDiagrams_iff",
+            "exists_iso_inertMaps_fiberwiseDiagrams"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/FinalObjects.lean",
           "decls": []
         },
@@ -12146,6 +12191,16 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/MapsOverRestrictionTests.lean",
+          "decls": [
+            "functorSwapHom_precomp",
+            "mapsOverPointwise",
+            "restriction_preserves_property",
+            "restriction_square",
+            "categoricalEquivalences_iff_mapsOverRestrictionCoreTests"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/MapsOverSubcategory.lean",
           "decls": [
             "mapsOverSubcomplex",
@@ -12303,6 +12358,20 @@
             "nonempty_compStruct_overcategoryEvaluation",
             "nonempty_homotopy_overcategoryEvaluation",
             "rlp_overcategoryEvaluation"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/PointwiseRelativeLimits.lean",
+          "decls": [
+            "relative_iff_of_limit",
+            "const_eval",
+            "relative_after_baseChange",
+            "limit_tautological",
+            "relative_nerve",
+            "leftCofinal_cospan",
+            "no_source_cospan",
+            "relative_iff_leftCofinal",
+            "isRelativeLimitDiagram_fiberwiseDiagrams_of_pointwise"
           ]
         },
         {
