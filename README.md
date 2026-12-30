@@ -193,7 +193,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Dec 30, 2026, 19:31 JST*
+*Updated Dec 30, 2026, 20:34 JST*
 
 **Higher Algebra / stable foundations and homological algebra**
 
@@ -225,9 +225,15 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 **Contributors** — [ochachacha](https://github.com/ochachacha)
 
+**Higher Topos Theory / refactoring and downstream compatibility**
+
+[Binary product index](https://github.com/higher-category-formalization/higher-topos-theory/pull/2714), [basis-presheaf enrichment](https://github.com/higher-category-formalization/higher-topos-theory/pull/2720) and the pointwise homotopy path drafts restore compatibility with actual downstream consumers. Updated heads remain pending fresh independent checks and integration.
+
+**Contributors** — [Keima](https://github.com/Yonoha)
+
 **Shared Lean / Cisinski**
 
-[Augmented join formula](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4470), subdivision of monos and anodyne maps, tetrahedral coherence, Ex iterates, right properness and Kan–Quillen classification were refreshed. [Fullness clause of 3.5.7](https://github.com/higher-category-formalization/lean-formalizations/pull/1347) merged in Shared; Hub mount and full paragraph remain pending.
+[Augmented join formula](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4470), subdivision of monos and anodyne maps, tetrahedral coherence, Ex iterates, right properness and Kan–Quillen classification were refreshed. [Fullness clause of 3.5.7](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5849) is now mounted; the restricted transpose equivalence and full paragraph remain pending, with no change in numbered coverage.
 
 **Contributors** — [Keima](https://github.com/Yonoha)
 
