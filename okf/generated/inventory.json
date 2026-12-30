@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1308,
-      "lean_decl_count": 8313,
+      "lean_file_count": 1321,
+      "lean_decl_count": 8404,
       "rzk_files": [],
       "lean_files": [
         {
@@ -344,6 +344,12 @@
           "path": "external/higher-algebra/HABook/Ch01/S02/S01/I017.lean",
           "decls": [
             "leftCompletion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S01/I019.lean",
+          "decls": [
+            "leftCompleteCriterion"
           ]
         },
         {
@@ -7724,6 +7730,21 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/ColimitConeTransformations.lean",
+          "decls": [
+            "restriction",
+            "lift_const_restriction",
+            "lift_restriction",
+            "pre_const_app",
+            "exists_homotopy",
+            "curry_comp_evalAtVertex",
+            "bijective_mapHomotopyCategory_evalAtVertex_const",
+            "exists_hom_bijective",
+            "evalAtVertex_rightConeApex",
+            "exists_hom_bijective_of_isColimitDiagram"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Limits/ColimitCones.lean",
           "decls": [
             "isPointwiseLeftKan_iff_isColimitDiagram",
@@ -7988,6 +8009,29 @@
             "spanCocone",
             "horn20RightConeIsoSquare_comp_squareIsoNerve",
             "isPushoutSquare_nerveSquare"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/OneDimensionalColimits.lean",
+          "decls": [
+            "HasColimitIn",
+            "Apex",
+            "rightConePoint_vertexEquiv",
+            "rightConePoint_eq",
+            "joinMapLeft",
+            "HasColimitIn.of_iso",
+            "hasColimitIn_stdSimplex",
+            "hasColimitIn_sigma",
+            "hasColimitIn_of_isPushout",
+            "hasColimitIn_of_isInitial",
+            "skel",
+            "isInitialSkelZero",
+            "skel_eq_top",
+            "skelIso",
+            "hasCardinalLT_cell",
+            "hasColimitIn_skel_one",
+            "exists_isColimitDiagram_of_iso",
+            "exists_isColimitDiagram_of_hasDimensionLT_two"
           ]
         },
         {
@@ -9286,6 +9330,21 @@
             "intArrow_comp_intMap",
             "intHomotopy",
             "intMap_id"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Nerve/IntegersReflection.lean",
+          "decls": [
+            "reflectedLevel",
+            "reflection",
+            "level_reflection",
+            "reflectionInv",
+            "reflectionInv_comp_reflection",
+            "mono_reflection",
+            "intReflection",
+            "intReflection_hom_app",
+            "intReflection_inv_app",
+            "intArrow_comp_intReflection_inv"
           ]
         },
         {
@@ -11289,6 +11348,15 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/OppositeDiagrams.lean",
+          "decls": [
+            "oppositeProductIso",
+            "oppositeDiagramIso",
+            "uncurry_oppositeDiagramIso",
+            "functionSpaceVertexEquiv_symm_oppositeDiagramIso"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategories/OppositeHoms.lean",
           "decls": [
             "opEdge_surjective",
@@ -13278,6 +13346,21 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/CompleteTStructure.lean",
+          "decls": [
+            "reindexDiagram_id_app",
+            "reindexDiagram_const_app",
+            "exists_hasFiberSequence_reindexDiagram",
+            "HasSequentialLimits",
+            "subsingleton_hom_of_connective",
+            "subsingleton_hom_reindexDiagram_min",
+            "shift_towerValue",
+            "diagonalShift_of_cofiberShift",
+            "exists_edge_tower",
+            "IsTStructure.isLeftComplete_iff"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/CompletenessCriterion.lean",
           "decls": [
             "towerEdge_constantDiagrams",
@@ -13318,6 +13401,30 @@
           "decls": [
             "isClosedUnderCofibers_left",
             "left_of_isPointwiseLeftKan"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/ConstantDiagrams.lean",
+          "decls": [
+            "IsUniversalConstant",
+            "isExact_constantDiagrams",
+            "nonempty_iso",
+            "subsingleton_hom",
+            "isTruncationPair",
+            "of_hasFiberSequence",
+            "isSuspension",
+            "shift_of_le"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/CoreflectiveSubcategory.lean",
+          "decls": [
+            "isZero_of_isIso",
+            "HasFiberSequence.exists_pullback",
+            "HasFiberSequence.exists_comp_homMk_eq",
+            "exists_iso_middle",
+            "IsExact.subsingleton_hom_of_hasFiberSequence",
+            "IsExact.isTruncationPair"
           ]
         },
         {
@@ -13923,6 +14030,13 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/ReflectedDiagrams.lean",
+          "decls": [
+            "reflectedDiagramIso",
+            "towerValue_reflectedDiagramIso"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/RightTExactRestriction.lean",
           "decls": [
             "IsExact.preservesSuspensions",
@@ -13993,6 +14107,21 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/SequentialColimits.lean",
+          "decls": [
+            "IsTStructure.shift_one_of_isPushoutSquare",
+            "exists_isColimitDiagram_span",
+            "exists_horn_vertex",
+            "IsTStructure.shift_one_rightConePoint",
+            "monotone_add",
+            "tail",
+            "isCofinal_tail",
+            "exists_tail_app",
+            "countable_of_hasCardinalLT",
+            "IsTStructure.exists_isColimitDiagram_intNerve"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/SequentialDiagrams.lean",
           "decls": [
             "homMk_towerEdge_refl",
@@ -14018,6 +14147,16 @@
             "isSuspension_const",
             "subsingleton_const_hom",
             "subsingleton_constantDiagrams_hom"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/SequentialLimits.lean",
+          "decls": [
+            "oppositeConstIso",
+            "exists_isColimitDiagram_op",
+            "oppositeDiagramIso_constantDiagrams",
+            "exists_edge_of_isColimitDiagram",
+            "IsTStructure.exists_edge_constantDiagrams"
           ]
         },
         {
@@ -14297,6 +14436,13 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/TStructureInvariance.lean",
+          "decls": [
+            "shift_inverseImage",
+            "IsTStructure.inverseImage"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/TStructureLocalization.lean",
           "decls": [
             "kernelProperty",
@@ -14326,6 +14472,16 @@
             "invertedEdges_subset",
             "extensions_of_generates",
             "tfae_isTStructure_kernelProperty"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/TStructureOpposite.lean",
+          "decls": [
+            "isClosedUnderIsomorphisms_oppositeObjectProperty_iff",
+            "oppositeObjectProperty_le_iff",
+            "IsSuspensionFamily.op",
+            "shift_oppositeObjectProperty",
+            "IsTStructure.op"
           ]
         },
         {
