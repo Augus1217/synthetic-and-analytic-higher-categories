@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1194,
-      "lean_decl_count": 7433,
+      "lean_file_count": 1197,
+      "lean_decl_count": 7435,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2363,6 +2363,14 @@
         },
         {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I016.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I017.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I018.lean",
           "decls": []
         },
         {
@@ -12129,6 +12137,13 @@
           "decls": [
             "IsSpectrumObject",
             "spectrumObjects"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Spectra/Evaluation/Defs.lean",
+          "decls": [
+            "IsZeroSphere",
+            "omegaInfinity"
           ]
         },
         {
