@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1372,
-      "lean_decl_count": 8728,
+      "lean_file_count": 1375,
+      "lean_decl_count": 8730,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2535,6 +2535,10 @@
         },
         {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I026.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S04/I004.lean",
           "decls": []
         },
         {
@@ -7961,6 +7965,13 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/JointReflection.lean",
+          "decls": [
+            "isLimitDiagram_of_jointlyReflectsEquivalences",
+            "isColimitDiagram_of_jointlyReflectsEquivalences"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Limits/KanExtensionAtObject.lean",
           "decls": [
             "isPointwiseLeftKan_iso_comp_iff",
@@ -11738,6 +11749,10 @@
             "comp_eq_comp",
             "exists_square"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/RightAdjointDetection.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategories/SectionAdjunction.lean",
