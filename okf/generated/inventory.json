@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1463,
-      "lean_decl_count": 9676,
+      "lean_file_count": 1465,
+      "lean_decl_count": 9683,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1027,6 +1027,12 @@
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I004.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S02/I009.lean",
+          "decls": [
+            "spectrumObjectsFunctorCategory"
+          ]
         },
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I011.lean",
@@ -14932,6 +14938,17 @@
           "decls": [
             "IsZeroSphere",
             "omegaInfinity"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Spectra/FunctorCategory.lean",
+          "decls": [
+            "exists_isFinal_of_finiteLimits",
+            "admitsPullbacks_of_finiteLimits",
+            "spectrumObjectsFunctorCategoryIso",
+            "spectrumObjectsFunctorCategoryIso_hom_ι",
+            "spectrumObjectsFunctorCategoryIso_hom_evalAtVertex",
+            "exists_spectrumObjectsFunctorCategoryIso"
           ]
         },
         {
