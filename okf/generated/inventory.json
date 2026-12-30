@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1367,
-      "lean_decl_count": 8656,
+      "lean_file_count": 1370,
+      "lean_decl_count": 8668,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2525,6 +2525,10 @@
         },
         {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I025.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I026.lean",
           "decls": []
         },
         {
@@ -8560,6 +8564,18 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Localization/PresheafRestriction.lean",
+          "decls": [
+            "preservesSmallColimits_of_comp_localization",
+            "exists_colimitPreservingFactor",
+            "isFullyFaithful_localizedYonedaRestriction",
+            "isInitial_of_preservesSmallColimits",
+            "invertsLiftedLocalization",
+            "exists_essentialLift",
+            "exists_pointedRestriction"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Localization/ProductTests.lean",
           "decls": [
             "isEquivalenceEdge_iff_invertedBy_essentialImage",
@@ -10923,6 +10939,16 @@
             "isZero_zero_one_of_leftEdge",
             "isZero_zero_one_of_bottomEdge",
             "exists_octahedron"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/Presheaves.lean",
+          "decls": [
+            "exists_initialToFinal_presheaves",
+            "isWeaklyContractible_iff_final_evaluation",
+            "isLocal_iff_isFinal_evaluation",
+            "isWeaklyContractible_leftMappingSpace_iff_of_fullyFaithful",
+            "exists_pointedYoneda"
           ]
         },
         {
