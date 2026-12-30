@@ -19,7 +19,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 
 **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580))
 
-- **Evidence** — Book ledger, 1,545 proved · 60 reused / 1,730 · 64 refuted at [`7a115eb`](https://github.com/higher-category-formalization/higher-topos-theory/blob/7a115eb7da16207f5dc200fd82b68d777101bebf/docs/ledger.csv)
+- **Evidence** — Book ledger, 1,547 proved · 60 reused / 1,730 · 64 refuted at [`385a033`](https://github.com/higher-category-formalization/higher-topos-theory/blob/385a0330912d8aa215838fdf50d76a41119dfff3/docs/ledger.csv)
 - **Next steps** — Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](https://github.com/higher-category-formalization/lean-formalizations/tree/50ba8bc9cb4bb5d074ac09e19b006d74999bbcf6)
 
 **[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29))
@@ -61,15 +61,15 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 ## Higher Topos Theory in Lean
 
-**Proof coverage** `██████████████████▌░` **92.8%** (1,605 / 1,730)
+**Proof coverage** `██████████████████▌░` **92.9%** (1,607 / 1,730)
 
-**HTT source statements assessed** — 1,669 / 1,730 (96.5%) · 64 refuted · 61 unresolved. Refutations count toward assessment only, never proof coverage.
+**HTT source statements assessed** — 1,671 / 1,730 (96.6%) · 64 refuted · 59 unresolved. Refutations count toward assessment only, never proof coverage.
 
-**HTT ledger** — 1,713 / 1,730 (99.0%) entries have a proof, reuse, refutation or [scope decision](https://github.com/higher-category-formalization/higher-topos-theory/blob/7a115eb7da16207f5dc200fd82b68d777101bebf/docs/scope-decisions.csv). The 61 unresolved entries include 17 without a scope decision and 44 with decisions on specific clauses (29 excluded · 11 deferred · 4 external). Decisions can overlap and leave other clauses open. They grant no proof credit.
+**HTT ledger** — 1,715 / 1,730 (99.1%) entries have a proof, reuse, refutation or [scope decision](https://github.com/higher-category-formalization/higher-topos-theory/blob/385a0330912d8aa215838fdf50d76a41119dfff3/docs/scope-decisions.csv). The 59 unresolved entries include 15 without a scope decision and 44 with decisions on specific clauses (29 excluded · 11 deferred · 4 external). Decisions can overlap and leave other clauses open. They grant no proof credit.
 
 ![HTT proof coverage rises from below; refutations and clause-level scope decisions extend down from above](htt.svg)
 
-1,545 proved · 60 reused · 64 refuted · [HTT ledger at `7a115eb`](https://github.com/higher-category-formalization/higher-topos-theory/blob/7a115eb7da16207f5dc200fd82b68d777101bebf/docs/ledger.csv)
+1,547 proved · 60 reused · 64 refuted · [HTT ledger at `385a033`](https://github.com/higher-category-formalization/higher-topos-theory/blob/385a0330912d8aa215838fdf50d76a41119dfff3/docs/ledger.csv)
 
 <details>
 <summary>Coverage by chapter and appendix</summary>
@@ -83,7 +83,7 @@ Refuted items have a counterexample to at least one printed claim. A corrected s
 | Chapter 3 | **125/128 (97.7%) covered** · 125 proved · 0 reused<br>128 / 128 (100.0%) assessed · 3 refuted · 0 unresolved |
 | Chapter 4 | **153/162 (94.4%) covered** · 143 proved · 10 reused<br>158 / 162 (97.5%) assessed · 5 refuted · 4 unresolved (4 with scope decisions, 0 without) |
 | Chapter 5 | **406/427 (95.1%) covered** · 396 proved · 10 reused<br>422 / 427 (98.8%) assessed · 16 refuted · 5 unresolved (5 with scope decisions, 0 without) |
-| Chapter 6 | **274/297 (92.3%) covered** · 274 proved · 0 reused<br>279 / 297 (93.9%) assessed · 5 refuted · 18 unresolved (7 with scope decisions, 11 without) |
+| Chapter 6 | **276/297 (92.9%) covered** · 276 proved · 0 reused<br>281 / 297 (94.6%) assessed · 5 refuted · 16 unresolved (7 with scope decisions, 9 without) |
 | Chapter 7 | **172/203 (84.7%) covered** · 172 proved · 0 reused<br>182 / 203 (89.7%) assessed · 10 refuted · 21 unresolved (16 with scope decisions, 5 without) |
 | Appendix A | **205/226 (90.7%) covered** · 198 proved · 7 reused<br>226 / 226 (100.0%) assessed · 21 refuted · 0 unresolved |
 
