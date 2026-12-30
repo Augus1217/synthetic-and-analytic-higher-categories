@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted HA 762433ca ([HA #532](https://github.com/higher-category-formalization/higher-algebra/pull/532), inputs #452 and #453), adding joined-prism extension and marked smash tests. The full monoidal model result remains open. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/532#issuecomment-8233658907) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5859#issuecomment-8233615488)
+
 - 2026-12-30 - Mounted HA 104029c6 ([HA #530](https://github.com/higher-category-formalization/higher-algebra/pull/530), inputs #338, #251 and #367), adding the stability-by-evaluation statement, intrinsic loops and excisive interchange. The numbered proofs remain open. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/530#issuecomment-8233426295) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5564#issuecomment-8233392974)
 
 - 2026-12-30 - Mounted HA 8bf7bd18 ([HA #527](https://github.com/higher-category-formalization/higher-algebra/pull/527), inputs #524 and #522), verifying the operad tensor product characterization and existence in HA 2.2.5.5 and 2.2.5.6. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/527#issuecomment-8233156427) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5916#issuecomment-8233104178)

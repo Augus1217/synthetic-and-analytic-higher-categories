@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1388,
-      "lean_decl_count": 8803,
+      "lean_file_count": 1398,
+      "lean_decl_count": 8920,
       "rzk_files": [],
       "lean_files": [
         {
@@ -10538,6 +10538,71 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/SmashBaseChange.lean",
+          "decls": [
+            "POp",
+            "ProdOp",
+            "TestObject",
+            "ProductEquivalence",
+            "push",
+            "pushMap",
+            "pull",
+            "pull_lifts",
+            "pull_test",
+            "pullHomEquiv",
+            "families",
+            "families_apply",
+            "comparison",
+            "comp_comparison",
+            "comparison_isIso",
+            "push_equivalence_iff",
+            "push_equivalence",
+            "box",
+            "boxMap",
+            "preoperadProductMap",
+            "preoperadProductMap_left"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/SmashConeMarkings.lean",
+          "decls": [
+            "base_quasi",
+            "marked_tip",
+            "apex",
+            "leaf",
+            "vertex",
+            "leg",
+            "marked_ray",
+            "markedImage"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/SmashPattern.lean",
+          "decls": [
+            "ordinary",
+            "Decomposition",
+            "Action",
+            "grid",
+            "cast_index",
+            "map_grid",
+            "Decomposition.right",
+            "Decomposition.left",
+            "baseMap",
+            "base_edge",
+            "base_point",
+            "shape",
+            "SpecifiedCone",
+            "specifiedCone_inertCone",
+            "ProductCone",
+            "ProductCone.map",
+            "Decomposition.lift",
+            "SpecifiedCone.tests",
+            "productEdges",
+            "productEdges_const",
+            "productEdges_map"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/StableTensorFunctor.lean",
           "decls": [
             "IsTensorFunctor.nonempty_iso_app",
@@ -12027,6 +12092,14 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/CocartesianCone.lean",
+          "decls": [
+            "isIso_of_mappingSpaceProducts",
+            "isRelativeLimitDiagram_comp_baseIso",
+            "vertical_isIso"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/CocartesianEdgeLifts.lean",
           "decls": [
             "exists_cocartesian_edge",
@@ -12850,6 +12923,27 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/RelativeLimitExtension.lean",
+          "decls": [
+            "joinSquare",
+            "lift_of_joinSquare",
+            "rlp_relativeProjection",
+            "exists_boundary_lift_of_relativeProjection"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/RelativeLimitPrism.lean",
+          "decls": [
+            "glue_boundary",
+            "last_first",
+            "edge_surjective",
+            "last_edge",
+            "limit_fst",
+            "join_comp",
+            "extend_boundary"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/RelativeNerveCylinder.lean",
           "decls": [
             "valueMap",
@@ -13623,6 +13717,79 @@
             "simplicialULiftExpComparison_ihom_map",
             "map_comp_simplicialULiftExpComparison",
             "map_id_simplicialULiftExpComparison"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialSet/JoinPrism/Attachment.lean",
+          "decls": [
+            "left_value",
+            "right_value",
+            "before_of_left",
+            "missing_iff",
+            "previous",
+            "epi_lift",
+            "extend_step"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialSet/JoinPrism/Cell.lean",
+          "decls": [
+            "«prefix»",
+            "suffix",
+            "front",
+            "back",
+            "prefix_val",
+            "suffix_val",
+            "cut",
+            "first_block",
+            "second_block",
+            "collapse",
+            "inl_collapse",
+            "inr_collapse",
+            "cell",
+            "cell_fst",
+            "cell_snd",
+            "inl_cell",
+            "inr_cell",
+            "tensor_mono",
+            "tip_cell"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialSet/JoinPrism/Filtration.lean",
+          "decls": [
+            "boundaryPart",
+            "before",
+            "stage",
+            "increasing",
+            "start",
+            "finish",
+            "blocks_ext",
+            "factor_cell",
+            "order_of_blocks",
+            "segment_factor",
+            "block_vertex",
+            "mem_cell_of_vertices",
+            "stage_le_sup_range"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialSet/JoinPrism/Matching.lean",
+          "decls": [
+            "hornUnion_inner",
+            "left_factor",
+            "lift_left",
+            "Along",
+            "along_of_faces",
+            "face_of_along",
+            "along_preimage",
+            "parts",
+            "joined_parts",
+            "along_iSup",
+            "missing_left",
+            "join_right_of_faces",
+            "missing_vertex",
+            "factor_vertex"
           ]
         },
         {
