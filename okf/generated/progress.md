@@ -19,12 +19,12 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 
 **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580))
 
-- **Evidence** — Book ledger, 1,547 proved · 60 reused / 1,730 · 64 refuted at [`385a033`](https://github.com/higher-category-formalization/higher-topos-theory/blob/385a0330912d8aa215838fdf50d76a41119dfff3/docs/ledger.csv)
+- **Evidence** — Book ledger, 1,550 proved · 60 reused / 1,730 · 65 refuted at [`0ef0420`](https://github.com/higher-category-formalization/higher-topos-theory/blob/0ef0420d45a2560fcd63c9d6fa4873bdd263eee2/docs/ledger.csv)
 - **Next steps** — Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](https://github.com/higher-category-formalization/lean-formalizations/tree/781354f0849cb8260f88e362ec6ca51b3defd7f0)
 
 **[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29))
 
-- **Evidence** — [Statement reviews and verified proofs](#higher-algebra-in-lean) · [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/05694d5133e66dca2f37d5310f7f237bd0413718/catalog)
+- **Evidence** — [Statement reviews and verified proofs](#higher-algebra-in-lean) · [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/851bb60e7c2bc232c581d8ac680720dbf41b787f/catalog)
 - **Next steps** — Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming.
 
 ## Paused tracks
@@ -61,15 +61,15 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 ## Higher Topos Theory in Lean
 
-**Proof coverage** `██████████████████▌░` **92.9%** (1,607 / 1,730)
+**Proof coverage** `██████████████████▌░` **93.1%** (1,610 / 1,730)
 
-**HTT source statements assessed** — 1,671 / 1,730 (96.6%) · 64 refuted · 59 unresolved. Refutations count toward assessment only, never proof coverage.
+**HTT source statements assessed** — 1,675 / 1,730 (96.8%) · 65 refuted · 55 unresolved. Refutations count toward assessment only, never proof coverage.
 
-**HTT ledger** — 1,715 / 1,730 (99.1%) entries have a proof, reuse, refutation or [scope decision](https://github.com/higher-category-formalization/higher-topos-theory/blob/385a0330912d8aa215838fdf50d76a41119dfff3/docs/scope-decisions.csv). The 59 unresolved entries include 15 without a scope decision and 44 with decisions on specific clauses (29 excluded · 11 deferred · 4 external). Decisions can overlap and leave other clauses open. They grant no proof credit.
+**HTT ledger** — 1,719 / 1,730 (99.4%) entries have a proof, reuse, refutation or [scope decision](https://github.com/higher-category-formalization/higher-topos-theory/blob/0ef0420d45a2560fcd63c9d6fa4873bdd263eee2/docs/scope-decisions.csv). The 55 unresolved entries include 11 without a scope decision and 44 with decisions on specific clauses (29 excluded · 11 deferred · 4 external). Decisions can overlap and leave other clauses open. They grant no proof credit.
 
 ![HTT proof coverage rises from below; refutations and clause-level scope decisions extend down from above](htt.svg)
 
-1,547 proved · 60 reused · 64 refuted · [HTT ledger at `385a033`](https://github.com/higher-category-formalization/higher-topos-theory/blob/385a0330912d8aa215838fdf50d76a41119dfff3/docs/ledger.csv)
+1,550 proved · 60 reused · 65 refuted · [HTT ledger at `0ef0420`](https://github.com/higher-category-formalization/higher-topos-theory/blob/0ef0420d45a2560fcd63c9d6fa4873bdd263eee2/docs/ledger.csv)
 
 <details>
 <summary>Coverage by chapter and appendix</summary>
@@ -78,12 +78,12 @@ Refuted items have a counterexample to at least one printed claim. A corrected s
 
 | Scope | Coverage and assessment |
 | --- | --- |
-| Chapter 1 | **98/110 (89.1%) covered** · 85 proved · 13 reused<br>100 / 110 (90.9%) assessed · 2 refuted · 10 unresolved (9 with scope decisions, 1 without) |
+| Chapter 1 | **99/110 (90.0%) covered** · 86 proved · 13 reused<br>101 / 110 (91.8%) assessed · 2 refuted · 9 unresolved (9 with scope decisions, 0 without) |
 | Chapter 2 | **172/177 (97.2%) covered** · 152 proved · 20 reused<br>174 / 177 (98.3%) assessed · 2 refuted · 3 unresolved (3 with scope decisions, 0 without) |
 | Chapter 3 | **125/128 (97.7%) covered** · 125 proved · 0 reused<br>128 / 128 (100.0%) assessed · 3 refuted · 0 unresolved |
 | Chapter 4 | **153/162 (94.4%) covered** · 143 proved · 10 reused<br>158 / 162 (97.5%) assessed · 5 refuted · 4 unresolved (4 with scope decisions, 0 without) |
 | Chapter 5 | **406/427 (95.1%) covered** · 396 proved · 10 reused<br>422 / 427 (98.8%) assessed · 16 refuted · 5 unresolved (5 with scope decisions, 0 without) |
-| Chapter 6 | **276/297 (92.9%) covered** · 276 proved · 0 reused<br>281 / 297 (94.6%) assessed · 5 refuted · 16 unresolved (7 with scope decisions, 9 without) |
+| Chapter 6 | **278/297 (93.6%) covered** · 278 proved · 0 reused<br>284 / 297 (95.6%) assessed · 6 refuted · 13 unresolved (7 with scope decisions, 6 without) |
 | Chapter 7 | **172/203 (84.7%) covered** · 172 proved · 0 reused<br>182 / 203 (89.7%) assessed · 10 refuted · 21 unresolved (16 with scope decisions, 5 without) |
 | Appendix A | **205/226 (90.7%) covered** · 198 proved · 7 reused<br>226 / 226 (100.0%) assessed · 21 refuted · 0 unresolved |
 
@@ -93,9 +93,9 @@ Refuted items have a counterexample to at least one printed claim. A corrected s
 
 ![Higher Algebra statement reviews and verified proofs over time](ha.svg)
 
-Of [2,866 catalog items](https://github.com/higher-category-formalization/higher-algebra/tree/05694d5133e66dca2f37d5310f7f237bd0413718/catalog/items.csv), **267** (9.32%) have reviewed statements, including **209** (7.29%) with verified proofs.
+Of [2,866 catalog items](https://github.com/higher-category-formalization/higher-algebra/tree/851bb60e7c2bc232c581d8ac680720dbf41b787f/catalog/items.csv), **267** (9.32%) have reviewed statements, including **213** (7.43%) with verified proofs.
 
-[Item metadata at `05694d5`](https://github.com/higher-category-formalization/higher-algebra/tree/05694d5133e66dca2f37d5310f7f237bd0413718/metadata) · Reviewed includes `reviewed`, `linked` and `verified`. Only `verified` counts toward proof coverage.
+[Item metadata at `851bb60`](https://github.com/higher-category-formalization/higher-algebra/tree/851bb60e7c2bc232c581d8ac680720dbf41b787f/metadata) · Reviewed includes `reviewed`, `linked` and `verified`. Only `verified` counts toward proof coverage.
 
 ## Riehl–Verity and Cisinski in Lean
 

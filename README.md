@@ -73,15 +73,15 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 [![HTT proof coverage rises from below; refutations and clause-level scope decisions extend down from above](okf/generated/htt.svg)](okf/generated/progress.md#higher-topos-theory-in-lean)
 
 <!-- formalization-progress:start -->
-| Book | Proved in Lean | Reused | Covered | Coverage |
-| --- | ---: | ---: | ---: | ---: |
-| [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/385a0330912d8aa215838fdf50d76a41119dfff3/docs/ledger.csv) | 1,547 | 60 | 1,607 / 1,730 | 92.9% |
-| [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/781354f0849cb8260f88e362ec6ca51b3defd7f0/docs/ledgers/rv.csv) | 204 | 56 | 260 / 1,097 | 23.7% |
-| [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/781354f0849cb8260f88e362ec6ca51b3defd7f0/docs/ledgers/cisinski.csv) | 93 | 48 | 141 / 848 | 16.6% |
+| Book | Proof coverage |
+| --- | --- |
+| [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/0ef0420d45a2560fcd63c9d6fa4873bdd263eee2/docs/ledger.csv) | **93.1%** · 1,610 / 1,730 covered<br>1,550 proved in Lean · 60 reused |
+| [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/781354f0849cb8260f88e362ec6ca51b3defd7f0/docs/ledgers/rv.csv) | **23.7%** · 260 / 1,097 covered<br>204 proved in Lean · 56 reused |
+| [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/781354f0849cb8260f88e362ec6ca51b3defd7f0/docs/ledgers/cisinski.csv) | **16.6%** · 141 / 848 covered<br>93 proved in Lean · 48 reused |
 
-**HTT source statements assessed** — 1,671 / 1,730 (96.6%) · 64 refuted · 59 unresolved. Refutations count toward assessment only, never proof coverage.
+**HTT source statements assessed** — 1,675 / 1,730 (96.8%) · 65 refuted · 55 unresolved. Refutations count toward assessment only, never proof coverage.
 
-**HTT ledger** — 1,715 / 1,730 (99.1%) entries have a proof, reuse, refutation or [scope decision](https://github.com/higher-category-formalization/higher-topos-theory/blob/385a0330912d8aa215838fdf50d76a41119dfff3/docs/scope-decisions.csv). The 59 unresolved entries include 15 without a scope decision and 44 with decisions on specific clauses (29 excluded · 11 deferred · 4 external). Decisions can overlap and leave other clauses open. They grant no proof credit.
+**HTT ledger** — 1,719 / 1,730 (99.4%) entries have a proof, reuse, refutation or [scope decision](https://github.com/higher-category-formalization/higher-topos-theory/blob/0ef0420d45a2560fcd63c9d6fa4873bdd263eee2/docs/scope-decisions.csv). The 55 unresolved entries include 11 without a scope decision and 44 with decisions on specific clauses (29 excluded · 11 deferred · 4 external). Decisions can overlap and leave other clauses open. They grant no proof credit.
 
 [HTT by chapter](okf/generated/progress.md#higher-topos-theory-in-lean) · [Riehl–Verity and Cisinski](okf/generated/progress.md#riehlverity-and-cisinski-in-lean)
 
@@ -138,14 +138,29 @@ Start with the [knowledge hub](okf/index.md). We use AI agents for formalization
 
 [Related formalizations](okf/references/lean-infty-prior-art.md) · [Mathematical sources](REFERENCES.bib) · [Open problems](okf/open-problems/index.md) · [Progress by chapter](okf/generated/progress.md#higher-topos-theory-in-lean) · [Lean prerequisite searches](okf/references/lean-prerequisites.md)
 
-| Project | Status | What you can read or check |
-| --- | --- | --- |
-| [Riehl–Verity](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8) | Partial Lean coverage | [*Elements of ∞-Category Theory*](okf/generated/progress.md#riehlverity-and-cisinski-in-lean) |
-| [Cisinski](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9) | Partial Lean coverage | [*Higher Categories and Homotopical Algebra*](okf/generated/progress.md#riehlverity-and-cisinski-in-lean) |
-| [Rzk libraries](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) | New proofs and definitions paused | [Existing proofs](https://github.com/higher-category-formalization/rzk-formalizations) · [Verification records](okf/generated/progress.md#rzk-verification-evidence) |
-| [Directed type theory](okf/blueprint/synthetic-proof-transfer.md) | Active | Internal mathematics, semantics and analytic comparison |
-| [Former C1 pipeline](okf/blueprint/05-rzk-core-and-cctt-semantics.md) | Archive | Checked examples and implementation history |
-| [Higher Algebra](okf/blueprint/04-higher-algebra.md) | Active in Lean | The [book roadmap](okf/generated/progress.md#lurie--higher-algebra) records partial work on pointed and stable ∞-categories. |
+- **[Riehl–Verity](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8)** · Partial Lean coverage
+
+  [*Elements of ∞-Category Theory*](okf/generated/progress.md#riehlverity-and-cisinski-in-lean)
+
+- **[Cisinski](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9)** · Partial Lean coverage
+
+  [*Higher Categories and Homotopical Algebra*](okf/generated/progress.md#riehlverity-and-cisinski-in-lean)
+
+- **[Rzk libraries](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30)** · New proofs and definitions paused
+
+  [Existing proofs](https://github.com/higher-category-formalization/rzk-formalizations) · [Verification records](okf/generated/progress.md#rzk-verification-evidence)
+
+- **[Directed type theory](okf/blueprint/synthetic-proof-transfer.md)** · Active
+
+  Internal mathematics, semantics and analytic comparison
+
+- **[Former C1 pipeline](okf/blueprint/05-rzk-core-and-cctt-semantics.md)** · Archive
+
+  Checked examples and implementation history
+
+- **[Higher Algebra](okf/blueprint/04-higher-algebra.md)** · Active in Lean
+
+  The [book roadmap](okf/generated/progress.md#lurie--higher-algebra) records partial work on pointed and stable ∞-categories.
 
 [Directed type theory](https://github.com/higher-category-formalization/directed-type-theory) asks how a proof preserves its specified maps across models. [Phase III](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/08-synthesis/synthesis.md) develops checking, proof extraction and an internal language. The [archived formalization map](okf/blueprint/directed-type-theory/index.md) separates the agent-reviewed paper claims from Lean evidence.
 
@@ -178,33 +193,67 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Dec 30, 2026, 10:27 JST*
+*Updated Dec 30, 2026, 19:31 JST*
 
-| Project | Recent work | Contributors |
-| --- | --- | --- |
-| Higher Algebra / Book formalization | HA29AB and [HA29AC](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5704) mounted 20 reviewed proofs (DG nerves, Quillen comparisons, stable completions, complex rows and operads). [HA29AF](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5741) mounted the symmetric monoidal category criterion (Example 2.1.2.18), for every choice of transports. [HA30C](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5773) mounted proofs of 1.2.1.10–1.2.1.11 and [HA30D](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5778) mounted proofs of 2.1.3.10 and 1.2.4.6/1.2.4.8. 191 verified and 74 reviewed items at the mounted pin. Library contributions carry no numbered credit. | [Ryoji](https://github.com/kotonagusi), [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha) |
-| Higher Algebra / tensor compatibility and operads | [HA 2.2.1.6](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5744) verified and mounted the tensor-compatible localization criteria, including the empty product. [HA #366](https://github.com/higher-category-formalization/higher-algebra/pull/366) tests operadic monoids with the actual inert cones at every arity and restriction along operad maps; scoped checks and author-reported independent review passed; integration pending. HA30B mounted 2.2.1.3–2.2.1.5 proofs and 2.3.1.3/2.2.5.1 statements; HA30C added 2.3.1.1 statement and HA30D mounted subset-diagram and edge-criterion libraries. | [ochachacha](https://github.com/ochachacha), [Keima](https://github.com/Yonoha) |
-| Higher Algebra / excision and stabilization | Pointed finite spaces, free pointing, suspension preservation, pointwise closure, one-vertex finality and zero-object witnesses mounted. [HA29AI](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5752) mounted limit lifting and detection for full subcategories and their intersections. [HA29AK](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5762) mounted strong reflectivity for three excision subcategories. [HA29AL](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5765) mounted the proof of 1.4.2.1, the statement of 1.4.2.12 and the localization and cofiber libraries. [HA29AM](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5767) mounted the proof of 1.4.2.2, the statements of 1.4.2.13, 1.4.2.14 and 1.4.2.25, and the marked localization library. [HA30A](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5769) mounted 1.4.2.11 and 2.3.1.5 statements and finite spaces smallness; HA30B mounted the evaluation adjunction (essentially small source), HA30C the precomposition loop comparison. 1.4.2.4 remains statement-only. | [Ryoji](https://github.com/kotonagusi), [ochachacha](https://github.com/ochachacha) |
-| Higher Algebra / model and derived comparisons | Translation contraction, bounded injective inclusion, [strict truncation of the derived nerve](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5644) and [four localized model category nerves](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5653) verified and mounted at library scope. Derived-category identification remains separate. The chosen-input coproduct-diagram representation also mounted; fiber calculation and operad structure remain separate. No numbered completion for these results. | [ochachacha](https://github.com/ochachacha) |
-| Higher Algebra / scope and HTT reuse | [HA scope supplement](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5532) mounted: 44 editorial clauses excluded, 44 illustrations remain in scope at lower priority, and [existing HTT providers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5468) documented. No proof credit. | [Ryoji](https://github.com/kotonagusi), [ochachacha](https://github.com/ochachacha) |
-| Higher Topos Theory / Book integration | HTT29g mounted thirteen reviewed heads, and [HTT29h](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5750) mounted dimension one of Example 7.2.1.4; higher dimensions remain planned. [HTT29i](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5758) mounted the mixed-reading refutation of 4.2.4.5; the injective-only question remains open. [HTT29j](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5777) mounted étale-slice full faithfulness (6.3.5.10); downstream applications remain separate. 1,605 of 1,730 proved or reused (92.8%), 64 refuted. | [Ryoji](https://github.com/kotonagusi), [ochachacha](https://github.com/ochachacha) |
-| Higher Topos Theory / shape and local systems | [Coherent shape and local-systems adjunction (7.1.6.15)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5348) mounted; 7.1.6.16 remains planned. [Alexandrov crown monodromy](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5554) reuses specialization and Boolean cancellation with moving controls. | [ochachacha](https://github.com/ochachacha), [Keima](https://github.com/Yonoha) |
-| Higher Topos Theory / Cartesian lift finality | [Strict overcategory fibre comparison (2.4.1.9)](https://github.com/higher-category-formalization/higher-topos-theory/pull/219) with non-Kan interval controls included in [verified and mounted HTT29g](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5630). | [ochachacha](https://github.com/ochachacha), [Ryoji](https://github.com/kotonagusi) |
-| Higher Topos Theory / endpoint-relative homotopy and chains | Finite-chain images, twisted-chain pivots, [directed-union finite support](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5553) and [pointwise homotopy evaluation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5561) retain actual maps and moving regressions. | [Keima](https://github.com/Yonoha) |
-| Higher Topos Theory / cube comparisons | [Retained-product cube surjectivity](https://github.com/higher-category-formalization/higher-topos-theory/pull/2646) refactored with interior and boundary regressions; integration pending. | [Keima](https://github.com/Yonoha) |
-| Higher Topos Theory / horn and Reedy lifting | [Parametrized horn gluing](https://github.com/higher-category-formalization/higher-topos-theory/pull/2649), stock Kan horn dimension, nerve uniqueness, split-epi outer horn criteria, Reedy strict closure, and [relative coskeleton factorization](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5557) retain the actual maps. | [Keima](https://github.com/Yonoha) |
-| Higher Topos Theory / attachment homotopies | [Stock convex combination and homotopy composition](https://github.com/higher-category-formalization/higher-topos-theory/pull/2657) preserve actual slide and seam formulas, with moving regressions and scoped checks. | [Keima](https://github.com/Yonoha) |
-| Higher Topos Theory / ordinal straightening and marked colimits | [Finite ordered simplicial diagrams](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5505) reuse ordinal hom charts and order equivalences; initial-object cone and [dependent-family equivalences](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5491) preserve ordinal collapse and marked cofan relabel lifts. | [Keima](https://github.com/Yonoha) |
-| Higher Topos Theory / simplicial and categorical foundations | Component quotients, interval endomorphisms, bar pullbacks, enriched tensor unit, nerve extensionality, strict arrow fibers, [collage adjunction](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5542) and [enriched nerve inverse two-cells](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5562) use existing providers. | [Keima](https://github.com/Yonoha) |
-| Higher Topos Theory / topology and descent | Filtered tower products, subset descent, closed partial maps, monoid translations, subtype and orbit continuity, [graded frontier and simplex support](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5567), and [ordered frontier ranks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5568) with moving examples. | [Keima](https://github.com/Yonoha) |
-| Higher Topos Theory / model and quotient constructions | Weak factorization lifting, ordinary effective relation quotients, [kernel-pair coequalizer transport](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5556) and [rebased arrow colimit pushout maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5566) preserve actual statements and maps. | [Keima](https://github.com/Yonoha) |
-| Higher Topos Theory / order and local algebra | Normalized real coarsening and finite order representatives, [binary order-pattern continuity](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5531) and [Nisnevich residue-field retraction tests](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5515); preserve actual maps and moving values. No conclusion about the excluded external theorem. | [Keima](https://github.com/Yonoha) |
-| Higher Topos Theory / ledger and scope reconciliation | [Two stale scope notes](https://github.com/higher-category-formalization/higher-topos-theory/pull/2638) corrected and included in HTT29g; [44 approved clause-level scope decisions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5480) mounted with the proof statuses unchanged. | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
-| Synthetic–analytic bridge / Yoneda comparisons | [Shared #1332](https://github.com/higher-category-formalization/lean-formalizations/pull/1332) gives identity evaluation on the moving representing-point family as a trivial Kan fibration with a section. [Shared #1335](https://github.com/higher-category-formalization/lean-formalizations/pull/1335) identifies vertical covariant evaluation by restriction to the strict base fiber and application to the genuine identity, with moving-parameter controls and compatible imports. Independently reviewed; integration and source interpretation remain separate. | [Keima](https://github.com/Yonoha) |
-| Shared Lean / HTT provider compatibility | [InverseLimitMatching dual-lock warning fix](https://github.com/higher-category-formalization/lean-formalizations/pull/1322) independently reviewed and [mounted with HA #144](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5326). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
-| Shared Lean / Cisinski ledger reuse | Tetrahedral coherence, finite Ex iterations, Ex∞ fibration preservation and Kan–Quillen classifications refreshed. [Right properness (3.1.28)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4655), absolute coface squares (3.1.12) and [join Cartesian squares (3.4.16)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4508) checked on the current Shared pin. [Subdivision of arbitrary monomorphisms and anodyne maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4582) checked on the current pin. Draft scope only; no mounted coverage change. | [Keima](https://github.com/Yonoha) |
-| Shared Lean / Riehl–Verity | Refreshed optional-library drafts for simplex operators, homotopy-category objects, enriched equivalences, Cartesian closed examples, absolute liftings, Leibniz joins, currying, strict Cat-enrichment and triple adjoints. Generic Brown path factorization (C.1.6) derived from the path-object axiom. New scoped comparisons include [RV C.1.8 Brown two-out-of-six](https://github.com/higher-category-formalization/lean-formalizations/pull/988), inverse cells (1.3.2), adjoint preservation (2.2.ii), inverse degrees (C.1.16) and [unit embeddings (D.2.6)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4468). Scoped evidence only; aggregate, root, ledger and final verification remain pending. | [Keima](https://github.com/Yonoha) |
-| Book scope and source correction inventory | [Clarified expository purpose and scope boundaries](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5474); [source correction inventory](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4996) and HTT proof-deviation checks recorded without implying new mathematical acceptance. | [Ryoji](https://github.com/kotonagusi) |
+**Higher Algebra / stable foundations and homological algebra**
+
+[Sixteen reviewed stable and monoidal proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5704), Ext groups, triangulation, cubical cofibers, truncation, abelian heart, DG-nerve and chain-complex comparisons were mounted. [The left-completion proof](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5852) now covers 1.2.1.17 in the explicit tower model; 213 proofs and 54 statement-only reviews at the mounted pin.
+
+**Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
+
+**Higher Algebra / ∞-operads and tensor products**
+
+[Operadic slices and Quillen equivalences](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5833), fibrant replacements, finality, unitality, strict smash, tensor-compatible localization, subset diagrams and [inert monoid cones](https://github.com/higher-category-formalization/higher-algebra/pull/366) advanced; reviewed statements and library evidence remain distinct from proof credit.
+
+**Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
+
+**Higher Algebra / finite spaces, excision and spectra**
+
+[Finite spaces, compact objects and the full Warning 1.4.2.7 statement](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5841) mounted; Wall proof is deferred, not excluded. Compact-generation prerequisites, excision evaluation and reflectivity, zero-object and spectrum comparisons mounted. [HA 1.4.2.3](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5862) now proves both ambient limit closure clauses, including empty indexing diagrams.
+
+**Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
+
+**Higher Algebra / derived and model comparisons**
+
+[Strict truncation of derived nerves](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5644) and [localized model-category nerves](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5653), bounded injective inclusion, translation contraction, suspension and marked-nerve comparisons mounted at their reviewed scopes.
+
+**Contributors** — [ochachacha](https://github.com/ochachacha)
+
+**Higher Topos Theory / Book integration and étale slices**
+
+[HTT29l](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5850) mounted 6.3.5.26, including universality and essential smallness of the indicated fibers; the forward 6.3.5.25 remains open at the mounted pin. [HTT29m](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5861) mounted the unrestricted enriched counit comparison and the 6.3.5.11 small-limit criterion, retained finite localic algebraicity and the qualified 6.1.0.7 and 6.4.3.3 ledger readings. The latter refutes only the unrestricted comparison; finite-chain results remain intact. The mixed reading of 4.2.4.5, dimension-one Wall example and lower sphere-extension endpoint were also mounted at their qualified scopes. 1,610/1,730 proved or reused (93.1%).
+
+**Contributors** — [ochachacha](https://github.com/ochachacha)
+
+**Shared Lean / Cisinski**
+
+[Augmented join formula](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4470), subdivision of monos and anodyne maps, tetrahedral coherence, Ex iterates, right properness and Kan–Quillen classification were refreshed. [Fullness clause of 3.5.7](https://github.com/higher-category-formalization/lean-formalizations/pull/1347) merged in Shared; Hub mount and full paragraph remain pending.
+
+**Contributors** — [Keima](https://github.com/Yonoha)
+
+**Shared Lean / Riehl–Verity**
+
+[Cosmological preservation 1.3.2](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5843), [functor-space equivalences 1.4.8](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5847), Brown C.1.6/C.1.8/C.1.9 and fibrant slices mounted. 260/1,097 covered; optional-library drafts for inverse degrees, adjoints, unit embeddings, currying, Leibniz joins and enriched equivalences refreshed.
+
+**Contributors** — [Keima](https://github.com/Yonoha)
+
+**Synthetic–analytic bridge / Yoneda**
+
+[Identity evaluation](https://github.com/higher-category-formalization/lean-formalizations/pull/1332) on the underlying representing-point family advanced, with a subsequent root-import separation from the zero-row PR. The full source interpretation remains open.
+
+**Contributors** — [Keima](https://github.com/Yonoha)
+
+**Core / synthetic proof transfer**
+
+[Nested Yoneda applications](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5844), chosen covariant lift contractions with supplied Reedy hypotheses and [based transport comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5848) mounted. The named source lift and dependent-sum comparison remain separate.
+
+**Contributors** — [Keima](https://github.com/Yonoha)
+
+**OKF / documentation and navigation**
+
+[Restored GitHub previews and split the change log](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/67b20bcbe31361cd0742ec9f79bc6c95b8808b97); [narrow-screen README and PR template improvements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/39ff888eee8b981ccf6bb93081731e8376e009bd) also aligned the generator and activity format; mounted progress and catalog links were regenerated.
+
+**Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
 <!-- member-activity:end -->
 

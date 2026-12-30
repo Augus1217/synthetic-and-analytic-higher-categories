@@ -281,8 +281,8 @@ def main():
                           ledger_url.removesuffix(LEDGER) + SCOPE)
     summary = [
         "",
-        "| Book | Proved in Lean | Reused | Covered | Coverage |",
-        "| --- | ---: | ---: | ---: | ---: |",
+        "| Book | Proof coverage |",
+        "| --- | --- |",
         shared_books.coverage_row("Higher Topos Theory", ledger_url, history[-1][:4]),
         *shared_rows,
         "",

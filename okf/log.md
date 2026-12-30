@@ -13,6 +13,16 @@ updated: "2026-12-30"
 
 [Earlier entries](#archive) · [Formalization progress](generated/progress.md) · [OKF index](index.md)
 
+- 2026-12-30 - Mounted [HA #449](https://github.com/higher-category-formalization/higher-algebra/pull/449) at 851bb60e. HA 1.4.2.3 proves closure of excisive and reduced functors under pointwise limits. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5488#issuecomment-8215955917).
+
+- 2026-12-30 - Mounted [HTT #2739](https://github.com/higher-category-formalization/higher-topos-theory/pull/2739) at 0ef0420d. The batch adds the unrestricted enriched counit comparison, the étale small-limit criterion and finite localic algebraicity, and records two approved ledger readings. The k = 2 question in 6.3.6.9 remains open. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4724#issuecomment-8215628272).
+
+- 2026-12-30 - Mounted [HA #448](https://github.com/higher-category-formalization/higher-algebra/pull/448) at 107e5858. HA 1.2.1.17 establishes the left-completion properties in the explicit tower model. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5412#issuecomment-8213436826).
+
+- 2026-12-30 - Mounted [HA #446](https://github.com/higher-category-formalization/higher-algebra/pull/446) at 5e581bd9. HA 1.3.2.10 gives stability of the ∞-category of chain complexes. HA 1.3.2.17 identifies the mapping cone as the cofiber. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5379#issuecomment-8212442027).
+
+- 2026-12-30 - Mounted [HTT #2738](https://github.com/higher-category-formalization/higher-topos-theory/pull/2738) at 22bd28ae. HTT 6.3.5.26 establishes universality and essential smallness of the indicated homotopy fibers. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5377#issuecomment-8212539266).
+
 - 2026-12-30 - Mounted [Core #290](https://github.com/higher-category-formalization/rzk-lean-core/pull/290) at cabcb2e3. In the selected ordinal Reedy displays, ordinary based transport is joined to the far endpoint of a lift of the specified cylinder by a vertical path over the actual endpoint that is constant on the reflexive locus. [Verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5757#issuecomment-8211709058).
 
 - 2026-12-30 - Mounted [Shared Lean #1115](https://github.com/higher-category-formalization/lean-formalizations/pull/1115) at 70b33152. RV 1.4.8 proves a categorical equivalence of the actual functor spaces induced by equivalences in both variables. [Independent verification](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4637#issuecomment-8211439783).

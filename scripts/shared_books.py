@@ -43,8 +43,8 @@ def history(book, pin):
 
 def coverage_row(title, url, row):
     _, proved, covered, total = row
-    return (f"| [{title}]({url}) | {proved:,} | {covered-proved:,} | "
-            f"{covered:,} / {total:,} | {covered/total:.1%} |")
+    return (f"| [{title}]({url}) | **{covered/total:.1%}** · {covered:,} / {total:,} covered"
+            f"<br>{proved:,} proved in Lean · {covered-proved:,} reused |")
 
 
 def dashboard(pin, htt_history):
