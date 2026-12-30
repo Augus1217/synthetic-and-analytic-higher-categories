@@ -193,11 +193,11 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Dec 30, 2026, 20:34 JST*
+*Updated Dec 30, 2026, 22:34 JST*
 
 **Higher Algebra / stable foundations and homological algebra**
 
-[Sixteen reviewed stable and monoidal proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5704), Ext groups, triangulation, cubical cofibers, truncation, abelian heart, DG-nerve and chain-complex comparisons were mounted. [The left-completion proof](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5852) now covers 1.2.1.17 in the explicit tower model; 213 proofs and 54 statement-only reviews at the mounted pin.
+[Sixteen reviewed stable and monoidal proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5704), Ext groups, triangulation, cubical cofibers, truncation, abelian heart, DG-nerve and chain-complex comparisons were mounted. [The left-completion proof](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5852) now covers 1.2.1.17 in the explicit tower model; 213 proofs and 55 statement-only reviews at the mounted pin.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
@@ -209,7 +209,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 **Higher Algebra / finite spaces, excision and spectra**
 
-[Finite spaces, compact objects and the full Warning 1.4.2.7 statement](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5841) mounted; Wall proof is deferred, not excluded. Compact-generation prerequisites, excision evaluation and reflectivity, zero-object and spectrum comparisons mounted. [HA 1.4.2.3](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5862) now proves both ambient limit closure clauses, including empty indexing diagrams.
+Finite spaces, compact objects and the full Warning 1.4.2.7 statement mounted; Wall proof is deferred, not excluded. Compact-generation prerequisites, excision evaluation and reflectivity, zero-object and spectrum comparisons mounted. [HA 1.4.2.3](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5862) now proves both ambient limit closure clauses, including empty indexing diagrams; [HA 1.4.2.16](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5866) mounted as a reviewed statement, not a proof.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
@@ -221,13 +221,13 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 **Higher Topos Theory / Book integration and étale slices**
 
-[HTT29l](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5850) mounted 6.3.5.26, including universality and essential smallness of the indicated fibers; the forward 6.3.5.25 remains open at the mounted pin. [HTT29m](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5861) mounted the unrestricted enriched counit comparison and the 6.3.5.11 small-limit criterion, retained finite localic algebraicity and the qualified 6.1.0.7 and 6.4.3.3 ledger readings. The latter refutes only the unrestricted comparison; finite-chain results remain intact. The mixed reading of 4.2.4.5, dimension-one Wall example and lower sphere-extension endpoint were also mounted at their qualified scopes. 1,610/1,730 proved or reused (93.1%).
+HTT29l mounted 6.3.5.26, including universality and essential smallness of the indicated fibers; the forward 6.3.5.25 remains open at the mounted pin. [HTT29m](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5861) mounted the unrestricted enriched counit comparison and the 6.3.5.11 small-limit criterion, retained finite localic algebraicity and the qualified 6.1.0.7 and 6.4.3.3 ledger readings. The latter refutes only the unrestricted comparison; finite-chain results remain intact. The mixed reading of 4.2.4.5 and lower sphere-extension endpoint were also mounted at their qualified scopes. [The Wall finiteness criterion](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5865) now covers the full printed scope of 7.2.1.4, including the retract criterion in dimension two. 1,611/1,730 proved or reused (93.1%).
 
 **Contributors** — [ochachacha](https://github.com/ochachacha)
 
 **Higher Topos Theory / refactoring and downstream compatibility**
 
-[Binary product index](https://github.com/higher-category-formalization/higher-topos-theory/pull/2714), [basis-presheaf enrichment](https://github.com/higher-category-formalization/higher-topos-theory/pull/2720) and the pointwise homotopy path drafts restore compatibility with actual downstream consumers. Updated heads remain pending fresh independent checks and integration.
+[Binary product index](https://github.com/higher-category-formalization/higher-topos-theory/pull/2714), [basis-presheaf enrichment](https://github.com/higher-category-formalization/higher-topos-theory/pull/2720) and the pointwise homotopy path drafts restore compatibility with actual downstream consumers. The binary-index head passed the scoped independent repeat; remaining checks and integration are separate.
 
 **Contributors** — [Keima](https://github.com/Yonoha)
 
