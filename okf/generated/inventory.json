@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1465,
-      "lean_decl_count": 9683,
+      "lean_file_count": 1467,
+      "lean_decl_count": 9697,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1032,6 +1032,12 @@
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I009.lean",
           "decls": [
             "spectrumObjectsFunctorCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S02/I010.lean",
+          "decls": [
+            "reducedExcisivePointedFiniteLimits"
           ]
         },
         {
@@ -6512,6 +6518,24 @@
             "restrictSuspension",
             "preSuspension_postLoop",
             "exists_equivalence_preSuspension"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/PointedFiniteLimits.lean",
+          "decls": [
+            "reducedExcisiveProperty",
+            "reducedExcisiveFunctors_eq_fullSubcategory",
+            "const_app_zero",
+            "isReduced_const",
+            "isExcisive_const",
+            "mem_reducedFunctors_const",
+            "mem_reducedExcisiveFunctors_const",
+            "isFinal_functionSpaceVertexEquiv_const",
+            "isInitial_const_reducedFunctors",
+            "isZero_const_reducedExcisiveFunctors",
+            "exists_limitDiagram_reducedExcisiveFunctors",
+            "exists_isFinal_of_finiteLimits",
+            "reducedExcisivePointedFiniteLimits"
           ]
         },
         {
