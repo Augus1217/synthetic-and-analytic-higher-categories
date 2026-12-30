@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1469,
-      "lean_decl_count": 9715,
+      "lean_file_count": 1471,
+      "lean_decl_count": 9769,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1053,6 +1053,12 @@
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I012.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S02/I015.lean",
+          "decls": [
+            "loopedExcisionComparison"
+          ]
         },
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I016.lean",
@@ -6524,6 +6530,64 @@
             "restrictSuspension",
             "preSuspension_postLoop",
             "exists_equivalence_preSuspension"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/LoopedComparison.lean",
+          "decls": [
+            "I",
+            "Q",
+            "cospanBase",
+            "ComparisonProp",
+            "CompositeProp",
+            "hom_ext_elements",
+            "const_app_zero",
+            "square_vertex_cases",
+            "arrowEndpoint_eq_eval",
+            "cospanBase_app_cases",
+            "cospanBase_vertex_eq",
+            "finite_horn22",
+            "isLimitDiagram_of_finiteLimits",
+            "isZero_of_isPointed_of_isFinal",
+            "maxSimplex",
+            "maxSquare",
+            "braiding_maxSquare",
+            "maxSquare_zero_zero",
+            "maxSquare_one_zero",
+            "maxSquare_zero_one",
+            "maxSquare_one_one",
+            "maxFamily",
+            "swapFamily_maxFamily",
+            "maxFamily_evalAtVertex",
+            "maxFamily_eval_zero_zero",
+            "isPushout_and_isPullback_of_one_zero",
+            "isPushout_and_isPullback_of_zero_one",
+            "isPushout_and_isPullback_of_one_one",
+            "isPushoutSquare_maxFamily",
+            "fixedBase",
+            "evaluateCone",
+            "exists_pullbackFamily_comparison_strict",
+            "δ₂_triangle10_eq",
+            "δ₀_triangle01_eq",
+            "δ₂_triangle01_eq",
+            "δ₀_triangle10_eq",
+            "isEquivalenceEdge_of_isPullbackSquare_arrow",
+            "isEquivalenceEdge_pullback_family",
+            "edgeOfArrowAt",
+            "composite_of_homMk_eq",
+            "homMk_square_comm_edges",
+            "isIso_edgeOfArrowAt_of_isEquivalenceEdge",
+            "yonedaEquiv_const_edge",
+            "uncurry_arrowEdge_sides",
+            "homMk_arrowEdge_comm",
+            "exists_maxToSuspension_homotopy",
+            "isPullbackSquare_of_maxFamily_base",
+            "exists_factorization_of_homotopy_equations",
+            "comparisonProp_evalAtVertex",
+            "homMk_eval_of_limitComparison_change",
+            "exists_arrowSpan_families",
+            "exists_arrowPullback_and_factorization",
+            "loopedExcisionComparison"
           ]
         },
         {
