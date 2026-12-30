@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1033,
-      "lean_decl_count": 6218,
+      "lean_file_count": 1039,
+      "lean_decl_count": 6220,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1230,6 +1230,20 @@
           "decls": [
             "localizationCocartesianFibration"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S01/I001.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S01/I003.lean",
+          "decls": [
+            "unitalOperadExamples"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S01/I005.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HABook/Ch02/S04/S01/I002.lean",
@@ -7312,6 +7326,10 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/FinalObjects.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/FullSubcategory.lean",
           "decls": [
             "IsSuboperad",
@@ -7858,6 +7876,10 @@
             "exists_categoricalEquivalences_undercategory",
             "exists_categoricalEquivalences_algebraSubcomplex_undercategory"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Unitality.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HigherAlgebra/Operads/CocartesianLifts.lean",
@@ -9436,6 +9458,12 @@
             "nerveFiberMap",
             "nerveFiberι_nerveFiberMap_app",
             "essImage_nerveFiberMap_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/NerveMappingSpaceContractible.lean",
+          "decls": [
+            "isWeaklyContractible_mappingSpaceOver_nerveMap_iff"
           ]
         },
         {
