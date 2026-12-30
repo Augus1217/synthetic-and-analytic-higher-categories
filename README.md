@@ -193,35 +193,29 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Dec 30, 2026, 23:33 JST*
+*Updated Dec 31, 2026, 00:29 JST*
 
 **Higher Algebra / stable foundations and homological algebra**
 
-[Sixteen reviewed stable and monoidal proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5704), Ext groups, triangulation, cubical cofibers, truncation, abelian heart, DG-nerve and chain-complex comparisons were mounted. [The left-completion proof](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5852) now covers 1.2.1.17 in the explicit tower model; 213 proofs and 55 statement-only reviews at the mounted pin.
+Ext groups, triangulation, cubical cofibers, truncation, abelian heart and chain-complex comparisons advanced. [The left-completion proof](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5852) covers 1.2.1.17 in the explicit tower model; [gapped objects and truncated simplicial proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5877) now cover 1.2.2.2–3 and 1.2.4.18–19. The mounted catalog has 221 verified proofs and 47 statement-only reviews.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
 **Higher Algebra / ∞-operads and tensor products**
 
-[Operadic slices and Quillen equivalences](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5833), fibrant replacements, finality, unitality, strict smash, tensor-compatible localization, subset diagrams and [inert monoid cones](https://github.com/higher-category-formalization/higher-algebra/pull/366) advanced; reviewed statements and library evidence remain distinct from proof credit.
+[Operadic slices and Quillen equivalences](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5833), fibrant replacements, finality, unitality and inert monoid cones advanced. [Monoidal localization and finite pointed smash proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5882) were mounted for 2.2.1.7, the corrected 2.2.1.9 and 2.2.5.2.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
 **Higher Algebra / finite spaces, excision and spectra**
 
-Finite spaces, compact objects and the full Warning 1.4.2.7 statement mounted; Wall proof is deferred, not excluded. Compact-generation prerequisites, excision evaluation and reflectivity, zero-object and spectrum comparisons mounted. [HA 1.4.2.3](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5862) now proves both ambient limit closure clauses, including empty indexing diagrams; [HA 1.4.2.16](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5866) mounted as a reviewed statement, not a proof.
+Finite spaces, compact-generation prerequisites and the full Warning 1.4.2.7 statement mounted (Wall proof remains deferred). The [right-exactness and excision library](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5875) and [accessible localization and pullback comparison proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5879) now support 1.4.2.4 and 1.4.2.12. The 1.4.2.16 statement remains reviewed separately from proof credit.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
-**Higher Algebra / derived and model comparisons**
-
-[Localized model-category nerves](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5653) and [the differential graded nerve comparison and right Quillen proofs](https://github.com/higher-category-formalization/higher-algebra/pull/297) mounted at their reviewed scopes; translation contraction, suspension and marked localization libraries also advanced.
-
-**Contributors** — [ochachacha](https://github.com/ochachacha)
-
 **Higher Topos Theory / Book integration and étale slices**
 
-HTT29l mounted 6.3.5.26, including universality and essential smallness of the indicated fibers; the forward 6.3.5.25 remains open at the mounted pin. [HTT29m](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5861) mounted the unrestricted enriched counit comparison and the 6.3.5.11 small-limit criterion, retained finite localic algebraicity and the qualified 6.1.0.7 and 6.4.3.3 ledger readings. The latter refutes only the unrestricted comparison; finite-chain results remain intact. The mixed reading of 4.2.4.5 and lower sphere-extension endpoint were also mounted at their qualified scopes. [The Wall finiteness criterion](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5865) now covers the full printed scope of 7.2.1.4, including the retract criterion in dimension two. 1,611/1,730 proved or reused (93.1%).
+[HTT29o](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5873) mounted the étale colimit chain (6.3.5.13, 6.3.5.15, 6.3.5.25), small-diagram 6.3.5.2(c), enriched local model, Postnikov and band results. [The fixed-band section criterion](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5876) completes 7.2.2.28 for the specified gerbe. The qualified refutations and Wall criterion remain in the ledger; 1,620/1,730 proved or reused (93.6%).
 
 **Contributors** — [ochachacha](https://github.com/ochachacha)
 
@@ -245,7 +239,7 @@ HTT29l mounted 6.3.5.26, including universality and essential smallness of the i
 
 **Synthetic–analytic bridge / Yoneda**
 
-[Identity evaluation](https://github.com/higher-category-formalization/lean-formalizations/pull/1332) on the underlying representing-point family advanced, with a subsequent root-import separation from the zero-row PR. The full source interpretation remains open.
+The [vertical Yoneda application](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5724) draft retains a root-import separation from the zero-row PR. The full source interpretation remains open.
 
 **Contributors** — [Keima](https://github.com/Yonoha)
 
