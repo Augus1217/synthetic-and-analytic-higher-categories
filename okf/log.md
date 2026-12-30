@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted [HTT #2741](https://github.com/higher-category-formalization/higher-topos-theory/pull/2741) at 78e88e53. Example 7.2.1.4 establishes the Wall finiteness criterion for CW retracts. The forward implication to the stronger equivalence excludes dimension two. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3586#issuecomment-8220891962).
+
 - 2026-12-30 - Mounted [Shared #1347](https://github.com/higher-category-formalization/lean-formalizations/pull/1347) at 781354f0. Proved that the actual invertible-diagram subcomplex is full on diagrams taking every edge to an equivalence (Cisinski 3.5.7, final clause) ([#4814](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4814)).
 
 [Earlier entries](#archive) · [Formalization progress](generated/progress.md) · [OKF index](index.md)

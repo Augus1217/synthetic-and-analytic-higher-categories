@@ -12175,8 +12175,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 9988,
-      "lean_decl_count": 140648,
+      "lean_file_count": 9993,
+      "lean_decl_count": 140683,
       "rzk_files": [],
       "lean_files": [
         {
@@ -46818,6 +46818,12 @@
             "disk",
             "boundarySample",
             "movingAttachingMap"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/WallSkeletonCW.lean",
+          "decls": [
+            "sphere"
           ]
         },
         {
@@ -125781,6 +125787,7 @@
             "realizeComparison",
             "realizeComparison_old",
             "realizeComparison_cell",
+            "realizeComparison_he_of_counit",
             "realizeComparison_he"
           ]
         },
@@ -126174,6 +126181,7 @@
             "characteristicSingularPairMap",
             "characteristicSingularPairMap_right",
             "stage",
+            "arbitraryDiskAttachment",
             "actualDiskAttachment",
             "mark",
             "model",
@@ -128047,6 +128055,7 @@
             "oldInRangeIso_hom_rangeIn",
             "singularComparison",
             "simplicialCellPair_singularComparison",
+            "geometricWeakEquivalence_singularComparison_right_of_counit",
             "geometricWeakEquivalence_singularComparison_right",
             "isIso_homologyMap_singularComparison"
           ]
@@ -131336,11 +131345,13 @@
             "realizedCoverRelativeπ",
             "simplicialRelative",
             "comparisonMap",
-            "quasiIso_comparisonMap",
+            "quasiIso_comparisonMap_of_counit",
             "simplicialCellCycle",
             "realizedCoverCellCycle",
             "realizedCoverCellCycle_iCycles",
+            "exists_basis_realizedCoverRelativeHomology_of_counit",
             "exists_basis_realizedCoverRelativeHomology",
+            "isZero_realizedCoverRelativeHomology_of_counit",
             "isZero_realizedCoverRelativeHomology"
           ]
         },
@@ -131405,6 +131416,7 @@
             "realizedCoverCellCycle_triple_eq_unit_smul_liftedClass",
             "isZero_attachmentCoverCone_of_spanningLifts",
             "dominatedWallStepAttachmentProvider_of_isCompactObject",
+            "isZero_attachmentCoverCone_of_basisLifts_of_counit",
             "isZero_attachmentCoverCone_of_basisLifts"
           ]
         },
@@ -189086,6 +189098,49 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/WallSkeletonAttachment.lean",
+          "decls": [
+            "connectedSkeleton",
+            "bijectiveSkeleton",
+            "stabilizedCover",
+            "basisDisks",
+            "counitHE",
+            "projectedEquivalence",
+            "existsAttachment"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/WallSkeletonCW.lean",
+          "decls": [
+            "emptyStep",
+            "colimitOfTailIso",
+            "boundedAttachment",
+            "isHomotopyEquivToCWComplex_of_isHomotopyRetractOfCWComplex_of_three_le",
+            "hasHomotopyDimensionLE_slice_spaces_iff_isHomotopyEquivToCWComplex_of_three_le"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/WallSkeletonDomination.lean",
+          "decls": [
+            "dimension",
+            "coverDomination",
+            "coboundary",
+            "splitOpcycles",
+            "projectiveOpcycles",
+            "isZeroCoverHomology",
+            "relativeChains",
+            "relativeChainsZero",
+            "relativeProjectionIso",
+            "relativeTopIso",
+            "relativeHomology",
+            "splitLinearEquiv",
+            "prodSplit",
+            "finsuppShiftNat",
+            "freeStabilization",
+            "stabilizedHomology"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/WeakOrderPatterns.lean",
           "decls": [
             "strictSet",
@@ -198963,6 +199018,10 @@
         },
         {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/VerdierSphereCoordinates.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/WallSkeletonCW.lean",
           "decls": []
         },
         {
