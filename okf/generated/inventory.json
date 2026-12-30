@@ -198392,8 +198392,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1622,
-      "lean_decl_count": 17575,
+      "lean_file_count": 1623,
+      "lean_decl_count": 17576,
       "rzk_files": [],
       "lean_files": [
         {
@@ -221265,6 +221265,12 @@
             "postcomposition_inverse_classes",
             "isRepresentableEquivalence_of_inverse",
             "isRepresentableEquivalence_iff_exists_inverse"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/RiehlVerity/InfinityCosmos/RepresentableEquivalenceTwoOfSix.lean",
+          "decls": [
+            "representableEquivalence_twoOfSix"
           ]
         },
         {
