@@ -75,13 +75,13 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 <!-- formalization-progress:start -->
 | Book | Proved in Lean | Reused | Covered | Coverage |
 | --- | ---: | ---: | ---: | ---: |
-| [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/7a115eb7da16207f5dc200fd82b68d777101bebf/docs/ledger.csv) | 1,545 | 60 | 1,605 / 1,730 | 92.8% |
+| [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/385a0330912d8aa215838fdf50d76a41119dfff3/docs/ledger.csv) | 1,547 | 60 | 1,607 / 1,730 | 92.9% |
 | [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/50ba8bc9cb4bb5d074ac09e19b006d74999bbcf6/docs/ledgers/rv.csv) | 203 | 56 | 259 / 1,097 | 23.6% |
 | [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/50ba8bc9cb4bb5d074ac09e19b006d74999bbcf6/docs/ledgers/cisinski.csv) | 93 | 48 | 141 / 848 | 16.6% |
 
-**HTT source statements assessed** — 1,669 / 1,730 (96.5%) · 64 refuted · 61 unresolved. Refutations count toward assessment only, never proof coverage.
+**HTT source statements assessed** — 1,671 / 1,730 (96.6%) · 64 refuted · 59 unresolved. Refutations count toward assessment only, never proof coverage.
 
-**HTT ledger** — 1,713 / 1,730 (99.0%) entries have a proof, reuse, refutation or [scope decision](https://github.com/higher-category-formalization/higher-topos-theory/blob/7a115eb7da16207f5dc200fd82b68d777101bebf/docs/scope-decisions.csv). The 61 unresolved entries include 17 without a scope decision and 44 with decisions on specific clauses (29 excluded · 11 deferred · 4 external). Decisions can overlap and leave other clauses open. They grant no proof credit.
+**HTT ledger** — 1,715 / 1,730 (99.1%) entries have a proof, reuse, refutation or [scope decision](https://github.com/higher-category-formalization/higher-topos-theory/blob/385a0330912d8aa215838fdf50d76a41119dfff3/docs/scope-decisions.csv). The 59 unresolved entries include 15 without a scope decision and 44 with decisions on specific clauses (29 excluded · 11 deferred · 4 external). Decisions can overlap and leave other clauses open. They grant no proof credit.
 
 [HTT by chapter](okf/generated/progress.md#higher-topos-theory-in-lean) · [Riehl–Verity and Cisinski](okf/generated/progress.md#riehlverity-and-cisinski-in-lean)
 
