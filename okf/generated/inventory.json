@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1420,
-      "lean_decl_count": 9163,
+      "lean_file_count": 1422,
+      "lean_decl_count": 9179,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1042,6 +1042,10 @@
         },
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I018.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S02/I020.lean",
           "decls": []
         },
         {
@@ -14280,6 +14284,27 @@
           "decls": [
             "IsZeroSphere",
             "omegaInfinity"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Spectra/ShiftedEvaluation.lean",
+          "decls": [
+            "P",
+            "Q",
+            "isFinal_finiteSpaces_pt",
+            "nonempty_zeroSphere",
+            "nonempty_iso_of_isZeroSphere",
+            "exists_isSuspensionSection_pointedFiniteSpaces",
+            "areHomotopic_evalAtVertex_of_iso",
+            "isPointed_spectrumObjects",
+            "admitsPullbacks_spectrumObjects",
+            "isStable_spectrumObjects",
+            "functorPow_succ",
+            "comp_functorPow_comm",
+            "functorPow_comp_ι",
+            "exists_sections_spectrumObjects",
+            "areHomotopic_shiftedOmegaInfinity",
+            "areHomotopic_shiftedOmegaInfinity_evalAtVertex"
           ]
         },
         {

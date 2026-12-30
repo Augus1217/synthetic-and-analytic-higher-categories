@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted HA b437d174 ([HA #541](https://github.com/higher-category-formalization/higher-algebra/pull/541), input #540), verifying shifted spectrum evaluation in HA 1.4.2.20. The ordinary clients check zero-sphere evaluation and choice independence on the original spectrum objects. HA 1.4.2.21 remains open. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/541#issuecomment-8235180581) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5938#issuecomment-8235118329)
+
 - 2026-12-30 - Mounted HA 7aba7cf1 ([HA #539](https://github.com/higher-category-formalization/higher-algebra/pull/539), inputs #358 and #538), verifying all three parts of HA 1.4.2.11. The joint zero-square client uses the same source and sections. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/539#issuecomment-8234967333) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5909#issuecomment-8234925570)
 
 - 2026-12-30 - Mounted HA c2c9aa11 ([HA #537](https://github.com/higher-category-formalization/higher-algebra/pull/537), input #529), verifying stability of reduced excisive functors in HA 1.4.2.16. The pointed finite spaces client uses the original spectrum subcategory. HA 1.4.2.17 remains open. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/537#issuecomment-8234719010) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5929#issuecomment-8234651637)
