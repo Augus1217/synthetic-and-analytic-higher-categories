@@ -193,11 +193,11 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Dec 30, 2026, 17:31 JST*
+*Updated Dec 30, 2026, 18:32 JST*
 
 **Higher Algebra / stable foundations and homological algebra**
 
-[Sixteen reviewed stable and monoidal proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5704), Ext groups, triangulation, cubical cofibers, truncation, abelian heart, DG-nerve and chain-complex comparisons were mounted. [The left-completion proof](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5852) now covers 1.2.1.17 in the explicit tower model; 212 proofs and 55 statement-only reviews at the mounted pin.
+[Sixteen reviewed stable and monoidal proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5704), Ext groups, triangulation, cubical cofibers, truncation, abelian heart, DG-nerve and chain-complex comparisons were mounted. [The left-completion proof](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5852) now covers 1.2.1.17 in the explicit tower model; 213 proofs and 54 statement-only reviews at the mounted pin.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
@@ -209,7 +209,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 **Higher Algebra / finite spaces, excision and spectra**
 
-[Finite spaces, compact objects and the full Warning 1.4.2.7 statement](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5841) mounted; Wall proof is deferred, not excluded. [Compact-generation prerequisites](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5839), excision evaluation and reflectivity, pointwise closure, zero-object and spectrum comparisons also mounted.
+[Finite spaces, compact objects and the full Warning 1.4.2.7 statement](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5841) mounted; Wall proof is deferred, not excluded. Compact-generation prerequisites, excision evaluation and reflectivity, zero-object and spectrum comparisons mounted. [HA 1.4.2.3](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5862) now proves both ambient limit closure clauses, including empty indexing diagrams.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
@@ -221,19 +221,19 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 **Higher Topos Theory / Book integration and étale slices**
 
-[HTT29l](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5850) mounted 6.3.5.26, including universality and essential smallness of the indicated fibers; the forward 6.3.5.25 remains open. The preceding 6.3.5.10, .21 and .24, lower-endpoint sphere extension and [mixed-reading 4.2.4.5 refutation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5758) also mounted; injective-only reading remains open. 1,608/1,730 proved or reused (92.9%).
+[HTT29l](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5850) mounted 6.3.5.26, including universality and essential smallness of the indicated fibers; the forward 6.3.5.25 remains open at the mounted pin. [HTT29m](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5861) mounted the unrestricted enriched counit comparison and the 6.3.5.11 small-limit criterion, retained finite localic algebraicity and the qualified 6.1.0.7 and 6.4.3.3 ledger readings. The latter refutes only the unrestricted comparison; finite-chain results remain intact. 1,610/1,730 proved or reused (93.1%).
 
 **Contributors** — [ochachacha](https://github.com/ochachacha)
 
 **Higher Topos Theory / simplicial and categorical foundations**
 
-[Directed-union finite support](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5553), twisted-pivot support, relative coskeleton factorization, pointwise homotopy evaluation, [collage adjunction](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5542) and enriched nerve inverse two-cells advanced using stock lemmas and moving or noninvertible regression cases.
+[Directed-union finite support](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5553), relative coskeleton factorization, [pointwise homotopy evaluation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5561) and enriched nerve inverse two-cells advanced using stock lemmas and moving or noninvertible regression cases.
 
 **Contributors** — [Keima](https://github.com/Yonoha)
 
 **Higher Topos Theory / topology and quotient comparisons**
 
-[Alexandrov crown monodromy](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5554), graded and ordered frontiers, strict simplex support, invariant finite stages, orbit and order-branch continuity, [kernel-pair coequalizer transport](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5556) and rebased pushout maps advanced in scoped drafts with concrete moving tests.
+[Alexandrov crown monodromy](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5554), graded and ordered frontiers, strict simplex support, [kernel-pair coequalizer transport](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5556) and rebased pushout maps advanced in scoped drafts with concrete moving tests.
 
 **Contributors** — [Keima](https://github.com/Yonoha)
 
