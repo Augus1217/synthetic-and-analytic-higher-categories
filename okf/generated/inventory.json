@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1406,
-      "lean_decl_count": 8939,
+      "lean_file_count": 1410,
+      "lean_decl_count": 8957,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1034,6 +1034,10 @@
         },
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I018.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S02/I026.lean",
           "decls": []
         },
         {
@@ -8537,6 +8541,18 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/TowerLimits.lean",
+          "decls": [
+            "pairLimit",
+            "J",
+            "pathLimit",
+            "pathPair",
+            "level",
+            "productLimit",
+            "diagShiftLimit"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Limits/TowerProjection.lean",
           "decls": [
             "J",
@@ -11126,6 +11142,10 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/LoopTower.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Pointed/LoopTransport.lean",
           "decls": [
             "SquareShape",
@@ -11201,6 +11221,22 @@
             "isZero_zero_one_of_leftEdge",
             "isZero_zero_one_of_bottomEdge",
             "exists_octahedron"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/PresheafProperties.lean",
+          "decls": [
+            "const_app_zero",
+            "areHomotopic_const_of_forall_isFinal",
+            "isFinal_of_areHomotopic_const",
+            "mem_iff_isSLocalObject",
+            "pointedPresheaves_eq_localObjectsSubcategory",
+            "isAccessibleLocalization_pointedPresheaves",
+            "closedUnderSmallLimits_pointedPresheaves",
+            "closedUnderWeaklyContractibleColimits_pointedPresheaves",
+            "closedUnderFilteredColimits_pointedPresheaves",
+            "preservesSmallLimitDiagrams_pointedYoneda",
+            "isCompactlyGeneratedQuasicategory_pointedPresheaves"
           ]
         },
         {
