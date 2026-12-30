@@ -11,6 +11,8 @@ updated: "2026-12-30"
 
 [Earlier entries](#archive) · [Formalization progress](generated/progress.md) · [OKF index](index.md)
 
+- 2026-12-30 - Mounted [Core #288](https://github.com/higher-category-formalization/rzk-lean-core/pull/288) at 0b675077. Under the specified relative Reedy lifting hypothesis, the chosen dependent lift and its vertical contraction commute with restriction of the base context. [Verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5745#issuecomment-8211434695).
+
 - 2026-12-30 - Mounted [HTT #2734](https://github.com/higher-category-formalization/higher-topos-theory/pull/2734) at 385a0330. HTT 6.3.5.21 proves left exactness and preservation of the indicated larger-universe small colimits by restriction. HTT 6.3.5.24 applies that comparison to universality of the indicated colimit legs. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5347#issuecomment-8211162965).
 
 - 2026-12-30 - Mounted [Core #287](https://github.com/higher-category-formalization/rzk-lean-core/pull/287) at b97a7bf3. The two checked Yoneda applications in the supplied bisimplicial displays agree with evaluation of the single dependent product at the specified identity and commute with restriction. [Verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5740#issuecomment-8196277758).
