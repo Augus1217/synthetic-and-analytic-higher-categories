@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1416,
-      "lean_decl_count": 9083,
+      "lean_file_count": 1420,
+      "lean_decl_count": 9163,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1026,6 +1026,10 @@
         },
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I004.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S02/I011.lean",
           "decls": []
         },
         {
@@ -11249,6 +11253,22 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/FullyFaithfulSuspension.lean",
+          "decls": [
+            "revSquare",
+            "reverseEdge_surjective",
+            "reverseCorner",
+            "reverseSquareMap_iff",
+            "IsLoopSquare.existsUnique",
+            "comparisonHomotopy",
+            "chosenLoopSquare",
+            "fullyFaithfulOfLoopSquares",
+            "isFullyFaithful_suspension_iff",
+            "reverseLoop_iff",
+            "isFullyFaithful_loopFunctor_iff"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Pointed/FunctorCofibers.lean",
           "decls": [
             "isZero_of_evalAtVertex",
@@ -11274,6 +11294,14 @@
             "isZero_initial_of_final_to_initial",
             "isZero_final_of_final_to_initial",
             "isPointed_iff_exists_final_to_initial"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/LoopEquivalenceStability.lean",
+          "decls": [
+            "admitsPullbacks_op_of_admitsPushouts",
+            "isPushoutSquare_of_isFullyFaithful_loopFunctor",
+            "isStableQuasicategory_of_categoricalEquivalences_loopFunctor"
           ]
         },
         {
@@ -11551,6 +11579,77 @@
           "decls": [
             "isQuasicategoryLeftAdjoint_evalAtVertex",
             "isQuasicategoryLeftAdjoint_suspension_loopFunctor"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/SuspensionPullbacks.lean",
+          "decls": [
+            "SquareShape",
+            "isIso_of_has_left_and_right_inverse",
+            "isIso_of_bijective_postcomp",
+            "isIso_of_bijective_precomp",
+            "nerve_thin_hom_ext",
+            "nerveProdMap",
+            "nerveProdMap_app_zero",
+            "nerveMap_app_vertex",
+            "squareIsoNerve_app_vertex",
+            "inl_horn22LeftConeIsoSquare_eq",
+            "exists_cylinder_of_overcategoryEdge",
+            "isLoopSquare_existsUnique",
+            "exists_pullbackComparison_cylinder",
+            "isPullbackSquare_of_isSuspensionSection_of_isFullyFaithful",
+            "isPullbackSquare_of_isSuspensionSquare_of_isFullyFaithful",
+            "Grid14",
+            "gFst",
+            "gSnd",
+            "gMk",
+            "gFst_gMk",
+            "gSnd_gMk",
+            "g00",
+            "g10",
+            "g01",
+            "g11",
+            "g20",
+            "g31",
+            "g02",
+            "g13",
+            "g21",
+            "g12",
+            "g22",
+            "g32",
+            "g23",
+            "g33",
+            "gMk_le",
+            "exists_posetLeftKan",
+            "exists_posetRightKan",
+            "posetSquare",
+            "posetSquare_app",
+            "isColimitDiagram_posetCocone_iff_isPushoutSquare_posetSquare",
+            "posetSquare_hom_ext",
+            "prismPosetFunctor",
+            "isPushoutSquare_posetSquare_paste_horiz",
+            "isPushoutSquare_posetSquare_paste_vert",
+            "gridPhi",
+            "Grid14P1",
+            "posetSubInclLift",
+            "isIso_nerveMap_posetSubInclLift",
+            "exists_grid14_stage1",
+            "exists_grid14_cells",
+            "exists_grid14_diagram",
+            "isIso_adjunctionUnit_of_retract_subcat",
+            "zeroSquares",
+            "exists_zeroSquares_loopUnit",
+            "isEquivalenceEdge_evalAtVertex_zero_zero_of_pullback_edge",
+            "Grid14K",
+            "grid14InclK",
+            "grid14CospanMap",
+            "monotone_grid14CospanMap",
+            "grid14CospanIsoOd",
+            "grid14CospanToK",
+            "exists_grid14_coneData",
+            "exists_grid14_pullbackHomotopy",
+            "exists_slice2_square",
+            "isPullbackSquare_of_isFullyFaithful_suspension"
           ]
         },
         {
