@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1237,
-      "lean_decl_count": 7707,
+      "lean_file_count": 1245,
+      "lean_decl_count": 7758,
       "rzk_files": [],
       "lean_files": [
         {
@@ -851,6 +851,12 @@
           "path": "external/higher-algebra/HABook/Ch01/S03/S02/I018.lean",
           "decls": [
             "HABook.derivedStable"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S02/I019.lean",
+          "decls": [
+            "HABook.derivedTStructure"
           ]
         },
         {
@@ -4394,6 +4400,57 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/DerivedHeart.lean",
+          "decls": [
+            "heart",
+            "heart_vertex",
+            "nonempty_fullyFaithful_ι",
+            "exists_iso_heart",
+            "exists_isEquivalence_homotopyCategory_heart",
+            "existsUnique_hom_nerve_heart",
+            "categoricalEquivalences_heart",
+            "exists_inverse_heart"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/DerivedHomology.lean",
+          "decls": [
+            "complex",
+            "complexMap",
+            "exists_homologyFunctor",
+            "nonempty_homology_iso",
+            "boundedBelow_of_isMappingCone",
+            "exists_homology_exact",
+            "exists_edge_complexMap_eq",
+            "isZero_homology_of_isZero",
+            "homologyFunctor_map_bijective",
+            "isIso_homMk_of_isIso_homologyMap",
+            "exists_vertex_isIso_homologyMap",
+            "exists_edge_isIso_homologyMap",
+            "exists_iso_of_isZero_homology_of_lt",
+            "exists_iso_of_isZero_homology"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/DerivedTStructure.lean",
+          "decls": [
+            "connective",
+            "coconnective",
+            "exists_mk_eq_iff",
+            "connective_mk_iff",
+            "coconnective_mk_iff",
+            "isStable_of_projective",
+            "isZero_homology_of_isZero_vertex",
+            "nonempty_homology_iso_of_isSuspension",
+            "isClosedUnderIsomorphisms_connective",
+            "isClosedUnderIsomorphisms_coconnective",
+            "shift_coconnective_mk_iff",
+            "subsingleton_hom_of_isZero_homology",
+            "exists_isFiberSequence_of_projective",
+            "isTStructure_of_projective"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/Edges.lean",
           "decls": [
             "cycle_bijective",
@@ -4486,6 +4543,14 @@
             "fullSubcategory_obj_injective",
             "isCoherent_fullChainComplexDGCategory_iff",
             "pullback_fullChainComplexDGCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/FullSubcategoryCofibers.lean",
+          "decls": [
+            "isMappingPushout",
+            "isZero_of_homotopy_id_zero_of_property",
+            "exists_iso_of_isCofiberSequence"
           ]
         },
         {
@@ -6608,6 +6673,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/ConnectiveCover.lean",
+          "decls": [
+            "exists_projective_isIso_homologyMap"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Homology/CyclesAndBoundaries.lean",
           "decls": [
             "IsCycle",
@@ -6873,6 +6944,13 @@
             "exists_desc",
             "exists_isPushout",
             "nonempty_homotopy_id_zero"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/MappingConeHomology.lean",
+          "decls": [
+            "map",
+            "exists_homology_exact"
           ]
         },
         {
@@ -8658,6 +8736,19 @@
             "isColimitDiagram_inducedCommaCone_iff",
             "exists_isColimitDiagram_commaLink",
             "isColimitDiagram_costructuredCone_comp_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Nerve/HomotopyCategoryFunctors.lean",
+          "decls": [
+            "subsingleton_hom_stdSimplex_one",
+            "unit_app_obj",
+            "nerveAdjunction_unit_app_edge",
+            "ofFunctor",
+            "ofFunctor_app_edge",
+            "hom_nerve_ext_of_edges",
+            "existsUnique_hom_nerve",
+            "categoricalEquivalences_of_hom_nerve"
           ]
         },
         {
