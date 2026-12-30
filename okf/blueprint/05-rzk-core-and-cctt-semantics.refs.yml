@@ -1,0 +1,15 @@
+rzk_refs: []
+lean_refs:
+  - external/rzk-lean-core/RzkSource.lean::parse_sound
+  - external/rzk-lean-core/RzkSource/C1/SelectorSource.lean::check_sound
+  - external/rzk-lean-core/RzkSource/C1/Selector.lean::Checked.denote_eq
+  - external/rzk-lean-core/RzkSource/C1/MarkInstruction.lean::check_sound
+  - external/rzk-lean-core/RzkSource/Correspondence.lean::checkFile_sound
+  - external/rzk-lean-core/RzkCore/Judgment.lean::Derivable
+  - external/rzk-lean-core/RzkCore/FullVerify.lean::closed_sound
+  - external/rzk-lean-core/RzkCore/DiagramCalculus/DependentFrame.lean::PullCertificate.verify_sound
+  - external/rzk-lean-core/Semantics/Fundamental.lean::fundamental
+  - external/rzk-lean-core/Semantics/CoreSoundness.lean::sound
+  - external/rzk-lean-core/Semantics/FinalitySection.lean::run_section
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalHierarchy.lean::standard
+  - external/rzk-lean-core/Bridge/RzkBridge/SectionAdjunction.lean::sectionEquiv

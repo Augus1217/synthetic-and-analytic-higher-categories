@@ -8,6 +8,8 @@ tags: [higher-topos-theory, scope]
 
 # Scope decisions for Higher Topos Theory
 
+[Retained](#retained-in-full) · [Exclusions](#a-excluded-for-27-passages) · [Deferrals](#b-deferred-for-eleven-developments) · [External inputs](#c-external-inputs-for-four-items) · [Terminology](#terminology-outside-the-scope-count) · [Erratum](#related-erratum-outside-the-scope-count) · [Reconsideration](#reconsidering-decisions)
+
 [Maintainer decision of 29 December 2026](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5290#issuecomment-8177140310) on [Hub #5477](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5477). Check the [current register](https://github.com/higher-category-formalization/higher-topos-theory/blob/main/docs/scope-decisions.csv) and [Book scope policy](../automation/workflows/work.md#book-scope) before assigning work.
 
 Preserve existing work, reviews and ownership. Apply each exception only to the specified clause. A deferral leaves the claim open. State external premises explicitly in every dependent result. These decisions give no proof credit.
@@ -25,12 +27,25 @@ The [April 2017 ledger at 1842cbbd](https://github.com/higher-category-formaliza
 
 Exclude the specified conventions, references, explanatory prose and additional obligations described below. Preserve existing formal results and independently stated mathematical claims. An exclusion gives no proof credit and supplies no axiom.
 
-| Passage | HTT references | Aspect to omit |
-|---|---|---|
-| Conventions and terminology | 1.1.1.5, 1.1.2.7, 1.1.4.3, 1.1.5.6, 1.1.5.16, 1.2.15.1, 4.1.2.12 | Naming, typography, informal interpretations and foundational conventions. Preserve the proved separation examples. |
-| Motivation and reading guidance | 1.1.1.7, 2.1.4.1, 2.4.7.1 | Explanations of model choices, assumed background and reading order. |
-| References and attribution | 1.2.6.2, 2.2.5.10, 4.2.4.2, 4.2.4.6, 5.5.1.5, 5.5.8.9, 7.1.6.4, 7.1.6.7, 7.1.6.9, 7.2.2.21, 7.2.2.31 | Bibliography, vocabulary and pointers to other treatments. |
-| Analogies and forward references | 5.5.8.5, 6.1.0.3, 6.1.1.3, 6.3.4.8, 6.3.6.5, 7.2.4.10 | Informal analogies, previews and the unspecified extension in 6.3.6.5. |
+**Conventions and terminology**
+
+- **HTT references** — 1.1.1.5, 1.1.2.7, 1.1.4.3, 1.1.5.6, 1.1.5.16, 1.2.15.1, 4.1.2.12
+- **Aspect to omit** — Naming, typography, informal interpretations and foundational conventions. Preserve the proved separation examples.
+
+**Motivation and reading guidance**
+
+- **HTT references** — 1.1.1.7, 2.1.4.1, 2.4.7.1
+- **Aspect to omit** — Explanations of model choices, assumed background and reading order.
+
+**References and attribution**
+
+- **HTT references** — 1.2.6.2, 2.2.5.10, 4.2.4.2, 4.2.4.6, 5.5.1.5, 5.5.8.9, 7.1.6.4, 7.1.6.7, 7.1.6.9, 7.2.2.21, 7.2.2.31
+- **Aspect to omit** — Bibliography, vocabulary and pointers to other treatments.
+
+**Analogies and forward references**
+
+- **HTT references** — 5.5.8.5, 6.1.0.3, 6.1.1.3, 6.3.4.8, 6.3.6.5, 7.2.4.10
+- **Aspect to omit** — Informal analogies, previews and the unspecified extension in 6.3.6.5.
 
 ### Clarifications of scope
 

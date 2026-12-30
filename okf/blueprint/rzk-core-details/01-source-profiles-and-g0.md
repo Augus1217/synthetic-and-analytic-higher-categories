@@ -8,33 +8,16 @@ tags:
   - source-profiles
   - compiler
   - detail
-updated: "2026-12-16"
-rzk_refs: []
-lean_refs:
-  - external/rzk-lean-core/RzkSource.lean::parse_sound
-  - external/rzk-lean-core/RzkSource/Check.lean::Checked.sound
-  - external/rzk-lean-core/RzkSource/Project.lean::Checked.sound
-  - external/rzk-lean-core/RzkSource/Correspondence.lean::checkFile_sound
-  - external/rzk-lean-core/RzkSource/ProjectProof.lean::check_sound
-  - external/rzk-lean-core/RzkSource/Functions/Check.lean::checkFile_sound
-  - external/rzk-lean-core/RzkSource/Functions/Check.lean::checkProfile_sound
-  - external/rzk-lean-core/RzkSource/Functions/Judgment.lean::Forms.app_iff
-  - external/rzk-lean-core/RzkSource/Functions/Judgment.lean::Has.refl_iff
-  - external/rzk-lean-core/RzkSource/Functions/Judgment.lean::Has.based_iff
-  - external/rzk-lean-core/RzkSource/Functions/Judgment.lean::Has.idCode_iff
-  - external/rzk-lean-core/RzkSource/Functions/Judgment.lean::Has.piCode_iff
-  - external/rzk-lean-core/RzkSource/Functions/Judgment.lean::Has.piCode_inventory
-  - external/rzk-lean-core/RzkSource/Functions/Judgment.lean::LocalFamily.binder_iff
-  - external/rzk-lean-core/RzkSource/Functions/Judgment.lean::Checks.redex_iff
-  - external/rzk-lean-core/RzkSource/Functions/ConditionalGuard.lean::search_ok_iff
-  - external/rzk-lean-core/RzkSource/Functions/ConditionalGuard.lean::search_subst
-  - external/rzk-lean-core/RzkSource/Functions/ConditionalGuard.lean::check_sound
+updated: "2026-12-30"
+refs_file: 01-source-profiles-and-g0.refs.yml
 status: archive-reference
 ---
 
 > **Archived reference.** Historical instructions and priorities have expired. See [current Track 05 goals](../synthetic-proof-transfer.md).
 
 # 05.1 Source Profiles (J0.1, L0.1, G0.1–G0.16) and Conditional Order Guards
+
+[Source claims](#j01-source-claims-and-binder-roles) · [Levels](#l01-universe-levels) · [Grammar](#g01-source-grammar-and-elaboration) · [Functions](#g02-explicit-local-functions) · [Π and β](#g09-one-typed-π-β-step-at-the-written-result) · [Imports](#g014-checking-one-explicit-path-import) · [Products](#g015-dependent-product-codes) · [Sums](#g016-dependent-sum-codes) · [Guards](#conditional-order-guards-for-resolved-shape-applications) · [Declaration list](01-source-profiles-and-g0.refs.yml)
 
 > **Parent summary**: [Track 05 — Stratified Rzk Core, Path 2 CCTT Semantics & Transport Bridge](../05-rzk-core-and-cctt-semantics.md#source-profiles-and-legacy-g01g016-summary) · **Active C1 track**: [Directed Type Theory Roadmap](../directed-type-theory/implementation-roadmap.md)
 

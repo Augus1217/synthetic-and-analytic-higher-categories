@@ -1,0 +1,20 @@
+rzk_refs: []
+lean_refs:
+  - external/rzk-lean-core/RzkSource.lean::parse_sound
+  - external/rzk-lean-core/RzkSource/Check.lean::Checked.sound
+  - external/rzk-lean-core/RzkSource/Project.lean::Checked.sound
+  - external/rzk-lean-core/RzkSource/Correspondence.lean::checkFile_sound
+  - external/rzk-lean-core/RzkSource/ProjectProof.lean::check_sound
+  - external/rzk-lean-core/RzkSource/Functions/Check.lean::checkFile_sound
+  - external/rzk-lean-core/RzkSource/Functions/Check.lean::checkProfile_sound
+  - external/rzk-lean-core/RzkSource/Functions/Judgment.lean::Forms.app_iff
+  - external/rzk-lean-core/RzkSource/Functions/Judgment.lean::Has.refl_iff
+  - external/rzk-lean-core/RzkSource/Functions/Judgment.lean::Has.based_iff
+  - external/rzk-lean-core/RzkSource/Functions/Judgment.lean::Has.idCode_iff
+  - external/rzk-lean-core/RzkSource/Functions/Judgment.lean::Has.piCode_iff
+  - external/rzk-lean-core/RzkSource/Functions/Judgment.lean::Has.piCode_inventory
+  - external/rzk-lean-core/RzkSource/Functions/Judgment.lean::LocalFamily.binder_iff
+  - external/rzk-lean-core/RzkSource/Functions/Judgment.lean::Checks.redex_iff
+  - external/rzk-lean-core/RzkSource/Functions/ConditionalGuard.lean::search_ok_iff
+  - external/rzk-lean-core/RzkSource/Functions/ConditionalGuard.lean::search_subst
+  - external/rzk-lean-core/RzkSource/Functions/ConditionalGuard.lean::check_sound

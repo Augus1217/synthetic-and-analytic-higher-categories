@@ -2,7 +2,7 @@
 type: blueprint
 title: "Proof extraction and relative conservativity"
 description: "DTT V · Phase III target, earlier Lean evidence and the next comparison."
-updated: "2026-12-15"
+updated: "2026-12-30"
 status: archive-reference
 ---
 
@@ -26,14 +26,17 @@ Historical replay and the conditional section in [#1372](https://github.com/high
 
 ## Checked nullary D deductions (DTT-V.3)
 
-| Evidence | Scope |
-| --- | --- |
-| Paper | The forward typing operation of [D §§1–3](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/05-extraction/diagrams.md) and the symbol and relative-section polarity clauses of [G §1](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/05-extraction/relative-interpretation.md#1-statement), reading edition `d63a8df`, common specification `8c97f8ab716bc372`. The fragment has one directed root, a nonempty finite ordered signature of nullary symbols and plain, patch-free relative sections with symbol bodies. |
-| Executable | In Core `3c17bfb`, `Proof.sharpenForest` checks the written projection, shape reindexing and evaluation deductions and generates exact C1 validity and typing roots. `Proof.verify` replays those roots via `Verify.verifyTyping`. The evaluation proof supplies formation of the written label, section typing, tuple admission and formation of the inserted body in order. [Implementation](https://github.com/higher-category-formalization/rzk-lean-core/blob/3c17bfb2f85dd1cfb7943f83cd168245730405ea/RzkCore/DiagramCalculus/Sharpen.lean) · [Evaluation replay](02-computational-metatheory.md#structural-replay-of-c1-evaluation-typing-dtt-ii8) |
-| Local Lean proof | Sharpening decodes the actual code at its position in the weakened level-one frame. Reindexing fixes that frame and retains the ordinary telescope. `Proof.reindex_map` produces the typed substitution for the written tuple. [Typed map](https://github.com/higher-category-formalization/rzk-lean-core/blob/3c17bfb2f85dd1cfb7943f83cd168245730405ea/RzkCore/DiagramCalculus/Sharpen.lean#L468-L476) |
-| General Lean theorem | For each written deduction in this grammar, `Proof.verify_iff_admitted` equates replay success with its original local guard premises. `Proof.sharpen_sound` gives negative parameters, a positive result and `CheckedTyping` of the exact translated coordinate at its translated display. [Replay criterion and soundness](https://github.com/higher-category-formalization/rzk-lean-core/blob/3c17bfb2f85dd1cfb7943f83cd168245730405ea/RzkCore/DiagramCalculus/Sharpen.lean#L452-L466) |
-| Concrete instance | The syntactic regression projects a relative section at the second code, substitutes `(t, 1)` and evaluates at identity. The tuple `1` fails its domain test. A two-coordinate example rejects each failing bound and rejects reindexing an already inadmissible evaluation onto the diagonal. Evaluating after the diagonal restriction succeeds. A model instance remains open. [Regressions](https://github.com/higher-category-formalization/rzk-lean-core/blob/3c17bfb2f85dd1cfb7943f83cd168245730405ea/tests/c1/Sharpen.lean) |
-| Comparison | Both independent reviews pass for local correctness and find the retained forward operation source-faithful. [#1675 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1675#issuecomment-7733380821) · [Core #246 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/246#issuecomment-7733319988) |
+- **Paper** — The forward typing operation of [D §§1–3](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/05-extraction/diagrams.md) and the symbol and relative-section polarity clauses of [G §1](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/05-extraction/relative-interpretation.md#1-statement), reading edition `d63a8df`, common specification `8c97f8ab716bc372`. The fragment has one directed root, a nonempty finite ordered signature of nullary symbols and plain, patch-free relative sections with symbol bodies.
+
+- **Executable** — In Core `3c17bfb`, `Proof.sharpenForest` checks the written projection, shape reindexing and evaluation deductions and generates exact C1 validity and typing roots. `Proof.verify` replays those roots via `Verify.verifyTyping`. The evaluation proof supplies formation of the written label, section typing, tuple admission and formation of the inserted body in order. [Implementation](https://github.com/higher-category-formalization/rzk-lean-core/blob/3c17bfb2f85dd1cfb7943f83cd168245730405ea/RzkCore/DiagramCalculus/Sharpen.lean) · [Evaluation replay](02-computational-metatheory.md#structural-replay-of-c1-evaluation-typing-dtt-ii8)
+
+- **Local Lean proof** — Sharpening decodes the actual code at its position in the weakened level-one frame. Reindexing fixes that frame and retains the ordinary telescope. `Proof.reindex_map` produces the typed substitution for the written tuple. [Typed map](https://github.com/higher-category-formalization/rzk-lean-core/blob/3c17bfb2f85dd1cfb7943f83cd168245730405ea/RzkCore/DiagramCalculus/Sharpen.lean#L468-L476)
+
+- **General Lean theorem** — For each written deduction in this grammar, `Proof.verify_iff_admitted` equates replay success with its original local guard premises. `Proof.sharpen_sound` gives negative parameters, a positive result and `CheckedTyping` of the exact translated coordinate at its translated display. [Replay criterion and soundness](https://github.com/higher-category-formalization/rzk-lean-core/blob/3c17bfb2f85dd1cfb7943f83cd168245730405ea/RzkCore/DiagramCalculus/Sharpen.lean#L452-L466)
+
+- **Concrete instance** — The syntactic regression projects a relative section at the second code, substitutes `(t, 1)` and evaluates at identity. The tuple `1` fails its domain test. A two-coordinate example rejects each failing bound and rejects reindexing an already inadmissible evaluation onto the diagonal. Evaluating after the diagonal restriction succeeds. A model instance remains open. [Regressions](https://github.com/higher-category-formalization/rzk-lean-core/blob/3c17bfb2f85dd1cfb7943f83cd168245730405ea/tests/c1/Sharpen.lean)
+
+- **Comparison** — Both independent reviews pass for local correctness and find the retained forward operation source-faithful. [#1675 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1675#issuecomment-7733380821) · [Core #246 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/246#issuecomment-7733319988)
 
 ## Next Lean work
 

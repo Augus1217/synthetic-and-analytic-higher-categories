@@ -2,13 +2,15 @@
 type: blueprint
 title: "C1 implementation roadmap"
 description: "Executable verification, mathematical proof and model reconstruction in parallel."
-updated: "2026-12-17"
+updated: "2026-12-30"
 status: obsolete
 ---
 
 > **Obsolete plan.** Historical instructions and priorities have expired. See [current Track 05 goals](../synthetic-proof-transfer.md).
 
 # C1 implementation roadmap
+
+[Verification](#paper-verification) · [Work order](#work-order) · [Lean theorem](#first-usable-lean-theorem) · [Boundaries](#implementation-boundaries) · [Algorithms](#candidate-algorithms-and-implementation-gates) · [Transfer](#candidate-transfer-and-promotion-gates)
 
 [Coverage map](index.md) · [#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) · [C1 judgments](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/00-specification/judgments.md) · [Typed equality](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/00-specification/equality-policy.md)
 
@@ -18,13 +20,30 @@ status: obsolete
 
 The primary mathematical objective of [#1995](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1995) is to verify the claims and arguments of [Phase III](https://github.com/higher-category-formalization/directed-type-theory/blob/f003b1d560874d6623759042babd2cec0be2ade6/okf/phase3/index.md) on C1 specification `8c97f8ab716bc372`. Use the [three rule documents](https://github.com/higher-category-formalization/directed-type-theory/blob/f003b1d560874d6623759042babd2cec0be2ade6/okf/phase3/00-specification/index.md) and the [dependency and replacement map, §18](https://github.com/higher-category-formalization/directed-type-theory/blob/f003b1d560874d6623759042babd2cec0be2ade6/okf/phase3/08-synthesis/dependency-map.md). The mRsk source language, library ports and CLI can develop independently.
 
-| Evidence | Owning work | What to check |
-|---|---|---|
-| Rule fidelity | [#1996](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1996) → [#1738](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1738), [#1739](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1739) | Compare paper and Lean premises in both directions, including ordered patches, locks, safety and conversion. |
-| Normalization and checking | [#1997](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1997), [#1740](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1740), [#1741](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1741) | Trace the fundamental lemma, substitution, uniqueness and the typed input to each conversion decision. Separate the enumeration proof from alternative algorithms. |
-| Nontriviality | [#2000](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2000) after N §10 | In the empty directed context, construct the forward line and exclude a closed endpoint identity and a reverse section. Record the exact guard and signature. |
-| External foundations | [#1998](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1998), [#1742](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1742), [#1744](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1744) | Track choice, classifiers, proof height, tower size and witnesses in one presentation. Distinguish a tower for each run from a single simultaneous tower. |
-| Extraction, applications and models | [#1751](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1751), [#1752](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1752), [#1759](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1759) | Keep syntactic extraction independent of model recognition. Check the specified maps and changes of ground before composing VI. |
+**Rule fidelity**
+
+- **Owning work** — [#1996](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1996) → [#1738](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1738), [#1739](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1739)
+- **What to check** — Compare paper and Lean premises in both directions, including ordered patches, locks, safety and conversion.
+
+**Normalization and checking**
+
+- **Owning work** — [#1997](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1997), [#1740](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1740), [#1741](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1741)
+- **What to check** — Trace the fundamental lemma, substitution, uniqueness and the typed input to each conversion decision. Separate the enumeration proof from alternative algorithms.
+
+**Nontriviality**
+
+- **Owning work** — [#2000](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2000) after N §10
+- **What to check** — In the empty directed context, construct the forward line and exclude a closed endpoint identity and a reverse section. Record the exact guard and signature.
+
+**External foundations**
+
+- **Owning work** — [#1998](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1998), [#1742](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1742), [#1744](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1744)
+- **What to check** — Track choice, classifiers, proof height, tower size and witnesses in one presentation. Distinguish a tower for each run from a single simultaneous tower.
+
+**Extraction, applications and models**
+
+- **Owning work** — [#1751](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1751), [#1752](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1752), [#1759](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1759)
+- **What to check** — Keep syntactic extraction independent of model recognition. Check the specified maps and changes of ground before composing VI.
 
 For each theorem and essential intermediate step, record the edition, section, DTT row, hypotheses, incoming lemmas, Lean declaration at its pin and consumer. Report two verdicts in the owning Issue alongside the [six evidence fields](index.md#evidence-and-revision-policy).
 
@@ -39,14 +58,41 @@ An alternative proof can settle the statement while a step in the original argum
 
 ## Work order
 
-| Milestone | Landed initial slices | Follow-up work (check live dependencies) | Useful result |
-| --- | --- | --- | --- |
-| M1 · Explicit kernel | `#1662`–`#1667`, `#1733`, `#1737`, [#1769](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1769), [#1777](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1777), [#2004](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2004) | [#1738](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1738) | Full finite C1 kernel (Π, Σ, Id/J, locks, patches) with typed preservation and functionality |
-| M2 · Certified checking | `#1668`–`#1670`, `#1709`, `#1714`, `#1716`, `#1734` | [#1739](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1739) → [#1740](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1740) → [#1741](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1741) | Typed C1 normal forms (Theorem N), scoped canonicity and full annotated derivation decision |
-| M3 · Source & CLI | `#1671` (C1v1 two-file CLI), `#1659`, [#1798](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1798) | [#2183](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2183) in parallel with [#1799](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1799) → [#1090](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) / [#708](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/708) | Run the early export below and keep the full constant-finality root with explicit `FunExt` |
-| M4 · Model and comparisons | `#1672`–`#1674`, `#1731`, [#1676](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1676), [#1677](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1677), [#1735](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1735) | [#1732](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1732) → [#1742](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1742) / [#1743](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1743) → [#703](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/703) | Joint split Reedy presentation for C1 feeding BR-2 (`#703`) and BR-3 (`#707`, `#706`) |
-| M5 · Transfer & extraction | `#1675`, `#1746` (Core `#253`) | [#1747](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1747), [#1748](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1748) → [#1749](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1749) → [#1751](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1751) → [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) | Sharpened dependent finite diagrams, reflection, conservativity and evidence-preserving extraction |
-| M6 · Internal language | [#1678](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1678), [#1679](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1679), [#1736](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1736) | [#1753](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1753)–[#1759](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1759) → [#1594](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1594) | Flat slice and directed nerve reconstruction, localization and Theorem VI composition |
+**M1 · Explicit kernel**
+
+- **Landed initial slices** — `#1662`–`#1667`, `#1733`, `#1737`, [#1769](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1769), [#1777](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1777), [#2004](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2004)
+- **Follow-up work (check live dependencies)** — [#1738](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1738)
+- **Useful result** — Full finite C1 kernel (Π, Σ, Id/J, locks, patches) with typed preservation and functionality
+
+**M2 · Certified checking**
+
+- **Landed initial slices** — `#1668`–`#1670`, `#1709`, `#1714`, `#1716`, `#1734`
+- **Follow-up work (check live dependencies)** — [#1739](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1739) → [#1740](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1740) → [#1741](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1741)
+- **Useful result** — Typed C1 normal forms (Theorem N), scoped canonicity and full annotated derivation decision
+
+**M3 · Source & CLI**
+
+- **Landed initial slices** — `#1671` (C1v1 two-file CLI), `#1659`, [#1798](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1798)
+- **Follow-up work (check live dependencies)** — [#2183](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2183) in parallel with [#1799](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1799) → [#1090](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) / [#708](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/708)
+- **Useful result** — Run the early export below and keep the full constant-finality root with explicit `FunExt`
+
+**M4 · Model and comparisons**
+
+- **Landed initial slices** — `#1672`–`#1674`, `#1731`, [#1676](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1676), [#1677](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1677), [#1735](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1735)
+- **Follow-up work (check live dependencies)** — [#1732](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1732) → [#1742](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1742) / [#1743](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1743) → [#703](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/703)
+- **Useful result** — Joint split Reedy presentation for C1 feeding BR-2 (`#703`) and BR-3 (`#707`, `#706`)
+
+**M5 · Transfer & extraction**
+
+- **Landed initial slices** — `#1675`, `#1746` (Core `#253`)
+- **Follow-up work (check live dependencies)** — [#1747](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1747), [#1748](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1748) → [#1749](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1749) → [#1751](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1751) → [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31)
+- **Useful result** — Sharpened dependent finite diagrams, reflection, conservativity and evidence-preserving extraction
+
+**M6 · Internal language**
+
+- **Landed initial slices** — [#1678](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1678), [#1679](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1679), [#1736](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1736)
+- **Follow-up work (check live dependencies)** — [#1753](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1753)–[#1759](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1759) → [#1594](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1594)
+- **Useful result** — Flat slice and directed nerve reconstruction, localization and Theorem VI composition
 
 Use the landed analytic results [#1609](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1609)–[#1611](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1611) at their proved scope. Check active prerequisites and leases before scheduling independent M3, M4 or M6 work alongside M1. A new paper claim cannot supply a premise of a Lean proof.
 
@@ -54,12 +100,25 @@ Use the landed analytic results [#1609](https://github.com/higher-category-forma
 
 Prioritize the following bounded M3 test now. Keep the two producers independent until emission. The first HTT comparisons ([#707](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707), [#706](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706)) and the full model and extraction proofs remain separate.
 
-| Stage | Owner | Required evidence |
-|---|---|---|
-| Source | [#2175](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2175) | Check real bytes for `#define pick (A : U 0) (x : A) (y : A) : A := x`. Relate the selected binder to a closed C1 derivation using [#2004](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2004). |
-| Interpretation | [#2176](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2176) | Interpret the scoped selector fragment and prove the corresponding projection equation, at least on Bool. No general semantic claim. |
-| Export | [#2179](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2179) | Use both results to emit a deterministic Lean module with checked evidence, a native definition and named equation. Audit the assumptions and imported support. |
-| Consumer | [#2183](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2183) | Import the module in a clean second Lake project. Use the exported equation to prove a new theorem. Changing x to y in the source must invalidate stale output and break the old proof. Publish both runs in [#1977](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1977). |
+**Source**
+
+- **Owner** — [#2175](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2175)
+- **Required evidence** — Check real bytes for `#define pick (A : U 0) (x : A) (y : A) : A := x`. Relate the selected binder to a closed C1 derivation using [#2004](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2004).
+
+**Interpretation**
+
+- **Owner** — [#2176](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2176)
+- **Required evidence** — Interpret the scoped selector fragment and prove the corresponding projection equation, at least on Bool. No general semantic claim.
+
+**Export**
+
+- **Owner** — [#2179](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2179)
+- **Required evidence** — Use both results to emit a deterministic Lean module with checked evidence, a native definition and named equation. Audit the assumptions and imported support.
+
+**Consumer**
+
+- **Owner** — [#2183](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2183)
+- **Required evidence** — Import the module in a clean second Lake project. Use the exported equation to prove a new theorem. Changing x to y in the source must invalidate stale output and break the old proof. Publish both runs in [#1977](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1977).
 
 This pilot does not require [#1993](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1993), general universe inference, [#712](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/712), [#1751](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1751) or CSS. Preserve all library pauses.
 

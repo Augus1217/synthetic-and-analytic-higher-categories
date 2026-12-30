@@ -2,13 +2,15 @@
 type: blueprint
 title: "Directed type theory formalization"
 description: "Six formalization areas, their evidence and the C1 development order."
-updated: "2026-12-28"
+updated: "2026-12-30"
 status: archive-reference
 ---
 
 > **Archived reference.** Historical instructions and priorities have expired. See [current Track 05 goals](../synthetic-proof-transfer.md).
 
 # Directed type theory formalization
+
+[Papers](#verifying-the-phase-iii-papers) · [Coverage](#coverage) · [Evidence](#current-evidence) · [Revision policy](#evidence-and-revision-policy)
 
 [Track 05](../05-rzk-core-and-cctt-semantics.md) · [#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) · [Implementation order](implementation-roadmap.md) · [Live queue snapshot](../../generated/progress.md)
 
@@ -24,29 +26,89 @@ The optional [#2001](https://github.com/higher-category-formalization/synthetic-
 
 ## Coverage
 
-| Area | Checklist | Targets | Comparison |
-| --- | --- | ---: | --- |
-| [I · Strict foundations](01-strict-foundations.md) | [#1589](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1589) | 9 | [#1595](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1595) [#1596](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1596) |
-| [II · Computational metatheory](02-computational-metatheory.md) | [#1590](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1590) | 10 | [#1596](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1596) [#1597](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1597) |
-| [III · Coherent semantics](03-coherent-semantics.md) | [#1591](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1591) | 9 | [#1597](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1597) |
-| [IV · Applications and specified maps](04-applications.md) | [#1592](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1592) | 8 | [#1598](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1598) [#1599](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1599) [#1600](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1600) [#1601](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1601) |
-| [V · Proof extraction and relative conservativity](05-proof-extraction.md) | [#1593](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1593) | 9 | [#1602](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1602) |
-| [VI · Directed internal language](06-internal-language.md) | [#1594](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1594) | 9 | [#1603](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1603) |
+**[I · Strict foundations](01-strict-foundations.md)** · 9 targets
+
+Checklist [#1589](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1589) · Comparison [#1595](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1595) [#1596](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1596)
+
+**[II · Computational metatheory](02-computational-metatheory.md)** · 10 targets
+
+Checklist [#1590](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1590) · Comparison [#1596](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1596) [#1597](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1597)
+
+**[III · Coherent semantics](03-coherent-semantics.md)** · 9 targets
+
+Checklist [#1591](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1591) · Comparison [#1597](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1597)
+
+**[IV · Applications and specified maps](04-applications.md)** · 8 targets
+
+Checklist [#1592](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1592) · Comparison [#1598](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1598) [#1599](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1599) [#1600](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1600) [#1601](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1601)
+
+**[V · Proof extraction and relative conservativity](05-proof-extraction.md)** · 9 targets
+
+Checklist [#1593](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1593) · Comparison [#1602](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1602)
+
+**[VI · Directed internal language](06-internal-language.md)** · 9 targets
+
+Checklist [#1594](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1594) · Comparison [#1603](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1603)
 
 The six GitHub checklists hold the 54 stable row identifiers. One proof can serve several rows. Mark a row complete only at its stated generality. Keep the earlier split calculations and the broader coherent results where [the replacement map, §18](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/08-synthesis/dependency-map.md) requires them. The [pre-migration evidence](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/b29a477268db5f5d5d9e77f8f72a4d61f6f2223b/okf/blueprint/directed-type-theory.md) preserves the detailed history.
 
 ## Current evidence
 
-| Scope | Paper | Executable | Local Lean proof | General Lean proof | Concrete model | Comparison |
-| --- | --- | --- | --- | --- | --- | --- |
-| [C1 checking](02-computational-metatheory.md) | N and K | Selected annotated requests and an installed C1v1 route | Verifier-backed soundness and scoped source correspondence | Completeness relative to scoped annotation and comparison premises | Open | Scoped [#1670](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1670) and [#1671](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1671), broader elaboration open |
-| [Split interpretation](01-strict-foundations.md) | S, T and J | Selected chart computations | Guard and gluing lemmas | Open | Bounded ordinal charts | [#1595](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1595) |
-| [Localization](03-coherent-semantics.md) | L | Certificate accounting planned | Mixed substitution | Open | Comparison pending | [#1597](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1597) |
-| [Applications](04-applications.md) | VA plus semantic premises | Selected replay | Conditional section | Open | Analytic inputs only | [#1598](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1598)–[#1601](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1601) |
-| [Extraction](05-proof-extraction.md) | D, G, O and X | Nullary D verifier, arbitrary-arity dependent display frame compiler (`#1746`) and C1 replay | Forward typing, typed shape substitution and dependent pull certificate soundness (`PullCertificate.verify_sound`, `reindex_sound`) | Replay iff local guard admission in the retained grammar; literal domain check for dependent pulls | Open | Scoped [#1675](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1675) and [#1746](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1746), D3 reflection and extraction comparison open in [#1748](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1748) and [#1602](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1602) |
-| [Internal language](06-internal-language.md) | R and B | Mathematical target | R1 inputs planned | Open | Open | [#1603](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1603) |
+**[C1 checking](02-computational-metatheory.md)**
 
-Each comparison number links to an investigation. It does not imply a pass. Update a cell only when a milestone changes, keeping declaration-level evidence on the linked tracker.
+- **Paper** — N and K
+- **Executable** — Selected annotated requests and an installed C1v1 route
+- **Local Lean proof** — Verifier-backed soundness and scoped source correspondence
+- **General Lean proof** — Completeness relative to scoped annotation and comparison premises
+- **Concrete model** — Open
+- **Comparison** — Scoped [#1670](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1670) and [#1671](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1671), broader elaboration open
+
+**[Split interpretation](01-strict-foundations.md)**
+
+- **Paper** — S, T and J
+- **Executable** — Selected chart computations
+- **Local Lean proof** — Guard and gluing lemmas
+- **General Lean proof** — Open
+- **Concrete model** — Bounded ordinal charts
+- **Comparison** — [#1595](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1595)
+
+**[Localization](03-coherent-semantics.md)**
+
+- **Paper** — L
+- **Executable** — Certificate accounting planned
+- **Local Lean proof** — Mixed substitution
+- **General Lean proof** — Open
+- **Concrete model** — Comparison pending
+- **Comparison** — [#1597](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1597)
+
+**[Applications](04-applications.md)**
+
+- **Paper** — VA plus semantic premises
+- **Executable** — Selected replay
+- **Local Lean proof** — Conditional section
+- **General Lean proof** — Open
+- **Concrete model** — Analytic inputs only
+- **Comparison** — [#1598](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1598)–[#1601](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1601)
+
+**[Extraction](05-proof-extraction.md)**
+
+- **Paper** — D, G, O and X
+- **Executable** — Nullary D verifier, arbitrary-arity dependent display frame compiler (`#1746`) and C1 replay
+- **Local Lean proof** — Forward typing, typed shape substitution and dependent pull certificate soundness (`PullCertificate.verify_sound`, `reindex_sound`)
+- **General Lean proof** — Replay iff local guard admission in the retained grammar; literal domain check for dependent pulls
+- **Concrete model** — Open
+- **Comparison** — Scoped [#1675](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1675) and [#1746](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1746), D3 reflection and extraction comparison open in [#1748](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1748) and [#1602](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1602)
+
+**[Internal language](06-internal-language.md)**
+
+- **Paper** — R and B
+- **Executable** — Mathematical target
+- **Local Lean proof** — R1 inputs planned
+- **General Lean proof** — Open
+- **Concrete model** — Open
+- **Comparison** — [#1603](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1603)
+
+Each comparison number links to an investigation. It does not imply a pass. Update an entry only when a milestone changes, keeping declaration-level evidence on the linked tracker.
 
 ## Evidence and revision policy
 

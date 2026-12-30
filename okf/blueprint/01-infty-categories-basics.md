@@ -11,897 +11,13 @@ tags:
   - cofinality
   - kan-extensions
   - beck-chevalley
-updated: "2026-12-16"
-rzk_refs:
-  - external/rzk-formalizations/src/categories/67-fibers-of-covariant-triangle-comparison.rzk.md::homotopy-join
-  - external/rzk-formalizations/src/categories/68-paths-in-realised-shapes.rzk.md::is-contr-homotopy-join-is-contr-right
-  - external/rzk-formalizations/src/categories/81c-segal-endpoint-join.rzk.md::equiv-endpoint-join-family-start
-  - external/rzk-formalizations/src/categories/81c-segal-endpoint-join.rzk.md::equiv-endpoint-join-family-end
-  - external/rzk-formalizations/src/categories/81c-segal-endpoint-join.rzk.md::iff-endpoint-join-preserves-segal
-  - external/rzk-formalizations/src/categories/81d-endpoint-join-units.rzk.md::iff-endpoint-join-right-unit
-  - external/rzk-formalizations/src/categories/81d-endpoint-join-units.rzk.md::iff-endpoint-join-left-unit
-  - external/rzk-formalizations/src/categories/81e-endpoint-join-pushouts.rzk.md::is-equiv-separate-pushout-index
-  - external/rzk-formalizations/src/categories/81e-endpoint-join-pushouts.rzk.md::total-pushout-comparison-factors
-  - external/rzk-formalizations/src/categories/81e-endpoint-join-pushouts.rzk.md::iff-total-pushout-comparison
-  - external/rzk-formalizations/src/categories/81e-endpoint-join-pushouts.rzk.md::fixed-left-join-pushout-comparison
-  - external/rzk-formalizations/src/categories/81e-endpoint-join-pushouts.rzk.md::fixed-right-join-pushout-comparison
-  - external/rzk-formalizations/src/categories/81e-endpoint-join-pushouts.rzk.md::iff-fixed-left-join-preserves-pushout
-  - external/rzk-formalizations/src/categories/81e-endpoint-join-pushouts.rzk.md::iff-fixed-right-join-preserves-pushout
-  - external/rzk-formalizations/src/categories/99oa-endpoint-join-arrows.rzk.md::is-contr-dhom-endpoint-join
-  - external/rzk-formalizations/src/categories/99oa-endpoint-join-arrows.rzk.md::endpoint-join-forward-arrow
-  - external/rzk-formalizations/src/categories/99oa-endpoint-join-arrows.rzk.md::is-fully-faithful-endpoint-join-inl
-  - external/rzk-formalizations/src/categories/99oa-endpoint-join-arrows.rzk.md::is-fully-faithful-endpoint-join-inr
-  - external/rzk-formalizations/src/categories/99oa-endpoint-join-arrows.rzk.md::is-contr-hom-endpoint-join-forward
-  - external/rzk-formalizations/src/categories/99oa-endpoint-join-arrows.rzk.md::endpoint-join-backward-arrow-elim
-  - external/rzk-formalizations/src/categories/99ob-cones-under-ambient-equivalences.rzk.md::postcompose-cone-with-map
-  - external/rzk-formalizations/src/categories/99ob-cones-under-ambient-equivalences.rzk.md::is-equiv-postcompose-cone-with-map
-  - external/rzk-formalizations/src/categories/99ob-cones-under-ambient-equivalences.rzk.md::is-equiv-postcompose-cocone-with-map
-  - external/rzk-formalizations/src/categories/99ob-cones-under-ambient-equivalences.rzk.md::is-equiv-from-inverse-isos-in-rezk-types
-  - external/rzk-formalizations/src/categories/99zpa-rezk-equivalence-criterion.rzk.md::reflect-iso-arrow-on-homs
-  - external/rzk-formalizations/src/categories/99zpa-rezk-equivalence-criterion.rzk.md::is-equiv-ap-iso-segal-map-on-homs
-  - external/rzk-formalizations/src/categories/99zpa-rezk-equivalence-criterion.rzk.md::is-emb-rezk-map-on-homs
-  - external/rzk-formalizations/src/categories/99zpa-rezk-equivalence-criterion.rzk.md::is-prop-iso-fib-rezk-map-on-homs
-  - external/rzk-formalizations/src/categories/99zpa-rezk-equivalence-criterion.rzk.md::iff-equiv-rezk-map-homs-and-objects
-  - external/rzk-formalizations/src/categories/97-mapping-tests-for-joins-with-propositions.rzk.md::equiv-maps-from-join-and-extensions
-  - external/rzk-formalizations/src/categories/99p-discrete-reflection-of-pullbacks.rzk.md::is-discrete-reflection-product-of-reflections
-  - external/rzk-formalizations/src/categories/01-final-objects.rzk.md::is-final-constant-is-final
-  - external/rzk-formalizations/src/categories/02-adjunctions.rzk.md::is-transposing-adj-postcomp
-  - external/rzk-formalizations/src/categories/03-pointwise-limits.rzk.md::pointwise-limit
-  - external/rzk-formalizations/src/categories/03-pointwise-limits.rzk.md::is-final-evaluate-pointwise-limit-cone
-  - external/rzk-formalizations/src/categories/04-pointwise-right-kan-extensions.rzk.md::pointwise-right-kan
-  - external/rzk-formalizations/src/categories/05-quillen-theorem-a.rzk.md::is-weakly-contractible
-  - external/rzk-formalizations/src/categories/05-quillen-theorem-a.rzk.md::is-initial-functor-point-is-initial
-  - external/rzk-formalizations/src/categories/05-quillen-theorem-a.rzk.md::is-final-functor-point-is-final
-  - external/rzk-formalizations/src/categories/06-pointwise-left-kan-extensions.rzk.md::pointwise-left-kan
-  - external/rzk-formalizations/src/categories/07-transposing-adjunction-comparisons.rzk.md::right-adjoint-comparison-preserves-counit
-  - external/rzk-formalizations/src/categories/08-kan-extension-composition.rzk.md::is-iso-right-kan-composite-comparison
-  - external/rzk-formalizations/src/categories/09-beck-chevalley.rzk.md::is-iso-right-beck-chevalley
-  - external/rzk-formalizations/src/categories/09-beck-chevalley.rzk.md::is-iso-left-beck-chevalley
-  - external/rzk-formalizations/src/categories/10-fiberwise-kan-extensions.rzk.md::right-kan-base-change-cartesian-family
-  - external/rzk-formalizations/src/categories/11-beck-chevalley-coherence.rzk.md::left-beck-chevalley-horizontal
-  - external/rzk-formalizations/src/categories/12-kan-extensions-to-unit.rzk.md::limit-from-right-kan-to-unit
-  - external/rzk-formalizations/src/categories/13-composite-adjunctions.rzk.md::transposing-counit-of-composite
-  - external/rzk-formalizations/src/categories/14-triple-kan-composition.rzk.md::right-kan-triple-comparison-coherence
-  - external/rzk-formalizations/src/categories/16-beck-chevalley-vertical.rzk.md::left-beck-chevalley-vertical
-  - external/rzk-formalizations/src/categories/17-fubini-for-grothendieck-constructions.rzk.md::grothendieck-fubini-limit-comparison
-  - external/rzk-formalizations/src/categories/17-fubini-for-grothendieck-constructions.rzk.md::grothendieck-fubini-colimit-comparison
-  - external/rzk-formalizations/src/categories/29-limits-and-colimits-in-total-types.rzk.md::cocartesian-total-colimit
-  - external/rzk-formalizations/src/categories/81a-inner-horn-to-unit-cofinality.rzk.md::cofinality-of-realised-inner-horn-to-unit
-  - external/rzk-formalizations/src/categories/81b-interval-endpoint-cofinality.rzk.md::is-initial-functor-realised-interval-start
-  - external/rzk-formalizations/src/categories/81b-interval-endpoint-cofinality.rzk.md::is-final-functor-realised-interval-end
-  - external/rzk-formalizations/src/categories/99r-left-kan-cartesian-comma-squares.rzk.md::equiv-pointwise-left-kan-reflected-comma-pullback
-  - external/rzk-formalizations/src/categories/99s-weighted-restriction-counit.rzk.md::equiv-weighted-restriction-counit-of-reflected-values
-lean_refs:
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/WeakHomotopyEquivalences.lean::zerothHomotopyMap
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/WeakHomotopyEquivalences.lean::homotopyGroupMap
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/WeakHomotopyEquivalences.lean::IsWeakHomotopyEquivalence
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/WeakHomotopyEquivalences.lean::isWeakHomotopyEquivalence_id
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/TopologicalHomotopyCategory.lean::classOf_eq_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/TopologicalHomotopyCategory.lean::classOf_composePoints
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/TopologicalHomotopyCategory.lean::toHomotopyCategory_map
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/TopologicalStrongEquivalence.lean::IsStrongEquivalence
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/TopologicalStrongEquivalence.lean::isStrongEquivalence_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/EndpointChain.lean::EndpointChain
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/EndpointChain.lean::compOrderHom
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/EndpointChain.lean::map_comp
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentPosetHom.lean::realizationIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentPosetHom.lean::endpoint_vertex
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentPosetHom.lean::homIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentPosetHom.lean::homIso_hom_unit
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentPosetHom.lean::homIso_hom_join
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentPosetHom.lean::isInitial_of_not_le
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyEnrichment.lean::cgTensor_components_bijective
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyEnrichment.lean::cgTensor_homotopyGroup_bijective
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyEnrichment.lean::cgWeakEquivalences_tensor
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyEnrichment.lean::toGeometricHomotopyCategory
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyEnrichment.lean::geometricHomotopyFunctor_map
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyEnrichment.lean::isIso_geometricHomotopyFunctor_map
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/HomotopyGroupBasepointPaths.lean::homotopyGroupMap_equivOfPath
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SingularEvaluationCounitBasepoints.lean::singularEvaluationCounit_homotopyGroupMap_surjective_at
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricEnrichedComparison.lean::geometricSingularComparison_naturality
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricEnrichedComparison.lean::geometricSingularComparison_inverse
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricEnrichedComparison.lean::geometricRealizationComparison_naturality
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricEnrichedComparison.lean::geometricRealizationComparison_inverse
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricEnrichedComparison.lean::isGeometricEquivalence_iff_singular
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricEnrichedComparison.lean::isGeometricEquivalence_iff_realization
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricEnrichedComparison.lean::homotopyEnrichment_hom
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricEnrichedComparison.lean::isCategoricalEquivalence_iff_topological
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyComparison.lean::geometricHomotopyCategoryEquivalence
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyComparison.lean::geometricHomotopyCategory_unit_app
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyComparison.lean::geometricHomotopyCategory_counit_app
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyComparison.lean::isIso_localizedMap_iff_realization
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyComparison.lean::isIso_localizedMap_iff_singular
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CGGeometricRealization.lean::cgGeometricRealizationAdjunction
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CGGeometricRealization.lean::cgGeometricRealization_preservesFiniteProducts
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CGGeometricRealization.lean::cgGeometricRealization_weakEquivalence_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CGGeometricRealization.lean::cgGeometricRealization_unit_weakEquivalence
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CGGeometricRealization.lean::cgGeometricRealization_counit_weakEquivalence
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizationCompactlyGenerated.lean::isClosed_range_realization_subcomplex
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizationCompactlyGenerated.lean::compactlyGenerated_realization
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizationCompactlyGenerated.lean::isClosed_eq_realization_compactProbe
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizationCompactlyGenerated.lean::isWeakHausdorff_realization
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SingularWeakEquivalences.lean::simplicialGeometricWeakEquivalences_unit
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SingularWeakEquivalences.lean::singular_map_weakEquivalence_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SingularWeakEquivalences.lean::cgSingular_weakEquivalence_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/FullSubcategory.lean::quasicategoryFullSubcategoryPullbackIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/FullSubcategory.lean::fullSubcategoryPullbackIso_hom_fst
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/FullSubcategory.lean::mem_fullSubcategory_obj_zero
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionApproximation.lean::exists_simplicialRepresentative
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SingularEvaluationComparison.lean::singularEvaluationCounit_homotopyGroupMap_injective
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SingularEvaluationComparison.lean::singularEvaluationCounit_homotopyGroupMap_injective_at
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SingularEvaluationComparison.lean::singularEvaluationCounit_isWeakHomotopyEquivalence
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RelativeGridLabels.lean::RelativeGridLabels
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RelativeGridLabels.lean::exists_relativeGridLabels
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedCubicalGrid.lean::cubicalHomeomorph
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedCubicalGrid.lean::cubicalHomeomorph_apply
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedCubicalGrid.lean::cubicalHomeomorph_face
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedCubicalGrid.lean::range_realization_gridBoundary
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedIntervalGrid.lean::exists_chart_realizationPoint
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedIntervalGrid.lean::intervalCoordinate_chart_even
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedIntervalGrid.lean::intervalCoordinate_chart_odd
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedIntervalGrid.lean::intervalHomeomorph
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionInterpolation.lean::positiveInterpolation_zero
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionInterpolation.lean::positiveInterpolation_one
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionInterpolation.lean::positiveInterpolation_subset
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionInterpolation.lean::positiveInterpolation_vertex
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionPositiveFaces.lean::positiveFaceRecord_realizationPoint
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionPositiveFaces.lean::positiveFaceRecord_subset
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionPositiveSupport.lean::labelWeights_realizationPoint
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionPositiveSupport.lean::iUnion_positiveLabelLocus
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionPositiveSupport.lean::mem_positiveLabelLocus_realizationPoint
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionBasedSection.lean::exists_basedSection
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionBasedSection.lean::exists_basedCubeLift
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionLatchingLifts.lean::mappingCylinder_latching_llp
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionLatchingLifts.lean::mappingCylinder_latching_deformationRetract
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionLatchingMonos.lean::cylinderSimplexEquiv
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionLatchingMonos.lean::mappingCylinderBottom_isPullback
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionLatchingMonos.lean::mappingCylinder_latching_mono
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionMappingCylinder.lean::mappingCylinder_isPushout
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionMappingCylinder.lean::mappingCylinderDeformation
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionMappingCylinder.lean::mappingCylinderRepresentableContractible
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionRepresentables.lean::representableNerveIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionRepresentables.lean::representableContraction
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionRepresentables.lean::representableContractible
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledSimplicialResolution.lean::functor
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledSimplicialResolution.lean::counit
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledSimplicialResolution.lean::counit_vertex
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedLiftingTests.lean::realizedLiftingTests_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedLiftingTests.lean::realizedLiftingTests_iff_deformationRetract
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedLiftingTests.lean::realizedDeformationRetract_of_anodyneExtensions
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedLiftingTests.lean::simplicialGeometricWeakEquivalences_of_anodyneExtensions
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedKanComparison.lean::simplicialGeometricWeakEquivalences_of_isIso_toKanHomotopyCategory_map
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricKanComparison.lean::rlp_monomorphisms_of_simplicialGeometricWeakEquivalences
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricKanComparison.lean::isIso_toKanHomotopyCategory_map_of_simplicialGeometricWeakEquivalences
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricKanComparison.lean::simplicialGeometricWeakEquivalences_iff_isIso_toKanHomotopyCategory_map
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricKanComparison.lean::simplicialGeometricWeakEquivalences_eq_inverseImage_isomorphisms
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/RightMappingGeometricCounit.lean::coherentRightMappingWeightIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/RightMappingGeometricCounit.lean::coherentRightMappingProjection_generator
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/RightMappingGeometricCounit.lean::coherentRightMappingProjection_geometricWeakEquivalence
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/RightMappingGeometricCounit.lean::coherentRightMappingCounit_generator
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/RightMappingGeometricCounit.lean::coherentRightMappingCounit_geometricWeakEquivalence
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/CoherentNerveRightMapping.lean::coherentNerveVertexEquiv_eval
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/CoherentNerveRightMapping.lean::coherentNerveRightMappingIso_hom
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/CoherentNerveRightMapping.lean::coherentNerveRightMappingIso_naturality
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/CoherentNerveRightMapping.lean::coherentNerveRightMappingIsoOfObjects
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/CoherentNerveRightMapping.lean::coherentNerveRightMappingComposite_geometricWeakEquivalence
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/HomotopyGroupBasepointPaths.lean::IsWeakHomotopyEquivalence.comp_right_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/CoherentNerveRightMapping.lean::coherentNerveCounit_geometricWeakEquivalence_iff_rightMappingComparison
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/TopologicalNerveCounit.lean::topologicalCoherentRealizationAdjunction
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/TopologicalNerveCounit.lean::topologicalCoherentRealizationCounit_map
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/TopologicalNerveCounit.lean::topologicalCoherentRealizationCounit_weakEquivalence_iff_rightMappingComparison
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedHomotopyExtension.lean::realized_mono_hep
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedHomotopyExtension.lean::extend_into_contractible
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SingularEvaluationCounitCubes.lean::singularEvaluationCounit_represented_kernel
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SingularEvaluationCounitCubes.lean::singularEvaluationCounit_genLoop_surjective
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SingularEvaluationCounitCubes.lean::singularEvaluationCounit_homotopyGroupMap_surjective
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SingularEvaluationCounit.lean::singularEvaluationCounit_realizedVertex
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SingularEvaluationCounit.lean::singularEvaluationCounit_components_bijective
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SingularOrdinaryComparison.lean::singularComponentComparison_isEquivalence
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SingularOrdinaryComparison.lean::singularComponentComparison_map
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SingularOrdinaryComparison.lean::isEssentiallySurjective_iff_singular
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricFunctorInvariance.lean::precomp_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricFunctorInvariance.lean::postcomp_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricFunctorInvariance.lean::precomp_geometricEquivalence_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricFunctorInvariance.lean::postcomp_geometricEquivalence_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricEquivalenceCriterion.lean::isEssentiallySurjective_iff_geometric
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricEquivalenceCriterion.lean::isFullyFaithful_iff_geometric
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricEquivalenceCriterion.lean::isGeometricEquivalence_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricOrdinaryAction.lean::simplicialGeometricUnitPointEquiv_pair
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricOrdinaryAction.lean::geometricHomEquiv_comp
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricOrdinaryAction.lean::geometricComponentComparison_map
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricEnrichment.lean::realizedTensor_homotopyGroup_bijective
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricEnrichment.lean::simplicialGeometricWeakEquivalences_tensor
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricEnrichment.lean::simplicialGeometricHomotopyFunctor_map
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricEnrichment.lean::SimplicialFunctor.isFullyFaithful_iff_geometric
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizationProductProbes.lean::isIso_prodComparison_stdSimplex_left
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizationProductProbes.lean::bijective_prodComparison_toTop
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizationProductProbes.lean::bijective_prodComparison_probe
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizationProductProbes.lean::continuous_realizationProductEquiv_symm
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedStandardProducts.lean::compactSpace_realization
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedStandardProducts.lean::prodComparison_realizationPoint
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedStandardProducts.lean::isIso_prodComparison_stdSimplex
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedStandardProducts.lean::realizedStandardProductHomeo_apply
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/MonotoneCoupling.lean::rectangle_eq_min
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/MonotoneCoupling.lean::eq_coupling
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/MonotoneCoupling.lean::orderedCoupling_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/MonotoneCoupling.lean::map_eq_coupling
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/MonotoneCoupling.lean::existsUnique_coupling
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationHoms.lean::isFullyFaithful_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationHoms.lean::coherentHomEquiv_naturality
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationHoms.lean::localizedCoherentHomEquiv_naturality
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationHoms.lean::ordinaryFullyFaithful_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationHoms.lean::IsFullyFaithful.isEquivalence_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationComponents.lean::componentCoforkIsColimit
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationComponents.lean::thickeningComponentsIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationComponents.lean::coherentRealizationComponentsIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationComponents.lean::coherentRealizationComponentsIso_vertex
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationComponents.lean::coherentRealization_isEssentiallySurjective_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOrdinaryAction.lean::localizedSimplexProduct_apply
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOrdinaryAction.lean::localizedHomEquiv_comp
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOrdinaryAction.lean::localizedHomEquiv_map
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOrdinaryAction.lean::isEssentiallySurjective_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOrdinaryAction.lean::IsFullyFaithful.isEquivalence_iff
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialComponentCategory.lean::π₀ProdEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialComponentCategory.lean::homMk_comp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialComponentCategory.lean::componentFunctor_map
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialComponentCategory.lean::componentFunctor_comp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialComponentCategory.lean::fullyFaithful_iff
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialComponentCategory.lean::isEquivalence_iff
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentInnerHornRealization.lean::innerHornRealizationIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentInnerHornRealization.lean::realizedInnerHornFace_comp_innerHornRealizationIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentInnerHornRealization.lean::innerHornRealizationIso_comp_inclusion
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentInnerHornRealization.lean::anodyneExtensions_realizedInnerHornHom
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentInnerHornRealization.lean::anodyneExtensions_realizedInnerHornHomMap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentRealizationInnerAnodyne.lean::innerFibration_smallCoherentNerve_map
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentRealizationInnerAnodyne.lean::hasLiftingProperty_coherentRealization_innerAnodyne
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentRealizationInnerAnodyne.lean::bijective_obj_coherentRealization_innerAnodyne
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentRealizationInnerAnodyne.lean::coherentRealization_innerHornPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialWalkingArrow.lean::walkingSimplicialArrow
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialWalkingArrow.lean::map_forward
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialWalkingArrow.lean::markedFunctorEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialWalkingArrow.lean::markedFunctorEquiv_precomp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentInnerHornAttachment.lean::isPushout_innerHornThickeningAttachment
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentInnerHornAttachment.lean::isPushout_realizedInnerHornAttachment
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentInnerHornAttachment.lean::isPushout_realizedInnerHornHomAttachment
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordBoundary.lean::isPushout_middleWordBoundary
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordBoundary.lean::enrichedWordSlot
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordBoundary.lean::mem_enrichedWordBoundary
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordBoundary.lean::anodyneExtensions_enrichedWordBoundary
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordBoundary.lean::anodyneExtensions_enrichedWordBoundary_range
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordReduction.lean::restrictedWord
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordReduction.lean::reduceEnrichedWordSlot
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordReduction.lean::reduceEnrichedWordSlot_last
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordReduction.lean::reduceEnrichedWordSlot_castSucc
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordReduction.lean::reduceEnrichedWordSlot_slot
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordPostcomposition.lean::postcomposeRestrictedWord
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordPostcomposition.lean::postcomposeRestrictedWord_ι
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordPostcomposition.lean::reduceEnrichedWordSlot_postcompose
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordDoubleReduction.lean::twoRestrictedSlots
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordDoubleReduction.lean::reduceIntoRestrictedSlot
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordDoubleReduction.lean::reduceEnrichedWordSlot_comm
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordNormalForm.lean::wordReduction_existsUnique_irreducible
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordNormalForm.lean::wordReduction_eqvGen_iff_normalForm_eq
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordNormalForm.lean::oldHomIntoWordQuotient_injective
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordSimplicialQuotient.lean::wordReduction_map
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordSimplicialQuotient.lean::enrichedWordSimplicialQuotient
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordSimplicialQuotient.lean::wordOfLengthToSimplicialQuotient_reduction
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordSimplicialQuotient.lean::mono_oldHomToSimplicialWordQuotient
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientFiltration.lean::monotone_enrichedWordQuotientStage
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientFiltration.lean::iSup_enrichedWordQuotientStage
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientFiltration.lean::wordClass_mem_stage_iff
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientFiltration.lean::oldHomIsoWordQuotientStageZero_hom_ι
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordStagePushout.lean::preimage_enrichedWordQuotientStage
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordStagePushout.lean::injOn_enrichedWordToSuccStage_compl_boundary
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordStagePushout.lean::isPushout_enrichedWordQuotientStage_succ
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordStagePushout.lean::anodyneExtensions_enrichedWordQuotientStageSucc
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordTransfiniteFiltration.lean::enrichedWordFiltrationIsColimit
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordTransfiniteFiltration.lean::enrichedWordFiltrationTransfiniteComposition
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordTransfiniteFiltration.lean::anodyneExtensions_oldHomToSimplicialWordQuotient
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordConcatenation.lean::concatEnrichedWord
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordConcatenation.lean::concatEnrichedWord_zero_right
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordConcatenation.lean::concatEnrichedWord_zero_zero
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordConcatenation.lean::concatEnrichedWord_slot_left
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordConcatenation.lean::concatEnrichedWord_slot_right
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordConcatenationLeftReduction.lean::concatLeftIndex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordConcatenationLeftReduction.lean::concatPositiveLeftWord
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordConcatenationLeftReduction.lean::concatRestrictedLeftWord
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordConcatenationLeftReduction.lean::concatRestrictedLeftWord_ι
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordConcatenationLeftReduction.lean::reduceEnrichedWordSlot_concat_left
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordConcatenationRightReduction.lean::concatEnrichedWord_postcompose_right_app
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordConcatenationRightReduction.lean::concatRestrictedRightWord
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordConcatenationRightReduction.lean::concatRestrictedRightWord_ι
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordConcatenationRightReduction.lean::reduceEnrichedWordSlot_concat_right
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientComposition.lean::enrichedWordSimplicialQuotientComp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientComposition.lean::enrichedWordSimplicialQuotientComp_words
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientComposition.lean::enrichedWordSimplicialQuotientComp_old
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientAssociativity.lean::enrichedWordSimplicialQuotientComp_assoc
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientUnits.lean::enrichedWordSimplicialQuotientId
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientUnits.lean::enrichedWordSimplicialQuotientComp_id_comp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientUnits.lean::enrichedWordSimplicialQuotientComp_comp_id
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientUnits.lean::concatEnrichedWord_app_rightUnit
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientCategory.lean::enrichedWordQuotientCategory
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientCategory.lean::enrichedWordQuotientCategory_hom
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientCategory.lean::enrichedWordQuotientCategory_id
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientCategory.lean::enrichedWordQuotientCategory_comp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientCategory.lean::oldEnrichedHomToWordQuotientCategory
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientCategory.lean::oldEnrichedHomToWordQuotientCategory_obj
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientCategory.lean::oldEnrichedHomToWordQuotientCategory_map
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientCategory.lean::mono_oldEnrichedHomToWordQuotientCategory_map
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientGenerator.lean::enrichedWordQuotientGeneratorMap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientGenerator.lean::enrichedWordQuotientGeneratorMap_app
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientGenerator.lean::enrichedWordQuotientGeneratorMap_attaching
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientGenerator.lean::enrichedWordQuotientAttaching
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientGenerator.lean::enrichedWordQuotientGenerator
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientGenerator.lean::enrichedWordQuotientGenerator_source
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientGenerator.lean::enrichedWordQuotientGenerator_target
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientGenerator.lean::enrichedWordQuotientGenerator_homMap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientGenerator.lean::enrichedWordQuotientAttachingSquare
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientGenerator.lean::enrichedWordQuotientAttachingCocone
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordEvaluation.lean::evaluateEnrichedWord
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordEvaluation.lean::evaluateEnrichedWord_zero
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordEvaluation.lean::evaluateEnrichedWord_append
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordEvaluation.lean::evaluateEnrichedWord_app_generator
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordEvaluation.lean::enrichedWordCoconeGenerator_source
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordEvaluation.lean::enrichedWordCoconeGenerator_target
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordEvaluation.lean::enrichedWordCoconeGenerator
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordEvaluation.lean::enrichedWordCoconeGenerator_attaching
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordEvaluationReduction.lean::evaluateEnrichedWord_postcompose
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordEvaluationReduction.lean::evaluateEnrichedWord_reduction
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordEvaluationReduction.lean::evaluateEnrichedWord_cocone_reduction
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientEvaluation.lean::evaluateEnrichedWordSimplicialQuotient
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientEvaluation.lean::wordOfLengthToSimplicialQuotient_evaluate
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientEvaluation.lean::oldHomToSimplicialWordQuotient_evaluate
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientEvaluation.lean::enrichedWordQuotientGeneratorMap_evaluate
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientEvaluation.lean::evaluateEnrichedWordCoconeQuotient
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordEvaluationComposition.lean::evaluateEnrichedWord_concat
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordEvaluationComposition.lean::evaluateEnrichedWordSimplicialQuotient_comp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordEvaluationComposition.lean::evaluateEnrichedWordCoconeQuotient_comp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientPushout.lean::enrichedWordQuotientCoconeDesc
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientPushout.lean::enrichedWordQuotientCoconeDesc_inr
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientPushout.lean::enrichedWordQuotientCoconeDesc_inl
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientPushout.lean::enrichedWordQuotientCoconeDesc_unique
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientPushout.lean::enrichedWordQuotientAttachingCoconeIsColimit
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedWalkingArrowAttachment.lean::enrichedWordQuotientPushoutIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedWalkingArrowAttachment.lean::enrichedWordQuotientPushoutIso_inl
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedWalkingArrowAttachment.lean::enrichedWordQuotientPushoutIso_inr
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedWalkingArrowAttachment.lean::enrichedWordQuotientPushout_inr_obj_bijective
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedWalkingArrowAttachment.lean::anodyneExtensions_enrichedWordQuotientPushout_inr_map
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentInnerHornCobaseChange.lean::anodyneExtensions_realizedInnerHornCobaseChangeHom
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialLocalizedVertices.lean::simplicialGeometricWeakEquivalences_stdSimplex
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialLocalizedVertices.lean::localizedSimplexEquiv
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialLocalizedVertices.lean::localizedSimplexEquiv_map
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialLocalizedVertices.lean::localizedSimplexEquiv_naturality
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricComponents.lean::realizationComponentEquiv_naturality
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricComponents.lean::bijective_mapπ₀_of_localized_isIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricComponents.lean::isFullyFaithful_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricComponents.lean::IsFullyFaithful.bijective_mapπ₀
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/TopologicalEquivalenceCriterion.lean::pathComponentFunctor_geometric_map
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/TopologicalEquivalenceCriterion.lean::isFullyFaithful_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/TopologicalEquivalenceCriterion.lean::isEssentiallySurjective_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/TopologicalEquivalenceCriterion.lean::isGeometricEquivalence_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyPoints.lean::cgWeakEquivalences_invertedBy_components
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyPoints.lean::localizedPoint_eq_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyPoints.lean::localizedPointEquiv
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyPoints.lean::localizedPointEquiv_mk
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyPoints.lean::localizedPointEquiv_naturality
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyPoints.lean::geometricUnitHomEquiv_apply
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedEquivalence.lean::forgetFullyFaithful
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedEquivalence.lean::naturality_iff
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedEquivalence.lean::IsoFromId.inv_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedEquivalence.lean::of_fullyFaithful_essSurj
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedEquivalence.lean::isEquivalence_iff
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedEquivalence.lean::IsEquivalence.forget
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::toKanHomotopyCategory_preservesFiniteProducts
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::isIso_toKanHomotopyCategory_map_iff_of_kan
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::kanHomotopyEnrichmentMap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::isIso_toKanHomotopyCategory_map_of_anodyneExtensions
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::map_eq_of_homotopy_of_inverts_anodyneExtensions
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::toKanHomotopyCategory_isLocalization_of_le
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::toKanHomotopyCategory_isLocalization
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanQuillenSliceModel.lean::modelCategory_eq_of_cofibrations_of_isFibrant
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanQuillenSliceModel.lean::weakHomotopyEquivalences
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanQuillenSliceModel.lean::model
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanQuillenSliceModel.lean::model_spec
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanQuillenSliceModel.lean::unique
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/FundamentalGroupoidComparison.lean::homotopyCategoryIsoFundamentalGroupoid
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyGroupoidCriterion.lean::kanComplex_iff_quasicategory_and_isGroupoid
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyGroupoidCriterion.lean::leftFibrations_terminal_iff_kanComplex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyGroupoidCriterion.lean::rightFibrations_terminal_iff_kanComplex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::milestoneFinalConstantFunctor
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::boundaryLastVertex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::IsFinal
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::constFunctorVertex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::isFinal_constFunctor
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::isFinal_constFunctor_quasicategory
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/Cofinality.lean::IsRightCofinal
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/Cofinality.lean::IsLeftCofinal
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/QuillenTheoremA.lean::isRightCofinal_iff_weaklyContractible
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/QuillenTheoremA.lean::isLeftCofinal_iff_weaklyContractible
-  - external/higher-topos-theory/HigherToposTheory/Chapter4/QuillenTheoremA.lean::isCofinal_iff_isWeaklyContractible_pullback
-  - external/higher-topos-theory/HigherToposTheory/Chapter4/QuillenTheoremA.lean::isLeftCofinal_iff_isWeaklyContractible_pullback
-  - external/higher-topos-theory/HigherToposTheory/Chapter4/QuillenTheoremA.lean::simplicialGeometricWeakEquivalences_of_isCofinal
-  - external/higher-topos-theory/HigherToposTheory/Chapter4/QuillenTheoremA.lean::simplicialGeometricWeakEquivalences_nerveMap_of_isWeaklyContractible
-  - external/higher-topos-theory/HigherToposTheory/Chapter4/CofinalComposition.lean::isCofinal_comp_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter4/CofinalComposition.lean::IsCofinal.whiskerLeft
-  - external/higher-topos-theory/HigherToposTheory/Chapter4/CofinalComposition.lean::isRightAnodyne_of_comp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CofinalRestriction.lean::IsRightCofinal.isColimitCocone_iff
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CofinalRestriction.lean::IsLeftCofinal.isLimitCone_iff
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::isFinal_stdSimplexOne_one
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::not_isFinal_stdSimplexOne_zero
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalVertices.lean::finalVertices_eq_bot_or_contractibleKan
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::isFinal_of_rlp_leftJoinExtensionsProjection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::isFinal_iff_rlp_leftJoinExtensionsProjection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinality.lean::isFinal_iff_rlp_monomorphisms_rightMappingSpace
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/InnerAnodyneVertices.lean::innerAnodyneExtensions.bijective_app_zero
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/InnerAnodyneRestriction.lean::innerAnodyneExtensions.rlp_pre
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/TrivialFibrationIsoClasses.lean::bijective_hoIsoClasses_of_rlp_monomorphisms
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/TrivialFibrationIsoClasses.lean::exists_coherentSection_of_rlp_monomorphisms
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalences.lean::innerAnodyneExtensions.categoricalEquivalence
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalences.lean::categoricalEquivalence_of_rlp_monomorphisms
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalences.lean::coherentIso.categoricalEquivalence_sourceInclusion
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalences.lean::coherentIso.not_innerAnodyne_sourceInclusion
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalences.lean::categoricalFibrations_le_quasicategoryIsofibrations
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalAnodyneSequential.lean::hasLiftingProperty_pre_swap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalBrownFactorization.lean::quasicategoryIsofibrations_llp_le_categoricalAnodyneExtensions
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalBrownFactorization.lean::categoricalEquivalences.exists_brownFactorization
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalBrownFactorization.lean::categoricalEquivalences_map_under
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensionsCategoricalEquivalence.lean::categoricalEquivalences_map_under_of_adjunction
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensionsCategoricalEquivalence.lean::categoricalEquivalences_leftJoinExtensionsPostcomp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensionsCategoricalEquivalence.lean::categoricalEquivalences_joinExtensionsPostcomp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentCylinder.lean::coherentIso.rlp_cylinder_fst
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentCylinder.lean::coherentIso.categoricalEquivalence_cylinder_endpoint
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentCylinder.lean::coherentIso.sourceContraction_equations
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentIntervalSimplices.lean::mem_nonDegenerate_iff_adjacent_ne
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentIntervalSimplices.lean::nonDegenerateEquivBool
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FunctionSpaceVertices.lean::functionSpaceVertexEquiv
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/FunctorSimplicialSets.lean::functorSimplicialSetSimplexEquiv
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/FunctorSimplicialSets.lean::functorSimplicialSetSimplexEquiv_naturality
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/FunctorSimplicialSets.lean::functorSimplicialSet_quasicategory
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoin.lean::simplicialJoinBifunctor
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoin.lean::terminalAugmentation_empty
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoin.lean::simplicialJoinStdIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoin.lean::simplicialJoinStdIso_inl
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoin.lean::simplicialJoinStdIso_inr
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoin.lean::simplicialJoinStdIso_naturality
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoin.lean::simplicialJoinLeftUnitIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoin.lean::simplicialJoinLeftUnitIso_hom
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoin.lean::simplicialJoinRightUnitIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoin.lean::simplicialJoinRightUnitIso_hom
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinStructure.lean::simplicialJoin_tensor
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinStructure.lean::simplicialJoin_leftUnitor
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinStructure.lean::simplicialJoin_rightUnitor
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinStructure.lean::simplicialJoinAugmentedStdNatIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinStructure.lean::simplicialJoinAugmentedStdNatIso_of_of
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinStructure.lean::simplicialJoinAugmentedStdNatIso_empty_left
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinStructure.lean::simplicialJoinAugmentedStdNatIso_empty_right
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinStructure.lean::simplicialJoinAugmentedStdNatIso_empty_empty
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinStructure.lean::quasicategory_simplicialJoin
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/AugmentedOrdinalCuts.lean::augmentedOrdinalMapEquiv
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/AugmentedOrdinalCuts.lean::augmentedOrdinalCut_spec
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/AugmentedOrdinalCuts.lean::augmentedOrdinalCutFactorization
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinDegreewise.lean::augmentedJoinCutIndex_final
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinDegreewise.lean::simplicialJoinDegreeEquiv
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinDegreewise.lean::simplicialJoinDegreeEquiv_mk
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinDegreewise.lean::simplicialJoinDegreeEquiv_map
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinMonomorphisms.lean::simplicialJoin_map_mem_range_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinMonomorphisms.lean::simplicialJoin_map_mono
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialCones.lean::simplicialLeftCone
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialCones.lean::simplicialRightCone
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialCones.lean::simplicialLeftConeVertex_map
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialCones.lean::simplicialRightConeVertex_map
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean::simplicialOvercategory
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean::simplicialOvercategorySimplexEquiv
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean::simplicialOvercategoryStdHomEquiv
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean::simplicialOvercategoryStdHomEquiv_naturality
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean::simplicialJoinUnderRight_preservesColimitsOfShape
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean::simplicialOvercategoryHomEquiv
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean::simplicialOvercategoryHomEquiv_naturality
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean::simplicialOvercategoryHomEquiv_stdSimplex
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/OvercategoryRightFibration.lean::simplicialOvercategoryProjection
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/OvercategoryRightFibration.lean::simplicialOvercategoryProjection_homEquiv
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/OvercategoryRightFibration.lean::isRightFibration_simplicialOvercategoryProjection
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/OvercategoryRightFibration.lean::quasicategory_simplicialOvercategory
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/StrongFinality.lean::isFinal_iff_trivialKanFibrations_simplicialOvercategoryProjection
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/StrongFinality.lean::trivialKanFibrations_simplicialOvercategoryProjection_iff_rightMappingSpace
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/OvercategoryChange.lean::simplicialOvercategoryChange
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/OvercategoryChange.lean::simplicialOvercategoryHomEquiv_change
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/OvercategoryChange.lean::simplicialOvercategoryChange_projection
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/SliceEquivalences.lean::simplicialOvercategoryIsoShared_postcomp
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/SliceEquivalences.lean::categoricalEquivalences_simplicialOvercategoryPostcomp
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/SliceEquivalences.lean::categoricalEquivalences_simplicialUndercategoryChange
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/OvercategoryChange.lean::simplicialOvercategoryFiberChange
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/OvercategoryChange.lean::simplicialOvercategoryFiberChange_fst
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/OvercategoryChange.lean::simplicialOvercategoryFiberChange_snd
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/FirstOuterHornEquivalences.lean::firstOuterHornInitialEdge_ι
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/FirstOuterHornEquivalences.lean::exists_firstOuterHornExtension_of_equivalence
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean::simplicialOvercategoryAtSimplex
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean::simplicialJoinUnderLeft_preservesColimitsOfShape
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinDetermination.lean::simplicialJoin_unique_of_under_colimits
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinDetermination.lean::simplicialJoinBifunctorComparison_unique
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/NerveJoin.lean::nerveJoinIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/NerveJoin.lean::simplicialNerveJoinIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/NerveJoin.lean::simplicialCategoryJoin
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/NerveJoin.lean::cgSingularIsInitial
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/NerveJoin.lean::topologicalJoinPresentation
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/NerveJoin.lean::topologicalNerveFunctor
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/NerveJoin.lean::existsUnique_topologicalNerveJoinIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/NerveJoin.lean::topologicalNerveJoinIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/NerveJoin.lean::topologicalNerveJoinIso_inl
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/NerveJoin.lean::topologicalNerveJoinIso_inr
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/NerveJoin.lean::topologicalNerveJoinIso_naturality
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationJoin.lean::existsUnique_coherentRealizationJoinExtension
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationJoin.lean::existsUnique_coherentRealizationJoinComparison
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationJoin.lean::coherentRealizationJoinComparison
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationJoin.lean::coherentRealizationJoinComparison_inl
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationJoin.lean::coherentRealizationJoinComparison_inr
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationJoin.lean::coherentRealizationJoinComparison_obj_inl
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationJoin.lean::coherentRealizationJoinComparison_obj_inr
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationJoin.lean::coherentRealizationJoinObjectEquiv
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationJoin.lean::coherentRealizationJoinObjectEquiv_symm
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationJoin.lean::coherentRealizationJoinFull
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationJoin.lean::coherentRealizationJoinBackward
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationJoin.lean::coherentRealizationJoinComparison_naturality
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationJoin.lean::coherentRealizationJoin_not_nonempty_iso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationJoin.lean::coherentRealizationJoinComparison_not_isIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean::simplicialUndercategory
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean::simplicialUndercategoryAtSimplex
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean::simplicialUndercategoryHomEquiv
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean::simplicialUndercategoryHomEquiv_naturality
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SliceNerve.lean::ordinaryOvercategoryHomEquiv
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SliceNerve.lean::ordinaryOvercategoryAtHomEquiv
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SliceNerve.lean::ordinaryOvercategoryHomEquiv_inclLeft
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SliceNerve.lean::ordinaryOvercategoryHomEquiv_edge
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SliceNerve.lean::ordinaryOvercategoryHomEquiv_naturality
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SliceNerve.lean::ordinaryOvercategoryHomEquiv_symm_naturality
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SliceNerve.lean::nerveOvercategoryIso
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/SliceNerve.lean::nerveOvercategoryIso_hom_app_forget
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalInverses.lean::categoricalEquivalences_iff_exists_inverse
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryRepresentableEquivalences.lean::coherentIsoEvaluation
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryRepresentableEquivalences.lean::functionSpaceIsoClass_eq_iff_exists_coherentHomotopy
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryRepresentableEquivalences.lean::HasCoherentHomotopyInverse
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryRepresentableEquivalences.lean::categoricalEquivalences_iff_hasCoherentHomotopyInverse
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryRepresentableEquivalences.lean::QCat.hasCoherentHomotopyInverse_iff_representable
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyCategories.lean::homotopyCategoryFunctionSpaceComparison
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyCategories.lean::homotopyCategoryEquivalenceOfCoherentInverse
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyCategories.lean::isEquivalence_hoFunctor_map_of_categoricalEquivalences
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyCategories.lean::kanComplex_iff_of_categoricalEquivalences
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanCategoricalEquivalences.lean::categoricalEquivalences_iff_hasSimplicialHomotopyInverse_of_kan
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanCategoricalEquivalences.lean::isIso_toKanHomotopyCategory_map_iff_kanTests
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanPushoutGluing.lean::isIso_toKanHomotopyCategory_map_iff_pre
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanPushoutGluing.lean::isIso_toKanHomotopyCategory_map_of_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanPushoutGluing.lean::isIso_toKanHomotopyCategory_map_pushout_map
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanSequentialGluing.lean::isIso_toKanHomotopyCategory_map_colimMap_of_sequence
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanSequentialGluing.lean::isIso_toKanHomotopyCategory_map_of_isColimit_sequence
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanCoproductGluing.lean::isIso_toKanHomotopyCategory_map_sigmaMap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanCoproductGluing.lean::isIso_toKanHomotopyCategory_map_of_isColimit_discrete
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanSimplexCriterion.lean::isIso_toKanHomotopyCategory_map_iff_simplex_tests
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialLeftAdjointMonomorphisms.lean::preservesMonomorphisms_iff_mono_map_boundary_one
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialLeftAdjointMonomorphisms.lean::preservesMonomorphisms_of_projection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SubdivisionLastVertex.lean::subdivisionLastVertex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SubdivisionLastVertex.lean::SubdivisionCollapse.map
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SubdivisionLastVertex.lean::SubdivisionCollapse.lastVertex_eq
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SubdivisionCollapseQuotient.lean::SubdivisionCollapse.trans
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SubdivisionCollapseQuotient.lean::mk_eq_iff
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SubdivisionCollapseQuotient.lean::subdivisionCollapseQuotientMap_desc
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SubdivisionCollapseQuotient.lean::subdivisionCollapseQuotientMap_projection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SubdivisionQuotientDeformation.lean::deformationHomotopy
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SubdivisionQuotientDeformation.lean::isIso_map_projection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SubdivisionQuotientDeformation.lean::isIso_map_simplicialWeightRealizationProjection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SubdivisionQuotientDeformation.lean::isIso_map_subdivisionQuotientRealizationProjection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MixedPathQuotient.lean::precomp_map
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MixedPathQuotient.lean::existsUnique_degree
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MixedPathQuotient.lean::existsUnique_desc
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MixedPathQuotient.lean::toQuotient_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MixedCategoryPushout.lean::Collapses.isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MixedCategoryPushout.lean::exists_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MixedPushoutHom.lean::ofIsPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MixedPushoutHom.lean::Identification.naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingWeightPushout.lean::isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingWeightPushout.lean::source
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingWeightPushout.lean::target
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingWeightPushout.lean::coneLeg_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingWeightPushout.lean::pointLeg_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingCoherentWeightIso.lean::rightMappingCoherentWeightIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingCoherentWeightIso.lean::rightMappingCoherentWeightIso_mixed
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingRealizationProjection.lean::rightMappingCoherentWeightProjection_subdivision
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingRealizationProjection.lean::rightMappingRealizationProjection_generator
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingRealizationProjection.lean::isIso_map_rightMappingRealizationProjection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingRealizationProjection.lean::isIso_map_rightMappingRealization_iff
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingRealizationProjection.lean::preservesMonomorphisms_rightMappingRealization
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanProjectionCounit.lean::isIso_map_projectionMate
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanProjectionCounit.lean::isIso_map_counit_of_projection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanProjectionCounit.lean::isIso_map_rightMappingRealizationCounit
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingTranspose.lean::rightMappingAdjunction_counit_generator
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingTranspose.lean::rightMappingRealizationProjection_mate_app
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingTranspose.lean::rightMappingComparisonTranspose_nerve_app
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingTranspose.lean::rightMappingComparisonTranspose_counit
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingTranspose.lean::isIso_map_rightMappingComparisonTranspose_iff
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingCoherentWeightIso.lean::rightMappingCoherentMarkedShape
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingCoherentWeightIso.lean::EnrichedMarkedShape.endo_eq
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MarkedEnrichedFunctor.lean::functorEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MarkedEnrichedFunctor.lean::rightMappingCoherentFunctorEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MarkedEnrichedFunctor.lean::rightMappingCoherentFunctorEquiv_apply
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MarkedRealizationAdjunction.lean::simplicialAdjunctionVertexEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MarkedRealizationAdjunction.lean::simplicialAdjunctionVertexEquiv_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MarkedRealizationAdjunction.lean::simplicialAdjunction_mark_iff
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/MarkedRealizationAdjunction.lean::markedRealizationAdjunctionEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/NerveRightMapping.lean::nerveRightMappingSimplexEquiv_apply
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/NerveRightMapping.lean::nerveRightMappingIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/NerveRightMapping.lean::nerveRightMappingIso_hom
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/NerveRightMapping.lean::nerveRightMappingIso_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/NerveRightMapping.lean::nerveRightMappingIsoOfObjects
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/NerveRightMapping.lean::isIso_map_rightMappingComparison_counit
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanCategoricalEquivalences.lean::categoricalEquivalences_iff_kanComplex_and_isIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanCategoricalEquivalences.lean::categoricalEquivalences_kanReplacementUnit_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyCriterion.lean::categoricalEquivalences_iff_isEquivalence_hoFunctor_pre
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyCriterion.lean::categoricalEquivalences_iff_isEquivalence_hoFunctor_ihom
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyCriterion.lean::QCat.categoricalEquivalences_iff_hoRepresentable
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalLocalizationHoms.lean::isIso_map_iff_categoricalEquivalences
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalLocalizationHoms.lean::categoricalLocalization_map_eq_iff
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalLocalizationHoms.lean::categoricalLocalization_map_surjective
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalLocalizationHoms.lean::categoricalLocalizationHomEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReflection.lean::kanReflectionAdjunction
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReflection.lean::isIso_kanReflectionAdjunction_unit_app_iff
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReflection.lean::kanReflection_isLocalization_map
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalInverses.lean::categoricalEquivalences_iff_postcomposition
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalRestrictionEquivalences.lean::categoricalEquivalences_iff_pre
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/QuasicategoryReplacement.lean::categoricalEquivalences_quasicategoryReplacement_map_iff
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalProducts.lean::categoricalEquivalences.tensorHom
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CoherentEndpointPushoutProduct.lean::categoricalAnodyneExtensions_coherentSource_pushoutProduct
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/Isofibrations.lean::quasicategoryIsofibrations_iff
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/Isofibrations.lean::quasicategoryIsofibrations_terminal_from
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/Isofibrations.lean::coherentIso.rlp_terminal_from
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinStdIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinStdNaturality.lean::simplicialJoinStdIso_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinAugmentedStandards.lean::simplicialJoinAugmentedStdIso_inl
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinAugmentedStandards.lean::simplicialJoinAugmentedStdIso_inr
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinAugmentedStandards.lean::simplicialJoinAugmentedStdIso_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinAugmentedStandards.lean::simplicialJoinAugmentedStdNatIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDetermination.lean::stdSimplexWithEmpty_isDense
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDetermination.lean::isConnected_augmentedSimplexDiagram
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDetermination.lean::stdSimplexWithEmpty_restriction_bijective
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDetermination.lean::stdSimplexWithEmpty_prod_restriction_bijective
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDetermination.lean::simplicialJoin_unique_of_under_colimits
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinRecognition.lean::UniqueMixedSimplices
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinRecognition.lean::UniqueMixedSimplices.existsUnique
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinRecognition.lean::UniqueMixedSimplices.isIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/NerveJoin.lean::uniqueMixedSimplices_nerveJoin
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/NerveJoin.lean::nerveJoinIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/NerveJoin.lean::nerveJoinIso_inl
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/NerveJoin.lean::nerveJoinIso_inr
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/NerveJoin.lean::nerveJoinIso_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoin.lean::presentation
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoin.lean::existsUnique_desc
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoin.lean::mapPair_unique
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoin.lean::mapPair_id
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoin.lean::mapPair_comp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoin.lean::simplicialPresentation
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoinExtension.lean::existsUnique_enrichedFactor
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoinExtension.lean::existsUnique_enrichedExtension
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoinExtension.lean::existsUnique_enrichedJoinComparison
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialThickeningJoin.lean::isIso_simplicialThickening_map
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialThickeningJoin.lean::existsUnique_simplicialThickening_extension
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialThickeningJoin.lean::uniqueMixedSimplices_simplicialNerve
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialNerveJoin.lean::existsUnique_simplicialNerveJoinIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialNerveJoin.lean::simplicialNerveJoinIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialNerveJoin.lean::simplicialNerveJoinIso_inl
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialNerveJoin.lean::simplicialNerveJoinIso_inr
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialNerveJoin.lean::simplicialNerveJoinIso_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoinTransport.lean::enrichedFunctorTransport
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoinTransport.lean::transport
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoinTransport.lean::transportOfPreserves
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoinTransport.lean::existsUnique_transportedSimplicialNerveJoinIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoinFull.lean::comparison_obj_left
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoinFull.lean::comparison_obj_right
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoinFull.lean::isInitial_of_comparison
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoinFull.lean::objectEquivOfComparison
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoinFull.lean::fullOfComparison
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinQuasicategory.lean::quasicategory_simplicialJoin
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointJoinFaceIndices.lean::tensorHomOf_point_delta
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointJoinFaceIndices.lean::tensorHomOf_delta_point
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OrdinalSumCuts.lean::cut_spec
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OrdinalSumCuts.lean::cut_unique
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OrdinalSumCuts.lean::recombine
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedOrdinalVertices.lean::homOrderHomEquiv_inl_val
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedOrdinalVertices.lean::homOrderHomEquiv_inr_val
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinCutIndex.lean::joinIndexToCut_index
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinCutIndex.lean::joinIndexToCut_eq
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinCutIndex.lean::joinCutFunctor_final
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDegreewise.lean::simplicialJoinDegreeEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDegreewise.lean::simplicialJoinDegreeEquiv_mk
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDegreewise.lean::simplicialJoinDegreeEquiv_map
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinStdEvaluation.lean::augmentedJoinStdIso_apply_index
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinMonomorphisms.lean::simplicialJoin_map_mem_range_iff
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinMonomorphisms.lean::simplicialJoin_map_mono
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinCutIndex.lean::tensor_mem_range_inl
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinCutIndex.lean::tensor_mem_range_inr
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinCutIndex.lean::joinCutObject_range_comp
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PrefixPointJoinHorn.lean::prefixPointJoinStdIso_base
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PrefixPointJoinHorn.lean::prefixPointJoinHorn_image
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PrefixPointJoinHorn.lean::prefixPointJoinHorn_sup_base
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SubcomplexRangePushout.lean::isPushout_of_range_sup_inf
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PrefixPointJoinHornIntersection.lean::prefixPointJoinHorn_preimage_base
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PrefixPointJoinHornIntersection.lean::prefixPointJoinHorn_inf_base
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PrefixPointJoinHornPushout.lean::prefixPointJoinHorn_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PrefixPointJoinHornPushout.lean::prefixPointJoinHornToHorn
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PrefixPointJoinHornPushout.lean::prefixPointJoinBaseToHorn
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointUndercategoryLeftFibration.lean::leftFibrations_joinExtensionsProjection_point
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointUndercategoryLeftFibration.lean::quasicategory_joinExtensions_point
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OrdinalJoinCofaces.lean::tensorHomOf_delta_id
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinSubcomplexUnions.lean::simplicialJoin_range_iSup_left
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinSubcomplexUnions.lean::simplicialJoin_range_iSup_right
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinSubcomplexPushout.lean::simplicialJoin_range_subcomplex_inf
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinSubcomplexPushout.lean::simplicialJoin_subcomplex_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinSubcomplexPushout.lean::simplicialJoin_range_inf
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinSubcomplexPushout.lean::mono_of_isPushout_join
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardBoundaryHornJoin.lean::standardBoundaryHornJoinIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardBoundaryHornJoin.lean::standardBoundaryHornJoinIndex
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardBoundaryHornJoin.lean::standardBoundaryHornJoin_range_sup
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardBoundaryHornJoinPushout.lean::standardBoundaryHornJoin_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardBoundaryHornJoinPushout.lean::standardBoundaryJoinToHorn_comp_inclusion
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardBoundaryHornJoinPushout.lean::standardHornJoinToHorn_comp_inclusion
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardBoundaryHornJoinPushout.lean::standardBoundaryHornJoin_innerAnodyne
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroBoundaryHornJoinPushout.lean::zeroBoundaryHornJoin_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroBoundaryHornJoinPushout.lean::zeroBoundaryJoinToHorn_comp_inclusion
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroBoundaryHornJoinPushout.lean::zeroBoundaryHornJoin_innerAnodyne
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRestriction.lean::leftJoinExtensionsRestrict
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRestriction.lean::leftJoinExtensionsRestrict_projection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRestriction.lean::leftJoinExtensionsRestrict_homEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRelativeComparison.lean::leftJoinExtensionsRelativeComparison
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRelativeComparison.lean::leftJoinExtensionsRelativeComparison_fst
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRelativeComparison.lean::leftJoinExtensionsRelativeComparison_snd
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftHornRelativeOvercategoryLifting.lean::hasLiftingProperty_leftJoinExtensionsRelativeComparison_of_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftHornRelativeOvercategoryLifting.lean::rlp_monomorphisms_leftJoinExtensionsRelativeComparison_horn
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftHornRelativeOvercategoryLifting.lean::hasLiftingProperty_of_leftJoinExtensionsRelativeComparison
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftHornRelativeOvercategoryLifting.lean::innerAnodyneExtensions_of_isPushout_join_leftHorn
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinInnerAnodyneExtensions.lean::innerAnodyneExtensions_of_isPushout_join_of_leftAnodyne
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinInnerAnodyneExtensions.lean::innerAnodyneExtensions_of_isPushout_of_rightAnodyne_join
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinHornAnodyneExtensions.lean::rightAnodyneExtensions_of_isPushout_join_horn
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinHornAnodyneExtensions.lean::leftAnodyneExtensions_of_isPushout_horn_join
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRelativeLeftFibration.lean::leftFibrations_leftJoinExtensionsRelativeComparison
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRelativeLeftFibration.lean::leftAnodyneExtensions_of_isPushout_join
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRelativeLeftFibration.lean::fibration_leftJoinExtensionsRelativeComparison
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRelativeLeftFibration.lean::leftAnodyneExtensions_of_isPushout_join_of_anodyne
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRelativeTrivialFibration.lean::rlp_monomorphisms_leftJoinExtensionsRelativeComparison_of_rlp_monomorphisms
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryRestriction.lean::joinExtensionsRestrict
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryRestriction.lean::joinExtensionsRestrict_projection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryRestriction.lean::joinExtensionsRestrict_homEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryRelativeComparison.lean::joinExtensionsRelativeComparison
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryRelativeComparison.lean::joinExtensionsRelativeComparison_fst
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryRelativeComparison.lean::joinExtensionsRelativeComparison_snd
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryRelativeLifting.lean::hasLiftingProperty_joinExtensionsRelativeComparison_of_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryRelativeLifting.lean::hasLiftingProperty_joinExtensionsRelativeComparison_of_isPushout_of_hasLiftingProperty
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryRelativeLifting.lean::hasLiftingProperty_of_joinExtensionsRelativeComparison
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryRelativeLeftFibration.lean::leftFibrations_joinExtensionsRelativeComparison
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryRelativeTrivialFibration.lean::rlp_monomorphisms_joinExtensionsRelativeComparison_of_rightAnodyne
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryRelativeTrivialFibration.lean::rlp_monomorphisms_joinExtensionsRelativeComparison_of_anodyne
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryRelativeTrivialFibration.lean::rlp_monomorphisms_joinExtensionsRelativeComparison_of_rlp_monomorphisms
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryJoinLifting.lean::hasLiftingProperty_leftJoinExtensionsRestrict_of_isPushout
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftHornOvercategoryRestriction.lean::rlp_monomorphisms_leftJoinExtensionsRestrict_horn
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryLeftFibration.lean::leftFibrations_joinExtensionsProjection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryLeftFibration.lean::quasicategory_joinExtensions
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedOrdinalJoinReversal.lean::revEquivalence
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedOrdinalJoinReversal.lean::revTensorIso_inl
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedOrdinalJoinReversal.lean::revTensorIso_inr
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedOrdinalJoinReversal.lean::revTensorNatIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedJoinReversal.lean::augmentedJoinReverseIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedJoinReversal.lean::augmentedJoinReverseIso_app_unit
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedJoinReversal.lean::augmentedJoinReverseIso_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinOpposite.lean::simplicialJoinOpIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinOpposite.lean::simplicialJoinOpIso_inl
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinOpposite.lean::simplicialJoinOpIso_inr
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinOpposite.lean::simplicialJoinOpIso_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryOpposite.lean::leftJoinExtensionsOpIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryOpposite.lean::leftJoinExtensionsOpIso_projection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FibrationDuality.lean::innerFibrations_iff_op_innerFibrations
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FibrationDuality.lean::quasicategory_op
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FibrationDuality.lean::rightFibrations_iff_op_leftFibrations
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRightFibration.lean::rightFibrations_leftJoinExtensionsProjection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRightFibration.lean::quasicategory_leftJoinExtensions
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/OrdinalJoinCofaces.lean::tensorHomOf_id_delta
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinInl_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinInr_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinUnderLeft
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinUnderRight
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinUnit.lean::isIso_simplicialJoinInl_initial
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinUnit.lean::isIso_simplicialJoinInr_initial
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinUnit.lean::augmentedJoinAssociator
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinUnit.lean::augmentedJoinAssociator_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinAugmentation.lean::augmentedJoinEmptyValueIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinAugmentation.lean::terminalAugmentationJoinIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinAugmentation.lean::terminalAugmentationJoinIso_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinAssociativity.lean::simplicialJoinAssociator
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinAssociativity.lean::simplicialJoinAssociator_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinMonoidal.lean::simplicialJoin_pentagon
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinMonoidal.lean::simplicialJoin_triangle
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinMonoidal.lean::simplicialJoinMonoidalCategory
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinPushouts.lean::simplicialJoinLeft_preservesConnectedColimits
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinPushouts.lean::simplicialJoinRight_preservesConnectedColimits
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinUnderColimits.lean::simplicialJoinUnderLeft_preservesColimitsOfShape
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinUnderColimits.lean::simplicialJoinUnderRight_preservesColimitsOfShape
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinWithTerminal.lean::insert_collapse
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinWithTerminal.lean::collapse_insert
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinWithTerminal.lean::fixedEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinWithTerminal.lean::fixedEquiv_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinWithTerminal.lean::fixedEquiv_symm_naturality
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedOver.lean::ofHasPullbacks
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedOver.lean::triangle_tensor
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedOver.lean::enrichment
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedOver.lean::forget_map
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/StrictOvercategory.lean::category
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/StrictOvercategory.lean::forget_isClosedEmbedding
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/StrictOvercategory.lean::mem_range_forget_iff
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/StrictOvercategory.lean::cone_mixed
-  - external/higher-topos-theory/HigherToposTheory/Chapter1/StrictOvercategory.lean::comparison_homEquiv
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/StrictSliceComparison.lean::comparison_projection
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/StrictSliceComparison.lean::simplicialComparison_homEquiv
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/StrictSliceComparison.lean::simplicialComparison_projection
-  - external/higher-topos-theory/HigherToposTheory/Chapter2/StrictSliceComparison.lean::smallSimplicialComparison
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedOverNerve.lean::cone_map_mixed
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedOverNerve.lean::simplicialNerveComparison
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedOverNerve.lean::nerveComparison_app_right
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedOverNerve.lean::nerveComparison_projection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensions.lean::joinExtensionsSimplexEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensions.lean::joinExtensionsProjection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensions.lean::leftJoinExtensionsSimplexEquiv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensions.lean::leftJoinExtensionsProjection
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensions.lean::joinExtensionsArrow
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensions.lean::leftJoinExtensionsArrow
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensionsAdjunction.lean::simplicialJoinUnderLeftAdjunction
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensionsAdjunction.lean::simplicialJoinUnderRightAdjunction
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialSiftedColimitProducts.lean::siftedSimplicialColim_prodComparison_ι
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialSiftedColimitProducts.lean::siftedSimplicialColim_terminalComparison_ι
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimit.lean::siftedColimit_hom
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimit.lean::siftedColimitCocone_ι_map
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimit.lean::siftedColimitIsColimit
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimit.lean::siftedColimitIsColimit_desc_map
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimitAmbient.lean::ambientCoconeObjects_eq
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimitAmbient.lean::siftedColimitIsColimitInSimplicialCategories
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimitAmbient.lean::siftedColimitIsColimitInSimplicialCategories_desc_homMap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialDiagram.lean::fixedObjectDiagramIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialDiagram.lean::fixedObjectDiagramIso_hom_app_obj
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialDiagram.lean::fixedObjectDiagram_map_homMap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialInitialLabels.lean::initialObjectLabels
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialInitialLabels.lean::initialRealizationLabels
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialInitialLabels.lean::initialRealizationLabels_hom_app
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialCoconeHoms.lean::labelledCoconeObjects_ι_app
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialCoconeHoms.lean::orderedHomCocone_ι_app
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialCoconeHoms.lean::orderedHomCoconeIsColimit
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialCoconeHomSequentialAnodyne.lean::sequentialSuccessorHomMap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialCoconeHomSequentialAnodyne.lean::initialHomLegSequentialComposition
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialCoconeHomSequentialAnodyne.lean::anodyneExtensions_initialHomCoconeLeg
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialCategoryOrderedHomRetract.lean::orderedHomRetract
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialCategoryOrderedHomRetract.lean::orderedHomAnodyne_of_retract
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialCoconeHomTransfiniteAnodyne.lean::orderedHomCoconeAtLimitIsColimit
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialCoconeHomTransfiniteAnodyne.lean::orderedHomDiagram_isWellOrderContinuous
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialCoconeHomTransfiniteAnodyne.lean::wellOrderSuccessorHomMap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialCoconeHomTransfiniteAnodyne.lean::initialHomLegTransfiniteComposition
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialCoconeHomTransfiniteAnodyne.lean::anodyneExtensions_initialHomTransfiniteCoconeLeg
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PartialCellAttachments.lean::attachingMap
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PartialCellAttachments.lean::desc
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PartialCellAttachments.lean::partialAttachCells
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PartialCellAttachments.lean::partialAttachmentDiagram
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PartialCellAttachments.lean::partialBase_transition
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PartialCellAttachments.lean::partialCell_transition
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PartialCellAttachments.lean::partialAttachmentEmptyIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PartialCellAttachments.lean::partialAttachmentUnivIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/PartialCellAttachments.lean::partialTransition_isPushout_insert
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::cellIndexLinearOrder
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::cellIndexWellFoundedLT
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::wellOrderedDiagram
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::wellOrderedDiagram_map
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::wellOrderedDiagram_isColimit
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::wellOrderedDiagram_isPushout_succ
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::partialBase_comp_wellOrderedDiagramTopIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::partialCell_comp_wellOrderedDiagramTopIso
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::wellOrderedDiagramBotIso_inv
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::wellOrderedCocone_isColimit
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::wellOrderedComposition
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSimultaneousInnerHornAttachment.lean::anodyneExtensions_realizedAttachCellsHom
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentInnerAnodyneHoms.lean::anodyneExtensions_realizedInnerAnodyneHom
+updated: "2026-12-30"
+refs_file: 01-infty-categories-basics.refs.yml
 ---
 
 # 01. Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions
+
+[Scope](#mathematical-scope) · [Models](#bilingual-correspondence-model--hypothesis-tracking) · [Kan extensions](#kan-extensions-and-quillen-a-in-the-synthetic-model) · [Sifted colimits](#finite-products-of-sifted-simplicial-colimits) · [Strong finality](#strong-finality-in-the-book) · [Dependencies](#dependencies--downstream) · [Declaration list](01-infty-categories-basics.refs.yml)
 
 ## Mathematical Scope
 
@@ -914,262 +30,1684 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 
 ## Bilingual Correspondence (Model & Hypothesis Tracking)
 
-| Theorem / Concept | Synthetic (Rzk Seed) | Analytic (Lean 4 Target in `lean-formalizations`) | Model | Hypotheses Correspondence |
-|---|---|---|---|---|
-| Strong equivalences (HTT Definition 1.1.3.1) | — | `IsStrongEquivalence`, `isStrongEquivalence_iff` | CG-enriched categories | The given hom maps are homeomorphisms. Each target object is isomorphic to an image in the ordinary category of points. Object universes may differ. [#206](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/206) |
-| Homotopy category of a topological category (HTT Definition 1.1.3.2) | — | `classOf_eq_iff`, `classOf_composePoints`, `toHomotopyCategory_map` | CG-enriched categories | Objects are unchanged. Morphisms are path components of hom spaces. Paired paths into the CG product make composition well-defined. [#239](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/239) |
-| Weak homotopy equivalences (HTT Definition 1.1.3.4) | — | `IsWeakHomotopyEquivalence`, `zerothHomotopyMap`, `homotopyGroupMap` | Topological spaces | The map induces a bijection on path components and group isomorphisms at each source point in all positive degrees. No CW hypotheses. [#274](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/274) |
-| Fundamental groupoid (HTT Remark 1.2.3.4) | — | `homotopyCategoryIsoFundamentalGroupoid` | Simplicial sets | For a Kan complex the canonical comparison from its homotopy category to its simplicial fundamental groupoid is an isomorphism of categories that preserves vertices and generating edges in both directions. |
-| Fixed-vertex spine composition (Cisinski (3.7.7.6), CIS-1) | — | [Shared #1286](https://github.com/higher-category-formalization/lean-formalizations/pull/1286) `spineComponentsEquiv`, `compositionOfSection_components` | Quasicategories in `SSet` | For every prescribed vertex tuple in dimension at least two and every section of the actual spine restriction, the long edge on connected components is chronological composition of the consecutive arrows in the homotopy category. |
-| Commutativity of higher homotopy groups (Cisinski 3.8.2, CIS-1) | — | [Shared #1302](https://github.com/higher-category-formalization/lean-formalizations/pull/1302) `homotopyGroup_mul_comm_of_two_le` | Pointed Kan complexes | For each degree at least two, the original simplicial homotopy group multiplication is commutative. A section with both strict units induces a looped operation that interchanges with the chronological group law on components. |
-| Invariance of homotopy groups under equivalences of Kan complexes (Cisinski 3.8.5, CIS-1) | — | [Shared #1305](https://github.com/higher-category-formalization/lean-formalizations/pull/1305) `homotopyGroupIso`, `homotopyGroupIso_apply` | Kan complexes with a specified vertex and its image | A categorical equivalence induces a multiplicative isomorphism in every positive degree. Its underlying function is the actual map on components of the iterated fixed-endpoint cylinder map. |
-| Homotopy groups of arbitrary simplicial sets via Ex∞ (Cisinski 3.8.6, CIS-1) | — | [Shared #1307](https://github.com/higher-category-formalization/lean-formalizations/pull/1307) `exInfinityVertexEquiv`, `exInfinityHomotopyGroup`, `homotopyGroupExInfinityIso` | Pointed simplicial sets and Kan–Quillen | The canonical trivial cofibration induces the actual bijection on vertices. The original group at the image vertex defines the extended group, and the same unit induces the comparison isomorphism on Kan inputs in every positive degree. |
-| Invariance of Ex∞ homotopy groups (Cisinski 3.8.7, CIS-1) | — | [Shared #1309](https://github.com/higher-category-formalization/lean-formalizations/pull/1309) `exInfinityHomotopyGroupIso`, `exInfinityHomotopyGroupMap_apply` | Pointed simplicial sets and Kan–Quillen | For every positive degree a weak homotopy equivalence induces a group isomorphism at a vertex and its image. The homomorphism is the actual iterated Ex∞ component map with the image vertex identified by unit naturality. |
-| Freely adjoining a point (opening of Cisinski 3.8.8, CIS-1) | — | [Shared #1311](https://github.com/higher-category-formalization/lean-formalizations/pull/1311) `freePointedSSetAdjunction`, `freePointedSSetAdjunction_homEquiv_symm_right` | Arbitrary simplicial sets and pointed targets | The new right inclusion marks the literal coproduct with the standard point. The unit is the old summand inclusion, and the adjoint extension computes both summand maps. |
-| Pointed simplicial smash quotient (Cisinski 3.8.8.2, CIS-1) | — | [Shared #1313](https://github.com/higher-category-formalization/lean-formalizations/pull/1313) `pointedWedgeIsoCoproduct`, `pointedSmash_isPushout`, `pointedSmashHomEquiv` | Arbitrary pointed simplicial sets | The wedge is the actual union of the two marked product axes. The pointed smash pushout collapses both axes and represents product maps with both axes sent to the target marking. |
-| Pointed smash bifunctor and symmetry (Cisinski 3.8.8.3, CIS-1) | — | [Shared #1316](https://github.com/higher-category-formalization/lean-formalizations/pull/1316) `pointedSmashBifunctor`, `pointedSmashMap_quot`, `pointedSmashSymmetryNatIso` | Arbitrary pointed simplicial sets and pointed maps | The cartesian product map and both cartesian swaps descend to the literal pointed smash quotients. The opposite swap gives the inverse and the symmetry is natural in both factors. |
-| Left unit of the pointed simplicial smash (Cisinski 3.8.8.3, CIS-1) | — | [Shared #1318](https://github.com/higher-category-formalization/lean-formalizations/pull/1318) `pointedSimplicialZeroSphere`, `pointedSmashLeftUnitNatIso` | Arbitrary pointed simplicial sets | The zero-sphere is the freely pointed standard point. The left unitor projects from the old summand and sends the marked summand to the original point. Its inverse selects the old summand. |
-| Book coherent ordinal thickening and nerves (HTT 1.1.5.1 and 1.1.5.3–5) | — | **Reused**: `SimplicialThickening`, `SimplicialThickening.functor`. **Proved**: `thickeningFunctor_endpointVertex`, `cosimplicialThickening`, `simplicialNerveHomSimplexEquiv_naturality`, `simplicialNerveFunctorIso`, `singularEnrichmentHomIso`, `topologicalNerve` | Book simplicial categories, topological categories and `SSet` | Ordinal thickenings form a cosimplicial simplicial category and their maps preserve the endpoint vertex. Maps from standard simplices into the nerve correspond naturally to enriched functors. The topological nerve uses the actual singular enrichment, whose products and hom comparisons come from the compact Hausdorff test simplices. |
-| Finite-chain coherent Homs of ordinary poset nerves ([HTT Example 1.1.5.9, p. 23](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=41)) | — | [Book #176](https://github.com/higher-category-formalization/higher-topos-theory/pull/176) `EndpointChain`, `compOrderHom`, `map_comp`; [Book #180](https://github.com/higher-category-formalization/higher-topos-theory/pull/180) `realizationIso`, `endpoint_vertex`, `homIso`, `homIso_hom_unit`, `homIso_hom_join`, `isInitial_of_not_le` | Arbitrary small partial orders in Book `coherentRealization.obj (nerve A)`. Each chain support is finite. | **Local PASS and Source-faithful for the finite-chain target ([#1076](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1076)).** Actual simplicial Homs in `coherentRealization.obj (nerve A)` at the objects identified by `coherentRealizationObjectsIso` are isomorphic to `nerve (EndpointChain a b)`, sending identities to singleton chains and composition to levelwise union, with initial Homs for incomparable endpoints. **Conditional for printed HTT Example 1.1.5.9.** The [printed statement](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/781) omits the finiteness qualifier and fails for infinite chains; ledger row `1.1.5.9` remains `planned`. [Independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/180#pullrequestreview-6336873793) |
-| Simplicial nerve of a locally Kan simplicial category (HTT Proposition 1.1.5.10) | — | **Reused**: `CategoryTheory.SimplicialNerve.quasicategory` | Shared simplicial categories and `SSet` | Every actual inner horn in the simplicial nerve has a filler when all mapping simplicial sets are Kan. The proof uses the licensed TauCeti rigidified horn comparison and supports independent object and hom universes. |
-| Inner fibration of simplicial nerves (HTT Remark 1.1.5.11) | — | **Proved**: `CategoryTheory.SimplicialNerve.innerFibration_map`. **Reused in the Book**: `simplicialNerveMap_innerFibration` | Shared and Book simplicial categories and `SSet` | If a simplicial functor induces a Kan fibration on each mapping simplicial set, the actual nerve map lifts every inner horn over the prescribed bottom simplex. The Book uses the shared relative construction through its definitionally identical postcomposition map. |
-| Book topological nerve is a quasicategory (HTT Corollary 1.1.5.12) | — | **Proved**: `topologicalNerve_quasicategory` | Book topological categories and `SSet` | For any topological category, the actual singular mapping simplicial sets are Kan by their natural comparison with ordinary singular sets. The shared locally Kan nerve theorem then gives inner-horn fillers in the actual topological nerve. |
-| Simplicial categories and their degreewise description (HTT Definition 1.1.4.1 and Remark 1.1.4.2) | — | **Reused**: `SmallSimplicialCategory`. **Proved**: `degreewiseCategoriesFullyFaithful`, `degreewiseCategoryOfFixedObjectsIso`, `exists_degreewiseCategoriesIso_iff_constantObjects` | Book `SSet`-enriched categories and simplicial diagrams of `Cat` | A diagram arises from a simplicial enrichment exactly when its underlying object simplicial set is isomorphic to a constant diagram. The reconstruction recovers the whole diagram, and natural transformations correspond to enriched functors. |
-| Equivalence tests under actual change of enrichment ([HTT pp. 19–20](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=37), [HTT p. 25](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=43), [Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #155](https://github.com/higher-category-formalization/higher-topos-theory/pull/155) identifies the actual H-enrichments through strictly inverse comparisons natural in the original enriched functors, and proves both functor predicates invariant under realization and singularization. | Arbitrary CGWH and simplicial enriched functors with common hom universe and independent object universes. The numbered coherent criteria use arbitrary simplicial sets. | The ledger records 1.1.4.4, 1.1.5.14 and the numbered equivalence criterion in 1.1.5.17. [Book #160](https://github.com/higher-category-formalization/higher-topos-theory/pull/160) identifies the adjunction of the existing topological nerve and the actual composed counit on each original Hom pair in an arbitrary common object and Hom universe. The topological counit map is a weak homotopy equivalence exactly when the strict right mapping comparison for that pair is. The general strict comparison, the equivalence properties of the coherent nerve unit and counit, Theorem 1.1.5.13 and the Rzk comparison remain open. |
-| Equivalence of the geometric presentations of H ([HTT p. 19](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=37), [Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #153](https://github.com/higher-category-formalization/higher-topos-theory/pull/153) descends the actual realization and singular functors with monoidal comparison squares. The localized adjunction is an equivalence. | The existing CGWH and simplicial geometric localizations in any common universe | The actual localized unit and counit are invertible. The square and reflection along each descended functor compare invertible localized maps in both directions. Application to enriched functors and the coherent nerve and Rzk comparisons remain open. |
-| Actual CGWH realization–singular adjunction and finite products ([HTT p. 19](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=37), [Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #152](https://github.com/higher-category-formalization/higher-topos-theory/pull/152) constructs the actual adjunction, the strong monoidal realization, and proves the actual unit and counit are weak equivalences. | Arbitrary simplicial set and CGWH space in one universe | The forgetful comparison identifies the realization, singular complex and unit and counit with the existing ordinary ones. Compact Hausdorff probes of an arbitrary CGWH source give the actual binary product lift. The terminal comparison uses the realized point. Descent to the localized presentations of H and the coherent nerve conditions remain open. |
-| Compactly generated weakly Hausdorff simplicial realization ([HTT p. 19](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=37), [Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #151](https://github.com/higher-category-formalization/higher-topos-theory/pull/151) proves closed realized subcomplex ranges, compact generation, and weak Hausdorffness for the actual ordinary realization. | Arbitrary simplicial set and subcomplex in one universe. The intermediate equalizer criterion uses a locally compact probe. | Positive faces descend through the actual adjunction. The closed diagonal calculates closed equality loci on probes and the final topology gives weak Hausdorffness. The actual CGWH realization adjunction, its monoidal comparison and the localized equivalence of the presentations of H remain open. |
-| Ordinary realization unit and singular detection of weak equivalences ([HTT p. 19](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=37), [Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #150](https://github.com/higher-category-formalization/higher-topos-theory/pull/150) proves the actual ordinary unit is a geometric weak equivalence and `singular_map_weakEquivalence_iff` and `cgSingular_weakEquivalence_iff`. | Arbitrary simplicial set, ordinary continuous map or CGWH morphism in the respective existing models | The naturality square for the ordinary counit detects weak equivalences in both directions at the actual source basepoints. The canonical singular comparison supplies the same test on CGWH maps. The whole localized H comparison remains open. |
-| Relative simplicial representatives and ordinary singular evaluation ([HTT p. 19](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=37), [Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #148](https://github.com/higher-category-formalization/higher-topos-theory/pull/148) proves `exists_simplicialRepresentative` and `singularEvaluationCounit_isWeakHomotopyEquivalence`. | Every finite based cube in an arbitrary simplicial realization, and the actual ordinary counit for every `X : TopCat.{u}` | The actual simplicial representative is homotopic to the given cube relative to the whole boundary. The ordinary evaluation counit is bijective on components and on the actual positive homotopy groups at every realized source point. The comparison of the whole CGWH and simplicial localizations remains open. |
-| Positive labels on actual grid simplices ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #147](https://github.com/higher-category-formalization/higher-topos-theory/pull/147) proves `exists_relativeGridLabels`. | Any finite based cube in the actual realization of `E(K)` for arbitrary `K : SSet.{u}`, at its zero-labeled lift | One uniform grid has actual natural label vectors positive throughout each characteristic simplex and identically zero on the full simplicial boundary. These supply the characteristic simplex approximation. |
-| Actual realized cubical grid and whole boundary ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #146](https://github.com/higher-category-formalization/higher-topos-theory/pull/146) proves `cubicalHomeomorph`, `cubicalHomeomorph_face` and `range_realization_gridBoundary`. | Arbitrary finite dimension and `n + 1` intervals per axis, in actual ordinary realization | The coordinate homeomorphism uses actual simplicial projections. The union of actual simplicial face ranges realizes to the exact cubical boundary, including the empty boundary in dimension zero. This supplies the boundary input for relative approximation. |
-| Actual realized interval grid ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #145](https://github.com/higher-category-formalization/higher-topos-theory/pull/145) proves `intervalHomeomorph`, the exact oriented half-interval formulas and vertex coordinates. | The finite incidence nerve for `n + 1` intervals in arbitrary simplicial universe, with ordinary `TopCat` realization | The actual barycentric coordinate is a homeomorphism taking the first and last nodes to the endpoints. The cubical grid uses this realization in each coordinate. |
-| Actual interpolation to a positive-label face ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #144](https://github.com/higher-category-formalization/higher-topos-theory/pull/144) proves `positiveInterpolation_zero`, `positiveInterpolation_one`, `positiveInterpolation_subset` and `positiveInterpolation_vertex`. | A finite nonempty set of positive labels in the actual ordinary realization of `E(K)`, with `K : SSet.{u}` arbitrary | The continuous interpolation starts at the point itself and ends at the actual recorded simplex with the chosen weights. It respects weights extended by zero and fixes the zero-labeled vertex. The relative approximation uses these equations on each characteristic grid simplex. |
-| Actual simplex faces on positive label intersections ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #143](https://github.com/higher-category-formalization/higher-topos-theory/pull/143) proves `positiveFaceRecord_realizationPoint` and `positiveFaceRecord_subset`. | An arbitrary simplicial set and a finite nonempty label set in actual ordinary `TopCat` realization | The continuous record into discrete target simplices keeps the actual restricted simplex. Distinct parallel simplices may share all vertices and labels. The record agrees with the actual face restriction on smaller label sets and supplies the face for relative interpolation. |
-| Positive label support in the realized resolution ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #142](https://github.com/higher-category-formalization/higher-topos-theory/pull/142) proves `labelWeights_realizationPoint`, `iUnion_positiveLabelLocus` and `mem_positiveLabelLocus_realizationPoint`. | An arbitrary simplicial set in `SSet.{u}` with actual ordinary `TopCat` realization | The continuous distribution pushes each barycentric vector along its labels. Its positive loci form an open cover, and the distinguished vertex lift belongs only to the label-zero locus. The finite intersections support the actual simplex records used in relative approximation. |
-| Based lift through the realized labeled counit ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #141](https://github.com/higher-category-formalization/higher-topos-theory/pull/141) proves `exists_basedSection` and `exists_basedCubeLift`. | An arbitrary simplicial set in `SSet.{u}`, a chosen vertex and actual ordinary `TopCat` realization | The section sends the chosen vertex to its zero-labeled lift. Its counit composite is homotopic to the identity fixing that vertex, so an actual based cube lifts up to homotopy relative to the whole boundary. The relative simplicial representative uses this homotopy to return to the original realization. |
-| Realized latching lifts of the labeled cylinder ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #140](https://github.com/higher-category-formalization/higher-topos-theory/pull/140) proves `mappingCylinder_latching_llp` and `mappingCylinder_latching_deformationRetract`. | A simplicial monomorphism in `SSet.{u}` and actual ordinary `TopCat` realization | The actual latching map satisfies both singular lifting tests and deforms onto its entire realized source while fixing it. This deformation supplies the vertex-based lift. |
-| Latching monomorphisms of the labeled cylinder ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #139](https://github.com/higher-category-formalization/higher-topos-theory/pull/139) proves `cylinderSimplexEquiv`, `mappingCylinderBottom_isPullback` and `mappingCylinder_latching_mono`. | Any simplicial map for the bottom square, a monomorphism for the latching criterion | Degreewise the actual cylinder is the disjoint sum of the original simplices on the top and prism simplices outside time one. The bottom square is a pullback and the actual relative latching map over a simplicial mono is mono. The realized lifting result uses this monomorphism. |
-| Mapping cylinder of the labeled resolution ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #138](https://github.com/higher-category-formalization/higher-topos-theory/pull/138) proves `mappingCylinder_isPushout`, `mappingCylinderDeformation` and `mappingCylinderRepresentableContractible`. | Any `SSet.{u}`, with the standard simplex for the contractibility conclusion | The actual counit attaches the upper face of the prism. The realized cylinder deforms onto its top and fixes the top throughout. Over a standard simplex its realization is contractible. The representable contractibility feeds the realized latching proof. |
-| Labeled resolutions of standard simplices ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #137](https://github.com/higher-category-formalization/higher-topos-theory/pull/137) proves `representableNerveIso`, `representableContraction` and `representableContractible`. | Every `Δ[n] : SSet.{u}` | The labeled resolution is the nerve of pairs of labels and target vertices ordered by strict increase of labels and weak increase of destinations, with equality allowed. Shifting the labels gives a contraction of the actual realization to the zero-labeled lift of vertex zero. This supplies the representable input for the mapping cylinder and relative latching argument. |
-| Labeled simplicial resolution ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #136](https://github.com/higher-category-formalization/higher-topos-theory/pull/136) proves `LabeledSimplicialResolution.functor`, `counit` and `counit_vertex`. | Any `SSet.{u}` | A resolved simplex is a weakly increasing natural label vector together with a simplex on its ordered distinct labels. The quotient on labels gives a natural map back to the original simplicial set and the zero-labeled lift lies over the given vertex. The functor preserves colimits and monomorphisms. The representable contraction and relative comparison follow in subsequent units. |
-| Realized lifting tests ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #135](https://github.com/higher-category-formalization/higher-topos-theory/pull/135) proves `realizedLiftingTests_iff` and `realizedLiftingTests_iff_deformationRetract`. | Simplicial maps and ordinary `TopCat.{u}`, with monomorphism for the deformation retraction criterion | The singular terminal and compact-open path endpoint tests give realized extension of maps and homotopies with both ends and the full side prescribed. For a monomorphism these tests hold exactly when the realization admits a strong deformation retraction. This is an input to the relative representation comparison. |
-| Realization of ordinary Kan anodyne extensions ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #156](https://github.com/higher-category-formalization/higher-topos-theory/pull/156) proves `realizedDeformationRetract_of_anodyneExtensions` and `simplicialGeometricWeakEquivalences_of_anodyneExtensions`. | Any ordinary Kan anodyne map in `SSet.{u}` and actual ordinary `TopCat.{u}` realization | The image is fixed throughout the realized deformation, and the actual map induces bijections on components and positive based homotopy groups at every source point. This supplies the anodyne input for the ordinary Kan localization comparison. |
-| Extension across realized monomorphisms ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #134](https://github.com/higher-category-formalization/higher-topos-theory/pull/134) proves `realized_mono_hep` and `extend_into_contractible`. | Any simplicial monomorphism and any `TopCat.{u}` codomain | A homotopy on the realized source extends with the given initial map and entire prescribed side. Maps into a contractible space extend across the realized monomorphism. These are prerequisites for the relative representation comparison. |
-| Kernel classes represented on realized cubes ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #133](https://github.com/higher-category-formalization/higher-topos-theory/pull/133) proves `singularEvaluationCounit_represented_kernel`. | Any `TopCat.{u}` space, a realized singular vertex, a homeomorphism from `|T|` to the finite cube, a pointwise realized representative and a subcomplex `B` with the whole cube boundary as the image of `|B.ι|` | If evaluation sends such a class to the identity, the nullhomotopy lifts on the actual prism relative to the entire boundary and the original class is trivial. Relative representation supplies such a representative for every based class. |
-| Evaluation at arbitrary realized basepoints ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #132](https://github.com/higher-category-formalization/higher-topos-theory/pull/132) proves `homotopyGroupMap_equivOfPath` and `singularEvaluationCounit_homotopyGroupMap_surjective_at`. | Any continuous map for path transfer, and any `TopCat.{u}` space for evaluation | Natural transport of the based quotient along paths preserves and reflects injectivity and surjectivity of the induced homomorphism. The actual evaluation counit is surjective in every positive degree at every realized point. The same basepoint transfer supplies injectivity after applying the represented-kernel criterion at a vertex. |
-| Evaluation on based cubes at singular vertices ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #131](https://github.com/higher-category-formalization/higher-topos-theory/pull/131) proves `singularEvaluationCounit_genLoop_surjective` and `singularEvaluationCounit_homotopyGroupMap_surjective`. | Any `TopCat.{u}` space and any realized singular vertex | Every finite based cube lifts through `|Sing X| → X` with its entire boundary fixed at the chosen vertex. The induced homomorphism is surjective in every positive degree at that vertex. |
-| Evaluation on points and path components ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #130](https://github.com/higher-category-formalization/higher-topos-theory/pull/130) proves `singularEvaluationCounit_realizedVertex` and `singularEvaluationCounit_components_bijective`. | Any topological space in TopCat.{u} | The actual evaluation counit `|Sing X| → X` sends each singular vertex to its original point. Its map on path components is the canonical component bijection. |
-| Ordinary action under singular enrichment ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #129](https://github.com/higher-category-formalization/higher-topos-theory/pull/129) proves `TopologicalCategory.singularComponentComparison_map` and `isEssentiallySurjective_iff_singular`. | Any CGWH-enriched functor with independent object universes and a common hom universe | The actual `cgSingular` identifies the ordinary categories through a fully faithful comparison preserving objects, identities, composition and the functor action. It preserves and reflects essential surjectivity. Full faithfulness requires comparing the actual isomorphisms in the topological and simplicial geometric localizations. |
-| Invariance within a fixed enrichment ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #128](https://github.com/higher-category-formalization/higher-topos-theory/pull/128) proves `GeometricFunctorInvariance.precomp_iff` and `postcomp_iff` with the Book-facing topological, simplicial and coherent-realization specializations. | Three independently sized object types with a common monoidal enrichment | Composition by an enriched equivalence on either side preserves and reflects enriched full faithfulness and ordinary essential surjectivity, separately. The singular ordinary comparison is proved above. Comparisons on whole H-hom maps across models remain open. |
-| Geometric equivalence of simplicial functors and maps ([HTT 1.2.10.1 and the separate criterion after 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | [Rzk #116](https://github.com/higher-category-formalization/rzk-formalizations/pull/116) proves the internal criterion for Rezk types under ExtExt. | [Book #127](https://github.com/higher-category-formalization/higher-topos-theory/pull/127) proves `SimplicialFunctor.isGeometricEquivalence_iff` and `SimplicialMap.isGeometricEquivalence_iff`. | Arbitrary simplicial functors with independent object universes and a common hom universe, and any simplicial map via coherent realization | The actual geometric hF admits an enriched quasi-inverse iff each geometric hom map is invertible and the original ordinary homotopy functor is essentially surjective. Together with Book #116, all three input forms of the numbered definition and the separate p. 43 criterion are checked. Remark 1.2.10.2 tracks invariance across models. |
-| Ordinary action of geometric simplicial hF ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #126](https://github.com/higher-category-formalization/higher-topos-theory/pull/126) proves `simplicialGeometricUnitPointEquiv_pair` and `SimplicialFunctor.geometricComponentComparison_map`. | Any simplicial functor with a common hom universe and independent object universes | The isomorphism from the monoidal unit to the localization of Δ[0] transports the point pairing to the actual monoidal pairing. The fully faithful comparison keeps the objects, preserves identities and composition, and intertwines the two maps on each hom. |
-| Geometric H-enrichment of simplicial functors ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | [Rzk #116](https://github.com/higher-category-formalization/rzk-formalizations/pull/116) is a partial counterpart. It uses equivalences of internal hom types for Rezk types under ExtExt. | [Book #125](https://github.com/higher-category-formalization/higher-topos-theory/pull/125) proves `simplicialGeometricWeakEquivalences_tensor` and `SimplicialFunctor.isFullyFaithful_iff_geometric`. | Maps in SSet.{u} and simplicial functors with arbitrary object universes | Realized projections jointly classify based homotopy groups via cubes and relative homotopies. Product stability gives the monoidal localization of [p. 19](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=37) and the H-enriched hF. The pairwise test is enriched full faithfulness. The comparison above identifies its underlying ordinary functor with the component functor. |
-| Realization of arbitrary products on locally compact probes ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #124](https://github.com/higher-category-formalization/higher-topos-theory/pull/124) proves `bijective_prodComparison_probe` by two Yoneda density arguments. | Arbitrary X,Y in SSet.{u}, locally compact probes in TopCat.{u} and compact Hausdorff probes in Type 0 | The realized projections are jointly bijective on points and on maps from probes. When X is a standard simplex, `isIso_prodComparison_stdSimplex_left` gives the actual homeomorphism for arbitrary Y. Continuity on compact Hausdorff probes supplies the homotopy group comparison above. |
-| Realization of standard products ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #123](https://github.com/higher-category-formalization/higher-topos-theory/pull/123) proves `isIso_prodComparison_stdSimplex` and computes the actual projections by adapting [the Tau Ceti coordinate computation](https://github.com/TauCetiProject/TauCeti/blob/c7c4564a2d2b8569c6b0b754ab2de02515355909/TauCeti/AlgebraicTopology/SimplicialSet/Realization/Basic.lean#L64-L72). | All pairs of standard simplices Δ[p], Δ[q], any universe | The geometric comparison to the product of the two realizations is a homeomorphism. Its coordinates are the barycentric marginals and the ordered support gives a common face. All finite simplicial sets have compact realization. The comparison on locally compact probes follows above. |
-| Barycentric weights for geometric enrichment ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #122](https://github.com/higher-category-formalization/higher-topos-theory/pull/122) proves `MonotoneCoupling.existsUnique_coupling` and `map_eq_coupling`, adapting [Tau Ceti prefix sums](https://github.com/TauCetiProject/TauCeti/blob/c7c4564a2d2b8569c6b0b754ab2de02515355909/TauCeti/Algebra/BigOperators/Finset/PartialSum.lean#L83-L133). | Real probability weights on two arbitrary finite ordinals | A unique distribution with those marginals has totally ordered support. `orderedCoupling_iff` identifies [the raw weight formulation](https://github.com/TauCetiProject/TauCeti/blob/c7c4564a2d2b8569c6b0b754ab2de02515355909/TauCeti/Data/Finsupp/OrderedCoupling/Existence.lean#L71-L76) on normalized finite inputs. Lower rectangles have mass equal to the minimum of the two prefix sums. The resulting standard-simplex comparison is proved above. |
-| Full faithfulness of simplicial maps ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #121](https://github.com/higher-category-formalization/higher-topos-theory/pull/121) proves `SimplicialMap.isFullyFaithful_iff` and `localizedCoherentHomEquiv_naturality` using the shared `realizedHomMap`. | Any simplicial map in one universe, any geometric localization | The test asks for isomorphisms on the localized coherent homs of every vertex pair. The action on points recovers the ordinary functor. The inner horn Λ[2,1] distinguishes the coherent and right mapping objects at (0,2). The comparison on quasicategories remains open. |
-| Essential surjectivity of simplicial maps ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #120](https://github.com/higher-category-formalization/higher-topos-theory/pull/120) proves `coherentRealizationComponentsIso` and `coherentRealization_isEssentiallySurjective_iff`. | Any map of simplicial sets in one universe | Taking components of coherent realization gives a natural isomorphism with Mathlib’s ordinary homotopy category functor. It preserves the vertex labels, so essential surjectivity agrees for all maps. The geometric H-valued hom criterion is separate. |
-| Essential surjectivity of simplicial functors ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #119](https://github.com/higher-category-formalization/higher-topos-theory/pull/119) proves `SimplicialFunctor.isEssentiallySurjective_iff` and `localizedHomEquiv_comp`. | Any simplicial functor with a common hom universe and independent object universes | Every target is isomorphic to an image iff each admits opposite vertices whose two composites are joined to the identity vertices after realization. Localized points recover ordinary identities, composition and the functor action. Under H-valued full faithfulness, essential surjectivity detects ordinary equivalence. The monoidal localization is constructed above. |
-| Ordinary component categories ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Lean #556](https://github.com/higher-category-formalization/lean-formalizations/pull/556) proves `SimplicialComponents.isEquivalence_iff`. | Any simplicial functor with a common hom universe and independent object universes | Taking components preserves finite products. The ordinary functor on hom components is an equivalence iff it is essentially surjective and induces a bijection on each set of hom components. The H-valued hom test implies these bijections. Its converse and invariance across models do not follow from this criterion. |
-| Localized simplicial points ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #118](https://github.com/higher-category-formalization/higher-topos-theory/pull/118) proves `localizedSimplexEquiv` and `localizedSimplexEquiv_map`. | Every simplicial set X, every standard simplex Δ[m] and any localization L at geometric weak equivalences | The maps L(Δ[m]) → L(X) correspond naturally to π₀ X. Any vertex of a simplex f computes the component representing L(f). Every map between standard simplices is a geometric weak equivalence by a homotopy fixing the entire cube boundary. |
-| Geometric hom test for simplicial functors ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #117](https://github.com/higher-category-formalization/higher-topos-theory/pull/117) proves `SimplicialFunctor.isFullyFaithful_iff` and `IsFullyFaithful.bijective_mapπ₀`. | Any simplicial functor with a common hom universe and independent object universes | The simplicial components of X correspond naturally to the path components of its realization. Invertibility of each hom map in any localization at geometric weak equivalences forces bijections on hom components. This necessary condition uses no Kan assumptions. The comparison with the Kan and CG models remains open. |
-| Topological equivalence criterion ([HTT 1.2.10.1 and the criterion after 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #116](https://github.com/higher-category-formalization/higher-topos-theory/pull/116) proves `isGeometricEquivalence_iff`. | Any CGWH-enriched functor with one universe for hom spaces and independent object universes | The induced geometric hF admits an H-enriched quasi-inverse iff each localized hom map is invertible and the functor on path-component categories is essentially surjective. The identification of the underlying action preserves composition. The simplicial criteria are checked above. |
-| Maps out of the geometric unit ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #114](https://github.com/higher-category-formalization/higher-topos-theory/pull/114) proves `localizedPointEquiv` and `geometricUnitHomEquiv_apply`. | Any localization L of CGWH at geometric weak equivalences | The path components of X correspond naturally to the arrows from L of the point to L of X. In the monoidal presentation, each represented point maps by the unit constraint followed by localization of its point map. |
-| Geometric topological hF ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | — | [Book #113](https://github.com/higher-category-formalization/higher-topos-theory/pull/113) proves `cgWeakEquivalences_tensor` and `geometricHomotopyFunctor_map`. | CGWH homs in one universe and independent object universes | The two tensor projections identify path components and all positive homotopy groups with products. The resulting monoidal localization at geometric weak homotopy equivalences sends each original hom morphism of F to the corresponding one of hF. |
-| Enriched equivalence criterion ([HTT §1.2.10, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | [Rzk #116](https://github.com/higher-category-formalization/rzk-formalizations/pull/116) proves `iff-equiv-rezk-map-homs-and-objects`. | [Lean #545](https://github.com/higher-category-formalization/lean-formalizations/pull/545) proves `EnrichedEquivalence.isEquivalence_iff`. | Rzk uses ExtExt and Rezk types in U. Lean takes any monoidal V. | A Rezk map is a type equivalence iff it induces equivalences on all hom types and every object is isomorphic to one in its image. Full faithfulness makes each isomorphism fiber a proposition. A V-functor admits an enriched quasi-inverse exactly when each hom map is an isomorphism in V and its underlying functor is essentially surjective. Both comparison isomorphisms satisfy naturality on whole hom objects. The Kan enrichment application checks on both pins. Comparison with the geometric localization H and invariance across the three models remain open. |
-| Homotopy enrichment via Kan replacement (HTT §1.1.4) | `is-discrete-reflection-product-of-reflections` | **Proved in the Kan model**: `toKanHomotopyCategory_preservesFiniteProducts`, `isIso_toKanHomotopyCategory_map_iff_of_kan`, `kanHomotopyEnrichmentMap` | Synthetic discrete reflection and the simplicial homotopy category of Kan complexes | Rzk assumes FunExt and two given reflections. Lean constructs an anodyne replacement for every simplicial set and transports enriched functors. Invertibility detects actual homotopy inverses between Kan inputs. The Kan localization models the geometric localization H by the comparison below. The synthetic comparison remains open. The Book supplies Definitions 1.1.4.4 and 1.1.5.14 in its geometric presentation. |
-| Localization at anodyne extensions (HTT §1.1.4, CIS-2, CIS-4) | — | **Proved** `isIso_toKanHomotopyCategory_map_of_anodyneExtensions`, `map_eq_of_homotopy_of_inverts_anodyneExtensions`, `toKanHomotopyCategory_isLocalization_of_le`, `toKanHomotopyCategory_isLocalization` | `SSet`, `KanHomotopyCategory` | The Kan homotopy category localizes all simplicial sets at anodyne extensions and at any larger class inverted by the same functor. [Book #157](https://github.com/higher-category-formalization/higher-topos-theory/pull/157) proves that every map inverted by this ordinary Kan localization is a geometric weak equivalence. The proof uses both actual realized inverse homotopies and the two natural anodyne replacement units. The geometric converse is proved in the next row. |
-| Kan–Quillen model (CIS-1, Cisinski 3.1.8–9) | — | [Shared #949](https://github.com/higher-category-formalization/lean-formalizations/pull/949) `KanQuillen.model_spec`, `KanQuillen.unique` | Simplicial sets, Kan localization | Monomorphisms and Kan fibrant objects alone determine the model. Its trivial cofibrations are the anodyne extensions, its fibrations are the Kan fibrations and the Kan localization detects its weak homotopy equivalences. [Independent review](https://github.com/higher-category-formalization/lean-formalizations/pull/949#pullrequestreview-6513048090). |
-| Geometric weak equivalences and Kan localization ([HTT §1.1.4, p. 19](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=37)) | — | [Book #190](https://github.com/higher-category-formalization/higher-topos-theory/pull/190) proves `simplicialGeometricWeakEquivalences_iff_isIso_toKanHomotopyCategory_map` and `toKanHomotopyCategory_isLocalization_simplicialGeometricWeakEquivalences` | Arbitrary maps in `SSet.{u}`, actual `TopCat.{u}` realization, and the Kan homotopy category at the same universe | **Local correctness** — PASS for the equivalence of map tests and the localization. **Source applicability** — Source-faithful for the simplicial-set presentation of H. Simplicial realizations are CW complexes, and the comparison uses their ordinary geometric weak homotopy equivalences. The Kan-fibration lifting step takes Kan complexes at both ends. The equivalence of map tests applies to all simplicial sets. [Independent statement review](https://github.com/higher-category-formalization/higher-topos-theory/pull/190#issuecomment-7724773900) · [Independent size review](https://github.com/higher-category-formalization/higher-topos-theory/pull/190#issuecomment-7724774287) |
-| Full subcategory by the actual nerve pullback ([HTT §1.2.11 p. 44](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=62)) | — | [Book #149](https://github.com/higher-category-formalization/higher-topos-theory/pull/149) proves `quasicategoryFullSubcategoryPullbackIso`, `fullSubcategoryPullbackIso_hom_fst` and `mem_fullSubcategory_obj_zero`. | A quasicategory and an object property on its ordinary homotopy category. The underlying full-subcomplex comparison also holds for any simplicial set. | The pullback of the nerve of the full inclusion along the actual nerve-adjunction unit is the simplicial subset on the chosen vertices. The comparison identifies its projection over the original simplicial set and recovers the shared final-vertices subcomplex. This covers the full case. General subcategories, their factorization and the final-vertex Kan and contractibility result remain separate. The terminology remark remains planned in the ledger. |
-| Coherent realization and its objects (HTT §1.1.5 and object labels of Definition 1.1.5.14) | — | **Proved**: `coherentRealization`, `coherentRealizationAdjunction`, `coherentRealizationStdSimplexIso`, `coherentRealizationObjectsIso`, `coherentRealizationObjectsIso_stdSimplex` | Book simplicial categories and `SSet` | Small colimits of simplicial categories are formed degreewise. The pointwise extension of the ordinal thickening is left adjoint to the simplicial nerve. Its objects are naturally the vertices of the original simplicial set, with the canonical ordinal labels on standard simplices. |
-| Coherent realization of inner horns (HTT Lemma 2.2.5.2, CIS-1) | — | **Proved** `CoherentWeight.innerHornRealizationIso`, `CoherentWeight.realizedInnerHornFace_comp_innerHornRealizationIso`, `CoherentWeight.innerHornRealizationIso_comp_inclusion`, `CoherentWeight.anodyneExtensions_realizedInnerHornHom`, `CoherentWeight.anodyneExtensions_realizedInnerHornHomMap` | A realization with natural agreement with ordinal thickening on standard simplices and preservation of the actual face colimit for the given inner horn. The marked form also uses a natural identification of realized objects with vertices | The realized inner horn is isomorphic to its existing enriched horn thickening. Each realized face is its canonical thickened face, and the actual horn inclusion corresponds to the enriched inclusion into the ordinal thickening. The Book coherent realization supplies the hypotheses. The actual realized generator induces an ordinary Kan anodyne extension on the enriched Hom for every ordered pair of realized objects, including the maps with both vertex endpoint identifications. The realized single horn cobase-change theorem below extends the actual Hom calculation. Extension to all inner-anodyne maps and the geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Coherent realization of inner-anodyne maps (HTT Lemma 2.2.5.2, CIS-1) | — | **Proved** `CoherentWeight.innerFibration_smallCoherentNerve_map`, `CoherentWeight.hasLiftingProperty_coherentRealization_innerAnodyne`, `CoherentWeight.bijective_obj_coherentRealization_innerAnodyne`, `CoherentWeight.coherentRealization_innerHornPushout` | A realization left adjoint to the actual small coherent nerve. The object-bijection and pushout statements use a natural identification of realized objects with vertices | Every inner-anodyne map realizes to a map with the enriched left lifting property against simplicial functors inducing ordinary Kan fibrations on all mapping simplicial sets. Its realized object map is bijective under the vertex comparison. A simplicial pushout of a generating inner horn gives the actual enriched pushout and both conclusions for the cobase-change map, with no restriction on the attaching map. The Book coherent adjunction supplies the model. The single horn cobase-change Hom theorem below is available. Extending it to all inner anodynes and the geometric weak-equivalence argument remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Simplicial categories with a prescribed forward Hom (HTT Appendix A.3.2, CIS-1) | — | **Proved** `SimplicialWalkingArrow.walkingSimplicialArrow`, `SimplicialWalkingArrow.map_forward`, `SimplicialWalkingArrow.markedFunctorEquiv`, `SimplicialWalkingArrow.markedFunctorEquiv_precomp` | An arbitrary simplicial set K and any small simplicial category in the same universe with two specified objects, which may coincide | The two-object category [1]ₖ has forward Hom K, unit endomorphism Homs and initial reverse Hom. A map K → L induces the original map on the forward Hom and fixes both source and target names. Enriched functors to the specified objects are classified by maps from K to their target Hom with both endpoint transports. The classification is natural under precomposition in K. The Hom filtration for the geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Coherent realization of an inner horn as an enriched Hom attachment (HTT Lemma 2.2.5.2, CIS-1) | — | **Proved** `CoherentWeight.isPushout_innerHornThickeningAttachment`, `CoherentWeight.isPushout_realizedInnerHornAttachment`, `CoherentWeight.isPushout_realizedInnerHornHomAttachment` | An inner index. The actual-realization statements assume agreement with ordinal thickenings on standard simplices and preservation of the actual horn face colimit. The literal Hom form requires both identifications with the extreme realized objects. | The actual realized inclusion is a strict enriched pushout of the two-object simplicial category map induced by the extreme Hom inclusion. The literal Hom form acts on the Hom between the two specified objects and their actual images. The universal property applies to arbitrary small simplicial categories. The actual Hom theorem for a single cobase change uses this attachment below. The stability needed for all inner anodynes and the geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Ordinary anodyne word boundaries for enriched Hom attachments (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.isPushout_middleWordBoundary`, `EnrichedHomWordBoundary.enrichedWordSlot`, `EnrichedHomWordBoundary.mem_enrichedWordBoundary`, `EnrichedHomWordBoundary.anodyneExtensions_enrichedWordBoundary`, `EnrichedHomWordBoundary.anodyneExtensions_enrichedWordBoundary_range` | An arbitrary small simplicial category, two attaching objects which may coincide, two arbitrary outside objects, a positive word length, and an attaching subcomplex. The anodyne results assume the original attaching inclusion is ordinary Kan anodyne. | The finite alternating Hom words have actual new-slot projections. The boundary consists of words with a slot in the attaching subcomplex, and the recursive middle boundary is a pushout-product. Every positive-length word boundary inclusion is ordinary anodyne under that attaching hypothesis, including for the range of a monomorphic anodyne map. Reductions, the enriched quotient pushout and geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Elementary slot reductions for enriched Hom attachment words (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.restrictedWord`, `EnrichedHomWordBoundary.reduceEnrichedWordSlot`, `EnrichedHomWordBoundary.reduceEnrichedWordSlot_last`, `EnrichedHomWordBoundary.reduceEnrichedWordSlot_castSucc`, `EnrichedHomWordBoundary.reduceEnrichedWordSlot_slot` | Arbitrary small simplicial category and attaching objects, an attaching subcomplex and map to the old marked Hom, and one specified slot in a positive-length word | The restricted domain is the preimage of the attaching subcomplex under that actual slot projection. The reduction replaces the specified slot by its attaching image and composes its adjacent old arrows. At length zero the codomain is the old Hom. All surviving slots retain their original values in order. Double reductions, the enriched quotient pushout and geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Old postcomposition of restricted enriched Hom words (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.postcomposeRestrictedWord`, `EnrichedHomWordBoundary.postcomposeRestrictedWord_ι`, `EnrichedHomWordBoundary.reduceEnrichedWordSlot_postcompose` | Arbitrary small simplicial category and attaching objects, attaching subcomplex and map to the old marked Hom, and an arbitrary specified slot and outgoing old Hom | Actual old postcomposition preserves each slot and restricts to the original preimage subcomplex. Reducing the chosen slot commutes with this original postcomposition for any slot, including a sole slot with the literal old Hom as result. Double reductions, the enriched quotient pushout and geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Double reduction of restricted enriched Hom words (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.twoRestrictedSlots`, `EnrichedHomWordBoundary.reduceIntoRestrictedSlot`, `EnrichedHomWordBoundary.reduceEnrichedWordSlot_comm` | Arbitrary small simplicial category, marked objects, attaching subcomplex and map to the old marked Hom, and two distinct specified slots | Each reduction maps the actual intersection to the shorter subcomplex imposing the other original slot via its exact survivor reindexing. The two simplicial composites agree, including in the literal old Hom at resulting length zero. The generated word quotient, stability and geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Degreewise normal forms of enriched Hom words (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.wordReduction_existsUnique_irreducible`, `EnrichedHomWordBoundary.wordReduction_eqvGen_iff_normalForm_eq`, `EnrichedHomWordBoundary.oldHomIntoWordQuotient_injective` | Arbitrary small simplicial category, marked objects, attaching subcomplex and map, in every fixed simplex degree | Each actual slot reduction removes one new slot. Each word has a unique reachable irreducible form, and equal normal forms characterize the generated equivalence. The literal old Hom embeds into the degreewise quotient. Simplicial quotient operations, the filtration pushout and geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Simplicial quotient of enriched Hom words (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.wordReduction_map`, `EnrichedHomWordBoundary.enrichedWordSimplicialQuotient`, `EnrichedHomWordBoundary.wordOfLengthToSimplicialQuotient_reduction`, `EnrichedHomWordBoundary.mono_oldHomToSimplicialWordQuotient` | Arbitrary small simplicial category, marked objects, attaching subcomplex and map to the old marked Hom | Actual simplex operators preserve elementary reduction at the same restricted slot and descend to the degreewise quotients. The canonical word maps identify the actual reduction, and the literal old Hom includes by a monomorphism. The filtration stages, enriched pushout and geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Length filtration of the enriched Hom word quotient (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.monotone_enrichedWordQuotientStage`, `EnrichedHomWordBoundary.iSup_enrichedWordQuotientStage`, `EnrichedHomWordBoundary.wordClass_mem_stage_iff`, `EnrichedHomWordBoundary.oldHomIsoWordQuotientStageZero_hom_ι` | Arbitrary small simplicial category, marked objects, attaching subcomplex and map to the old marked Hom | The actual subcomplex stages are increasing and exhaustive. In each simplex degree a class belongs to a given stage exactly when its irreducible representative has length at most the bound. The stage-zero comparison recovers the literal old Hom and its inclusion. The successor pushout, enriched composition and geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Successor pushouts of the enriched Hom word filtration (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.preimage_enrichedWordQuotientStage`, `EnrichedHomWordBoundary.injOn_enrichedWordToSuccStage_compl_boundary`, `EnrichedHomWordBoundary.isPushout_enrichedWordQuotientStage_succ`, `EnrichedHomWordBoundary.anodyneExtensions_enrichedWordQuotientStageSucc` | Arbitrary small simplicial category, marked objects, attaching subcomplex and map to the old marked Hom | The actual slot boundary is the preimage of the previous stage, and the actual word map is injective outside it. The canonical successor square is a pushout. Each successor inclusion is ordinary anodyne when the attaching inclusion is ordinary anodyne. The exhaustive chain comparison, enriched pushout and geometry remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Exhaustive sequential enriched Hom word filtration (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.enrichedWordFiltrationIsColimit`, `EnrichedHomWordBoundary.enrichedWordFiltrationTransfiniteComposition`, `EnrichedHomWordBoundary.anodyneExtensions_oldHomToSimplicialWordQuotient` | Arbitrary small simplicial category, marked objects, attaching subcomplex and map to the old marked Hom | The actual length-stage inclusions to the simplicial word quotient give its colimit. For an ordinary anodyne attaching inclusion, the literal old Hom inclusion is a sequential composition of ordinary anodyne successor inclusions and is ordinary anodyne. The transport theorem below applies this filtration to the actual old leg of every pushout of the original subcomplex span. The marked geometric comparison is tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Actual enriched Hom word concatenation (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.concatEnrichedWord`, `EnrichedHomWordBoundary.concatEnrichedWord_zero_right`, `EnrichedHomWordBoundary.concatEnrichedWord_zero_zero`, `EnrichedHomWordBoundary.concatEnrichedWord_slot_left`, `EnrichedHomWordBoundary.concatEnrichedWord_slot_right` | Arbitrary small simplicial category, marked objects, intermediate old object and simplicial set of new slots | The actual concatenation composes adjacent old arrows, specializes to the original enriched composition at two zero lengths, and preserves all new slots at their literal left and right indices. The reduction and quotient composition laws below assemble these words into the strict pushout used by the route to [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Left reductions of actual enriched Hom word concatenation (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.concatLeftIndex`, `EnrichedHomWordBoundary.concatPositiveLeftWord`, `EnrichedHomWordBoundary.concatRestrictedLeftWord`, `EnrichedHomWordBoundary.concatRestrictedLeftWord_ι`, `EnrichedHomWordBoundary.reduceEnrichedWordSlot_concat_left` | Arbitrary small simplicial category, marked objects, intermediate old object, attaching subcomplex and attaching map | Concatenation lifts to the actual restricted word at its retained left slot. Elementary reduction at that slot agrees with first reducing the left word and concatenating with the same right word. Together with the right reduction below, this yields the strict pushout composition used by the route to [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Right reductions of actual enriched Hom word concatenation (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.concatEnrichedWord_postcompose_right_app`, `EnrichedHomWordBoundary.concatRestrictedRightWord`, `EnrichedHomWordBoundary.concatRestrictedRightWord_ι`, `EnrichedHomWordBoundary.reduceEnrichedWordSlot_concat_right` | Arbitrary small simplicial category, marked objects, intermediate old object, attaching subcomplex and attaching map | Concatenation lifts to the actual restricted word at its retained right slot. Elementary reduction there agrees with first reducing the right word and then concatenating. The last-slot argument uses the original old postcomposition interchange. The quotient composition and strict pushout below use this right reduction as a prerequisite for [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Composition of actual enriched Hom word quotients (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.enrichedWordSimplicialQuotientComp`, `EnrichedHomWordBoundary.enrichedWordSimplicialQuotientComp_words`, `EnrichedHomWordBoundary.enrichedWordSimplicialQuotientComp_old` | Arbitrary small simplicial category, marked objects, intermediate old object, attaching subcomplex and attaching map | Actual concatenation respects each elementary relation and descends to a simplicial composition map. It acts by the original concatenation on word representatives and by the original enriched composition on literal old Homs. The associativity and unit laws below use this actual composition to give the strict pushout used by the route to [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Associativity of actual enriched Hom word quotient composition (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.enrichedWordSimplicialQuotientComp_assoc` | Arbitrary small simplicial category, marked objects, intermediate old objects, attaching subcomplex and attaching map | The two parenthesizations of the actual simplicial quotient composition agree under the Cartesian simplicial associator. The original words associate by induction on the third length, including original old postcomposition at zero. The supplied unit laws below complete the enriched category of the strict pushout used by the route to [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Units of actual enriched Hom word quotient composition (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.concatEnrichedWord_app_rightUnit`, `EnrichedHomWordBoundary.enrichedWordSimplicialQuotientId`, `EnrichedHomWordBoundary.enrichedWordSimplicialQuotientComp_id_comp`, `EnrichedHomWordBoundary.enrichedWordSimplicialQuotientComp_comp_id` | Arbitrary small simplicial category, old objects, attaching marks, subcomplex and attaching map | The original enriched identity followed by the literal old Hom inclusion is the identity of the actual quotient Hom. Both Cartesian simplicial unit diagrams hold for the actual quotient composition. These unit maps give the original identities in the strict pushout below. The marked geometric comparison is tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| The actual enriched category of Hom word quotients (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.enrichedWordQuotientCategory`, `EnrichedHomWordBoundary.enrichedWordQuotientCategory_hom`, `EnrichedHomWordBoundary.enrichedWordQuotientCategory_id`, `EnrichedHomWordBoundary.enrichedWordQuotientCategory_comp`, `EnrichedHomWordBoundary.oldEnrichedHomToWordQuotientCategory`, `EnrichedHomWordBoundary.oldEnrichedHomToWordQuotientCategory_obj`, `EnrichedHomWordBoundary.oldEnrichedHomToWordQuotientCategory_map`, `EnrichedHomWordBoundary.mono_oldEnrichedHomToWordQuotientCategory_map` | Arbitrary small simplicial category, old objects, attaching marks, subcomplex and attaching map | The actual quotient Homs, identities and composition give a simplicial category on the original objects. The original category includes by the same old objects and literal old Hom monomorphisms. The generator square and universal property below give the actual strict pushout on these objects. The marked geometric comparison is tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| The actual marked generator square of enriched Hom word quotients (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.enrichedWordQuotientGeneratorMap`, `EnrichedHomWordBoundary.enrichedWordQuotientGeneratorMap_app`, `EnrichedHomWordBoundary.enrichedWordQuotientGeneratorMap_attaching`, `EnrichedHomWordBoundary.enrichedWordQuotientAttaching`, `EnrichedHomWordBoundary.enrichedWordQuotientGenerator`, `EnrichedHomWordBoundary.enrichedWordQuotientGenerator_source`, `EnrichedHomWordBoundary.enrichedWordQuotientGenerator_target`, `EnrichedHomWordBoundary.enrichedWordQuotientGenerator_homMap`, `EnrichedHomWordBoundary.enrichedWordQuotientAttachingSquare`, `EnrichedHomWordBoundary.enrichedWordQuotientAttachingCocone` | Arbitrary small simplicial category, attaching marks, original attaching subcomplex and map | The new generator is the length-one original quotient word with both old identities. Its restriction agrees with the original attachment and forms the actual enriched cocone with the old inclusion. The universal property below is for this exact cocone. The marked geometric comparison is tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Evaluation of actual enriched Hom words in target cocones (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.evaluateEnrichedWord`, `EnrichedHomWordBoundary.evaluateEnrichedWord_zero`, `EnrichedHomWordBoundary.evaluateEnrichedWord_append`, `EnrichedHomWordBoundary.evaluateEnrichedWord_app_generator`, `EnrichedHomWordBoundary.enrichedWordCoconeGenerator_source`, `EnrichedHomWordBoundary.enrichedWordCoconeGenerator_target`, `EnrichedHomWordBoundary.enrichedWordCoconeGenerator`, `EnrichedHomWordBoundary.enrichedWordCoconeGenerator_attaching` | Arbitrary small simplicial categories, original attaching data and target enriched cocone | The actual original finite words evaluate by the old enrichment map, the new slot map and the original ordered append decomposition. An arbitrary target cocone gives both marked images and the original attaching equation. |
-| Evaluation respects actual elementary enriched word reductions (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.evaluateEnrichedWord_postcompose`, `EnrichedHomWordBoundary.evaluateEnrichedWord_reduction`, `EnrichedHomWordBoundary.evaluateEnrichedWord_cocone_reduction` | Arbitrary small simplicial categories, original attaching data and target enriched cocone | The actual evaluator respects original old postcomposition and every original elementary restricted-slot reduction with its original attaching map. The target cocone supplies exactly the attaching equation. |
-| Evaluation of the actual simplicial enriched Hom word quotient (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.evaluateEnrichedWordSimplicialQuotient`, `EnrichedHomWordBoundary.wordOfLengthToSimplicialQuotient_evaluate`, `EnrichedHomWordBoundary.oldHomToSimplicialWordQuotient_evaluate`, `EnrichedHomWordBoundary.enrichedWordQuotientGeneratorMap_evaluate`, `EnrichedHomWordBoundary.evaluateEnrichedWordCoconeQuotient` | Arbitrary small simplicial categories, original attaching data and target enriched cocone | The original elementary reduction equality gives well-defined evaluation on each actual quotient class. It is natural on actual simplex operators, agrees with every original word evaluation, and preserves the literal old Hom and new generator maps. The arbitrary actual cocone supplies the exact attaching equation. The composition law for these descended maps is `EnrichedHomWordBoundary.evaluateEnrichedWordSimplicialQuotient_comp`. |
-| Composition of evaluation on actual enriched Hom word quotients (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.evaluateEnrichedWord_concat`, `EnrichedHomWordBoundary.evaluateEnrichedWordSimplicialQuotient_comp`, `EnrichedHomWordBoundary.evaluateEnrichedWordCoconeQuotient_comp` | Arbitrary small simplicial categories, original attaching data and target enriched cocone | The original evaluator carries literal concatenation to ordered target composition. The right zero-length case is old postcomposition and a positive right word retains both actual final factors. The descended evaluation preserves the original quotient composition, also for an arbitrary actual target cocone. This composition law gives the descent functor in the strict pushout below, a shared prerequisite for the geometric weak-equivalence and localization statements for the actual marked g and f″ in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Strict enriched pushout of actual Hom word quotients (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.enrichedWordQuotientCoconeDesc`, `EnrichedHomWordBoundary.enrichedWordQuotientCoconeDesc_inr`, `EnrichedHomWordBoundary.enrichedWordQuotientCoconeDesc_inl`, `EnrichedHomWordBoundary.enrichedWordQuotientCoconeDesc_unique`, `EnrichedHomWordBoundary.enrichedWordQuotientAttachingCoconeIsColimit` | Arbitrary small simplicial category, original attaching subcomplex, map and both marked objects, and arbitrary target cocone | The existing actual marked attaching cocone is a strict enriched pushout. Descent uses the original old-object function and quotient evaluation, gives both original leg equations, and is unique because every finite word is generated by actual old arrows and the original new slot before passing to the quotient. The isomorphism to arbitrary presentations of this original subcomplex span supplies the actual old Hom stability below. The realized single horn result below uses that transport. Extension to all inner anodynes is a further prerequisite for the marked geometric comparison in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Anodyne old Homs of actual enriched attaching pushouts (HTT Proposition A.3.2.4, CIS-1) | — | **Proved** `EnrichedHomWordBoundary.enrichedWordQuotientPushoutIso`, `EnrichedHomWordBoundary.enrichedWordQuotientPushout_inr_obj_bijective`, `EnrichedHomWordBoundary.anodyneExtensions_enrichedWordQuotientPushout_inr_map` | Arbitrary small simplicial category, original subcomplex attachment and both marks, and any pushout of the original span. Ordinary anodyne subcomplex inclusion for the Hom statement | The canonical enriched isomorphism preserves both literal legs. The actual old leg is a bijection on objects and ordinary anodyne on the actual Homs of all original ordered pairs. The proof transports both Hom endpoints through the comparison with the strict word pushout. The single realizing horn cobase-change theorem below applies this transport. Extension to all inner anodynes is a shared prerequisite for the marked geometric comparison in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Enriched model structure (HTT Proposition A.3.2.4) | — | **Proved** `HigherToposTheory.EnrichedModel.exists_enrichedModelCategory` | Categories enriched in a model category satisfying the original Appendix A.3.2 hypotheses. | The model uses the specified generated cofibrations and the original enriched weak equivalences. The proof checks the two prescribed pushouts and the full weak-equivalence class. [Book #951](https://github.com/higher-category-formalization/higher-topos-theory/pull/951) · [Book #1045](https://github.com/higher-category-formalization/higher-topos-theory/pull/1045) |
-| Actual old Homs of a realized inner-horn cobase change (HTT Lemma 2.2.5.2, CIS-1) | — | **Proved** `CoherentWeight.anodyneExtensions_realizedInnerHornCobaseChangeHom` | An original generating inner horn, any original attaching map and supplied simplicial pushout. The realization agrees on ordinal thickenings and preserves the actual horn face colimit and supplied pushout | The realized old leg is ordinary anodyne on the actual enriched Hom of every ordered pair of original objects. The proof pastes the actual marked attachment square and the actual realized simplicial pushout, and applies the old Hom theorem to the original extreme subcomplex. The actual Book coherent realization satisfies the preservation hypotheses. The extension to coproducts, sequences and retracts, and the marked geometric comparison, remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111). |
-| Book right mapping spaces are Kan (HTT Proposition 1.2.2.3) | — | **Proved**: `rightMappingSpaceStdSimplexEquiv`, `rightMappingSpaceStdSimplexEquiv_naturality`, `rightMappingSpace_kanComplex` | Book `SSet` | The strict fiber has the actual ambient simplices with constant prefix and prescribed last vertex. Every simplex operator acts on the prefix and fixes that vertex. Any pair of vertices of a quasicategory gives a Kan complex. |
-| Book first outer horn criterion for equivalence (HTT Proposition 1.2.4.3) | — | **Proved**: `isIso_homMk_iff_fillsFirstOuterHorns`, `firstOuterHornInitialEdge_ι` | Book `SSet` | In any quasicategory a map from the standard edge is invertible in the homotopy category exactly when every first outer horn of dimension at least two with that initial edge extends. The converse uses the actual first outer horns in dimensions two and three to obtain both inverse triangles. |
-| Kan complexes as ∞-groupoids (HTT Proposition 1.2.5.1) | — | **Proved**: `kanComplex_iff_quasicategory_and_isGroupoid`, `leftFibrations_terminal_iff_kanComplex`, `rightFibrations_terminal_iff_kanComplex` | `SSet` | For an arbitrary simplicial set, Kan fibrancy is equivalent to each one-sided horn filling condition and to being a quasicategory with groupoid homotopy category. |
-| Book four-way Kan criterion (HTT Proposition 1.2.5.1) | — | **Proved**: `kanComplex_iff_quasicategory_and_homotopyGroupoid`, `leftHornFilling_iff_kanComplex`, `rightHornFilling_iff_kanComplex`, `isLeftFibration_terminal_iff_kanComplex`, `isRightFibration_terminal_iff_kanComplex` | Book `SSet` | For every simplicial set the groupoid condition and both actual one-sided horn extension tests are equivalent to the Kan condition. The terminal projections give the same tests through the Book lifting predicates. |
-| Constant functor at final object is final in $B^A$ | `is-final-constant-is-final` (`01-final-objects.rzk.md`) | **Proved**: `IsFinal`, `isFinal_constFunctor`, `isFinal_constFunctor_quasicategory` (`FinalObjects.lean`, Mathlib `v4.35.0`) | Quasicategory / `SSet` (direct) / CSS (via Track 05) | Rzk: `FunExt` (no Segalness needed); Lean: arbitrary `A B : SSet.{u}` via boundary-lifting `IsFinal` (HTT Prop. 1.2.12.4) + `[Quasicategory B]` specialization; witnesses `isFinal_stdSimplexOne_one`, `not_isFinal_stdSimplexOne_zero` |
-| Space of final vertices (HTT Prop. 1.2.12.9) | — | **Proved**: `finalVertices_eq_bot_or_contractibleKan` | Quasicategory / `SSet` | The full subcomplex on boundary-defined strongly final vertices is empty or a Kan complex with a trivial terminal projection. The proof applies to arbitrary simplicial sets with the boundary predicate of HTT Def. 1.2.12.3. |
-| Strong finality via the point-overcategory projection (CIS-2, HTT 1.2.12.3) | — | **Proved** `isFinal_of_rlp_leftJoinExtensionsProjection`, `isFinal_iff_rlp_leftJoinExtensionsProjection`, Book `isFinal_iff_trivialKanFibrations_simplicialOvercategoryProjection` | Any simplicial set X and vertex y. The projected slice is formed using the point map Δ[0] → X at y | The shared boundary predicate IsFinal X y holds exactly when the overcategory projection lifts against every monomorphism. The characterization by contractible right mapping spaces in HTT 1.2.12.4 is separate. |
-| Strong finality via right mapping spaces (HTT 1.2.12.4) | — | **Proved** `isFinal_iff_rlp_monomorphisms_rightMappingSpace`, Book `trivialKanFibrations_simplicialOvercategoryProjection_iff_rightMappingSpace` | Quasicategory C and vertex y | The vertex y is strongly final iff for every x the terminal map of the actual right mapping space from x to y lifts against every simplicial monomorphism. The converse uses the right fibration from the overcategory and its vertex fibers. |
-| Simplicial joins (HTT Def. 1.2.8.1) | — | **Constructed**: `simplicialJoinBifunctor`, `simplicialJoinStdIso`; **Proved**: `simplicialJoinInl_naturality`, `simplicialJoinInr_naturality` | `SSet` | The join applies to arbitrary same-universe simplicial sets. Its two inclusions are natural in both factors and agree with the ordered block inclusions on representables. The construction supplies the joins used for cones and slices. |
-| Book join and ordered-sum comparison ([HTT Def. 1.2.8.1](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=58)) | [#819](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/819) gives conditional unit criteria for endpoint joins under FunExt. | **Constructed** `simplicialJoinBifunctor`, `simplicialJoinStdIso`, `simplicialJoinLeftUnitIso`, `simplicialJoinRightUnitIso` and `simplicialJoinAugmentedStdNatIso`. **Proved** `terminalAugmentation_empty`, both block equations, `simplicialJoinStdIso_naturality`, `simplicialJoin_tensor` and the comparison of all four components | Book `SSet` | The Book uses the shared pointwise Kan extension with singleton augmentation. Its bifunctor is the scoped monoidal tensor and its two unit maps are the inverse unitors. The comparison for augmented ordinal sum agrees with the original standard comparison on nonempty inputs and with the appropriate unitors on empty inputs, including two empty blocks. The ledger records the complete definition. |
-| Book and shared join comparison (HTT Def. 1.2.8.1) | — | **Proved**: `augmentedJoinComparison_unit`, `simplicialJoinBifunctorComparison`, `simplicialJoinComparison_inl`, `simplicialJoinComparison_inr`, `simplicialJoinComparison_degreeEquiv_mk` | Book and shared `SSet` | The natural comparison goes from the original Book restriction in `LegacyJoin` to the shared join after reindexing ordinal sum. It preserves both input inclusions and all actual cut summands in all degrees, including either empty block. |
-| CI replay of the Book join upgrade | — | [Book #154](https://github.com/higher-category-formalization/higher-topos-theory/pull/154) independently replays both historical Book #100 locks. | Fixed published before and after commits in separate CI jobs | The two runs check all ten locked revisions, reject the other shared pin, and run the original public join regression. The newer run also checks the public monoidal join fixture. [Historical-lock CI](https://github.com/higher-category-formalization/higher-topos-theory/actions/runs/49113361768) · [#1097](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1097) |
-| Join models (HTT §1.2.8) | `homotopy-join`, `is-contr-homotopy-join-is-contr-right`, `equiv-maps-from-join-and-extensions` | `simplicialJoinBifunctor`, `simplicialJoinDegreeEquiv` | Types and ordered simplicial sets | The type-level pushout of the product projections is contractible for a contractible right input. Its mapping formula uses FunExt. The ordered simplicial join of two points is the directed interval. No comparison preserving the ordered cuts is claimed. |
-| Book determination and colimits of joins ([HTT Rem. 1.2.8.2](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=58)) | **Partial** [#844](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/844) reduces endpoint join pushout comparisons to pointwise tests with FunExt. General preservation and the model bridge remain open. | **Proved** `simplicialJoinUnderRight_preservesColimitsOfShape`, `simplicialJoinUnderLeft_preservesColimitsOfShape` and `simplicialJoinBifunctorComparison_unique`. **Reused** `HigherToposTheory.simplicialJoin_unique_of_under_colimits` from the shared theorem | Book `SSet` and undercategories | Both fixed-factor joins preserve small colimits under their canonical inclusions. For simplicial sets in universe u the Book takes the lift hypotheses on index categories with objects and arrows in u. These imply the smaller hom bound for the shared proof. The specified comparison on augmented standards extends to a unique natural isomorphism with the Book join. In particular it determines the original Kan comparison as an isomorphism of bifunctors. |
-| Book ordered cuts of augmented ordinal maps (HTT Def. 1.2.8.1) | — | **Proved**: `augmentedOrdinalMapEquiv`, `augmentedOrdinalCut_spec`, `augmentedOrdinalCutFactorization` | Book `AugmentedSimplexCategory` | Inverse images in the left block determine an initial segment. The unique pair of actual ordinal maps reconstructs the original map along the canonical source split, including empty blocks. This supplies the finite ordinal step of the degreewise join formula. |
-| Book degreewise join (HTT Def. 1.2.8.1) | — | **Proved**: `augmentedJoinCutIndex_final`, `simplicialJoinDegreeEquiv`, `simplicialJoinDegreeEquiv_mk`, `simplicialJoinDegreeEquiv_map` | Book `SSet` | The actual Kan index has the discrete cuts as a final subdiagram. Each ordinary degree is the dependent sum of products over cuts with singleton empty factors. The summand inclusions are actual Kan legs and input maps act within the indicated summand. |
-| Book images and monomorphisms of joins (HTT Def. 1.2.8.1) | — | **Proved**: `simplicialJoin_map_mem_range_iff`, `simplicialJoin_map_mono` | Book `SSet` | In each cut the image of an arbitrary join map is the product of the augmented images. Joining two monomorphisms yields a monomorphism. |
-| Ordinary nerve and join ([HTT §1.2.8, p. 41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59)) | **Partial** Rzk 99oa, FunExt and ExtExt. In the endpoint model a forward arrow exists with contractible lifts over the canonical interval arrow. If the realised interval is Segal, both inclusions induce equivalences on internal arrows and forward arrows are contractible. If it is Rezk, reverse arrows are impossible. The interval hypotheses, higher simplices, ordinary nerve comparison and transfer under [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) remain open. | **Proved for ordinary categories** `nerveJoinIso`, `nerveJoinIso_inl`, `nerveJoinIso_inr`, `nerveJoinIso_naturality` | `CategoryTheory.Join` with common object and Hom universes `u`, `v`, nerves in `SSet.{max u v}` | Unique forward cross arrows give `uniqueMixedSimplices_nerveJoin`. The endpoint fibers and `UniqueMixedSimplices.existsUnique`, `UniqueMixedSimplices.isIso` yield the two-sided comparison N(C ⋆ D) ≅ N(C) ⋆ N(D), natural for arbitrary functors, including empty inputs. The simplicial and topological cases and the distinct comparison for coherent realization are proved below. |
-| Enriched joins ([HTT §1.2.8, pp. 40–41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=58)) | Rzk 99oa gives the partial arrow comparison above. The enriched nerve comparison and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer remain open. | **Constructed** `EnrichedJoin.presentation`, `EnrichedJoin.simplicialPresentation`. **Proved** `EnrichedJoin.existsUnique_desc`, `EnrichedJoin.mapPair_unique`, `EnrichedJoin.mapPair_id`, `EnrichedJoin.mapPair_comp` | Cartesian monoidal base with a strict initial object, in particular simplicial sets | Two full enriched inclusions cover the objects disjointly. Forward homs are terminal and backward homs initial. A pair of enriched functors with terminal forward homs between their images extends uniquely. This gives the functorial action on joins. The simplicial nerve case is proved below. |
-| Extension across two full enriched subcategories ([HTT §1.2.8, p. 41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59)) | Rzk 99oa gives only the endpoint arrow comparison under the interval hypotheses above. No enriched extension or [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer is proved in Rzk. | **Proved** `existsUnique_enrichedFactor`, `existsUnique_enrichedExtension`, `existsUnique_enrichedJoinComparison` | Monoidal base for factorization. Cartesian monoidal with strict initial objects for extension and an initial object for comparison | A functor landing in a full block lifts uniquely through the object-injective inclusion. Two disjoint full blocks cover the source with initial backward homs. Terminal forward homs between their images in the target give a unique extension, even with nonterminal forward homs in the source. This includes the comparison into their join. The full blocks of ordinal thickenings and of coherent realization are verified below. |
-| Mixed simplices of the simplicial nerve ([HTT §1.2.8, p. 41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59)) | Rzk 99oa treats arrows in an endpoint model. The higher simplices, nerve comparison and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer remain open. | **Proved** `isIso_simplicialThickening_map`, `existsUnique_simplicialThickening_extension`, `uniqueMixedSimplices_simplicialNerve` | Ordinal thickenings and the actual simplicial nerve, independent object and hom universes | A convex order embedding induces isomorphisms of the mapping simplicial sets. For enriched functors to a common target with terminal forward homs between their images, each pair of p- and q-simplices extends uniquely across the two inclusions into degree p+q+1. The pure fibers complete the proof below. |
-| Simplicial nerve and join ([HTT §1.2.8, p. 41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59)) | Rzk 99oa gives the conditional endpoint arrow calculations above. Higher simplices, the enrichment comparison and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer remain open. | **Proved for simplicial categories** `existsUnique_simplicialNerveJoinIso`, `simplicialNerveJoinIso`, `simplicialNerveJoinIso_inl`, `simplicialNerveJoinIso_inr`, `simplicialNerveJoinIso_naturality` | `SimplicialNerve`, common independent object and hom universes `u`, `v`, values in `SSet.{max u v}` | For every enriched join presentation, the endpoint labels identify the pure fibers and give the unique isomorphism N(C ⋆ D) ≅ N(C) ⋆ N(D) respecting both inclusions. On the actual enriched join it is natural for arbitrary pairs of enriched functors, including empty inputs. No Kan condition is needed. See below for change of enrichment and the comparison in the other direction for coherent realization. |
-| Change of enrichment for joins ([HTT §1.2.8, p. 41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59)) | Rzk 99oa covers only the endpoint arrows under the hypotheses above. A comparison of enrichments, higher simplices and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer remain open. | **Proved** `enrichedFunctorTransport`, `EnrichedJoinPresentation.transport`, `EnrichedJoinPresentation.transportOfPreserves`, `existsUnique_transportedSimplicialNerveJoinIso` | Lax monoidal change of base, with independent object and simplicial hom universes for the nerve | The two full blocks are preserved. Terminal forward and initial backward homs after transport suffice for the unique isomorphism compatible with both inclusions. Preservation of initial and terminal objects gives these conditions. See the Book application to `cgSingular` below. |
-| Book nerves of joins ([HTT §1.2.8, p. 41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59)) | **Partial** [#868](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/868) computes the endpoint arrows under the hypotheses above. The higher simplices, enrichment comparison and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer remain open. | **Reused** `nerveJoinIso`, `simplicialNerveJoinIso`. **Proved** `cgSingularIsInitial`, `topologicalJoinPresentation`, `existsUnique_topologicalNerveJoinIso`, `topologicalNerveJoinIso`, `topologicalNerveJoinIso_naturality` | Book `simplicialJoin`, `simplicialCategoryJoin`, `topologicalNerveFunctor`, values in `SSet.{max u v}` for independent object and hom universes | All three comparisons use the actual nerves. The singular complex of an initial CG space has no vertices. This supplies the backward condition, and limit preservation supplies the forward one. The topological comparison is characterized by the two inclusions and natural in both categories. The statements are unnumbered. |
-| Full blocks detected by comparison with a join ([HTT §1.2.8, p. 41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59)) | **Partial** [#868](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/868) proves the internal Hom statements for the endpoint model under the interval assumptions above. Coherent realization, the identification of its enriched Homs and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer remain open. | **Proved** `EnrichedJoin.isInitial_of_comparison`, `EnrichedJoin.objectEquivOfComparison`, `EnrichedJoin.fullOfComparison` | Enrichment over a cartesian monoidal category with strict initial objects. Independent object universes. | A comparison E → A ⋆ B restricting to the inclusions makes the reverse Homs initial. If the two blocks extend uniquely into E ⋆ E with the specified left and right labels, the actual object sum A ⊕ B → E is bijective and both inclusions are full on enriched Homs. Forward Homs in E may be nonterminal. The Book discharges the hypotheses below using the realization adjunction. |
-| Coherent realization of a join ([HTT §1.2.8, p. 41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59)) | **Partial** Rzk [#868](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/868) gives endpoint arrow calculations under FunExt, ExtExt and interval hypotheses. It supplies no identification with coherent realization, higher simplices or [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer. | **Proved** `existsUnique_coherentRealizationJoinComparison`, `coherentRealizationJoinComparison_naturality`, `coherentRealizationJoinObjectEquiv`, `coherentRealizationJoinFull`, `coherentRealizationJoinBackward`, `coherentRealizationJoin_not_nonempty_iso` | Book `coherentRealization`, `simplicialCategoryJoin`, `SSet.{u}` and `SmallSimplicialCategory.{u}` | For arbitrary S,T the unique C[S ⋆ T] → C[S] ⋆ C[T] respecting both inclusions is natural. The two full blocks form a disjoint sum on objects and reverse homs are initial. C[Δ¹ ⋆ Δ⁰] has two distinct paths from 0 to 2, whereas all homs of C[Δ¹] ⋆ C[Δ⁰] are subterminal. There is no isomorphism in that case. The later equivalence (Corollary 4.2.1.4) remains open. |
-| Joins of quasicategories ([HTT 1.2.8.3](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59), Joyal) | **Partial** [#811](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/811) proves `equiv-endpoint-join-family-start`, `equiv-endpoint-join-family-end` and `iff-endpoint-join-preserves-segal` for endpoint data over the realised interval. | **Proved** `quasicategory_simplicialJoin`, **reused** by `HigherToposTheory.quasicategory_simplicialJoin` | Rzk realised interval and the shared `SSet` used by the Book | For all `X Y : SSet.{u}` with `X.Quasicategory` and `Y.Quasicategory`, including empty inputs. The interval projection classifies cuts of the actual Kan extension and both blocks of a mixed cut lie in the inner horn. [TauCeti](https://github.com/TauCetiProject/TauCeti/blob/fbeda6c2032bcedbd0c2be03f6aca7f38f0f65be/TauCeti/AlgebraicTopology/SimplicialSet/Join/Basic.lean) uses endpoint data and [SerrePositivity](https://github.com/unaoya/SerrePositivity/blob/d5ba1dd6c7b8fe902324105c69cf61dc4124e6ac/SerrePositivity/InfinityCategories/Kerodon/FibrationsOfInfinityCategories/CovariantTransport/JoinQuasicategory.lean) uses explicit cuts. HCF proves the needed generator and restriction identities directly. In Rzk the endpoint families recover the inputs under FunExt. Under ExtExt, preserving all Segal pairs is equivalent to Segality of the interval and Segal exponentiability of both endpoint path families. These three conditions and the identification with the directed join in a sound model remain open. The homotopy pushout join in 67, 68 and 97 and sHoTT’s `join-square-arrow` give no such identification. The Book proof applies the shared theorem directly to its public join. No #31 transport is claimed. |
-| Book simplicial cones (HTT Notation 1.2.8.4) | — | **Constructed**: `simplicialLeftCone`, `simplicialRightCone`; **Proved**: `simplicialLeftConeVertex_map`, `simplicialRightConeVertex_map` | Book `SSet` | Join with the point on the indicated side gives the two cone functors. The diagram and point inclusions are natural, and the point inclusion supplies the distinguished vertex. |
-| Book diagram overcategory (HTT Proposition 1.2.9.2) | — | **Constructed**: `simplicialOvercategory`; **Proved**: `simplicialOvercategoryHomEquiv`, `simplicialOvercategoryHomEquiv_naturality`, `simplicialOvercategoryHomEquiv_stdSimplex` | Book `SSet` | For any diagram and any simplicial probe, maps into the overcategory correspond naturally to maps out of the actual join with the prescribed right restriction. On standard simplices the equivalence recovers the existing one. The actual Book slice agrees with the shared slice on every probe, over the ambient simplicial set and on both projections after arbitrary base change. |
-| Book overcategory quasicategory (HTT Proposition 1.2.9.3, first assertion) | — | **Proved**: `isRightFibration_simplicialOvercategoryProjection`, `quasicategory_simplicialOvercategory` | Book `SSet` | For every simplicial diagram in a quasicategory, the projection that retains the free left factor is a right fibration. Its domain is a quasicategory. The second assertion below is proved for the shared restriction test. |
-| Book induced overcategory and fixed-vertex fiber maps (HTT Proposition 1.2.9.3 and dual of Lemma 2.4.5.1) | — | **Constructed**: `simplicialOvercategoryChange`, `simplicialOvercategoryFiberChange`; **Proved**: `simplicialOvercategoryHomEquiv_change`, `simplicialOvercategoryChange_projection`, `simplicialOvercategoryFiberChange_fst`, `simplicialOvercategoryFiberChange_snd` | Book `SSet` | Change restricts the diagram and postcomposes in the ambient simplicial set on every probe. It commutes with projection and gives the specified two legs on the strict vertex pullback. Strict fiber invariance under fully faithful maps remains open. |
-| Brown factorization under arbitrary diagrams ([HTT 1.2.9.3, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | Rzk cones and cocones model extensions. Identification with simplicial slices and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer remain open. | **Proved** `hasFunctorialFactorization_quasicategoryIsofibrations`, `quasicategoryIsofibrations_llp_le_categoricalAnodyneExtensions`, `categoricalEquivalences.exists_brownFactorization`, `categoricalEquivalences_map_under` | `SSet.categoricalEquivalences` on quasicategories in one universe | The graph of an equivalence q gives a common source P of two trivial fibrations r,t and a section s with s ≫ r = id and s ≫ t = q. A functor from Under K sending such trivial fibrations between quasicategories to categorical equivalences preserves q over every diagram, including for empty K. Both join adjunctions satisfy this criterion. |
-| Ambient equivalences on slices ([HTT 1.2.9.3 and 1.2.9.5, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61)) | **Proved** `is-equiv-postcompose-cone-with-map` and `is-equiv-postcompose-cocone-with-map` for type equivalences under FunExt and ExtExt, for every index type. For Rezk source and target, `is-equiv-from-inverse-isos-in-rezk-types` takes separate inverses up to natural isomorphism. | **Proved** `categoricalEquivalences_map_under_of_adjunction`, `categoricalEquivalences_leftJoinExtensionsPostcomp`, `categoricalEquivalences_joinExtensionsPostcomp` | sHoTT arrow totals and shared `SSet.categoricalEquivalences` | For every diagram p : K → C and categorical equivalence q : C → D between quasicategories in one universe, postcomposition gives equivalences on both actual slices. K may be empty or nonfibrant. The restriction test on isomorphism classes still needs comparison with HTT 1.1.5.14 via H-enriched realization. Comparing the synthetic indices, arrows and equivalences with the simplicial construction and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transport remains open. |
-| Book postcomposition on both slices (HTT 1.2.9.3 and 1.2.9.5) | See the cone and cocone comparison above. | **Proved** `simplicialOvercategoryIsoShared_postcomp`, `categoricalEquivalences_simplicialOvercategoryPostcomp`, `categoricalEquivalences_simplicialUndercategoryChange` | Book maps, shared `SSet.categoricalEquivalences` | Both comparisons commute with arbitrary ambient postcomposition. For any diagram, the Book maps inherit invariance under categorical equivalences of quasicategories in the restriction test. The second assertion of 1.2.9.3 stays planned pending the H-enriched comparison. |
-| Book overcategory of a simplex and ordinary slice nerve (HTT Remarks 1.2.9.4 and 1.2.9.6) | — | **Constructed**: `simplicialOvercategoryAtSimplex`; **Proved**: `nerveOvercategoryIso`, `nerveOvercategoryIso_hom_app_forget` | Book `SSet` / ordinary categories | The diagram at a simplex is its Yoneda map. At an object of an ordinary nerve the point overcategory is naturally isomorphic to the nerve of the ordinary slice. Forgetting the maps to the fixed object recovers the entire initial chain. |
-| Book diagram undercategory (HTT Remark 1.2.9.5) | — | **Constructed**: `simplicialUndercategory`, `simplicialUndercategoryAtSimplex`; **Proved**: `simplicialUndercategoryHomEquiv`, `simplicialUndercategoryHomEquiv_naturality` | Book `SSet` | For any diagram and probe, maps into the undercategory correspond naturally to maps from the actual join extending the diagram on the left. The simplex notation uses its Yoneda map. |
-| Join indexing for overcategories and undercategories (HTT §1.2.9, CIS-1) | — | **Constructed**: `simplicialJoinUnderLeft`, `simplicialJoinUnderRight` | `SSet` | For any fixed simplicial set $K$, the join with $K$ on either side is functorial under its canonical copy of $K$. Restriction to standard simplices gives the indexing used in the slice and coslice constructions. |
-| Naturality of joins of standard simplices (HTT §1.2.8, CIS-1) | — | **Proved**: `simplicialJoinStdIso_naturality` | `SSet` | Under the existing join comparison, the join of two arbitrary simplex-category maps is the standard-simplex map of their ordered sum. |
-| Augmented standard simplices ([HTT Def. 1.2.8.1](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=58)) | [#819](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/819) gives conditional unit criteria under FunExt for Rzk 81c–81d. The endpoint hypotheses and comparison with all ordered simplicial operators remain open. | **Proved** `simplicialJoinAugmentedStdNatIso`, `simplicialJoinAugmentedStdIso_naturality`, `simplicialJoinAugmentedStdIso_inl` and `simplicialJoinAugmentedStdIso_inr` | Shared `SSet` | The simplex functor on augmented ordinals takes the empty ordinal to the initial simplicial set. Its comparison for join and ordered sum is natural for all pairs of monotone maps, including either or both empty blocks becoming nonempty. Positive components are the ordinary comparisons and empty components are the unitors. The determination by colimits in Remark 1.2.8.2 is a separate claim. |
-| Determination of the join ([HTT Rem. 1.2.8.2](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=58)) | **Partial** [#844](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/844) proves `iff-fixed-left-join-preserves-pushout` and `iff-fixed-right-join-preserves-pushout` in Rzk 81e | **Proved** `simplicialJoin_unique_of_under_colimits` by `stdSimplexWithEmpty_isDense`, `isConnected_augmentedSimplexDiagram` and `stdSimplexWithEmpty_prod_restriction_bijective` | Realised interval in Rzk and shared `SSet` | For any bifunctor whose two fixed-factor functors lift up to isomorphism to colimit-preserving functors under the fixed factor, the specified comparison φ on all augmented standards extends uniquely to a natural isomorphism with the join. Shapes with objects in the simplicial-set universe and homs in universe zero suffice. The initial empty simplex makes the canonical diagrams connected, including over empty and disconnected objects. The claim determines the underlying operation with φ. It makes no independent uniqueness claim about arbitrary lifts. In Rzk, for any fixed type and span, FunExt gives an iff between the homotopy pushout comparison being an equivalence and all its comparisons on the paired endpoint data being equivalences. The total comparison uses the actual inclusions and the image of the glue. The pointwise tests for arbitrary spans, undercategory colimits, augmented density, model comparison and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer remain open. |
-| Cofaces in point joins (HTT §1.2.8, CIS-1) | — | **Proved**: `tensorHomOf_point_delta`, `tensorHomOf_delta_point` | `AugmentedSimplexCategory` | Prepending a point shifts the omitted vertex by one. Appending a point keeps the omitted vertex in the original block. |
-| Cuts of maps into ordered sums (HTT §1.2.8, CIS-1) | — | **Proved**: `OrdinalSum.cut_spec`, `OrdinalSum.cut_unique`, `OrdinalSum.recombine` | `Fin`, `OrderHom` | A finite monotone map splits at the unique cut into its two ordered-block restrictions. Recombining the restrictions recovers the original map. |
-| Augmented ordinal vertex coordinates (HTT §1.2.8, CIS-1) | — | **Proved**: `homOrderHomEquiv`, `homOrderHomEquiv_inl_val`, `homOrderHomEquiv_inr_val` | `AugmentedSimplexCategory` | The actual augmented simplex maps identify with monotone maps on vertices, including the empty ordinal. The two ordered-sum inclusions preserve the left indices and shift the right indices by the size of the left block. |
-| Cut objects in the join index (HTT §1.2.8, CIS-1) | — | **Proved**: `joinIndexToCut_index`, `joinIndexToCut_eq`, `joinCutFunctor_final` | `CostructuredArrow augmentedOrdinalSum` | Each index admits exactly one arrow to the canonical split of its cut, and only to that split. The discrete cut family is final for the pointwise join. |
-| Degreewise simplicial join (HTT §1.2.8, CIS-1) | — | **Proved**: `simplicialJoinDegreeEquiv`, `simplicialJoinDegreeEquiv_mk`, `simplicialJoinDegreeEquiv_map` | `SSet` | In each ordinary degree the join simplices form the dependent sum of products over all vertex cuts. The inclusion maps are the actual Kan cocone legs, and input maps act on the matching factors within each cut. |
-| Evaluation of the standard-simplex join comparison (HTT §1.2.8, CIS-1) | — | **Proved**: `augmentedJoinStdIso_apply_index` | `AugmentedSimplexCategory` | The comparison evaluates each actual cocone generator by composing its index map with the ordered sum of the two augmented representable maps. |
-| Images of simplicial join maps (HTT §1.2.8, CIS-1) | — | **Proved**: `simplicialJoin_map_mem_range_iff`, `simplicialJoin_map_mono` | `SSet` | Within each cut, the image of the join map is the product of the two augmented images. Joining monomorphisms gives a monomorphism. |
-| Vertex images of ordinal joins (HTT §1.2.8, CIS-1) | — | **Proved**: `tensor_mem_range_inl`, `tensor_mem_range_inr`, `joinCutObject_range_comp` | `AugmentedSimplexCategory` | A target vertex is hit exactly when its coordinate is hit in the matching block. Precomposition with the canonical index of a cut preserves the full image. |
-| Prefixed point-join horns (HTT §1.2.8–9, CIS-1) | — | **Proved**: `prefixPointJoinStdIso_base`, `prefixPointJoinHorn_image`, `prefixPointJoinHorn_sup_base` | `SSet` | With a point prepended, the joined positive-dimensional horn maps to the union of its shifted faces. Adding the base face gives the horn at the successor of the original omitted index. |
-| Pushouts from simplicial range unions (CIS-1) | — | **Proved**: `SSet.Subcomplex.isPushout_of_range_sup_inf` | `SSet` / subcomplex | A commuting square with monomorphic ambient legs and common composite presents the union as a pushout when their intersection equals the range of the common source. |
-| Base intersection of a prefixed point-join horn (HTT §1.2.8–9, CIS-1) | — | **Proved**: `prefixPointJoinHorn_preimage_base`, `prefixPointJoinHorn_inf_base` | `SSet` / subcomplex | Pulling back the joined horn image along the base coface recovers the source horn, and its intersection with the base is the image of that horn within the base. |
-| Prefixed point-horn pushout (HTT Lemma 2.1.2.3, CIS-1) | — | **Proved**: `prefixPointJoinHorn_isPushout`, `prefixPointJoinHornToHorn_ι`, `prefixPointJoinBaseToHorn_ι` | `SSet` | The shifted horn is the pushout of the point-joined horn and its full base. The two maps compose with the ambient inclusion to the actual join comparison and base coface. |
-| Point undercategory left fibration (HTT Cor. 2.1.2.2, CIS-1) | — | **Proved**: `leftFibrations_joinExtensionsProjection_point`, `quasicategory_joinExtensions_point` | Quasicategories | For a vertex of a quasicategory, its point undercategory projects by a left fibration and is itself a quasicategory. The proof fills the shifted inner horn obtained from the point-join pushout. |
-| Cofaces in standard-simplex joins (HTT Lem. 2.1.2.3, CIS-1) | — | **Proved**: `tensorHomOf_delta_id`, `tensorHomOf_id_delta` | `AugmentedSimplexCategory` | For arbitrary standard factors the left coface keeps its omitted vertex, while the right coface shifts by the number of vertices in the left block. |
-| Nonempty unions of joined subcomplexes (HTT Lem. 2.1.2.3, CIS-1) | — | **Proved**: `simplicialJoin_range_iSup_left`, `simplicialJoin_range_iSup_right` | `SSet` | Joining with any fixed simplicial set distributes over the ambient images of nonempty subcomplex unions in either variable. |
-| Pushout of joined subcomplexes (HTT Lem. 2.1.2.3, CIS-1) | — | **Proved**: `simplicialJoin_range_subcomplex_inf`, `simplicialJoin_subcomplex_isPushout` | `SSet` | For subcomplexes of either factor, the joined images meet in the image of their join. Their ambient union is a pushout along the two actual joined inclusions. |
-| Monomorphisms from joined pushouts (HTT §2.1.2, CIS-1) | — | **Proved**: `simplicialJoin_range_inf`, `mono_of_isPushout_join` | `SSet` | For arbitrary maps the two joined images intersect in the image of the join of the maps. If both maps are monic, the comparison from their actual joined pushout into the ambient join is monic. |
-| Standard boundary–horn join union (HTT Lem. 2.1.2.3, CIS-1) | — | **Proved**: `standardBoundaryHornJoin_range_sup` | `SSet` | For positive-dimensional standard factors, the images of the joined left boundary and right horn unite to the horn with the omitted index shifted by the left vertex count. Both endpoint indices are included. |
-| Standard boundary–horn join pushout (HTT Lem. 2.1.2.3, CIS-1) | — | **Proved**: `standardBoundaryHornJoin_isPushout`, `standardBoundaryHornJoin_innerAnodyne` | `SSet` | The shifted horn is the pushout of the joined boundary and joined horn for positive-dimensional standard factors. Its map into the ambient join is inner anodyne for every left horn index. |
-| Degree-zero boundary–horn join (HTT Lem. 2.1.2.3, CIS-1) | — | **Proved**: `zeroBoundaryHornJoin_isPushout`, `zeroBoundaryHornJoin_innerAnodyne` | `SSet` | The empty boundary of a vertex yields the actual joined span through its canonical right inclusion isomorphisms. Its shifted horn is the pushout, with inner-anodyne induced map for the left horn indices. |
-| Overcategory restriction (HTT Prop. 1.2.9.2, CIS-1) | — | **Proved**: `leftJoinExtensionsRestrict`, `leftJoinExtensionsRestrict_projection`, `leftJoinExtensionsRestrict_homEquiv` | `SSet` | Restriction along a map of right-hand diagrams preserves the ambient projection. Under the join–slice adjunction it precomposes by the actual joined map for every free shape. |
-| Relative overcategory comparison (HTT Prop. 2.1.2.1, CIS-1) | — | **Proved**: `leftJoinExtensionsRelativeComparison`, `leftJoinExtensionsRelativeComparison_fst`, `leftJoinExtensionsRelativeComparison_snd` | `SSet` | Restriction of the right-hand fixed diagram commutes with ambient postcomposition. Both projections of the actual pullback comparison are identified on arbitrary diagrams. |
-| Relative overcategory lifting along left horns (HTT Lem. 2.1.2.3, CIS-1) | — | **Proved**: `hasLiftingProperty_leftJoinExtensionsRelativeComparison_of_isPushout`, `rlp_monomorphisms_leftJoinExtensionsRelativeComparison_horn` | `SSet` | The joined pushout lift yields the relative overcategory lift. For a left horn in the fixed right-hand diagram over an inner fibration, the comparison lifts against all monomorphisms. |
-| Joined monomorphism and left horn (HTT Lem. 2.1.2.3, CIS-1) | — | **Proved**: `hasLiftingProperty_of_leftJoinExtensionsRelativeComparison`, `innerAnodyneExtensions_of_isPushout_join_leftHorn` | `SSet` | Relative overcategory lifting for all fixed diagrams recovers the ambient lift on the joined pushout. A monomorphism in the left factor and a left horn in the right factor give an inner-anodyne comparison. |
-| Inner-anodyne joined pushouts (HTT Lem. 2.1.2.3, CIS-1) | — | **Proved**: `innerAnodyneExtensions_of_isPushout_join_of_leftAnodyne`, `innerAnodyneExtensions_of_isPushout_of_rightAnodyne_join` | `SSet` | The actual comparison is inner anodyne for a left-anodyne map in the right factor and a monomorphism in the left factor, or a right-anodyne map in the left factor and a monomorphism in the right factor. |
-| Left-anodyne joined pushouts (HTT Lem. 2.1.2.4, CIS-1) | — | **Proved**: `leftAnodyneExtensions_of_isPushout_join` | `SSet` | The actual joined pushout comparison is left anodyne when its left factor changes by an arbitrary left-anodyne map and its right factor by a monomorphism. |
-| Anodyne joins of single horns (HTT Lem. 2.1.2.4, CIS-1) | — | **Proved**: `rightAnodyneExtensions_of_isPushout_join_horn`, `leftAnodyneExtensions_of_isPushout_horn_join` | `SSet` | A monomorphism joined with a horn on the right gives a right-anodyne pushout comparison. Simplicial opposite transports the actual pushout and gives the left-anodyne comparison for a horn in the left factor. |
-| Relative overcategory left fibration (HTT Prop. 2.1.2.1, second assertion, CIS-1) | — | **Proved**: `leftFibrations_leftJoinExtensionsRelativeComparison` | `SSet` | For a monomorphic restriction of the fixed right-hand diagram and an ambient left fibration, the actual relative overcategory comparison is a left fibration. |
-| Relative overcategory Kan lifting (HTT §2.1.2, CIS-1) | — | **Proved**: `fibration_leftJoinExtensionsRelativeComparison`, `leftAnodyneExtensions_of_isPushout_join_of_anodyne` | `SSet` | Over an ambient left fibration, a monomorphic restriction of the fixed diagram gives relative overcategory lifting against every horn. A Kan-anodyne left factor and monomorphic right factor therefore give a left-anodyne joined comparison. |
-| Relative overcategory lifting over a trivial Kan fibration (HTT §2.1.2, CIS-1) | — | **Proved**: `rlp_monomorphisms_leftJoinExtensionsRelativeComparison_of_rlp_monomorphisms` | `SSet` | For a monomorphic diagram restriction over an ambient map lifting against every simplicial monomorphism, the actual relative overcategory comparison lifts against every simplicial monomorphism. |
-| Undercategory restriction (HTT Rem. 1.2.9.5, CIS-1) | — | **Proved**: `joinExtensionsRestrict`, `joinExtensionsRestrict_projection`, `joinExtensionsRestrict_homEquiv` | `SSet` | Restriction along any map of left-hand diagrams preserves the ambient projection. The join–slice adjunction identifies it with precomposition by the joined map for every free shape. |
-| Relative undercategory comparison (HTT Prop. 2.1.2.1, CIS-1) | — | **Proved**: `joinExtensionsRelativeComparison`, `joinExtensionsRelativeComparison_fst`, `joinExtensionsRelativeComparison_snd` | `SSet` | Restriction of the fixed diagram commutes with ambient postcomposition. The actual comparison into the pullback has restriction and postcomposition as its projections. |
-| Lifting against the relative undercategory comparison (HTT Prop. 2.1.2.1, CIS-1) | — | **Proved**: `hasLiftingProperty_joinExtensionsRelativeComparison_of_isPushout` | `SSet` | An inner-anodyne map from the actual joined pushout transfers the ambient inner-fibration lift to the relative undercategory comparison. Both pullback components and the original lifting equations agree. |
-| Direct lifting transfer to relative undercategories (HTT §2.1.2, CIS-1) | — | **Proved**: `hasLiftingProperty_joinExtensionsRelativeComparison_of_isPushout_of_hasLiftingProperty` | `SSet` | A lift against the actual joined-pushout comparison gives a lift against the relative undercategory map. The inner-anodyne transfer follows by specialization. |
-| Recovering ambient lifts from relative undercategories (HTT §2.1.2, CIS-1) | — | **Proved**: `hasLiftingProperty_of_joinExtensionsRelativeComparison` | `SSet` | Lifting against the relative undercategory map for every fixed diagram gives a lift from the actual joined pushout over the ambient map. Both equations follow from the adjunction and the pullback components. |
-| Relative undercategory left fibration (HTT Prop. 2.1.2.1, first assertion, CIS-1) | — | **Proved**: `leftFibrations_joinExtensionsRelativeComparison` | `SSet` | The actual relative comparison is a left fibration for every monomorphic diagram restriction and ambient inner fibration. The proof applies in all dimensions and includes the first outer horn. |
-| Relative undercategory trivial Kan fibration (HTT Prop. 2.1.2.5, right-anodyne case, CIS-1) | — | **Proved**: `rlp_monomorphisms_joinExtensionsRelativeComparison_of_rightAnodyne` | `SSet` | A right-anodyne diagram restriction over an ambient inner fibration gives right lifting against every simplicial monomorphism for the actual relative comparison. |
-| Relative undercategory trivial lifting over a left fibration (CIS-1) | — | **Proved**: `rlp_monomorphisms_joinExtensionsRelativeComparison_of_anodyne` | `SSet` | A Kan-anodyne diagram restriction over a left fibration gives right lifting against every simplicial monomorphism for the actual relative comparison. This is a sufficient variant for the source discrepancy tracked in [#312](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/312). |
-| Relative undercategory lifting over a trivial Kan fibration (HTT §2.1.2, CIS-1) | — | **Proved**: `rlp_monomorphisms_joinExtensionsRelativeComparison_of_rlp_monomorphisms` | `SSet` | If the diagram restriction is monic and the ambient map lifts against every simplicial monomorphism, the actual relative comparison lifts against every simplicial monomorphism. |
-| Lifting against overcategory restriction (HTT §2.1.2, CIS-1) | — | **Proved**: `hasLiftingProperty_leftJoinExtensionsRestrict_of_isPushout` | `SSet` | For a quasicategory target, an inner-anodyne map from the actual joined pushout gives lifting against restriction of overcategories by the join–slice adjunction. |
-| Overcategory restriction along left horns (HTT §2.1.2, CIS-1) | — | **Proved**: `rlp_monomorphisms_leftJoinExtensionsRestrict_horn` | `SSet` | For a diagram on a standard simplex in a quasicategory, the actual restriction to a left horn has the right lifting property against every simplicial monomorphism. |
-| Arbitrary undercategory projection (HTT Cor. 2.1.2.2, CIS-1) | — | **Proved**: `leftFibrations_joinExtensionsProjection`, `quasicategory_joinExtensions` | Quasicategories | For any simplicial diagram in a quasicategory, the actual undercategory projects by a left fibration and its domain is a quasicategory. |
-| Augmented ordinal join reversal (HTT §§1.2.1, 1.2.8, CIS-1) | — | **Proved**: `revEquivalence`, `revTensorNatIso`, `revTensorIso_inl`, `revTensorIso_inr` | `AugmentedSimplexCategory` | Simplex reversal extends to the empty ordinal and identifies the reversed sum naturally with the sum of the exchanged reversed factors, including both canonical block maps. |
-| Augmented simplicial join reversal (HTT Def. 1.2.8.1, CIS-1) | — | **Proved**: `augmentedJoinReverseIso`, `augmentedJoinReverseIso_app_unit`, `augmentedJoinReverseIso_naturality` | Augmented simplicial sets | Opposite reversal identifies the actual augmented join with the join of the exchanged reversed presheaves. The comparison exchanges the inputs of the defining Kan extension unit and is natural in both presheaves. |
-| Opposite of the ordinary simplicial join (HTT §§1.2.1, 1.2.8, CIS-1) | — | **Proved**: `simplicialJoinOpIso`, `simplicialJoinOpIso_inl`, `simplicialJoinOpIso_inr`, `simplicialJoinOpIso_naturality` | `SSet` | The opposite of the actual join is the join of the exchanged opposite factors, with the two canonical inclusions interchanged naturally. |
-| Opposite duality for simplicial slices (HTT Prop. 1.2.9.2, CIS-1) | — | **Proved**: `leftJoinExtensionsOpIso`, `leftJoinExtensionsOpIso_projection` | `SSet` | The actual opposite of an overcategory is the undercategory of the opposite diagram. The simplicial comparison intertwines the two ambient projections. |
-| Inner fibrations under opposite (HTT §§1.2.1, 2.0, CIS-1) | — | **Proved**: `innerFibrations_iff_op_innerFibrations`, `quasicategory_op` | `SSet` | Reversing simplices exchanges interior horn indices and preserves and reflects the inner fibration lifting property. The opposite of a quasicategory is a quasicategory. |
-| Arbitrary overcategory projection (dual of HTT Cor. 2.1.2.2, CIS-1) | — | **Proved**: `rightFibrations_leftJoinExtensionsProjection`, `quasicategory_leftJoinExtensions` | Quasicategories | The actual overcategory of any diagram in a quasicategory projects by a right fibration. Its domain is a quasicategory, the first assertion of HTT Prop. 1.2.9.3. |
-| Empty simplicial set as join unit (HTT §1.2.8, CIS-1) | — | **Proved**: `isIso_simplicialJoinInl_initial`, `isIso_simplicialJoinInr_initial` | `SSet` | The actual canonical map from a simplicial set into its join with the empty simplicial set is an isomorphism on either side. |
-| Augmented join associativity (HTT §1.2.8) | — | `augmentedJoinAssociator` and `augmentedJoinAssociator_naturality` | Augmented simplicial sets | Day convolution of the ordered sum gives the isomorphism between both bracketings, natural in all three factors. |
-| Join and terminal augmentation (HTT §1.2.8) | — | `augmentedJoinEmptyValueIso`, `terminalAugmentationJoinIso`, and `terminalAugmentationJoinIso_naturality` | Augmented simplicial sets | The join value at the empty ordinal is the product of the two augmented values. For terminal augmentations the comparison with the ordinary join is natural and has identity components in ordinary degrees. |
-| Ordinary join associativity (HTT Def. 1.2.8.1, Lem. 5.3.1.21) | — | **Proved**: `simplicialJoinAssociator`, `simplicialJoinAssociator_naturality` | `SSet` | The actual joins of three ordinary simplicial sets admit canonical reassociation, natural in all three factors. |
-| Monoidal structure of ordinary join ([HTT Def. 1.2.8.1](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=58)) | **Partial** [#819](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/819) proves `iff-endpoint-join-right-unit` and `iff-endpoint-join-left-unit` for Rzk 81c’s endpoint data. | **Proved** `simplicialJoin_pentagon`, `simplicialJoin_triangle` and `simplicialJoinMonoidalCategory` | Realised interval in Rzk and shared `SSet` | For arbitrary inputs in a common universe, the tensor acts by the existing Kan extension bifunctor. The inverse unitors are the two inclusions with the empty factor. Restricting both pentagon paths to the first factor and the join of the remaining three suffices by rigidity of join endomorphisms. The opt-in `SimplicialJoinMonoidal` scope selects the data and laws together. The cartesian instance remains the default. In Rzk, E is the empty path type from start to end. Let L(t), R(t) be paths to t from the start and end. Under FunExt the right unit law for all inputs is equivalent to (R(t) → E) → L(t) for all t. The left unit law exchanges L and R. Both implications, coherent reassociation and comparison in a sound model remain open. No #31 transfer is claimed. The Book identifies this tensor with its public bifunctor and verifies both unit maps. |
-| Connected colimits of fixed-factor joins (HTT §§1.2.8–9, CIS-1) | — | **Proved**: `simplicialJoinLeft_preservesConnectedColimits`, `simplicialJoinRight_preservesConnectedColimits` | `SSet` | Joining with a fixed simplicial set on either side preserves connected colimits whose diagram objects are small in the simplicial-set universe. This includes pushouts and coequalizers. |
-| Small colimits in the category under the fixed factor (HTT Rem. 1.2.8.2, CIS-1) | — | **Proved**: `simplicialJoinUnderLeft_preservesColimitsOfShape`, `simplicialJoinUnderRight_preservesColimitsOfShape` | `SSet` / undercategory | Both join functors preserve all colimits whose diagram objects are small in the simplicial-set universe when valued in the category under the fixed factor. This includes empty and disconnected diagrams. |
-| Ordinary join with a point ([HTT §1.2.9, p. 42](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=60)) | Synthetic slices do not prescribe an equality of ordinary functors. | [Lean #539](https://github.com/higher-category-formalization/lean-formalizations/pull/539) proves `JoinWithTerminal.fixedEquiv` and strict naturality in both directions. | Ordinary categories | For every J, a thin D with one object gives strict inverse functors between J ⋆ D and `WithTerminal J`. Diagrams with fixed right restriction correspond to diagrams taking the star to the prescribed object. |
-| Ordinary overcategory ([HTT §1.2.9, p. 42](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=60)) | — | [Book #111](https://github.com/higher-category-formalization/higher-topos-theory/pull/111) proves `ordinaryOvercategoryHomEquiv` and its strict naturality in both directions. | Ordinary categories | For every J and x from [0] to C, functors from J to C/x(0) correspond bijectively to functors on J ⋆ [0] whose right restriction equals x. The left block forgets the structure arrows and each mixed edge recovers its structure arrow. |
-| Strict enriched slice ([HTT §1.2.9, p. 42](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=60)) | The sHoTT cone totals use function-type arrows. Comparison under [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) remains open. | [Lean #531](https://github.com/higher-category-formalization/lean-formalizations/pull/531) constructs `EnrichedOver.Fibers.enrichment` and proves `forget_map` and `triangle_tensor`. | Cartesian monoidal enrichment | The ordinary slice acquires the chosen strict hom fibers of postcomposition. Unit points recover exactly commuting triangles. `ofHasPullbacks` supplies the canonical choice. Remark 1.2.9.1 refers to Lemma 6.1.3.13 for bifibrant objects in the induced model slice, including the fibration to the bifibrant base. |
-| Strict topological slice ([HTT §1.2.9, p. 42](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=60)) | The synthetic cone totals do not specify a subspace topology. | [Book #110](https://github.com/higher-category-formalization/higher-topos-theory/pull/110) proves `StrictOvercategory.forget_isClosedEmbedding`, `mem_range_forget_iff`, `comparison_homEquiv` and `comparison_projection`. | CG-enriched categories | For arbitrary object and space universes, $\operatorname{Map}_{C/X}(a,b)$ is the closed subspace of maps $f$ with $b \circ f=a$. For space universe $u$ and object universe $\max(u,v)$, the enriched cone gives $N(C/X)\to N(C)/X$ over $N(C)$. Restriction to bifibrant objects of the model slice and equivalence remain open. |
-| Nerve of the strict simplicial slice ([HTT §1.2.9, p. 42](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=60)) | — | [Lean #534](https://github.com/higher-category-formalization/lean-formalizations/pull/534) constructs `EnrichedOver.simplicialNerveComparison` and proves `nerveComparison_app_right` and `nerveComparison_projection`. | Simplicial categories | For any object $X$, the enriched cone has the structure arrows as mixed maps. Its nerve gives $N(C/X)\to N(C)/X$ by 1.2.9.2. The comparison projects to the nerve of the forgetful functor. Hom simplices lie in universe $v$ and objects in $\max(u,v)$. No fibrancy or equivalence assumption. [Book #110](https://github.com/higher-category-formalization/higher-topos-theory/pull/110) transfers the comparison and the classifying extension and projection equations through `simplicialOvercategoryIsoShared`. |
-| Simplicial undercategory and projection (HTT §1.2.9, CIS-1) | — | **Constructed**: `joinExtensions`, `joinExtensionsSimplexEquiv`, `joinExtensionsProjection` | `SSet` | For any $p:K\to X$, the $n$-simplices are maps $K\star\Delta^n\to X$ extending $p$. The projection restricts to $\Delta^n$. On the walking arrow the source extends to the target, and a reverse extension would violate monotonicity. |
-| Simplicial overcategory and projection (HTT Prop. 1.2.9.2, CIS-1) | — | **Constructed**: `leftJoinExtensions`, `leftJoinExtensionsSimplexEquiv`, `leftJoinExtensionsProjection` | `SSet` | For any $p:K\to X$, the $n$-simplices are maps $\Delta^n\star K\to X$ extending $p$ on the right. The projection restricts to the free left simplex. |
-| Ambient maps of slices (HTT §1.2.9, CIS-1) | — | **Constructed**: `joinExtensionsArrow`, `leftJoinExtensionsArrow` | `SSet` | For either join order, a map of diagrams under $K$ postcomposes each extension and gives a commuting square between the existing projections. |
-| Slice universal properties (HTT Prop. 1.2.9.2, CIS-1) | — | **Proved**: `simplicialJoinUnderLeftAdjunction`, `simplicialJoinUnderRightAdjunction` | `SSet` / undercategory | For every test shape, a map into either slice corresponds naturally to a map from the matching join extending the fixed diagram. The existing slice projections are restrictions to the free right or left factor, respectively. The narrow adjunction and both slice restriction imports check at the foundation Lean 4.35.0 and HTT Book Lean 4.36.0 pins. |
-| Vertex invariant for inner anodyne extensions (CIS-1) | — | **Proved**: `SSet.innerAnodyneExtensions.bijective_app_zero` | `SSet` | An inner anodyne map between arbitrary simplicial sets is bijective in degree zero. This supplies the vertex condition for the comparison with categorical equivalences in [CIS-1](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9). |
-| Restriction along inner anodyne extensions (CIS-1) | — | **Proved**: [`SSet.innerAnodyneExtensions.rlp_pullbackObjObjπ`](https://github.com/higher-category-formalization/lean-formalizations/blob/05af4438e44902ea4240755f8f353ca7c0224e67/LeanFormalizations/Quasicategories/InnerAnodyneRestriction.lean#L29), `rlp_pre` | `SSet` / quasicategory | For inner anodyne $A\to B$ and inner fibration $X\to Y$, the pullback-hom $X^B\to X^A\times_{Y^A}Y^B$ lifts against every monomorphism. At terminal base this gives restriction $Q^B\to Q^A$ for each quasicategory $Q$. |
-| Isomorphism classes under a trivial fibration (CIS-1) | — | **Proved**: `SSet.bijective_hoIsoClasses_of_rlp_monomorphisms` | `SSet` | A simplicial map lifting against every monomorphism induces a bijection on isomorphism classes in homotopy categories. This applies to restriction along an inner anodyne map into a quasicategory. |
-| Coherent section of a trivial fibration (CIS-1) | — | **Proved**: `SSet.exists_coherentSection_of_rlp_monomorphisms` | `SSet` | Any map lifting against all simplicial monomorphisms has a strict section. Its section composite and the identity are joined by a coherent homotopy over the base, with endpoint restrictions given by the walking coherent isomorphism. |
-| Categorical-equivalence test (CIS-1) | — | **Proved**: `SSet.innerAnodyneExtensions.categoricalEquivalence` and the multiplication, two-out-of-three and retract-closure instances for `SSet.categoricalEquivalences` | `SSet` / quasicategory | The test asks for a bijection on homotopy-category isomorphism classes under precomposition into every same-universe quasicategory. The middle horn inclusion in degree two supplies a witness. |
-| Coherent endpoint in the categorical-equivalence test (CIS-1) | — | **Proved**: `categoricalEquivalence_of_rlp_monomorphisms`, `coherentIso.categoricalEquivalence_sourceInclusion`, `coherentIso.not_innerAnodyne_sourceInclusion` | `SSet` | Trivial fibrations pass the test by using their coherent sections. Cancelling the terminal projection shows the endpoint inclusion passes. It fails the inner-anodyne vertex condition because a point cannot cover the two interval vertices. |
-| Forward Joyal fibration comparison (CIS-1) | — | **Proved**: `categoricalFibrations_le_quasicategoryIsofibrations` | `SSet` | Right lifting against all monomorphisms passing the categorical-equivalence test implies right lifting against the inner horns and the coherent source. Both kinds of inclusions belong to the tested class. |
-| Coherent-isomorphism lifting criterion (CIS-1) | — | **Constructed**: `SSet.quasicategoryIsofibrations`; **Proved**: `quasicategoryIsofibrations_iff`, `quasicategoryIsofibrations_terminal_from` | `SSet` / quasicategory | The tests are the inner horns and the source inclusion of the walking coherent isomorphism. The class is stable under composition, pullback and retracts, and contains the terminal projection of every quasicategory. |
-| Coherent interval over a point (CIS-1) | — | **Proved**: `SSet.coherentIso.rlp_terminal_from` | `SSet` | The terminal projection of the walking coherent isomorphism lifts against every simplicial monomorphism. Lifts extend the vertex function and use the codiscrete nerve to determine all simplices. |
-| Coherent interval cylinder (CIS-1) | — | **Proved**: `coherentIso.rlp_cylinder_fst`, `coherentIso.categoricalEquivalence_cylinder_endpoint`, `coherentIso.sourceContraction_equations` | `SSet` | The product projection lifts against all simplicial monos, and both endpoint sections pass the categorical-equivalence test. The interval contraction runs from the constant source to the identity and fixes the source throughout. |
-| Nondegenerate simplices of the coherent interval (CIS-1) | — | **Proved**: `coherentIso.mem_nonDegenerate_iff_adjacent_ne`, `coherentIso.nonDegenerateEquivBool` | `SSet` | The two nondegenerate simplices in each degree are the alternating sequences of vertices. Taking the zeroth face of a positive-dimensional alternating simplex switches its starting vertex. |
-| Vertices of simplicial function spaces (HTT §1.2.7, CIS-1) | — | **Constructed**: `functionSpaceVertexEquiv`; **Proved**: `functionSpaceVertexEquiv_pre`, `functionSpaceVertexEquiv_post` | `SSet` | For arbitrary simplicial sets, maps correspond to degree-zero simplices of the Cartesian internal hom. Both composition laws use its actual precomposition or postcomposition maps. |
-| Functor simplicial sets (HTT Notation 1.2.7.2 and Proposition 1.2.7.3(1)) | — | **Constructed** `functorSimplicialSetSimplexEquiv`. **Proved** `functorSimplicialSetSimplexEquiv_naturality` and `functorSimplicialSet_quasicategory`. | Book `SSet` | In a common simplicial universe, the $n$-simplices of the Cartesian internal hom correspond to maps $K\times\Delta[n]\to C$ and respect every simplex operator. The source $K$ is arbitrary and a quasicategory target $C$ gives a quasicategory of functors. |
-| Inverse criterion for categorical equivalences (CIS-1) | — | **Proved**: `SSet.categoricalEquivalences_iff_exists_inverse` | Quasicategories | A map between quasicategories passes the categorical-equivalence test exactly when it admits a simplicial inverse up to isomorphism in the homotopy categories of both function spaces. |
-| Coherent homotopy inverses of quasicategories (CIS-1, RV 1.1.23 and 1.2.10) | — | **Proved** `coherentIsoEvaluation`, `functionSpaceIsoClass_eq_iff_exists_coherentHomotopy`, `HasCoherentHomotopyInverse`, `categoricalEquivalences_iff_hasCoherentHomotopyInverse`, `QCat.hasCoherentHomotopyInverse_iff_representable` | Quasicategories | A categorical equivalence admits a single inverse with coherent isomorphisms from the identity to gf and from fg to the identity, and conversely. The same condition is detected and preserved by all simplicial representables. |
-| Equivalence on ordinary homotopy categories (CIS-1, RV 1.1.24, HTT §1.2.5) | — | **Proved** `homotopyCategoryFunctionSpaceComparison`, `homotopyCategoryEquivalenceOfCoherentInverse`, `isEquivalence_hoFunctor_map_of_categoricalEquivalences`, `kanComplex_iff_of_categoricalEquivalences` | Quasicategories | The two coherent homotopies give natural isomorphisms on homotopy categories. Thus the induced functor is an equivalence with inverse induced by the chosen inverse map. The source is Kan exactly when the target is Kan. |
-| Kan target tests and the replacement unit (CIS-1, CIS-4, HTT §1.2.5) | — | **Proved** `categoricalEquivalences_iff_hasSimplicialHomotopyInverse_of_kan`, `isIso_toKanHomotopyCategory_map_iff_kanTests`, `categoricalEquivalences_iff_kanComplex_and_isIso`, `categoricalEquivalences_kanReplacementUnit_iff` | Simplicial sets and the Kan homotopy category | Restriction into every Kan complex detects inversion in the Kan homotopy category on arbitrary maps. A map from a quasicategory to a Kan complex is a categorical equivalence exactly when the source is Kan and the map is inverted. The anodyne replacement unit of a quasicategory is therefore a categorical equivalence exactly for Kan sources. |
-| Gluing at simplex attachments (CIS-4, CIS-2, HTT Proposition 2.2.2.7) | — | **Proved** `isIso_toKanHomotopyCategory_map_iff_pre`, `isIso_toKanHomotopyCategory_map_of_isPushout`, `isIso_toKanHomotopyCategory_map_pushout_map` | Two simplicial pushout squares with the first leg of each span monic | Restriction into every Kan complex detects inversion by Kan replacement via simplicial homotopy inverses. A commuting comparison of pushouts is inverted if all three span maps are inverted. The other attaching maps are arbitrary. |
-| Sequential gluing in the Kan homotopy category (CIS-4, CIS-2, HTT Proposition 2.2.2.7) | — | **Proved** `isIso_toKanHomotopyCategory_map_colimMap_of_sequence`, `isIso_toKanHomotopyCategory_map_of_isColimit_sequence` | A natural transformation of sequences of simplicial sets indexed by ℕ | Kan replacement inverts the map of colimits whenever it inverts every component. This holds for any two colimit cocones, with no monicity or fibrancy hypotheses. It gives the step from all skeleta to the whole simplicial set. General filtered diagrams and the geometric comparison remain separate. |
-| Coproducts in the Kan homotopy comparison (CIS-4, CIS-2, HTT Proposition 2.2.2.7) | — | **Proved** `isIso_toKanHomotopyCategory_map_sigmaMap`, `isIso_toKanHomotopyCategory_map_of_isColimit_discrete` | A small family of simplicial maps in one universe | Kan replacement inverts the coproduct map whenever it inverts every member, including for empty and infinite families. This holds for any commuting comparison of discrete colimit cocones. It treats all cells and all boundaries of a given degree at once. The skeletal induction and geometric comparison remain separate. |
-| Simplex tests for the Kan homotopy comparison (CIS-4, CIS-2, HTT Proposition 2.2.2.7) | — | **Proved** `isIso_toKanHomotopyCategory_map_iff_simplex_tests` | A natural transformation of colimit-preserving endofunctors of simplicial sets, each sending every boundary inclusion to a monomorphism | Kan replacement inverts the components on all simplicial sets exactly when it inverts them on each standard simplex. Both boundary hypotheses give the monic arms in the simultaneous skeletal attachment. |
-| Monomorphism preservation on simplicial sets (CIS-1, CIS-2, CIS-4, HTT Proposition 2.2.2.9) | — | **Proved** `preservesMonomorphisms_iff_mono_map_boundary_one`, `preservesMonomorphisms_of_projection` | An adjunction F ⊣ U of simplicial-set endofunctors | F preserves monomorphisms exactly when it sends ∂Δ[1] → Δ[1] to a monomorphism. A natural transformation F → Id suffices. |
-| Last vertices before the Q quotient (CIS-2, CIS-4, HTT §2.2.2) | — | **Proved** `subdivisionLastVertex`, `SubdivisionCollapse.map`, `SubdivisionCollapse.lastVertex_eq` | Mathlib’s subdivision of the standard simplices. One coordinate i belongs to every subset in both chains, with equal membership strictly above i at every vertex | Taking largest elements gives a cosimplicial map to the standard simplices, constant on each elementary collapse. Direct images respect the collapse at f(i) for all simplex operators. |
-| Quotient of subdivision by elementary collapses (CIS-2, CIS-4, HTT §2.2.2) | — | **Proved** `SubdivisionCollapse.trans`, `SubdivisionCollapseQuotient.mk_eq_iff`, `subdivisionCollapseQuotientMap_desc`, `subdivisionCollapseQuotientMap_projection` | Cosimplicial quotient model. Equality of classes requires one coordinate i throughout both chains with equal membership strictly above i | The larger of two witnesses gives transitivity. Every compatible cosimplicial map descends uniquely, including the last-vertex map to the standard simplices. |
-| Deformation and realization of the subdivision quotient (CIS-2, CIS-4, HTT §2.2.2) | — | **Proved** `SubdivisionCollapseQuotient.deformationHomotopy`, `SubdivisionCollapseQuotient.isIso_map_projection`, `isIso_map_simplicialWeightRealizationProjection`, `isIso_map_subdivisionQuotientRealizationProjection` | For each n, a simplicial homotopy from the identity of the quotient Mₙ to projection followed by the initial-segment section. For every simplicial set X, the Kan localization inverts the natural map from realization with M to X | The sections need no cosimplicial naturality. The realization argument applies to any projection of weights to the standard simplices inverted componentwise by the Kan localization. The comparison with geometric weak equivalences remains separate. |
-| Mixed paths modulo precomposition (CIS-2, CIS-4, HTT §2.2.2) | — | **Proved** `MixedPathQuotient.precomp_map`, `MixedPathQuotient.existsUnique_degree`, `MixedPathQuotient.existsUnique_desc`, `MixedPathQuotient.toQuotient_naturality` | Enriched Homs from the initial block to the tip of the simplicial thickening of [n+1]. The target is an arbitrary set in each degree or a simplicial set in the common universe | Deleting the tip and taking the class in the subdivision quotient Mₙ is universal for families unchanged by precomposition inside the initial block. The maps commute with arbitrary ordinal operators extended by a final point. The strict category pushout below uses this presentation in each degree. |
-| Strict category pushout collapsing an initial block (CIS-2, CIS-4, HTT §2.2.2) | — | **Proved** `MixedCategoryPushout.Collapses.isPushout`, `MixedCategoryPushout.exists_isPushout` | Small categories in a common universe. A full block and one extra object partition the objects, with no arrows back into the block and only the identity at the extra object. The maps from mixed arrows to M are invariant under precomposition within the block, jointly surjective and universal for such families of maps to sets | Collapsing the block to a one-object, identity-only category gives the strict pushout WalkingParallelFamily M. Each mixed arrow becomes its specified line after endpoint transport. |
-| Forward Hom in any pushout collapsing a full block (CIS-2, CIS-4, HTT §2.2.2) | — | **Proved** `MixedPushoutHom.ofIsPushout`, `MixedPushoutHom.Identification.naturality` | Strict pushout in Cat of a full block along a map to a point. Small categories in one universe. The only extra object has only its identity and no arrows back. Mixed arrows present M modulo block precomposition. Maps preserve the block, tip, endpoints and classes, and intertwine the cone legs | The entire Hom from the image of the point to the image of the tip is equivalent to M. Every mixed arrow goes to its prescribed class after endpoint transport. Naturality allows noninjective maps. |
-| Realized right mapping weight over the standard-simplex span (CIS-2, CIS-4, HTT §2.2.2) | — | **Proved** `RightMappingWeightPushout.isPushout`, `RightMappingWeightPushout.source`, `RightMappingWeightPushout.target`, `RightMappingWeightPushout.coneLeg_naturality`, `RightMappingWeightPushout.pointLeg_naturality` | A functor R from simplicial sets to any category and a natural isomorphism from stdSimplex ⋙ R to a cosimplicial T. Only the pushout assertion needs R to preserve the defining pushout of Jⁿ | R(Jⁿ) is a pushout of T[n+1] and T[0] over T[n] along the initial inclusion and the constant map. The point leg gives the source and the final vertex gives the target. Both legs are natural for all ordinal maps. |
-| The coherent Hom weight as a quotient of subdivision (CIS-2, CIS-4, HTT §2.2.2) | — | **Proved** `rightMappingCoherentWeightIso`, `rightMappingCoherentWeightIso_mixed` | A functor R into small simplicial categories. Its objects are naturally identified with vertices and its values on standard simplices with ordinal thickenings. In each degree R preserves the defining pushouts of Jⁿ | The forward Hom from the collapsed source to the tip in R(Jⁿ) is naturally isomorphic to the subdivision quotient for all simplicial and cosimplicial operators. Each mixed generator maps to its subdivision class after deletion of the tip. Inversion of the weighted comparison to coherent Homs remains separate. |
-| Maximum projection on Q-realization (CIS-2, CIS-4, HTT 2.2.2.7 and 2.2.2.9) | — | **Proved** `rightMappingCoherentWeightProjection_subdivision`, `rightMappingRealizationProjection_generator`, `isIso_map_rightMappingRealizationProjection`, `isIso_map_rightMappingRealization_iff`, `preservesMonomorphisms_rightMappingRealization` | A realization into small simplicial categories with the natural vertex and ordinal-thickening identifications above, preserving the defining pushouts after degree evaluation. Arbitrary simplicial sets | The projection to the identity takes vertexwise maxima and then applies the indexing simplex. Kan replacement inverts every component. Q-realization preserves monomorphisms and preserves and reflects maps inverted by Kan replacement. [Book #157](https://github.com/higher-category-formalization/higher-topos-theory/pull/157) proves that the actual Book projection induces a geometric weak equivalence for every simplicial set. The weight is naturally the subdivision quotient and the original map takes maxima on each generator. The full Quillen equivalence remains open. [HTT 2.2.2.7, pp. 76–77](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=94) |
-| Q-realization counit on Kan targets (CIS-2, CIS-4, HTT 2.2.2.10) | — | **Proved** `isIso_map_projectionMate`, `isIso_map_counit_of_projection`, `isIso_map_rightMappingRealizationCounit` | An adjunction of simplicial set endofunctors with a projection from the left adjoint to the identity inverted objectwise by Kan replacement. In particular, the Q-adjunction under the hypotheses above. Kan target | Kan replacement inverts both the mate of the projection and the counit on every Kan target. [Book #157](https://github.com/higher-category-formalization/higher-topos-theory/pull/157) proves that the actual Book Q-counit is a geometric weak equivalence for every Kan target, with actual evaluation on each indexed weight generator. [Book #158](https://github.com/higher-category-formalization/higher-topos-theory/pull/158) identifies the coherent nerve comparison composite through this actual counit. The full Quillen equivalence remains open. [HTT 2.2.2.10, p. 77](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=95) |
-| Transpose of the right mapping comparison (CIS-2, CIS-4, HTT 2.2.2.13 and 2.2.4.1) | — | **Proved** `rightMappingAdjunction_counit_generator`, `rightMappingRealizationProjection_mate_app`, `rightMappingComparisonTranspose_nerve_app`, `rightMappingComparisonTranspose_counit`, `isIso_map_rightMappingComparisonTranspose_iff` | A realization with the natural vertex identification, and a right adjoint for the nerve case. The maximum and inversion criterion also use the ordinal and degreewise pushout hypotheses above. Kan target for inversion | On a simplicial nerve the transpose after postcomposition by the enriched counit acts on a marked simplex by the forward Hom map of its adjoint. Realizing the transpose and applying the Q-counit recovers the composite. Kan replacement inverts the composite exactly when it inverts the transpose. [Book #158](https://github.com/higher-category-formalization/higher-topos-theory/pull/158) checks this transpose is invertible on the actual strict right mapping spaces of the Book nerve, with the vertex identities at both original objects. The Book proves the right mapping comparison for every quasicategory by the HHR route. [Book #273](https://github.com/higher-category-formalization/higher-topos-theory/pull/273) |
-| Marked objects and Homs of the realized cone (CIS-2, CIS-4, HTT 2.2.2.13) | — | **Proved** `rightMappingCoherentMarkedShape`, `EnrichedMarkedShape.endo_eq` | A realization with natural vertex and ordinal identifications preserving the defining pushout in each simplicial degree | The two marked vertices are distinct and every object equals one of them. The reverse Hom is empty and each endomorphism simplex is the identity in its degree. Together with the forward Hom weight Q this gives all four cases. Classification of marked enriched functors remains separate. |
-| Marked enriched functors from realized cones (CIS-2, CIS-4, HTT 2.2.2.13) | — | **Proved** `EnrichedMarkedShape.functorEquiv`, `rightMappingCoherentFunctorEquiv`, `rightMappingCoherentFunctorEquiv_apply` | Two distinct source marks exhausting all objects, only identity endomorphisms and empty reverse Hom. The realized cone uses the preceding vertex, ordinal and pushout hypotheses. Arbitrary target objects, possibly equal | Each simplicial map from the forward Hom to the Hom between the prescribed images extends uniquely to a marked enriched functor. For R(Jⁿ) the classifying map is the transported action on Qⁿ. Restriction of the adjunction to marked maps and identification of the counit endpoints remain separate. |
-| Realization adjunction on marked maps (CIS-2, CIS-4, HTT 2.2.2.13) | — | **Proved** `simplicialAdjunctionVertexEquiv`, `simplicialAdjunctionVertexEquiv_naturality`, `simplicialAdjunction_mark_iff`, `markedRealizationAdjunctionEquiv` | R ⊣ N with the natural object and vertex identification for R and an isomorphism from R(Δ[0]) to the ordinal thickening of a point. Arbitrary marks and target simplicial category | Evaluation by the counit identifies vertices of N(C) naturally with objects of C. The adjunction preserves and reflects the two prescribed endpoint conditions, including repeated marks. The simplicial isomorphism of right mapping spaces with Q-singular Homs remains separate. |
-| Right mapping spaces of simplicial nerves (CIS-2, CIS-4, HTT 2.2.2.13) | — | **Proved** `nerveRightMappingSimplexEquiv_apply`, `nerveRightMappingIso`, `nerveRightMappingIso_hom`, `nerveRightMappingIso_naturality`, `nerveRightMappingIsoOfObjects`, `isIso_map_rightMappingComparison_counit` | R ⊣ N with the natural vertex and ordinal identifications for R and preservation of the cone pushouts degreewise. Any small simplicial category C, including repeated endpoints | The transpose of the comparison followed by the enriched counit identifies right mapping spaces of N(C) naturally with Q-singular complexes of the corresponding Homs. For a Kan Hom, Kan replacement inverts the composite. [Book #158](https://github.com/higher-category-formalization/higher-topos-theory/pull/158) adapts the shared proof to the actual strict Book space at any common object and Hom universe and proves the geometric weak equivalence of the composite. The ledger reuses the numbered result. [Book #159](https://github.com/higher-category-formalization/higher-topos-theory/pull/159) proves geometric right cancellation by a weak homotopy equivalence without requiring surjectivity on points. For the actual Book nerve and each pair with Kan Hom, it identifies the two assertions that the strict comparison and the counit Hom are geometric weak equivalences. Establishing the first comparison remains open. [HTT 2.2.2.13, p. 78](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=96) |
-| Joyal and representable homotopy-category tests (CIS-1, HTT §2.2.5, RV 1.4.7) | — | **Proved** `categoricalEquivalences_iff_isEquivalence_hoFunctor_pre`, `categoricalEquivalences_iff_isEquivalence_hoFunctor_ihom`, `QCat.categoricalEquivalences_iff_hoRepresentable` | Simplicial sets, quasicategories and native QCat representables | The project predicate on arbitrary maps agrees with equivalence of ordinary hFun categories by restriction into every quasicategory. Between quasicategories one can instead use postcomposition with all simplicial sources or all native representables. The coherent-realization comparison remains separate. |
-| Maps into quasicategories after categorical localization (CIS-1, CIS-4, HTT §2.2.5) | — | **Proved** `isIso_map_iff_categoricalEquivalences`, `categoricalLocalization_map_eq_iff`, `categoricalLocalization_map_surjective`, `categoricalLocalizationHomEquiv` | Ordinary localization at the categorical-equivalence predicate | For arbitrary X and a quasicategory Q, maps from L(X) to L(Q) correspond naturally to isomorphism classes in hFun(X,Q). Every map has a simplicial representative, with equality detected by its class. For arbitrary simplicial maps, L detects categorical equivalences. |
-| Ordinary Kan reflection after categorical localization (CIS-1, CIS-4, HTT Remark 1.2.5.6) | — | **Proved** `kanReflectionAdjunction`, `isIso_kanReflectionAdjunction_unit_app_iff`, `kanReflection_isLocalization_map` | Ordinary homotopy categories with the restriction-test predicate | The Kan homotopy category embeds fully faithfully into the ordinary categorical localization. The reflector computes Kan replacement. Its unit at any simplicial set is the localized replacement map, invertible at a quasicategory exactly when it is Kan. Geometric and higher comparisons remain open. |
-| Postcomposition criterion for equivalences (CIS-1) | — | **Proved**: `SSet.categoricalEquivalences_iff_postcomposition` | Quasicategories | A map of quasicategories is a categorical equivalence exactly when postcomposition gives a bijection on homotopy-category isomorphism classes from every simplicial test shape. |
-| Function-space restriction criterion (CIS-1) | — | **Proved**: `SSet.categoricalEquivalences_iff_pre` | `SSet` / quasicategory | A map of simplicial sets is a categorical equivalence exactly when restriction into each quasicategory is a categorical equivalence of function quasicategories. |
-| Functorial quasicategory replacement (CIS-1) | — | **Constructed**: `quasicategoryReplacement`; **Proved**: `categoricalEquivalences_quasicategoryReplacement_map_iff` | `SSet` | The inner horn factorization of a terminal map gives a natural inner anodyne map into a quasicategory. Applying this construction to a simplicial map preserves and reflects categorical equivalence. |
-| Products of categorical equivalences (HTT Cor. 2.2.5.4, CIS-1) | — | **Proved**: `categoricalEquivalences.whiskerLeft`, `whiskerRight`, `tensorHom` | `SSet` | Product with any fixed simplicial set on either side preserves categorical equivalences. The product of two categorical equivalences is a categorical equivalence. |
-| Coherent-source pushout-product (CIS-1, RV-1) | — | **Proved**: `categoricalAnodyneExtensions_coherentSource_pushoutProduct` | `SSet` | The pushout-product of any simplicial monomorphism and the coherent source inclusion is a monomorphism and passes the categorical-equivalence test. |
-| Postcomposition lifts adjunctions | `is-transposing-adj-postcomp` (`02-adjunctions.rzk.md`) | **Milestone 2** | Quasicategory / CSS | Rzk: `FunExt`, Segalness; Lean: mapping space adjunction on $B^A$ |
-| Pointwise limits in functor categories | `pointwise-limit`, `is-final-evaluate-pointwise-limit-cone` (`03-pointwise-limits.rzk.md`) | **Milestone 3** | Quasicategory / CSS | With FunExt, ExtExt, a Segal target and a transposing right adjoint to the fixed-shape diagonal, evaluation yields the counit cone. |
-| Quillen's Theorem A (cofinality) | `is-weakly-contractible`, `is-initial-functor-point-is-initial`, `is-final-functor-point-is-final` (`05`), `cofinality-of-realised-inner-horn-to-unit` (`81a`), `is-initial-functor-realised-interval-start`, `is-final-functor-realised-interval-end` (`81b`) | **Proved** [HTT 4.1.3.1 and its dual](https://github.com/higher-category-formalization/lean-formalizations/pull/509) and preservation and reflection of universal cocones and cones along the appropriate cofinal maps (cf. HTT 4.1.1.8). | Simplicial sets / quasicategories | Lean uses a common universe and tests section restriction against right or left fibrations. The comma criteria require only the codomain to be a quasicategory. Weak contractibility uses Kan replacement. Restriction tests a given cocone or cone in a quasicategory without global existence assumptions. Rzk **Conditional**. In 05 the comma tests imply section invariance with FunExt. The converse also uses ExtExt and Segal codomain. The horn and endpoint cases in 81a/b compute section restriction directly. The endpoint join in 99oa uses the converse with its interval data ([#1399](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1399#issuecomment-7701083048)). |
-| Geometric weak contractibility and Quillen's Theorem A (HTT 4.1.3.1) | — | [Book #193](https://github.com/higher-category-formalization/higher-topos-theory/pull/193) reuses the shared criterion through `isCofinal_iff_isWeaklyContractible_pullback` and its left-cofinal dual. `simplicialGeometricWeakEquivalences_of_isCofinal` proves 4.1.1.3(3). | Arbitrary simplicial maps in one universe. The cofinality criteria assume that the target is a quasicategory. | **Source-faithful** for 4.1.3.1. The test quantifies over every vertex using the actual undercategory pullback for right cofinality and the overcategory pullback for left cofinality. Weak contractibility uses geometric realization, with the shared Kan replacement criterion proved equivalent. The geometric weak homotopy equivalence of cofinal maps in 4.1.1.3(3) requires no quasicategory hypothesis. The simplicial form of 4.1.3.3 still needs comparison with the nerve of the strict fiber-product category. [Independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/200#issuecomment-7732190535) · [IAS HTT pp. 236–238](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=254) |
-| Composition and products of cofinal maps, and right anodyne cancellation (HTT 4.1.1.3, 4.1.1.13, 4.1.2.2) | — | **Proved** in the Book. `isCofinal_comp_iff` reuses shared cofinal composition and one-sided cancellation, completing 4.1.1.3 with the isomorphism, geometric weak-equivalence and monomorphism cases. `IsCofinal.whiskerLeft` proves the product corollary. `isRightAnodyne_of_comp` proves the cancellation corollary. | Simplicial sets in one universe. Composition assumes the first map is cofinal. Right anodyne cancellation assumes the second map is a monomorphism. | **Source-faithful**. The product proof takes products of the right anodyne and trivial Kan fibration factors. The cancellation proof applies the relations between cofinality and right anodyne inclusions in 4.1.1.3. The Book tests the two directions of cofinal composition, including failure of the composite after the interval collapse and the initial-vertex inclusion. The product tests include the nonmonic collapse, and the right anodyne test uses the non-invertible interval diagonal. [Book #196](https://github.com/higher-category-formalization/higher-topos-theory/pull/196) · [IAS HTT pp. 223, 228–229](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=241) |
-| Pointwise Kan extensions, weighted counit & composition coherence | `pointwise-right-kan`, `pointwise-left-kan`, `is-iso-right-kan-composite-comparison`, `right-kan-triple-comparison-coherence`, `equiv-pointwise-left-kan-reflected-comma-pullback`, `equiv-weighted-restriction-counit-of-reflected-values` (`04`, `06`, `08`, `12`, `14`, `99q`–`99s`) | Planned (HTT §4.3) | Quasicategory / CSS | Rzk **Conditional** on ordinary families of universal cones or cocones. For the restriction counit, 99p–s give stability over discrete bases, representable reflection with chosen lifts, preservation of a given pointwise pullback after specified reflections and a unit-compatible weighted comparison. Identify the localization at the required size and compare the actual counit legs before using Sattler–Wärn Lemma 5.3 ([#1400](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1400#issuecomment-7700221623)). |
-| Beck–Chevalley & fiberwise base change | `is-iso-right-beck-chevalley`, `is-iso-left-beck-chevalley`, `right-kan-base-change-cartesian-family`, `left-beck-chevalley-horizontal`, `left-beck-chevalley-vertical` (`09`–`11`, `16`) | Planned | Quasicategory / CSS | Rzk **Conditional**. With chosen comma data 09 constructs the mates and 11 and 16 prove pasting. Invertibility needs internal comma cofinality, obtained in 10 for the indicated family pullbacks with lifts. General smooth or proper base change remains **Unverified** ([#1393](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1393#issuecomment-7699256929)). |
-| Fubini for Grothendieck constructions & total-type (co)limits | `grothendieck-fubini-limit-comparison`, `grothendieck-fubini-colimit-comparison`, `cocartesian-total-colimit` (`17`, `21`–`22`, `29`–`30`) | Planned | Quasicategory / CSS | Rzk **Conditional**. The ordinary choices in 17 and 19 must vary over the base. Module 18 uses both directions of Quillen A. Tower coherence in 21 takes comma choices for the composite. Reindexing in 22 compares operations on both total types. In 29 the transitions must preserve the selected cones or cocones. The constant family in 99xc reduces to one fixed shape ([#1394](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1394#issuecomment-7699419659)). |
+Each entry identifies the model and hypotheses for the Lean 4 target, including those in `lean-formalizations`. It includes the synthetic Rzk counterpart where one is recorded.
+
+<details>
+<summary>Enriched categories, fundamental groupoids and homotopy groups</summary>
+
+**Strong equivalences (HTT Definition 1.1.3.1)**
+
+- **Lean 4** — `IsStrongEquivalence`, `isStrongEquivalence_iff`
+- **Model** — CG-enriched categories
+- **Hypotheses** — The given hom maps are homeomorphisms. Each target object is isomorphic to an image in the ordinary category of points. Object universes may differ. [#206](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/206)
+
+**Homotopy category of a topological category (HTT Definition 1.1.3.2)**
+
+- **Lean 4** — `classOf_eq_iff`, `classOf_composePoints`, `toHomotopyCategory_map`
+- **Model** — CG-enriched categories
+- **Hypotheses** — Objects are unchanged. Morphisms are path components of hom spaces. Paired paths into the CG product make composition well-defined. [#239](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/239)
+
+**Weak homotopy equivalences (HTT Definition 1.1.3.4)**
+
+- **Lean 4** — `IsWeakHomotopyEquivalence`, `zerothHomotopyMap`, `homotopyGroupMap`
+- **Model** — Topological spaces
+- **Hypotheses** — The map induces a bijection on path components and group isomorphisms at each source point in all positive degrees. No CW hypotheses. [#274](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/274)
+
+**Fundamental groupoid (HTT Remark 1.2.3.4)**
+
+- **Lean 4** — `homotopyCategoryIsoFundamentalGroupoid`
+- **Model** — Simplicial sets
+- **Hypotheses** — For a Kan complex the canonical comparison from its homotopy category to its simplicial fundamental groupoid is an isomorphism of categories that preserves vertices and generating edges in both directions.
+
+**Fixed-vertex spine composition (Cisinski (3.7.7.6), CIS-1)**
+
+- **Lean 4** — [Shared #1286](https://github.com/higher-category-formalization/lean-formalizations/pull/1286) `spineComponentsEquiv`, `compositionOfSection_components`
+- **Model** — Quasicategories in `SSet`
+- **Hypotheses** — For every prescribed vertex tuple in dimension at least two and every section of the actual spine restriction, the long edge on connected components is chronological composition of the consecutive arrows in the homotopy category.
+
+**Commutativity of higher homotopy groups (Cisinski 3.8.2, CIS-1)**
+
+- **Lean 4** — [Shared #1302](https://github.com/higher-category-formalization/lean-formalizations/pull/1302) `homotopyGroup_mul_comm_of_two_le`
+- **Model** — Pointed Kan complexes
+- **Hypotheses** — For each degree at least two, the original simplicial homotopy group multiplication is commutative. A section with both strict units induces a looped operation that interchanges with the chronological group law on components.
+
+**Invariance of homotopy groups under equivalences of Kan complexes (Cisinski 3.8.5, CIS-1)**
+
+- **Lean 4** — [Shared #1305](https://github.com/higher-category-formalization/lean-formalizations/pull/1305) `homotopyGroupIso`, `homotopyGroupIso_apply`
+- **Model** — Kan complexes with a specified vertex and its image
+- **Hypotheses** — A categorical equivalence induces a multiplicative isomorphism in every positive degree. Its underlying function is the actual map on components of the iterated fixed-endpoint cylinder map.
+
+**Homotopy groups of arbitrary simplicial sets via Ex∞ (Cisinski 3.8.6, CIS-1)**
+
+- **Lean 4** — [Shared #1307](https://github.com/higher-category-formalization/lean-formalizations/pull/1307) `exInfinityVertexEquiv`, `exInfinityHomotopyGroup`, `homotopyGroupExInfinityIso`
+- **Model** — Pointed simplicial sets and Kan–Quillen
+- **Hypotheses** — The canonical trivial cofibration induces the actual bijection on vertices. The original group at the image vertex defines the extended group, and the same unit induces the comparison isomorphism on Kan inputs in every positive degree.
+
+**Invariance of Ex∞ homotopy groups (Cisinski 3.8.7, CIS-1)**
+
+- **Lean 4** — [Shared #1309](https://github.com/higher-category-formalization/lean-formalizations/pull/1309) `exInfinityHomotopyGroupIso`, `exInfinityHomotopyGroupMap_apply`
+- **Model** — Pointed simplicial sets and Kan–Quillen
+- **Hypotheses** — For every positive degree a weak homotopy equivalence induces a group isomorphism at a vertex and its image. The homomorphism is the actual iterated Ex∞ component map with the image vertex identified by unit naturality.
+
+</details>
+
+<details>
+<summary>Pointed simplicial sets, smash products and simplicial nerves</summary>
+
+**Freely adjoining a point (opening of Cisinski 3.8.8, CIS-1)**
+
+- **Lean 4** — [Shared #1311](https://github.com/higher-category-formalization/lean-formalizations/pull/1311) `freePointedSSetAdjunction`, `freePointedSSetAdjunction_homEquiv_symm_right`
+- **Model** — Arbitrary simplicial sets and pointed targets
+- **Hypotheses** — The new right inclusion marks the literal coproduct with the standard point. The unit is the old summand inclusion, and the adjoint extension computes both summand maps.
+
+**Pointed simplicial smash quotient (Cisinski 3.8.8.2, CIS-1)**
+
+- **Lean 4** — [Shared #1313](https://github.com/higher-category-formalization/lean-formalizations/pull/1313) `pointedWedgeIsoCoproduct`, `pointedSmash_isPushout`, `pointedSmashHomEquiv`
+- **Model** — Arbitrary pointed simplicial sets
+- **Hypotheses** — The wedge is the actual union of the two marked product axes. The pointed smash pushout collapses both axes and represents product maps with both axes sent to the target marking.
+
+**Pointed smash bifunctor and symmetry (Cisinski 3.8.8.3, CIS-1)**
+
+- **Lean 4** — [Shared #1316](https://github.com/higher-category-formalization/lean-formalizations/pull/1316) `pointedSmashBifunctor`, `pointedSmashMap_quot`, `pointedSmashSymmetryNatIso`
+- **Model** — Arbitrary pointed simplicial sets and pointed maps
+- **Hypotheses** — The cartesian product map and both cartesian swaps descend to the literal pointed smash quotients. The opposite swap gives the inverse and the symmetry is natural in both factors.
+
+**Left unit of the pointed simplicial smash (Cisinski 3.8.8.3, CIS-1)**
+
+- **Lean 4** — [Shared #1318](https://github.com/higher-category-formalization/lean-formalizations/pull/1318) `pointedSimplicialZeroSphere`, `pointedSmashLeftUnitNatIso`
+- **Model** — Arbitrary pointed simplicial sets
+- **Hypotheses** — The zero-sphere is the freely pointed standard point. The left unitor projects from the old summand and sends the marked summand to the original point. Its inverse selects the old summand.
+
+**Book coherent ordinal thickening and nerves (HTT 1.1.5.1 and 1.1.5.3–5)**
+
+- **Lean 4** — **Reused**: `SimplicialThickening`, `SimplicialThickening.functor`. **Proved**: `thickeningFunctor_endpointVertex`, `cosimplicialThickening`, `simplicialNerveHomSimplexEquiv_naturality`, `simplicialNerveFunctorIso`, `singularEnrichmentHomIso`, `topologicalNerve`
+- **Model** — Book simplicial categories, topological categories and `SSet`
+- **Hypotheses** — Ordinal thickenings form a cosimplicial simplicial category and their maps preserve the endpoint vertex. Maps from standard simplices into the nerve correspond naturally to enriched functors. The topological nerve uses the actual singular enrichment, whose products and hom comparisons come from the compact Hausdorff test simplices.
+
+**Finite-chain coherent Homs of ordinary poset nerves ([HTT Example 1.1.5.9, p. 23](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=41))**
+
+- **Lean 4** — [Book #176](https://github.com/higher-category-formalization/higher-topos-theory/pull/176) `EndpointChain`, `compOrderHom`, `map_comp`; [Book #180](https://github.com/higher-category-formalization/higher-topos-theory/pull/180) `realizationIso`, `endpoint_vertex`, `homIso`, `homIso_hom_unit`, `homIso_hom_join`, `isInitial_of_not_le`
+- **Model** — Arbitrary small partial orders in Book `coherentRealization.obj (nerve A)`. Each chain support is finite.
+- **Hypotheses** — **Local PASS and Source-faithful for the finite-chain target ([#1076](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1076)).** Actual simplicial Homs in `coherentRealization.obj (nerve A)` at the objects identified by `coherentRealizationObjectsIso` are isomorphic to `nerve (EndpointChain a b)`, sending identities to singleton chains and composition to levelwise union, with initial Homs for incomparable endpoints. **Conditional for printed HTT Example 1.1.5.9.** The [printed statement](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/781) omits the finiteness qualifier and fails for infinite chains; ledger row `1.1.5.9` remains `planned`. [Independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/180#pullrequestreview-6336873793)
+
+**Simplicial nerve of a locally Kan simplicial category (HTT Proposition 1.1.5.10)**
+
+- **Lean 4** — **Reused**: `CategoryTheory.SimplicialNerve.quasicategory`
+- **Model** — Shared simplicial categories and `SSet`
+- **Hypotheses** — Every actual inner horn in the simplicial nerve has a filler when all mapping simplicial sets are Kan. The proof uses the licensed TauCeti rigidified horn comparison and supports independent object and hom universes.
+
+**Inner fibration of simplicial nerves (HTT Remark 1.1.5.11)**
+
+- **Lean 4** — **Proved**: `CategoryTheory.SimplicialNerve.innerFibration_map`. **Reused in the Book**: `simplicialNerveMap_innerFibration`
+- **Model** — Shared and Book simplicial categories and `SSet`
+- **Hypotheses** — If a simplicial functor induces a Kan fibration on each mapping simplicial set, the actual nerve map lifts every inner horn over the prescribed bottom simplex. The Book uses the shared relative construction through its definitionally identical postcomposition map.
+
+**Book topological nerve is a quasicategory (HTT Corollary 1.1.5.12)**
+
+- **Lean 4** — **Proved**: `topologicalNerve_quasicategory`
+- **Model** — Book topological categories and `SSet`
+- **Hypotheses** — For any topological category, the actual singular mapping simplicial sets are Kan by their natural comparison with ordinary singular sets. The shared locally Kan nerve theorem then gives inner-horn fillers in the actual topological nerve.
+
+**Simplicial categories and their degreewise description (HTT Definition 1.1.4.1 and Remark 1.1.4.2)**
+
+- **Lean 4** — **Reused**: `SmallSimplicialCategory`. **Proved**: `degreewiseCategoriesFullyFaithful`, `degreewiseCategoryOfFixedObjectsIso`, `exists_degreewiseCategoriesIso_iff_constantObjects`
+- **Model** — Book `SSet`-enriched categories and simplicial diagrams of `Cat`
+- **Hypotheses** — A diagram arises from a simplicial enrichment exactly when its underlying object simplicial set is isomorphic to a constant diagram. The reconstruction recovers the whole diagram, and natural transformations correspond to enriched functors.
+
+</details>
+
+<details>
+<summary>Geometric equivalences, singular complexes and cubical grids</summary>
+
+**Equivalence tests under actual change of enrichment ([HTT pp. 19–20](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=37), [HTT p. 25](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=43), [Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #155](https://github.com/higher-category-formalization/higher-topos-theory/pull/155) identifies the actual H-enrichments through strictly inverse comparisons natural in the original enriched functors, and proves both functor predicates invariant under realization and singularization.
+- **Model** — Arbitrary CGWH and simplicial enriched functors with common hom universe and independent object universes. The numbered coherent criteria use arbitrary simplicial sets.
+- **Hypotheses** — The ledger records 1.1.4.4, 1.1.5.14 and the numbered equivalence criterion in 1.1.5.17. [Book #160](https://github.com/higher-category-formalization/higher-topos-theory/pull/160) identifies the adjunction of the existing topological nerve and the actual composed counit on each original Hom pair in an arbitrary common object and Hom universe. The topological counit map is a weak homotopy equivalence exactly when the strict right mapping comparison for that pair is. The general strict comparison, the equivalence properties of the coherent nerve unit and counit, Theorem 1.1.5.13 and the Rzk comparison remain open.
+
+**Equivalence of the geometric presentations of H ([HTT p. 19](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=37), [Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #153](https://github.com/higher-category-formalization/higher-topos-theory/pull/153) descends the actual realization and singular functors with monoidal comparison squares. The localized adjunction is an equivalence.
+- **Model** — The existing CGWH and simplicial geometric localizations in any common universe
+- **Hypotheses** — The actual localized unit and counit are invertible. The square and reflection along each descended functor compare invertible localized maps in both directions. Application to enriched functors and the coherent nerve and Rzk comparisons remain open.
+
+**Actual CGWH realization–singular adjunction and finite products ([HTT p. 19](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=37), [Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #152](https://github.com/higher-category-formalization/higher-topos-theory/pull/152) constructs the actual adjunction, the strong monoidal realization, and proves the actual unit and counit are weak equivalences.
+- **Model** — Arbitrary simplicial set and CGWH space in one universe
+- **Hypotheses** — The forgetful comparison identifies the realization, singular complex and unit and counit with the existing ordinary ones. Compact Hausdorff probes of an arbitrary CGWH source give the actual binary product lift. The terminal comparison uses the realized point. Descent to the localized presentations of H and the coherent nerve conditions remain open.
+
+**Compactly generated weakly Hausdorff simplicial realization ([HTT p. 19](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=37), [Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #151](https://github.com/higher-category-formalization/higher-topos-theory/pull/151) proves closed realized subcomplex ranges, compact generation, and weak Hausdorffness for the actual ordinary realization.
+- **Model** — Arbitrary simplicial set and subcomplex in one universe. The intermediate equalizer criterion uses a locally compact probe.
+- **Hypotheses** — Positive faces descend through the actual adjunction. The closed diagonal calculates closed equality loci on probes and the final topology gives weak Hausdorffness. The actual CGWH realization adjunction, its monoidal comparison and the localized equivalence of the presentations of H remain open.
+
+**Ordinary realization unit and singular detection of weak equivalences ([HTT p. 19](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=37), [Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #150](https://github.com/higher-category-formalization/higher-topos-theory/pull/150) proves the actual ordinary unit is a geometric weak equivalence and `singular_map_weakEquivalence_iff` and `cgSingular_weakEquivalence_iff`.
+- **Model** — Arbitrary simplicial set, ordinary continuous map or CGWH morphism in the respective existing models
+- **Hypotheses** — The naturality square for the ordinary counit detects weak equivalences in both directions at the actual source basepoints. The canonical singular comparison supplies the same test on CGWH maps. The whole localized H comparison remains open.
+
+**Relative simplicial representatives and ordinary singular evaluation ([HTT p. 19](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=37), [Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #148](https://github.com/higher-category-formalization/higher-topos-theory/pull/148) proves `exists_simplicialRepresentative` and `singularEvaluationCounit_isWeakHomotopyEquivalence`.
+- **Model** — Every finite based cube in an arbitrary simplicial realization, and the actual ordinary counit for every `X : TopCat.{u}`
+- **Hypotheses** — The actual simplicial representative is homotopic to the given cube relative to the whole boundary. The ordinary evaluation counit is bijective on components and on the actual positive homotopy groups at every realized source point. The comparison of the whole CGWH and simplicial localizations remains open.
+
+**Positive labels on actual grid simplices ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #147](https://github.com/higher-category-formalization/higher-topos-theory/pull/147) proves `exists_relativeGridLabels`.
+- **Model** — Any finite based cube in the actual realization of `E(K)` for arbitrary `K : SSet.{u}`, at its zero-labeled lift
+- **Hypotheses** — One uniform grid has actual natural label vectors positive throughout each characteristic simplex and identically zero on the full simplicial boundary. These supply the characteristic simplex approximation.
+
+**Actual realized cubical grid and whole boundary ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #146](https://github.com/higher-category-formalization/higher-topos-theory/pull/146) proves `cubicalHomeomorph`, `cubicalHomeomorph_face` and `range_realization_gridBoundary`.
+- **Model** — Arbitrary finite dimension and `n + 1` intervals per axis, in actual ordinary realization
+- **Hypotheses** — The coordinate homeomorphism uses actual simplicial projections. The union of actual simplicial face ranges realizes to the exact cubical boundary, including the empty boundary in dimension zero. This supplies the boundary input for relative approximation.
+
+**Actual realized interval grid ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #145](https://github.com/higher-category-formalization/higher-topos-theory/pull/145) proves `intervalHomeomorph`, the exact oriented half-interval formulas and vertex coordinates.
+- **Model** — The finite incidence nerve for `n + 1` intervals in arbitrary simplicial universe, with ordinary `TopCat` realization
+- **Hypotheses** — The actual barycentric coordinate is a homeomorphism taking the first and last nodes to the endpoints. The cubical grid uses this realization in each coordinate.
+
+**Actual interpolation to a positive-label face ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #144](https://github.com/higher-category-formalization/higher-topos-theory/pull/144) proves `positiveInterpolation_zero`, `positiveInterpolation_one`, `positiveInterpolation_subset` and `positiveInterpolation_vertex`.
+- **Model** — A finite nonempty set of positive labels in the actual ordinary realization of `E(K)`, with `K : SSet.{u}` arbitrary
+- **Hypotheses** — The continuous interpolation starts at the point itself and ends at the actual recorded simplex with the chosen weights. It respects weights extended by zero and fixes the zero-labeled vertex. The relative approximation uses these equations on each characteristic grid simplex.
+
+**Actual simplex faces on positive label intersections ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #143](https://github.com/higher-category-formalization/higher-topos-theory/pull/143) proves `positiveFaceRecord_realizationPoint` and `positiveFaceRecord_subset`.
+- **Model** — An arbitrary simplicial set and a finite nonempty label set in actual ordinary `TopCat` realization
+- **Hypotheses** — The continuous record into discrete target simplices keeps the actual restricted simplex. Distinct parallel simplices may share all vertices and labels. The record agrees with the actual face restriction on smaller label sets and supplies the face for relative interpolation.
+
+**Positive label support in the realized resolution ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #142](https://github.com/higher-category-formalization/higher-topos-theory/pull/142) proves `labelWeights_realizationPoint`, `iUnion_positiveLabelLocus` and `mem_positiveLabelLocus_realizationPoint`.
+- **Model** — An arbitrary simplicial set in `SSet.{u}` with actual ordinary `TopCat` realization
+- **Hypotheses** — The continuous distribution pushes each barycentric vector along its labels. Its positive loci form an open cover, and the distinguished vertex lift belongs only to the label-zero locus. The finite intersections support the actual simplex records used in relative approximation.
+
+</details>
+
+<details>
+<summary>Labeled resolutions and relative lifting</summary>
+
+**Based lift through the realized labeled counit ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #141](https://github.com/higher-category-formalization/higher-topos-theory/pull/141) proves `exists_basedSection` and `exists_basedCubeLift`.
+- **Model** — An arbitrary simplicial set in `SSet.{u}`, a chosen vertex and actual ordinary `TopCat` realization
+- **Hypotheses** — The section sends the chosen vertex to its zero-labeled lift. Its counit composite is homotopic to the identity fixing that vertex, so an actual based cube lifts up to homotopy relative to the whole boundary. The relative simplicial representative uses this homotopy to return to the original realization.
+
+**Realized latching lifts of the labeled cylinder ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #140](https://github.com/higher-category-formalization/higher-topos-theory/pull/140) proves `mappingCylinder_latching_llp` and `mappingCylinder_latching_deformationRetract`.
+- **Model** — A simplicial monomorphism in `SSet.{u}` and actual ordinary `TopCat` realization
+- **Hypotheses** — The actual latching map satisfies both singular lifting tests and deforms onto its entire realized source while fixing it. This deformation supplies the vertex-based lift.
+
+**Latching monomorphisms of the labeled cylinder ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #139](https://github.com/higher-category-formalization/higher-topos-theory/pull/139) proves `cylinderSimplexEquiv`, `mappingCylinderBottom_isPullback` and `mappingCylinder_latching_mono`.
+- **Model** — Any simplicial map for the bottom square, a monomorphism for the latching criterion
+- **Hypotheses** — Degreewise the actual cylinder is the disjoint sum of the original simplices on the top and prism simplices outside time one. The bottom square is a pullback and the actual relative latching map over a simplicial mono is mono. The realized lifting result uses this monomorphism.
+
+**Mapping cylinder of the labeled resolution ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #138](https://github.com/higher-category-formalization/higher-topos-theory/pull/138) proves `mappingCylinder_isPushout`, `mappingCylinderDeformation` and `mappingCylinderRepresentableContractible`.
+- **Model** — Any `SSet.{u}`, with the standard simplex for the contractibility conclusion
+- **Hypotheses** — The actual counit attaches the upper face of the prism. The realized cylinder deforms onto its top and fixes the top throughout. Over a standard simplex its realization is contractible. The representable contractibility feeds the realized latching proof.
+
+**Labeled resolutions of standard simplices ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #137](https://github.com/higher-category-formalization/higher-topos-theory/pull/137) proves `representableNerveIso`, `representableContraction` and `representableContractible`.
+- **Model** — Every `Δ[n] : SSet.{u}`
+- **Hypotheses** — The labeled resolution is the nerve of pairs of labels and target vertices ordered by strict increase of labels and weak increase of destinations, with equality allowed. Shifting the labels gives a contraction of the actual realization to the zero-labeled lift of vertex zero. This supplies the representable input for the mapping cylinder and relative latching argument.
+
+**Labeled simplicial resolution ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #136](https://github.com/higher-category-formalization/higher-topos-theory/pull/136) proves `LabeledSimplicialResolution.functor`, `counit` and `counit_vertex`.
+- **Model** — Any `SSet.{u}`
+- **Hypotheses** — A resolved simplex is a weakly increasing natural label vector together with a simplex on its ordered distinct labels. The quotient on labels gives a natural map back to the original simplicial set and the zero-labeled lift lies over the given vertex. The functor preserves colimits and monomorphisms. The representable contraction and relative comparison follow in subsequent units.
+
+**Realized lifting tests ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #135](https://github.com/higher-category-formalization/higher-topos-theory/pull/135) proves `realizedLiftingTests_iff` and `realizedLiftingTests_iff_deformationRetract`.
+- **Model** — Simplicial maps and ordinary `TopCat.{u}`, with monomorphism for the deformation retraction criterion
+- **Hypotheses** — The singular terminal and compact-open path endpoint tests give realized extension of maps and homotopies with both ends and the full side prescribed. For a monomorphism these tests hold exactly when the realization admits a strong deformation retraction. This is an input to the relative representation comparison.
+
+**Realization of ordinary Kan anodyne extensions ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #156](https://github.com/higher-category-formalization/higher-topos-theory/pull/156) proves `realizedDeformationRetract_of_anodyneExtensions` and `simplicialGeometricWeakEquivalences_of_anodyneExtensions`.
+- **Model** — Any ordinary Kan anodyne map in `SSet.{u}` and actual ordinary `TopCat.{u}` realization
+- **Hypotheses** — The image is fixed throughout the realized deformation, and the actual map induces bijections on components and positive based homotopy groups at every source point. This supplies the anodyne input for the ordinary Kan localization comparison.
+
+**Extension across realized monomorphisms ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #134](https://github.com/higher-category-formalization/higher-topos-theory/pull/134) proves `realized_mono_hep` and `extend_into_contractible`.
+- **Model** — Any simplicial monomorphism and any `TopCat.{u}` codomain
+- **Hypotheses** — A homotopy on the realized source extends with the given initial map and entire prescribed side. Maps into a contractible space extend across the realized monomorphism. These are prerequisites for the relative representation comparison.
+
+</details>
+
+<details>
+<summary>Evaluation on realized cubes, singular vertices and components</summary>
+
+**Kernel classes represented on realized cubes ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #133](https://github.com/higher-category-formalization/higher-topos-theory/pull/133) proves `singularEvaluationCounit_represented_kernel`.
+- **Model** — Any `TopCat.{u}` space, a realized singular vertex, a homeomorphism from `|T|` to the finite cube, a pointwise realized representative and a subcomplex `B` with the whole cube boundary as the image of `|B.ι|`
+- **Hypotheses** — If evaluation sends such a class to the identity, the nullhomotopy lifts on the actual prism relative to the entire boundary and the original class is trivial. Relative representation supplies such a representative for every based class.
+
+**Evaluation at arbitrary realized basepoints ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #132](https://github.com/higher-category-formalization/higher-topos-theory/pull/132) proves `homotopyGroupMap_equivOfPath` and `singularEvaluationCounit_homotopyGroupMap_surjective_at`.
+- **Model** — Any continuous map for path transfer, and any `TopCat.{u}` space for evaluation
+- **Hypotheses** — Natural transport of the based quotient along paths preserves and reflects injectivity and surjectivity of the induced homomorphism. The actual evaluation counit is surjective in every positive degree at every realized point. The same basepoint transfer supplies injectivity after applying the represented-kernel criterion at a vertex.
+
+**Evaluation on based cubes at singular vertices ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #131](https://github.com/higher-category-formalization/higher-topos-theory/pull/131) proves `singularEvaluationCounit_genLoop_surjective` and `singularEvaluationCounit_homotopyGroupMap_surjective`.
+- **Model** — Any `TopCat.{u}` space and any realized singular vertex
+- **Hypotheses** — Every finite based cube lifts through `|Sing X| → X` with its entire boundary fixed at the chosen vertex. The induced homomorphism is surjective in every positive degree at that vertex.
+
+**Evaluation on points and path components ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #130](https://github.com/higher-category-formalization/higher-topos-theory/pull/130) proves `singularEvaluationCounit_realizedVertex` and `singularEvaluationCounit_components_bijective`.
+- **Model** — Any topological space in TopCat.{u}
+- **Hypotheses** — The actual evaluation counit `|Sing X| → X` sends each singular vertex to its original point. Its map on path components is the canonical component bijection.
+
+**Ordinary action under singular enrichment ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #129](https://github.com/higher-category-formalization/higher-topos-theory/pull/129) proves `TopologicalCategory.singularComponentComparison_map` and `isEssentiallySurjective_iff_singular`.
+- **Model** — Any CGWH-enriched functor with independent object universes and a common hom universe
+- **Hypotheses** — The actual `cgSingular` identifies the ordinary categories through a fully faithful comparison preserving objects, identities, composition and the functor action. It preserves and reflects essential surjectivity. Full faithfulness requires comparing the actual isomorphisms in the topological and simplicial geometric localizations.
+
+**Invariance within a fixed enrichment ([HTT Remark 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #128](https://github.com/higher-category-formalization/higher-topos-theory/pull/128) proves `GeometricFunctorInvariance.precomp_iff` and `postcomp_iff` with the Book-facing topological, simplicial and coherent-realization specializations.
+- **Model** — Three independently sized object types with a common monoidal enrichment
+- **Hypotheses** — Composition by an enriched equivalence on either side preserves and reflects enriched full faithfulness and ordinary essential surjectivity, separately. The singular ordinary comparison is proved above. Comparisons on whole H-hom maps across models remain open.
+
+**Geometric equivalence of simplicial functors and maps ([HTT 1.2.10.1 and the separate criterion after 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Rzk** — [Rzk #116](https://github.com/higher-category-formalization/rzk-formalizations/pull/116) proves the internal criterion for Rezk types under ExtExt.
+- **Lean 4** — [Book #127](https://github.com/higher-category-formalization/higher-topos-theory/pull/127) proves `SimplicialFunctor.isGeometricEquivalence_iff` and `SimplicialMap.isGeometricEquivalence_iff`.
+- **Model** — Arbitrary simplicial functors with independent object universes and a common hom universe, and any simplicial map via coherent realization
+- **Hypotheses** — The actual geometric hF admits an enriched quasi-inverse iff each geometric hom map is invertible and the original ordinary homotopy functor is essentially surjective. Together with Book #116, all three input forms of the numbered definition and the separate p. 43 criterion are checked. Remark 1.2.10.2 tracks invariance across models.
+
+**Ordinary action of geometric simplicial hF ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #126](https://github.com/higher-category-formalization/higher-topos-theory/pull/126) proves `simplicialGeometricUnitPointEquiv_pair` and `SimplicialFunctor.geometricComponentComparison_map`.
+- **Model** — Any simplicial functor with a common hom universe and independent object universes
+- **Hypotheses** — The isomorphism from the monoidal unit to the localization of Δ[0] transports the point pairing to the actual monoidal pairing. The fully faithful comparison keeps the objects, preserves identities and composition, and intertwines the two maps on each hom.
+
+**Geometric H-enrichment of simplicial functors ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Rzk** — [Rzk #116](https://github.com/higher-category-formalization/rzk-formalizations/pull/116) is a partial counterpart. It uses equivalences of internal hom types for Rezk types under ExtExt.
+- **Lean 4** — [Book #125](https://github.com/higher-category-formalization/higher-topos-theory/pull/125) proves `simplicialGeometricWeakEquivalences_tensor` and `SimplicialFunctor.isFullyFaithful_iff_geometric`.
+- **Model** — Maps in SSet.{u} and simplicial functors with arbitrary object universes
+- **Hypotheses** — Realized projections jointly classify based homotopy groups via cubes and relative homotopies. Product stability gives the monoidal localization of [p. 19](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=37) and the H-enriched hF. The pairwise test is enriched full faithfulness. The comparison above identifies its underlying ordinary functor with the component functor.
+
+</details>
+
+<details>
+<summary>Realization of products and equivalences of enriched categories</summary>
+
+**Realization of arbitrary products on locally compact probes ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #124](https://github.com/higher-category-formalization/higher-topos-theory/pull/124) proves `bijective_prodComparison_probe` by two Yoneda density arguments.
+- **Model** — Arbitrary X,Y in SSet.{u}, locally compact probes in TopCat.{u} and compact Hausdorff probes in Type 0
+- **Hypotheses** — The realized projections are jointly bijective on points and on maps from probes. When X is a standard simplex, `isIso_prodComparison_stdSimplex_left` gives the actual homeomorphism for arbitrary Y. Continuity on compact Hausdorff probes supplies the homotopy group comparison above.
+
+**Realization of standard products ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #123](https://github.com/higher-category-formalization/higher-topos-theory/pull/123) proves `isIso_prodComparison_stdSimplex` and computes the actual projections by adapting [the Tau Ceti coordinate computation](https://github.com/TauCetiProject/TauCeti/blob/c7c4564a2d2b8569c6b0b754ab2de02515355909/TauCeti/AlgebraicTopology/SimplicialSet/Realization/Basic.lean#L64-L72).
+- **Model** — All pairs of standard simplices Δ[p], Δ[q], any universe
+- **Hypotheses** — The geometric comparison to the product of the two realizations is a homeomorphism. Its coordinates are the barycentric marginals and the ordered support gives a common face. All finite simplicial sets have compact realization. The comparison on locally compact probes follows above.
+
+**Barycentric weights for geometric enrichment ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #122](https://github.com/higher-category-formalization/higher-topos-theory/pull/122) proves `MonotoneCoupling.existsUnique_coupling` and `map_eq_coupling`, adapting [Tau Ceti prefix sums](https://github.com/TauCetiProject/TauCeti/blob/c7c4564a2d2b8569c6b0b754ab2de02515355909/TauCeti/Algebra/BigOperators/Finset/PartialSum.lean#L83-L133).
+- **Model** — Real probability weights on two arbitrary finite ordinals
+- **Hypotheses** — A unique distribution with those marginals has totally ordered support. `orderedCoupling_iff` identifies [the raw weight formulation](https://github.com/TauCetiProject/TauCeti/blob/c7c4564a2d2b8569c6b0b754ab2de02515355909/TauCeti/Data/Finsupp/OrderedCoupling/Existence.lean#L71-L76) on normalized finite inputs. Lower rectangles have mass equal to the minimum of the two prefix sums. The resulting standard-simplex comparison is proved above.
+
+**Full faithfulness of simplicial maps ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #121](https://github.com/higher-category-formalization/higher-topos-theory/pull/121) proves `SimplicialMap.isFullyFaithful_iff` and `localizedCoherentHomEquiv_naturality` using the shared `realizedHomMap`.
+- **Model** — Any simplicial map in one universe, any geometric localization
+- **Hypotheses** — The test asks for isomorphisms on the localized coherent homs of every vertex pair. The action on points recovers the ordinary functor. The inner horn Λ[2,1] distinguishes the coherent and right mapping objects at (0,2). The comparison on quasicategories remains open.
+
+**Essential surjectivity of simplicial maps ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #120](https://github.com/higher-category-formalization/higher-topos-theory/pull/120) proves `coherentRealizationComponentsIso` and `coherentRealization_isEssentiallySurjective_iff`.
+- **Model** — Any map of simplicial sets in one universe
+- **Hypotheses** — Taking components of coherent realization gives a natural isomorphism with Mathlib’s ordinary homotopy category functor. It preserves the vertex labels, so essential surjectivity agrees for all maps. The geometric H-valued hom criterion is separate.
+
+**Essential surjectivity of simplicial functors ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #119](https://github.com/higher-category-formalization/higher-topos-theory/pull/119) proves `SimplicialFunctor.isEssentiallySurjective_iff` and `localizedHomEquiv_comp`.
+- **Model** — Any simplicial functor with a common hom universe and independent object universes
+- **Hypotheses** — Every target is isomorphic to an image iff each admits opposite vertices whose two composites are joined to the identity vertices after realization. Localized points recover ordinary identities, composition and the functor action. Under H-valued full faithfulness, essential surjectivity detects ordinary equivalence. The monoidal localization is constructed above.
+
+**Ordinary component categories ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Lean #556](https://github.com/higher-category-formalization/lean-formalizations/pull/556) proves `SimplicialComponents.isEquivalence_iff`.
+- **Model** — Any simplicial functor with a common hom universe and independent object universes
+- **Hypotheses** — Taking components preserves finite products. The ordinary functor on hom components is an equivalence iff it is essentially surjective and induces a bijection on each set of hom components. The H-valued hom test implies these bijections. Its converse and invariance across models do not follow from this criterion.
+
+**Localized simplicial points ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #118](https://github.com/higher-category-formalization/higher-topos-theory/pull/118) proves `localizedSimplexEquiv` and `localizedSimplexEquiv_map`.
+- **Model** — Every simplicial set X, every standard simplex Δ[m] and any localization L at geometric weak equivalences
+- **Hypotheses** — The maps L(Δ[m]) → L(X) correspond naturally to π₀ X. Any vertex of a simplex f computes the component representing L(f). Every map between standard simplices is a geometric weak equivalence by a homotopy fixing the entire cube boundary.
+
+**Geometric hom test for simplicial functors ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #117](https://github.com/higher-category-formalization/higher-topos-theory/pull/117) proves `SimplicialFunctor.isFullyFaithful_iff` and `IsFullyFaithful.bijective_mapπ₀`.
+- **Model** — Any simplicial functor with a common hom universe and independent object universes
+- **Hypotheses** — The simplicial components of X correspond naturally to the path components of its realization. Invertibility of each hom map in any localization at geometric weak equivalences forces bijections on hom components. This necessary condition uses no Kan assumptions. The comparison with the Kan and CG models remains open.
+
+**Topological equivalence criterion ([HTT 1.2.10.1 and the criterion after 1.2.10.2, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #116](https://github.com/higher-category-formalization/higher-topos-theory/pull/116) proves `isGeometricEquivalence_iff`.
+- **Model** — Any CGWH-enriched functor with one universe for hom spaces and independent object universes
+- **Hypotheses** — The induced geometric hF admits an H-enriched quasi-inverse iff each localized hom map is invertible and the functor on path-component categories is essentially surjective. The identification of the underlying action preserves composition. The simplicial criteria are checked above.
+
+**Maps out of the geometric unit ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #114](https://github.com/higher-category-formalization/higher-topos-theory/pull/114) proves `localizedPointEquiv` and `geometricUnitHomEquiv_apply`.
+- **Model** — Any localization L of CGWH at geometric weak equivalences
+- **Hypotheses** — The path components of X correspond naturally to the arrows from L of the point to L of X. In the monoidal presentation, each represented point maps by the unit constraint followed by localization of its point map.
+
+**Geometric topological hF ([HTT 1.2.10.1, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Lean 4** — [Book #113](https://github.com/higher-category-formalization/higher-topos-theory/pull/113) proves `cgWeakEquivalences_tensor` and `geometricHomotopyFunctor_map`.
+- **Model** — CGWH homs in one universe and independent object universes
+- **Hypotheses** — The two tensor projections identify path components and all positive homotopy groups with products. The resulting monoidal localization at geometric weak homotopy equivalences sends each original hom morphism of F to the corresponding one of hF.
+
+</details>
+
+<details>
+<summary>Homotopy enrichment, localization and coherent realization</summary>
+
+**Enriched equivalence criterion ([HTT §1.2.10, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Rzk** — [Rzk #116](https://github.com/higher-category-formalization/rzk-formalizations/pull/116) proves `iff-equiv-rezk-map-homs-and-objects`.
+- **Lean 4** — [Lean #545](https://github.com/higher-category-formalization/lean-formalizations/pull/545) proves `EnrichedEquivalence.isEquivalence_iff`.
+- **Model** — Rzk uses ExtExt and Rezk types in U. Lean takes any monoidal V.
+- **Hypotheses** — A Rezk map is a type equivalence iff it induces equivalences on all hom types and every object is isomorphic to one in its image. Full faithfulness makes each isomorphism fiber a proposition. A V-functor admits an enriched quasi-inverse exactly when each hom map is an isomorphism in V and its underlying functor is essentially surjective. Both comparison isomorphisms satisfy naturality on whole hom objects. The Kan enrichment application checks on both pins. Comparison with the geometric localization H and invariance across the three models remain open.
+
+**Homotopy enrichment via Kan replacement (HTT §1.1.4)**
+
+- **Rzk** — `is-discrete-reflection-product-of-reflections`
+- **Lean 4** — **Proved in the Kan model**: `toKanHomotopyCategory_preservesFiniteProducts`, `isIso_toKanHomotopyCategory_map_iff_of_kan`, `kanHomotopyEnrichmentMap`
+- **Model** — Synthetic discrete reflection and the simplicial homotopy category of Kan complexes
+- **Hypotheses** — Rzk assumes FunExt and two given reflections. Lean constructs an anodyne replacement for every simplicial set and transports enriched functors. Invertibility detects actual homotopy inverses between Kan inputs. The Kan localization models the geometric localization H by the comparison below. The synthetic comparison remains open. The Book supplies Definitions 1.1.4.4 and 1.1.5.14 in its geometric presentation.
+
+**Localization at anodyne extensions (HTT §1.1.4, CIS-2, CIS-4)**
+
+- **Lean 4** — **Proved** `isIso_toKanHomotopyCategory_map_of_anodyneExtensions`, `map_eq_of_homotopy_of_inverts_anodyneExtensions`, `toKanHomotopyCategory_isLocalization_of_le`, `toKanHomotopyCategory_isLocalization`
+- **Model** — `SSet`, `KanHomotopyCategory`
+- **Hypotheses** — The Kan homotopy category localizes all simplicial sets at anodyne extensions and at any larger class inverted by the same functor. [Book #157](https://github.com/higher-category-formalization/higher-topos-theory/pull/157) proves that every map inverted by this ordinary Kan localization is a geometric weak equivalence. The proof uses both actual realized inverse homotopies and the two natural anodyne replacement units. The geometric converse is proved in the next row.
+
+**Kan–Quillen model (CIS-1, Cisinski 3.1.8–9)**
+
+- **Lean 4** — [Shared #949](https://github.com/higher-category-formalization/lean-formalizations/pull/949) `KanQuillen.model_spec`, `KanQuillen.unique`
+- **Model** — Simplicial sets, Kan localization
+- **Hypotheses** — Monomorphisms and Kan fibrant objects alone determine the model. Its trivial cofibrations are the anodyne extensions, its fibrations are the Kan fibrations and the Kan localization detects its weak homotopy equivalences. [Independent review](https://github.com/higher-category-formalization/lean-formalizations/pull/949#pullrequestreview-6513048090).
+
+**Geometric weak equivalences and Kan localization ([HTT §1.1.4, p. 19](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=37))**
+
+- **Lean 4** — [Book #190](https://github.com/higher-category-formalization/higher-topos-theory/pull/190) proves `simplicialGeometricWeakEquivalences_iff_isIso_toKanHomotopyCategory_map` and `toKanHomotopyCategory_isLocalization_simplicialGeometricWeakEquivalences`
+- **Model** — Arbitrary maps in `SSet.{u}`, actual `TopCat.{u}` realization, and the Kan homotopy category at the same universe
+- **Hypotheses** — **Local correctness** — PASS for the equivalence of map tests and the localization. **Source applicability** — Source-faithful for the simplicial-set presentation of H. Simplicial realizations are CW complexes, and the comparison uses their ordinary geometric weak homotopy equivalences. The Kan-fibration lifting step takes Kan complexes at both ends. The equivalence of map tests applies to all simplicial sets. [Independent statement review](https://github.com/higher-category-formalization/higher-topos-theory/pull/190#issuecomment-7724773900) · [Independent size review](https://github.com/higher-category-formalization/higher-topos-theory/pull/190#issuecomment-7724774287)
+
+**Full subcategory by the actual nerve pullback ([HTT §1.2.11 p. 44](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=62))**
+
+- **Lean 4** — [Book #149](https://github.com/higher-category-formalization/higher-topos-theory/pull/149) proves `quasicategoryFullSubcategoryPullbackIso`, `fullSubcategoryPullbackIso_hom_fst` and `mem_fullSubcategory_obj_zero`.
+- **Model** — A quasicategory and an object property on its ordinary homotopy category. The underlying full-subcomplex comparison also holds for any simplicial set.
+- **Hypotheses** — The pullback of the nerve of the full inclusion along the actual nerve-adjunction unit is the simplicial subset on the chosen vertices. The comparison identifies its projection over the original simplicial set and recovers the shared final-vertices subcomplex. This covers the full case. General subcategories, their factorization and the final-vertex Kan and contractibility result remain separate. The terminology remark remains planned in the ledger.
+
+**Coherent realization and its objects (HTT §1.1.5 and object labels of Definition 1.1.5.14)**
+
+- **Lean 4** — **Proved**: `coherentRealization`, `coherentRealizationAdjunction`, `coherentRealizationStdSimplexIso`, `coherentRealizationObjectsIso`, `coherentRealizationObjectsIso_stdSimplex`
+- **Model** — Book simplicial categories and `SSet`
+- **Hypotheses** — Small colimits of simplicial categories are formed degreewise. The pointwise extension of the ordinal thickening is left adjoint to the simplicial nerve. Its objects are naturally the vertices of the original simplicial set, with the canonical ordinal labels on standard simplices.
+
+**Coherent realization of inner horns (HTT Lemma 2.2.5.2, CIS-1)**
+
+- **Lean 4** — **Proved** `CoherentWeight.innerHornRealizationIso`, `CoherentWeight.realizedInnerHornFace_comp_innerHornRealizationIso`, `CoherentWeight.innerHornRealizationIso_comp_inclusion`, `CoherentWeight.anodyneExtensions_realizedInnerHornHom`, `CoherentWeight.anodyneExtensions_realizedInnerHornHomMap`
+- **Model** — A realization with natural agreement with ordinal thickening on standard simplices and preservation of the actual face colimit for the given inner horn. The marked form also uses a natural identification of realized objects with vertices
+- **Hypotheses** — The realized inner horn is isomorphic to its existing enriched horn thickening. Each realized face is its canonical thickened face, and the actual horn inclusion corresponds to the enriched inclusion into the ordinal thickening. The Book coherent realization supplies the hypotheses. The actual realized generator induces an ordinary Kan anodyne extension on the enriched Hom for every ordered pair of realized objects, including the maps with both vertex endpoint identifications. The realized single horn cobase-change theorem below extends the actual Hom calculation. Extension to all inner-anodyne maps and the geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Coherent realization of inner-anodyne maps (HTT Lemma 2.2.5.2, CIS-1)**
+
+- **Lean 4** — **Proved** `CoherentWeight.innerFibration_smallCoherentNerve_map`, `CoherentWeight.hasLiftingProperty_coherentRealization_innerAnodyne`, `CoherentWeight.bijective_obj_coherentRealization_innerAnodyne`, `CoherentWeight.coherentRealization_innerHornPushout`
+- **Model** — A realization left adjoint to the actual small coherent nerve. The object-bijection and pushout statements use a natural identification of realized objects with vertices
+- **Hypotheses** — Every inner-anodyne map realizes to a map with the enriched left lifting property against simplicial functors inducing ordinary Kan fibrations on all mapping simplicial sets. Its realized object map is bijective under the vertex comparison. A simplicial pushout of a generating inner horn gives the actual enriched pushout and both conclusions for the cobase-change map, with no restriction on the attaching map. The Book coherent adjunction supplies the model. The single horn cobase-change Hom theorem below is available. Extending it to all inner anodynes and the geometric weak-equivalence argument remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Simplicial categories with a prescribed forward Hom (HTT Appendix A.3.2, CIS-1)**
+
+- **Lean 4** — **Proved** `SimplicialWalkingArrow.walkingSimplicialArrow`, `SimplicialWalkingArrow.map_forward`, `SimplicialWalkingArrow.markedFunctorEquiv`, `SimplicialWalkingArrow.markedFunctorEquiv_precomp`
+- **Model** — An arbitrary simplicial set K and any small simplicial category in the same universe with two specified objects, which may coincide
+- **Hypotheses** — The two-object category [1]ₖ has forward Hom K, unit endomorphism Homs and initial reverse Hom. A map K → L induces the original map on the forward Hom and fixes both source and target names. Enriched functors to the specified objects are classified by maps from K to their target Hom with both endpoint transports. The classification is natural under precomposition in K. The Hom filtration for the geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Coherent realization of an inner horn as an enriched Hom attachment (HTT Lemma 2.2.5.2, CIS-1)**
+
+- **Lean 4** — **Proved** `CoherentWeight.isPushout_innerHornThickeningAttachment`, `CoherentWeight.isPushout_realizedInnerHornAttachment`, `CoherentWeight.isPushout_realizedInnerHornHomAttachment`
+- **Model** — An inner index. The actual-realization statements assume agreement with ordinal thickenings on standard simplices and preservation of the actual horn face colimit. The literal Hom form requires both identifications with the extreme realized objects.
+- **Hypotheses** — The actual realized inclusion is a strict enriched pushout of the two-object simplicial category map induced by the extreme Hom inclusion. The literal Hom form acts on the Hom between the two specified objects and their actual images. The universal property applies to arbitrary small simplicial categories. The actual Hom theorem for a single cobase change uses this attachment below. The stability needed for all inner anodynes and the geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+</details>
+
+<details>
+<summary>Enriched Hom words, reductions and length filtrations</summary>
+
+**Ordinary anodyne word boundaries for enriched Hom attachments (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.isPushout_middleWordBoundary`, `EnrichedHomWordBoundary.enrichedWordSlot`, `EnrichedHomWordBoundary.mem_enrichedWordBoundary`, `EnrichedHomWordBoundary.anodyneExtensions_enrichedWordBoundary`, `EnrichedHomWordBoundary.anodyneExtensions_enrichedWordBoundary_range`
+- **Model** — An arbitrary small simplicial category, two attaching objects which may coincide, two arbitrary outside objects, a positive word length, and an attaching subcomplex. The anodyne results assume the original attaching inclusion is ordinary Kan anodyne.
+- **Hypotheses** — The finite alternating Hom words have actual new-slot projections. The boundary consists of words with a slot in the attaching subcomplex, and the recursive middle boundary is a pushout-product. Every positive-length word boundary inclusion is ordinary anodyne under that attaching hypothesis, including for the range of a monomorphic anodyne map. Reductions, the enriched quotient pushout and geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Elementary slot reductions for enriched Hom attachment words (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.restrictedWord`, `EnrichedHomWordBoundary.reduceEnrichedWordSlot`, `EnrichedHomWordBoundary.reduceEnrichedWordSlot_last`, `EnrichedHomWordBoundary.reduceEnrichedWordSlot_castSucc`, `EnrichedHomWordBoundary.reduceEnrichedWordSlot_slot`
+- **Model** — Arbitrary small simplicial category and attaching objects, an attaching subcomplex and map to the old marked Hom, and one specified slot in a positive-length word
+- **Hypotheses** — The restricted domain is the preimage of the attaching subcomplex under that actual slot projection. The reduction replaces the specified slot by its attaching image and composes its adjacent old arrows. At length zero the codomain is the old Hom. All surviving slots retain their original values in order. Double reductions, the enriched quotient pushout and geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Old postcomposition of restricted enriched Hom words (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.postcomposeRestrictedWord`, `EnrichedHomWordBoundary.postcomposeRestrictedWord_ι`, `EnrichedHomWordBoundary.reduceEnrichedWordSlot_postcompose`
+- **Model** — Arbitrary small simplicial category and attaching objects, attaching subcomplex and map to the old marked Hom, and an arbitrary specified slot and outgoing old Hom
+- **Hypotheses** — Actual old postcomposition preserves each slot and restricts to the original preimage subcomplex. Reducing the chosen slot commutes with this original postcomposition for any slot, including a sole slot with the literal old Hom as result. Double reductions, the enriched quotient pushout and geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Double reduction of restricted enriched Hom words (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.twoRestrictedSlots`, `EnrichedHomWordBoundary.reduceIntoRestrictedSlot`, `EnrichedHomWordBoundary.reduceEnrichedWordSlot_comm`
+- **Model** — Arbitrary small simplicial category, marked objects, attaching subcomplex and map to the old marked Hom, and two distinct specified slots
+- **Hypotheses** — Each reduction maps the actual intersection to the shorter subcomplex imposing the other original slot via its exact survivor reindexing. The two simplicial composites agree, including in the literal old Hom at resulting length zero. The generated word quotient, stability and geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Degreewise normal forms of enriched Hom words (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.wordReduction_existsUnique_irreducible`, `EnrichedHomWordBoundary.wordReduction_eqvGen_iff_normalForm_eq`, `EnrichedHomWordBoundary.oldHomIntoWordQuotient_injective`
+- **Model** — Arbitrary small simplicial category, marked objects, attaching subcomplex and map, in every fixed simplex degree
+- **Hypotheses** — Each actual slot reduction removes one new slot. Each word has a unique reachable irreducible form, and equal normal forms characterize the generated equivalence. The literal old Hom embeds into the degreewise quotient. Simplicial quotient operations, the filtration pushout and geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Simplicial quotient of enriched Hom words (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.wordReduction_map`, `EnrichedHomWordBoundary.enrichedWordSimplicialQuotient`, `EnrichedHomWordBoundary.wordOfLengthToSimplicialQuotient_reduction`, `EnrichedHomWordBoundary.mono_oldHomToSimplicialWordQuotient`
+- **Model** — Arbitrary small simplicial category, marked objects, attaching subcomplex and map to the old marked Hom
+- **Hypotheses** — Actual simplex operators preserve elementary reduction at the same restricted slot and descend to the degreewise quotients. The canonical word maps identify the actual reduction, and the literal old Hom includes by a monomorphism. The filtration stages, enriched pushout and geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Length filtration of the enriched Hom word quotient (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.monotone_enrichedWordQuotientStage`, `EnrichedHomWordBoundary.iSup_enrichedWordQuotientStage`, `EnrichedHomWordBoundary.wordClass_mem_stage_iff`, `EnrichedHomWordBoundary.oldHomIsoWordQuotientStageZero_hom_ι`
+- **Model** — Arbitrary small simplicial category, marked objects, attaching subcomplex and map to the old marked Hom
+- **Hypotheses** — The actual subcomplex stages are increasing and exhaustive. In each simplex degree a class belongs to a given stage exactly when its irreducible representative has length at most the bound. The stage-zero comparison recovers the literal old Hom and its inclusion. The successor pushout, enriched composition and geometric comparison remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Successor pushouts of the enriched Hom word filtration (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.preimage_enrichedWordQuotientStage`, `EnrichedHomWordBoundary.injOn_enrichedWordToSuccStage_compl_boundary`, `EnrichedHomWordBoundary.isPushout_enrichedWordQuotientStage_succ`, `EnrichedHomWordBoundary.anodyneExtensions_enrichedWordQuotientStageSucc`
+- **Model** — Arbitrary small simplicial category, marked objects, attaching subcomplex and map to the old marked Hom
+- **Hypotheses** — The actual slot boundary is the preimage of the previous stage, and the actual word map is injective outside it. The canonical successor square is a pushout. Each successor inclusion is ordinary anodyne when the attaching inclusion is ordinary anodyne. The exhaustive chain comparison, enriched pushout and geometry remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Exhaustive sequential enriched Hom word filtration (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.enrichedWordFiltrationIsColimit`, `EnrichedHomWordBoundary.enrichedWordFiltrationTransfiniteComposition`, `EnrichedHomWordBoundary.anodyneExtensions_oldHomToSimplicialWordQuotient`
+- **Model** — Arbitrary small simplicial category, marked objects, attaching subcomplex and map to the old marked Hom
+- **Hypotheses** — The actual length-stage inclusions to the simplicial word quotient give its colimit. For an ordinary anodyne attaching inclusion, the literal old Hom inclusion is a sequential composition of ordinary anodyne successor inclusions and is ordinary anodyne. The transport theorem below applies this filtration to the actual old leg of every pushout of the original subcomplex span. The marked geometric comparison is tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+</details>
+
+<details>
+<summary>Composition and evaluation of enriched Hom words</summary>
+
+**Actual enriched Hom word concatenation (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.concatEnrichedWord`, `EnrichedHomWordBoundary.concatEnrichedWord_zero_right`, `EnrichedHomWordBoundary.concatEnrichedWord_zero_zero`, `EnrichedHomWordBoundary.concatEnrichedWord_slot_left`, `EnrichedHomWordBoundary.concatEnrichedWord_slot_right`
+- **Model** — Arbitrary small simplicial category, marked objects, intermediate old object and simplicial set of new slots
+- **Hypotheses** — The actual concatenation composes adjacent old arrows, specializes to the original enriched composition at two zero lengths, and preserves all new slots at their literal left and right indices. The reduction and quotient composition laws below assemble these words into the strict pushout used by the route to [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Left reductions of actual enriched Hom word concatenation (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.concatLeftIndex`, `EnrichedHomWordBoundary.concatPositiveLeftWord`, `EnrichedHomWordBoundary.concatRestrictedLeftWord`, `EnrichedHomWordBoundary.concatRestrictedLeftWord_ι`, `EnrichedHomWordBoundary.reduceEnrichedWordSlot_concat_left`
+- **Model** — Arbitrary small simplicial category, marked objects, intermediate old object, attaching subcomplex and attaching map
+- **Hypotheses** — Concatenation lifts to the actual restricted word at its retained left slot. Elementary reduction at that slot agrees with first reducing the left word and concatenating with the same right word. Together with the right reduction below, this yields the strict pushout composition used by the route to [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Right reductions of actual enriched Hom word concatenation (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.concatEnrichedWord_postcompose_right_app`, `EnrichedHomWordBoundary.concatRestrictedRightWord`, `EnrichedHomWordBoundary.concatRestrictedRightWord_ι`, `EnrichedHomWordBoundary.reduceEnrichedWordSlot_concat_right`
+- **Model** — Arbitrary small simplicial category, marked objects, intermediate old object, attaching subcomplex and attaching map
+- **Hypotheses** — Concatenation lifts to the actual restricted word at its retained right slot. Elementary reduction there agrees with first reducing the right word and then concatenating. The last-slot argument uses the original old postcomposition interchange. The quotient composition and strict pushout below use this right reduction as a prerequisite for [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Composition of actual enriched Hom word quotients (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.enrichedWordSimplicialQuotientComp`, `EnrichedHomWordBoundary.enrichedWordSimplicialQuotientComp_words`, `EnrichedHomWordBoundary.enrichedWordSimplicialQuotientComp_old`
+- **Model** — Arbitrary small simplicial category, marked objects, intermediate old object, attaching subcomplex and attaching map
+- **Hypotheses** — Actual concatenation respects each elementary relation and descends to a simplicial composition map. It acts by the original concatenation on word representatives and by the original enriched composition on literal old Homs. The associativity and unit laws below use this actual composition to give the strict pushout used by the route to [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Associativity of actual enriched Hom word quotient composition (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.enrichedWordSimplicialQuotientComp_assoc`
+- **Model** — Arbitrary small simplicial category, marked objects, intermediate old objects, attaching subcomplex and attaching map
+- **Hypotheses** — The two parenthesizations of the actual simplicial quotient composition agree under the Cartesian simplicial associator. The original words associate by induction on the third length, including original old postcomposition at zero. The supplied unit laws below complete the enriched category of the strict pushout used by the route to [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Units of actual enriched Hom word quotient composition (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.concatEnrichedWord_app_rightUnit`, `EnrichedHomWordBoundary.enrichedWordSimplicialQuotientId`, `EnrichedHomWordBoundary.enrichedWordSimplicialQuotientComp_id_comp`, `EnrichedHomWordBoundary.enrichedWordSimplicialQuotientComp_comp_id`
+- **Model** — Arbitrary small simplicial category, old objects, attaching marks, subcomplex and attaching map
+- **Hypotheses** — The original enriched identity followed by the literal old Hom inclusion is the identity of the actual quotient Hom. Both Cartesian simplicial unit diagrams hold for the actual quotient composition. These unit maps give the original identities in the strict pushout below. The marked geometric comparison is tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**The actual enriched category of Hom word quotients (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.enrichedWordQuotientCategory`, `EnrichedHomWordBoundary.enrichedWordQuotientCategory_hom`, `EnrichedHomWordBoundary.enrichedWordQuotientCategory_id`, `EnrichedHomWordBoundary.enrichedWordQuotientCategory_comp`, `EnrichedHomWordBoundary.oldEnrichedHomToWordQuotientCategory`, `EnrichedHomWordBoundary.oldEnrichedHomToWordQuotientCategory_obj`, `EnrichedHomWordBoundary.oldEnrichedHomToWordQuotientCategory_map`, `EnrichedHomWordBoundary.mono_oldEnrichedHomToWordQuotientCategory_map`
+- **Model** — Arbitrary small simplicial category, old objects, attaching marks, subcomplex and attaching map
+- **Hypotheses** — The actual quotient Homs, identities and composition give a simplicial category on the original objects. The original category includes by the same old objects and literal old Hom monomorphisms. The generator square and universal property below give the actual strict pushout on these objects. The marked geometric comparison is tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**The actual marked generator square of enriched Hom word quotients (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.enrichedWordQuotientGeneratorMap`, `EnrichedHomWordBoundary.enrichedWordQuotientGeneratorMap_app`, `EnrichedHomWordBoundary.enrichedWordQuotientGeneratorMap_attaching`, `EnrichedHomWordBoundary.enrichedWordQuotientAttaching`, `EnrichedHomWordBoundary.enrichedWordQuotientGenerator`, `EnrichedHomWordBoundary.enrichedWordQuotientGenerator_source`, `EnrichedHomWordBoundary.enrichedWordQuotientGenerator_target`, `EnrichedHomWordBoundary.enrichedWordQuotientGenerator_homMap`, `EnrichedHomWordBoundary.enrichedWordQuotientAttachingSquare`, `EnrichedHomWordBoundary.enrichedWordQuotientAttachingCocone`
+- **Model** — Arbitrary small simplicial category, attaching marks, original attaching subcomplex and map
+- **Hypotheses** — The new generator is the length-one original quotient word with both old identities. Its restriction agrees with the original attachment and forms the actual enriched cocone with the old inclusion. The universal property below is for this exact cocone. The marked geometric comparison is tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Evaluation of actual enriched Hom words in target cocones (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.evaluateEnrichedWord`, `EnrichedHomWordBoundary.evaluateEnrichedWord_zero`, `EnrichedHomWordBoundary.evaluateEnrichedWord_append`, `EnrichedHomWordBoundary.evaluateEnrichedWord_app_generator`, `EnrichedHomWordBoundary.enrichedWordCoconeGenerator_source`, `EnrichedHomWordBoundary.enrichedWordCoconeGenerator_target`, `EnrichedHomWordBoundary.enrichedWordCoconeGenerator`, `EnrichedHomWordBoundary.enrichedWordCoconeGenerator_attaching`
+- **Model** — Arbitrary small simplicial categories, original attaching data and target enriched cocone
+- **Hypotheses** — The actual original finite words evaluate by the old enrichment map, the new slot map and the original ordered append decomposition. An arbitrary target cocone gives both marked images and the original attaching equation.
+
+**Evaluation respects actual elementary enriched word reductions (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.evaluateEnrichedWord_postcompose`, `EnrichedHomWordBoundary.evaluateEnrichedWord_reduction`, `EnrichedHomWordBoundary.evaluateEnrichedWord_cocone_reduction`
+- **Model** — Arbitrary small simplicial categories, original attaching data and target enriched cocone
+- **Hypotheses** — The actual evaluator respects original old postcomposition and every original elementary restricted-slot reduction with its original attaching map. The target cocone supplies exactly the attaching equation.
+
+**Evaluation of the actual simplicial enriched Hom word quotient (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.evaluateEnrichedWordSimplicialQuotient`, `EnrichedHomWordBoundary.wordOfLengthToSimplicialQuotient_evaluate`, `EnrichedHomWordBoundary.oldHomToSimplicialWordQuotient_evaluate`, `EnrichedHomWordBoundary.enrichedWordQuotientGeneratorMap_evaluate`, `EnrichedHomWordBoundary.evaluateEnrichedWordCoconeQuotient`
+- **Model** — Arbitrary small simplicial categories, original attaching data and target enriched cocone
+- **Hypotheses** — The original elementary reduction equality gives well-defined evaluation on each actual quotient class. It is natural on actual simplex operators, agrees with every original word evaluation, and preserves the literal old Hom and new generator maps. The arbitrary actual cocone supplies the exact attaching equation. The composition law for these descended maps is `EnrichedHomWordBoundary.evaluateEnrichedWordSimplicialQuotient_comp`.
+
+**Composition of evaluation on actual enriched Hom word quotients (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.evaluateEnrichedWord_concat`, `EnrichedHomWordBoundary.evaluateEnrichedWordSimplicialQuotient_comp`, `EnrichedHomWordBoundary.evaluateEnrichedWordCoconeQuotient_comp`
+- **Model** — Arbitrary small simplicial categories, original attaching data and target enriched cocone
+- **Hypotheses** — The original evaluator carries literal concatenation to ordered target composition. The right zero-length case is old postcomposition and a positive right word retains both actual final factors. The descended evaluation preserves the original quotient composition, also for an arbitrary actual target cocone. This composition law gives the descent functor in the strict pushout below, a shared prerequisite for the geometric weak-equivalence and localization statements for the actual marked g and f″ in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+</details>
+
+<details>
+<summary>Enriched pushouts, Kan criteria and finality</summary>
+
+**Strict enriched pushout of actual Hom word quotients (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.enrichedWordQuotientCoconeDesc`, `EnrichedHomWordBoundary.enrichedWordQuotientCoconeDesc_inr`, `EnrichedHomWordBoundary.enrichedWordQuotientCoconeDesc_inl`, `EnrichedHomWordBoundary.enrichedWordQuotientCoconeDesc_unique`, `EnrichedHomWordBoundary.enrichedWordQuotientAttachingCoconeIsColimit`
+- **Model** — Arbitrary small simplicial category, original attaching subcomplex, map and both marked objects, and arbitrary target cocone
+- **Hypotheses** — The existing actual marked attaching cocone is a strict enriched pushout. Descent uses the original old-object function and quotient evaluation, gives both original leg equations, and is unique because every finite word is generated by actual old arrows and the original new slot before passing to the quotient. The isomorphism to arbitrary presentations of this original subcomplex span supplies the actual old Hom stability below. The realized single horn result below uses that transport. Extension to all inner anodynes is a further prerequisite for the marked geometric comparison in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Anodyne old Homs of actual enriched attaching pushouts (HTT Proposition A.3.2.4, CIS-1)**
+
+- **Lean 4** — **Proved** `EnrichedHomWordBoundary.enrichedWordQuotientPushoutIso`, `EnrichedHomWordBoundary.enrichedWordQuotientPushout_inr_obj_bijective`, `EnrichedHomWordBoundary.anodyneExtensions_enrichedWordQuotientPushout_inr_map`
+- **Model** — Arbitrary small simplicial category, original subcomplex attachment and both marks, and any pushout of the original span. Ordinary anodyne subcomplex inclusion for the Hom statement
+- **Hypotheses** — The canonical enriched isomorphism preserves both literal legs. The actual old leg is a bijection on objects and ordinary anodyne on the actual Homs of all original ordered pairs. The proof transports both Hom endpoints through the comparison with the strict word pushout. The single realizing horn cobase-change theorem below applies this transport. Extension to all inner anodynes is a shared prerequisite for the marked geometric comparison in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Enriched model structure (HTT Proposition A.3.2.4)**
+
+- **Lean 4** — **Proved** `HigherToposTheory.EnrichedModel.exists_enrichedModelCategory`
+- **Model** — Categories enriched in a model category satisfying the original Appendix A.3.2 hypotheses.
+- **Hypotheses** — The model uses the specified generated cofibrations and the original enriched weak equivalences. The proof checks the two prescribed pushouts and the full weak-equivalence class. [Book #951](https://github.com/higher-category-formalization/higher-topos-theory/pull/951) · [Book #1045](https://github.com/higher-category-formalization/higher-topos-theory/pull/1045)
+
+**Actual old Homs of a realized inner-horn cobase change (HTT Lemma 2.2.5.2, CIS-1)**
+
+- **Lean 4** — **Proved** `CoherentWeight.anodyneExtensions_realizedInnerHornCobaseChangeHom`
+- **Model** — An original generating inner horn, any original attaching map and supplied simplicial pushout. The realization agrees on ordinal thickenings and preserves the actual horn face colimit and supplied pushout
+- **Hypotheses** — The realized old leg is ordinary anodyne on the actual enriched Hom of every ordered pair of original objects. The proof pastes the actual marked attachment square and the actual realized simplicial pushout, and applies the old Hom theorem to the original extreme subcomplex. The actual Book coherent realization satisfies the preservation hypotheses. The extension to coproducts, sequences and retracts, and the marked geometric comparison, remain tracked in [Hub #1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+
+**Book right mapping spaces are Kan (HTT Proposition 1.2.2.3)**
+
+- **Lean 4** — **Proved**: `rightMappingSpaceStdSimplexEquiv`, `rightMappingSpaceStdSimplexEquiv_naturality`, `rightMappingSpace_kanComplex`
+- **Model** — Book `SSet`
+- **Hypotheses** — The strict fiber has the actual ambient simplices with constant prefix and prescribed last vertex. Every simplex operator acts on the prefix and fixes that vertex. Any pair of vertices of a quasicategory gives a Kan complex.
+
+**Book first outer horn criterion for equivalence (HTT Proposition 1.2.4.3)**
+
+- **Lean 4** — **Proved**: `isIso_homMk_iff_fillsFirstOuterHorns`, `firstOuterHornInitialEdge_ι`
+- **Model** — Book `SSet`
+- **Hypotheses** — In any quasicategory a map from the standard edge is invertible in the homotopy category exactly when every first outer horn of dimension at least two with that initial edge extends. The converse uses the actual first outer horns in dimensions two and three to obtain both inverse triangles.
+
+**Kan complexes as ∞-groupoids (HTT Proposition 1.2.5.1)**
+
+- **Lean 4** — **Proved**: `kanComplex_iff_quasicategory_and_isGroupoid`, `leftFibrations_terminal_iff_kanComplex`, `rightFibrations_terminal_iff_kanComplex`
+- **Model** — `SSet`
+- **Hypotheses** — For an arbitrary simplicial set, Kan fibrancy is equivalent to each one-sided horn filling condition and to being a quasicategory with groupoid homotopy category.
+
+**Book four-way Kan criterion (HTT Proposition 1.2.5.1)**
+
+- **Lean 4** — **Proved**: `kanComplex_iff_quasicategory_and_homotopyGroupoid`, `leftHornFilling_iff_kanComplex`, `rightHornFilling_iff_kanComplex`, `isLeftFibration_terminal_iff_kanComplex`, `isRightFibration_terminal_iff_kanComplex`
+- **Model** — Book `SSet`
+- **Hypotheses** — For every simplicial set the groupoid condition and both actual one-sided horn extension tests are equivalent to the Kan condition. The terminal projections give the same tests through the Book lifting predicates.
+
+**Constant functor at final object is final in $B^A$**
+
+- **Rzk** — `is-final-constant-is-final` (`01-final-objects.rzk.md`)
+- **Lean 4** — **Proved**: `IsFinal`, `isFinal_constFunctor`, `isFinal_constFunctor_quasicategory` (`FinalObjects.lean`, Mathlib `v4.35.0`)
+- **Model** — Quasicategory / `SSet` (direct) / CSS (via Track 05)
+- **Hypotheses** — Rzk: `FunExt` (no Segalness needed); Lean: arbitrary `A B : SSet.{u}` via boundary-lifting `IsFinal` (HTT Prop. 1.2.12.4) + `[Quasicategory B]` specialization; witnesses `isFinal_stdSimplexOne_one`, `not_isFinal_stdSimplexOne_zero`
+
+**Space of final vertices (HTT Prop. 1.2.12.9)**
+
+- **Lean 4** — **Proved**: `finalVertices_eq_bot_or_contractibleKan`
+- **Model** — Quasicategory / `SSet`
+- **Hypotheses** — The full subcomplex on boundary-defined strongly final vertices is empty or a Kan complex with a trivial terminal projection. The proof applies to arbitrary simplicial sets with the boundary predicate of HTT Def. 1.2.12.3.
+
+**Strong finality via the point-overcategory projection (CIS-2, HTT 1.2.12.3)**
+
+- **Lean 4** — **Proved** `isFinal_of_rlp_leftJoinExtensionsProjection`, `isFinal_iff_rlp_leftJoinExtensionsProjection`, Book `isFinal_iff_trivialKanFibrations_simplicialOvercategoryProjection`
+- **Model** — Any simplicial set X and vertex y. The projected slice is formed using the point map Δ[0] → X at y
+- **Hypotheses** — The shared boundary predicate IsFinal X y holds exactly when the overcategory projection lifts against every monomorphism. The characterization by contractible right mapping spaces in HTT 1.2.12.4 is separate.
+
+**Strong finality via right mapping spaces (HTT 1.2.12.4)**
+
+- **Lean 4** — **Proved** `isFinal_iff_rlp_monomorphisms_rightMappingSpace`, Book `trivialKanFibrations_simplicialOvercategoryProjection_iff_rightMappingSpace`
+- **Model** — Quasicategory C and vertex y
+- **Hypotheses** — The vertex y is strongly final iff for every x the terminal map of the actual right mapping space from x to y lifts against every simplicial monomorphism. The converse uses the right fibration from the overcategory and its vertex fibers.
+
+</details>
+
+<details>
+<summary>Simplicial joins, ordinal sums and cuts</summary>
+
+**Simplicial joins (HTT Def. 1.2.8.1)**
+
+- **Lean 4** — **Constructed**: `simplicialJoinBifunctor`, `simplicialJoinStdIso`; **Proved**: `simplicialJoinInl_naturality`, `simplicialJoinInr_naturality`
+- **Model** — `SSet`
+- **Hypotheses** — The join applies to arbitrary same-universe simplicial sets. Its two inclusions are natural in both factors and agree with the ordered block inclusions on representables. The construction supplies the joins used for cones and slices.
+
+**Book join and ordered-sum comparison ([HTT Def. 1.2.8.1](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=58))**
+
+- **Rzk** — [#819](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/819) gives conditional unit criteria for endpoint joins under FunExt.
+- **Lean 4** — **Constructed** `simplicialJoinBifunctor`, `simplicialJoinStdIso`, `simplicialJoinLeftUnitIso`, `simplicialJoinRightUnitIso` and `simplicialJoinAugmentedStdNatIso`. **Proved** `terminalAugmentation_empty`, both block equations, `simplicialJoinStdIso_naturality`, `simplicialJoin_tensor` and the comparison of all four components
+- **Model** — Book `SSet`
+- **Hypotheses** — The Book uses the shared pointwise Kan extension with singleton augmentation. Its bifunctor is the scoped monoidal tensor and its two unit maps are the inverse unitors. The comparison for augmented ordinal sum agrees with the original standard comparison on nonempty inputs and with the appropriate unitors on empty inputs, including two empty blocks. The ledger records the complete definition.
+
+**Book and shared join comparison (HTT Def. 1.2.8.1)**
+
+- **Lean 4** — **Proved**: `augmentedJoinComparison_unit`, `simplicialJoinBifunctorComparison`, `simplicialJoinComparison_inl`, `simplicialJoinComparison_inr`, `simplicialJoinComparison_degreeEquiv_mk`
+- **Model** — Book and shared `SSet`
+- **Hypotheses** — The natural comparison goes from the original Book restriction in `LegacyJoin` to the shared join after reindexing ordinal sum. It preserves both input inclusions and all actual cut summands in all degrees, including either empty block.
+
+**CI replay of the Book join upgrade**
+
+- **Lean 4** — [Book #154](https://github.com/higher-category-formalization/higher-topos-theory/pull/154) independently replays both historical Book #100 locks.
+- **Model** — Fixed published before and after commits in separate CI jobs
+- **Hypotheses** — The two runs check all ten locked revisions, reject the other shared pin, and run the original public join regression. The newer run also checks the public monoidal join fixture. [Historical-lock CI](https://github.com/higher-category-formalization/higher-topos-theory/actions/runs/49113361768) · [#1097](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1097)
+
+**Join models (HTT §1.2.8)**
+
+- **Rzk** — `homotopy-join`, `is-contr-homotopy-join-is-contr-right`, `equiv-maps-from-join-and-extensions`
+- **Lean 4** — `simplicialJoinBifunctor`, `simplicialJoinDegreeEquiv`
+- **Model** — Types and ordered simplicial sets
+- **Hypotheses** — The type-level pushout of the product projections is contractible for a contractible right input. Its mapping formula uses FunExt. The ordered simplicial join of two points is the directed interval. No comparison preserving the ordered cuts is claimed.
+
+**Book determination and colimits of joins ([HTT Rem. 1.2.8.2](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=58))**
+
+- **Rzk** — **Partial** [#844](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/844) reduces endpoint join pushout comparisons to pointwise tests with FunExt. General preservation and the model bridge remain open.
+- **Lean 4** — **Proved** `simplicialJoinUnderRight_preservesColimitsOfShape`, `simplicialJoinUnderLeft_preservesColimitsOfShape` and `simplicialJoinBifunctorComparison_unique`. **Reused** `HigherToposTheory.simplicialJoin_unique_of_under_colimits` from the shared theorem
+- **Model** — Book `SSet` and undercategories
+- **Hypotheses** — Both fixed-factor joins preserve small colimits under their canonical inclusions. For simplicial sets in universe u the Book takes the lift hypotheses on index categories with objects and arrows in u. These imply the smaller hom bound for the shared proof. The specified comparison on augmented standards extends to a unique natural isomorphism with the Book join. In particular it determines the original Kan comparison as an isomorphism of bifunctors.
+
+**Book ordered cuts of augmented ordinal maps (HTT Def. 1.2.8.1)**
+
+- **Lean 4** — **Proved**: `augmentedOrdinalMapEquiv`, `augmentedOrdinalCut_spec`, `augmentedOrdinalCutFactorization`
+- **Model** — Book `AugmentedSimplexCategory`
+- **Hypotheses** — Inverse images in the left block determine an initial segment. The unique pair of actual ordinal maps reconstructs the original map along the canonical source split, including empty blocks. This supplies the finite ordinal step of the degreewise join formula.
+
+**Book degreewise join (HTT Def. 1.2.8.1)**
+
+- **Lean 4** — **Proved**: `augmentedJoinCutIndex_final`, `simplicialJoinDegreeEquiv`, `simplicialJoinDegreeEquiv_mk`, `simplicialJoinDegreeEquiv_map`
+- **Model** — Book `SSet`
+- **Hypotheses** — The actual Kan index has the discrete cuts as a final subdiagram. Each ordinary degree is the dependent sum of products over cuts with singleton empty factors. The summand inclusions are actual Kan legs and input maps act within the indicated summand.
+
+**Book images and monomorphisms of joins (HTT Def. 1.2.8.1)**
+
+- **Lean 4** — **Proved**: `simplicialJoin_map_mem_range_iff`, `simplicialJoin_map_mono`
+- **Model** — Book `SSet`
+- **Hypotheses** — In each cut the image of an arbitrary join map is the product of the augmented images. Joining two monomorphisms yields a monomorphism.
+
+</details>
+
+<details>
+<summary>Nerves, enrichment and coherent realization of joins</summary>
+
+**Ordinary nerve and join ([HTT §1.2.8, p. 41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59))**
+
+- **Rzk** — **Partial** Rzk 99oa, FunExt and ExtExt. In the endpoint model a forward arrow exists with contractible lifts over the canonical interval arrow. If the realised interval is Segal, both inclusions induce equivalences on internal arrows and forward arrows are contractible. If it is Rezk, reverse arrows are impossible. The interval hypotheses, higher simplices, ordinary nerve comparison and transfer under [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) remain open.
+- **Lean 4** — **Proved for ordinary categories** `nerveJoinIso`, `nerveJoinIso_inl`, `nerveJoinIso_inr`, `nerveJoinIso_naturality`
+- **Model** — `CategoryTheory.Join` with common object and Hom universes `u`, `v`, nerves in `SSet.{max u v}`
+- **Hypotheses** — Unique forward cross arrows give `uniqueMixedSimplices_nerveJoin`. The endpoint fibers and `UniqueMixedSimplices.existsUnique`, `UniqueMixedSimplices.isIso` yield the two-sided comparison N(C ⋆ D) ≅ N(C) ⋆ N(D), natural for arbitrary functors, including empty inputs. The simplicial and topological cases and the distinct comparison for coherent realization are proved below.
+
+**Enriched joins ([HTT §1.2.8, pp. 40–41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=58))**
+
+- **Rzk** — Rzk 99oa gives the partial arrow comparison above. The enriched nerve comparison and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer remain open.
+- **Lean 4** — **Constructed** `EnrichedJoin.presentation`, `EnrichedJoin.simplicialPresentation`. **Proved** `EnrichedJoin.existsUnique_desc`, `EnrichedJoin.mapPair_unique`, `EnrichedJoin.mapPair_id`, `EnrichedJoin.mapPair_comp`
+- **Model** — Cartesian monoidal base with a strict initial object, in particular simplicial sets
+- **Hypotheses** — Two full enriched inclusions cover the objects disjointly. Forward homs are terminal and backward homs initial. A pair of enriched functors with terminal forward homs between their images extends uniquely. This gives the functorial action on joins. The simplicial nerve case is proved below.
+
+**Extension across two full enriched subcategories ([HTT §1.2.8, p. 41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59))**
+
+- **Rzk** — Rzk 99oa gives only the endpoint arrow comparison under the interval hypotheses above. No enriched extension or [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer is proved in Rzk.
+- **Lean 4** — **Proved** `existsUnique_enrichedFactor`, `existsUnique_enrichedExtension`, `existsUnique_enrichedJoinComparison`
+- **Model** — Monoidal base for factorization. Cartesian monoidal with strict initial objects for extension and an initial object for comparison
+- **Hypotheses** — A functor landing in a full block lifts uniquely through the object-injective inclusion. Two disjoint full blocks cover the source with initial backward homs. Terminal forward homs between their images in the target give a unique extension, even with nonterminal forward homs in the source. This includes the comparison into their join. The full blocks of ordinal thickenings and of coherent realization are verified below.
+
+**Mixed simplices of the simplicial nerve ([HTT §1.2.8, p. 41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59))**
+
+- **Rzk** — Rzk 99oa treats arrows in an endpoint model. The higher simplices, nerve comparison and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer remain open.
+- **Lean 4** — **Proved** `isIso_simplicialThickening_map`, `existsUnique_simplicialThickening_extension`, `uniqueMixedSimplices_simplicialNerve`
+- **Model** — Ordinal thickenings and the actual simplicial nerve, independent object and hom universes
+- **Hypotheses** — A convex order embedding induces isomorphisms of the mapping simplicial sets. For enriched functors to a common target with terminal forward homs between their images, each pair of p- and q-simplices extends uniquely across the two inclusions into degree p+q+1. The pure fibers complete the proof below.
+
+**Simplicial nerve and join ([HTT §1.2.8, p. 41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59))**
+
+- **Rzk** — Rzk 99oa gives the conditional endpoint arrow calculations above. Higher simplices, the enrichment comparison and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer remain open.
+- **Lean 4** — **Proved for simplicial categories** `existsUnique_simplicialNerveJoinIso`, `simplicialNerveJoinIso`, `simplicialNerveJoinIso_inl`, `simplicialNerveJoinIso_inr`, `simplicialNerveJoinIso_naturality`
+- **Model** — `SimplicialNerve`, common independent object and hom universes `u`, `v`, values in `SSet.{max u v}`
+- **Hypotheses** — For every enriched join presentation, the endpoint labels identify the pure fibers and give the unique isomorphism N(C ⋆ D) ≅ N(C) ⋆ N(D) respecting both inclusions. On the actual enriched join it is natural for arbitrary pairs of enriched functors, including empty inputs. No Kan condition is needed. See below for change of enrichment and the comparison in the other direction for coherent realization.
+
+**Change of enrichment for joins ([HTT §1.2.8, p. 41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59))**
+
+- **Rzk** — Rzk 99oa covers only the endpoint arrows under the hypotheses above. A comparison of enrichments, higher simplices and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer remain open.
+- **Lean 4** — **Proved** `enrichedFunctorTransport`, `EnrichedJoinPresentation.transport`, `EnrichedJoinPresentation.transportOfPreserves`, `existsUnique_transportedSimplicialNerveJoinIso`
+- **Model** — Lax monoidal change of base, with independent object and simplicial hom universes for the nerve
+- **Hypotheses** — The two full blocks are preserved. Terminal forward and initial backward homs after transport suffice for the unique isomorphism compatible with both inclusions. Preservation of initial and terminal objects gives these conditions. See the Book application to `cgSingular` below.
+
+**Book nerves of joins ([HTT §1.2.8, p. 41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59))**
+
+- **Rzk** — **Partial** [#868](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/868) computes the endpoint arrows under the hypotheses above. The higher simplices, enrichment comparison and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer remain open.
+- **Lean 4** — **Reused** `nerveJoinIso`, `simplicialNerveJoinIso`. **Proved** `cgSingularIsInitial`, `topologicalJoinPresentation`, `existsUnique_topologicalNerveJoinIso`, `topologicalNerveJoinIso`, `topologicalNerveJoinIso_naturality`
+- **Model** — Book `simplicialJoin`, `simplicialCategoryJoin`, `topologicalNerveFunctor`, values in `SSet.{max u v}` for independent object and hom universes
+- **Hypotheses** — All three comparisons use the actual nerves. The singular complex of an initial CG space has no vertices. This supplies the backward condition, and limit preservation supplies the forward one. The topological comparison is characterized by the two inclusions and natural in both categories. The statements are unnumbered.
+
+**Full blocks detected by comparison with a join ([HTT §1.2.8, p. 41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59))**
+
+- **Rzk** — **Partial** [#868](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/868) proves the internal Hom statements for the endpoint model under the interval assumptions above. Coherent realization, the identification of its enriched Homs and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer remain open.
+- **Lean 4** — **Proved** `EnrichedJoin.isInitial_of_comparison`, `EnrichedJoin.objectEquivOfComparison`, `EnrichedJoin.fullOfComparison`
+- **Model** — Enrichment over a cartesian monoidal category with strict initial objects. Independent object universes.
+- **Hypotheses** — A comparison E → A ⋆ B restricting to the inclusions makes the reverse Homs initial. If the two blocks extend uniquely into E ⋆ E with the specified left and right labels, the actual object sum A ⊕ B → E is bijective and both inclusions are full on enriched Homs. Forward Homs in E may be nonterminal. The Book discharges the hypotheses below using the realization adjunction.
+
+**Coherent realization of a join ([HTT §1.2.8, p. 41](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59))**
+
+- **Rzk** — **Partial** Rzk [#868](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/868) gives endpoint arrow calculations under FunExt, ExtExt and interval hypotheses. It supplies no identification with coherent realization, higher simplices or [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer.
+- **Lean 4** — **Proved** `existsUnique_coherentRealizationJoinComparison`, `coherentRealizationJoinComparison_naturality`, `coherentRealizationJoinObjectEquiv`, `coherentRealizationJoinFull`, `coherentRealizationJoinBackward`, `coherentRealizationJoin_not_nonempty_iso`
+- **Model** — Book `coherentRealization`, `simplicialCategoryJoin`, `SSet.{u}` and `SmallSimplicialCategory.{u}`
+- **Hypotheses** — For arbitrary S,T the unique C[S ⋆ T] → C[S] ⋆ C[T] respecting both inclusions is natural. The two full blocks form a disjoint sum on objects and reverse homs are initial. C[Δ¹ ⋆ Δ⁰] has two distinct paths from 0 to 2, whereas all homs of C[Δ¹] ⋆ C[Δ⁰] are subterminal. There is no isomorphism in that case. The later equivalence (Corollary 4.2.1.4) remains open.
+
+**Joins of quasicategories ([HTT 1.2.8.3](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=59), Joyal)**
+
+- **Rzk** — **Partial** [#811](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/811) proves `equiv-endpoint-join-family-start`, `equiv-endpoint-join-family-end` and `iff-endpoint-join-preserves-segal` for endpoint data over the realised interval.
+- **Lean 4** — **Proved** `quasicategory_simplicialJoin`, **reused** by `HigherToposTheory.quasicategory_simplicialJoin`
+- **Model** — Rzk realised interval and the shared `SSet` used by the Book
+- **Hypotheses** — For all `X Y : SSet.{u}` with `X.Quasicategory` and `Y.Quasicategory`, including empty inputs. The interval projection classifies cuts of the actual Kan extension and both blocks of a mixed cut lie in the inner horn. [TauCeti](https://github.com/TauCetiProject/TauCeti/blob/fbeda6c2032bcedbd0c2be03f6aca7f38f0f65be/TauCeti/AlgebraicTopology/SimplicialSet/Join/Basic.lean) uses endpoint data and [SerrePositivity](https://github.com/unaoya/SerrePositivity/blob/d5ba1dd6c7b8fe902324105c69cf61dc4124e6ac/SerrePositivity/InfinityCategories/Kerodon/FibrationsOfInfinityCategories/CovariantTransport/JoinQuasicategory.lean) uses explicit cuts. HCF proves the needed generator and restriction identities directly. In Rzk the endpoint families recover the inputs under FunExt. Under ExtExt, preserving all Segal pairs is equivalent to Segality of the interval and Segal exponentiability of both endpoint path families. These three conditions and the identification with the directed join in a sound model remain open. The homotopy pushout join in 67, 68 and 97 and sHoTT’s `join-square-arrow` give no such identification. The Book proof applies the shared theorem directly to its public join. No #31 transport is claimed.
+
+</details>
+
+<details>
+<summary>Simplicial cones, overcategories and undercategories</summary>
+
+**Book simplicial cones (HTT Notation 1.2.8.4)**
+
+- **Lean 4** — **Constructed**: `simplicialLeftCone`, `simplicialRightCone`; **Proved**: `simplicialLeftConeVertex_map`, `simplicialRightConeVertex_map`
+- **Model** — Book `SSet`
+- **Hypotheses** — Join with the point on the indicated side gives the two cone functors. The diagram and point inclusions are natural, and the point inclusion supplies the distinguished vertex.
+
+**Book diagram overcategory (HTT Proposition 1.2.9.2)**
+
+- **Lean 4** — **Constructed**: `simplicialOvercategory`; **Proved**: `simplicialOvercategoryHomEquiv`, `simplicialOvercategoryHomEquiv_naturality`, `simplicialOvercategoryHomEquiv_stdSimplex`
+- **Model** — Book `SSet`
+- **Hypotheses** — For any diagram and any simplicial probe, maps into the overcategory correspond naturally to maps out of the actual join with the prescribed right restriction. On standard simplices the equivalence recovers the existing one. The actual Book slice agrees with the shared slice on every probe, over the ambient simplicial set and on both projections after arbitrary base change.
+
+**Book overcategory quasicategory (HTT Proposition 1.2.9.3, first assertion)**
+
+- **Lean 4** — **Proved**: `isRightFibration_simplicialOvercategoryProjection`, `quasicategory_simplicialOvercategory`
+- **Model** — Book `SSet`
+- **Hypotheses** — For every simplicial diagram in a quasicategory, the projection that retains the free left factor is a right fibration. Its domain is a quasicategory. The second assertion below is proved for the shared restriction test.
+
+**Book induced overcategory and fixed-vertex fiber maps (HTT Proposition 1.2.9.3 and dual of Lemma 2.4.5.1)**
+
+- **Lean 4** — **Constructed**: `simplicialOvercategoryChange`, `simplicialOvercategoryFiberChange`; **Proved**: `simplicialOvercategoryHomEquiv_change`, `simplicialOvercategoryChange_projection`, `simplicialOvercategoryFiberChange_fst`, `simplicialOvercategoryFiberChange_snd`
+- **Model** — Book `SSet`
+- **Hypotheses** — Change restricts the diagram and postcomposes in the ambient simplicial set on every probe. It commutes with projection and gives the specified two legs on the strict vertex pullback. Strict fiber invariance under fully faithful maps remains open.
+
+**Brown factorization under arbitrary diagrams ([HTT 1.2.9.3, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Rzk** — Rzk cones and cocones model extensions. Identification with simplicial slices and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer remain open.
+- **Lean 4** — **Proved** `hasFunctorialFactorization_quasicategoryIsofibrations`, `quasicategoryIsofibrations_llp_le_categoricalAnodyneExtensions`, `categoricalEquivalences.exists_brownFactorization`, `categoricalEquivalences_map_under`
+- **Model** — `SSet.categoricalEquivalences` on quasicategories in one universe
+- **Hypotheses** — The graph of an equivalence q gives a common source P of two trivial fibrations r,t and a section s with s ≫ r = id and s ≫ t = q. A functor from Under K sending such trivial fibrations between quasicategories to categorical equivalences preserves q over every diagram, including for empty K. Both join adjunctions satisfy this criterion.
+
+**Ambient equivalences on slices ([HTT 1.2.9.3 and 1.2.9.5, p. 43](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61))**
+
+- **Rzk** — **Proved** `is-equiv-postcompose-cone-with-map` and `is-equiv-postcompose-cocone-with-map` for type equivalences under FunExt and ExtExt, for every index type. For Rezk source and target, `is-equiv-from-inverse-isos-in-rezk-types` takes separate inverses up to natural isomorphism.
+- **Lean 4** — **Proved** `categoricalEquivalences_map_under_of_adjunction`, `categoricalEquivalences_leftJoinExtensionsPostcomp`, `categoricalEquivalences_joinExtensionsPostcomp`
+- **Model** — sHoTT arrow totals and shared `SSet.categoricalEquivalences`
+- **Hypotheses** — For every diagram p : K → C and categorical equivalence q : C → D between quasicategories in one universe, postcomposition gives equivalences on both actual slices. K may be empty or nonfibrant. The restriction test on isomorphism classes still needs comparison with HTT 1.1.5.14 via H-enriched realization. Comparing the synthetic indices, arrows and equivalences with the simplicial construction and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transport remains open.
+
+**Book postcomposition on both slices (HTT 1.2.9.3 and 1.2.9.5)**
+
+- **Rzk** — See the cone and cocone comparison above.
+- **Lean 4** — **Proved** `simplicialOvercategoryIsoShared_postcomp`, `categoricalEquivalences_simplicialOvercategoryPostcomp`, `categoricalEquivalences_simplicialUndercategoryChange`
+- **Model** — Book maps, shared `SSet.categoricalEquivalences`
+- **Hypotheses** — Both comparisons commute with arbitrary ambient postcomposition. For any diagram, the Book maps inherit invariance under categorical equivalences of quasicategories in the restriction test. The second assertion of 1.2.9.3 stays planned pending the H-enriched comparison.
+
+**Book overcategory of a simplex and ordinary slice nerve (HTT Remarks 1.2.9.4 and 1.2.9.6)**
+
+- **Lean 4** — **Constructed**: `simplicialOvercategoryAtSimplex`; **Proved**: `nerveOvercategoryIso`, `nerveOvercategoryIso_hom_app_forget`
+- **Model** — Book `SSet` / ordinary categories
+- **Hypotheses** — The diagram at a simplex is its Yoneda map. At an object of an ordinary nerve the point overcategory is naturally isomorphic to the nerve of the ordinary slice. Forgetting the maps to the fixed object recovers the entire initial chain.
+
+**Book diagram undercategory (HTT Remark 1.2.9.5)**
+
+- **Lean 4** — **Constructed**: `simplicialUndercategory`, `simplicialUndercategoryAtSimplex`; **Proved**: `simplicialUndercategoryHomEquiv`, `simplicialUndercategoryHomEquiv_naturality`
+- **Model** — Book `SSet`
+- **Hypotheses** — For any diagram and probe, maps into the undercategory correspond naturally to maps from the actual join extending the diagram on the left. The simplex notation uses its Yoneda map.
+
+</details>
+
+<details>
+<summary>Augmented simplices and the degreewise join</summary>
+
+**Join indexing for overcategories and undercategories (HTT §1.2.9, CIS-1)**
+
+- **Lean 4** — **Constructed**: `simplicialJoinUnderLeft`, `simplicialJoinUnderRight`
+- **Model** — `SSet`
+- **Hypotheses** — For any fixed simplicial set $K$, the join with $K$ on either side is functorial under its canonical copy of $K$. Restriction to standard simplices gives the indexing used in the slice and coslice constructions.
+
+**Naturality of joins of standard simplices (HTT §1.2.8, CIS-1)**
+
+- **Lean 4** — **Proved**: `simplicialJoinStdIso_naturality`
+- **Model** — `SSet`
+- **Hypotheses** — Under the existing join comparison, the join of two arbitrary simplex-category maps is the standard-simplex map of their ordered sum.
+
+**Augmented standard simplices ([HTT Def. 1.2.8.1](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=58))**
+
+- **Rzk** — [#819](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/819) gives conditional unit criteria under FunExt for Rzk 81c–81d. The endpoint hypotheses and comparison with all ordered simplicial operators remain open.
+- **Lean 4** — **Proved** `simplicialJoinAugmentedStdNatIso`, `simplicialJoinAugmentedStdIso_naturality`, `simplicialJoinAugmentedStdIso_inl` and `simplicialJoinAugmentedStdIso_inr`
+- **Model** — Shared `SSet`
+- **Hypotheses** — The simplex functor on augmented ordinals takes the empty ordinal to the initial simplicial set. Its comparison for join and ordered sum is natural for all pairs of monotone maps, including either or both empty blocks becoming nonempty. Positive components are the ordinary comparisons and empty components are the unitors. The determination by colimits in Remark 1.2.8.2 is a separate claim.
+
+**Determination of the join ([HTT Rem. 1.2.8.2](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=58))**
+
+- **Rzk** — **Partial** [#844](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/844) proves `iff-fixed-left-join-preserves-pushout` and `iff-fixed-right-join-preserves-pushout` in Rzk 81e
+- **Lean 4** — **Proved** `simplicialJoin_unique_of_under_colimits` by `stdSimplexWithEmpty_isDense`, `isConnected_augmentedSimplexDiagram` and `stdSimplexWithEmpty_prod_restriction_bijective`
+- **Model** — Realised interval in Rzk and shared `SSet`
+- **Hypotheses** — For any bifunctor whose two fixed-factor functors lift up to isomorphism to colimit-preserving functors under the fixed factor, the specified comparison φ on all augmented standards extends uniquely to a natural isomorphism with the join. Shapes with objects in the simplicial-set universe and homs in universe zero suffice. The initial empty simplex makes the canonical diagrams connected, including over empty and disconnected objects. The claim determines the underlying operation with φ. It makes no independent uniqueness claim about arbitrary lifts. In Rzk, for any fixed type and span, FunExt gives an iff between the homotopy pushout comparison being an equivalence and all its comparisons on the paired endpoint data being equivalences. The total comparison uses the actual inclusions and the image of the glue. The pointwise tests for arbitrary spans, undercategory colimits, augmented density, model comparison and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) transfer remain open.
+
+**Cofaces in point joins (HTT §1.2.8, CIS-1)**
+
+- **Lean 4** — **Proved**: `tensorHomOf_point_delta`, `tensorHomOf_delta_point`
+- **Model** — `AugmentedSimplexCategory`
+- **Hypotheses** — Prepending a point shifts the omitted vertex by one. Appending a point keeps the omitted vertex in the original block.
+
+**Cuts of maps into ordered sums (HTT §1.2.8, CIS-1)**
+
+- **Lean 4** — **Proved**: `OrdinalSum.cut_spec`, `OrdinalSum.cut_unique`, `OrdinalSum.recombine`
+- **Model** — `Fin`, `OrderHom`
+- **Hypotheses** — A finite monotone map splits at the unique cut into its two ordered-block restrictions. Recombining the restrictions recovers the original map.
+
+**Augmented ordinal vertex coordinates (HTT §1.2.8, CIS-1)**
+
+- **Lean 4** — **Proved**: `homOrderHomEquiv`, `homOrderHomEquiv_inl_val`, `homOrderHomEquiv_inr_val`
+- **Model** — `AugmentedSimplexCategory`
+- **Hypotheses** — The actual augmented simplex maps identify with monotone maps on vertices, including the empty ordinal. The two ordered-sum inclusions preserve the left indices and shift the right indices by the size of the left block.
+
+**Cut objects in the join index (HTT §1.2.8, CIS-1)**
+
+- **Lean 4** — **Proved**: `joinIndexToCut_index`, `joinIndexToCut_eq`, `joinCutFunctor_final`
+- **Model** — `CostructuredArrow augmentedOrdinalSum`
+- **Hypotheses** — Each index admits exactly one arrow to the canonical split of its cut, and only to that split. The discrete cut family is final for the pointwise join.
+
+**Degreewise simplicial join (HTT §1.2.8, CIS-1)**
+
+- **Lean 4** — **Proved**: `simplicialJoinDegreeEquiv`, `simplicialJoinDegreeEquiv_mk`, `simplicialJoinDegreeEquiv_map`
+- **Model** — `SSet`
+- **Hypotheses** — In each ordinary degree the join simplices form the dependent sum of products over all vertex cuts. The inclusion maps are the actual Kan cocone legs, and input maps act on the matching factors within each cut.
+
+**Evaluation of the standard-simplex join comparison (HTT §1.2.8, CIS-1)**
+
+- **Lean 4** — **Proved**: `augmentedJoinStdIso_apply_index`
+- **Model** — `AugmentedSimplexCategory`
+- **Hypotheses** — The comparison evaluates each actual cocone generator by composing its index map with the ordered sum of the two augmented representable maps.
+
+**Images of simplicial join maps (HTT §1.2.8, CIS-1)**
+
+- **Lean 4** — **Proved**: `simplicialJoin_map_mem_range_iff`, `simplicialJoin_map_mono`
+- **Model** — `SSet`
+- **Hypotheses** — Within each cut, the image of the join map is the product of the two augmented images. Joining monomorphisms gives a monomorphism.
+
+**Vertex images of ordinal joins (HTT §1.2.8, CIS-1)**
+
+- **Lean 4** — **Proved**: `tensor_mem_range_inl`, `tensor_mem_range_inr`, `joinCutObject_range_comp`
+- **Model** — `AugmentedSimplexCategory`
+- **Hypotheses** — A target vertex is hit exactly when its coordinate is hit in the matching block. Precomposition with the canonical index of a cut preserves the full image.
+
+</details>
+
+<details>
+<summary>Point joins, horns and boundary pushouts</summary>
+
+**Prefixed point-join horns (HTT §1.2.8–9, CIS-1)**
+
+- **Lean 4** — **Proved**: `prefixPointJoinStdIso_base`, `prefixPointJoinHorn_image`, `prefixPointJoinHorn_sup_base`
+- **Model** — `SSet`
+- **Hypotheses** — With a point prepended, the joined positive-dimensional horn maps to the union of its shifted faces. Adding the base face gives the horn at the successor of the original omitted index.
+
+**Pushouts from simplicial range unions (CIS-1)**
+
+- **Lean 4** — **Proved**: `SSet.Subcomplex.isPushout_of_range_sup_inf`
+- **Model** — `SSet` / subcomplex
+- **Hypotheses** — A commuting square with monomorphic ambient legs and common composite presents the union as a pushout when their intersection equals the range of the common source.
+
+**Base intersection of a prefixed point-join horn (HTT §1.2.8–9, CIS-1)**
+
+- **Lean 4** — **Proved**: `prefixPointJoinHorn_preimage_base`, `prefixPointJoinHorn_inf_base`
+- **Model** — `SSet` / subcomplex
+- **Hypotheses** — Pulling back the joined horn image along the base coface recovers the source horn, and its intersection with the base is the image of that horn within the base.
+
+**Prefixed point-horn pushout (HTT Lemma 2.1.2.3, CIS-1)**
+
+- **Lean 4** — **Proved**: `prefixPointJoinHorn_isPushout`, `prefixPointJoinHornToHorn_ι`, `prefixPointJoinBaseToHorn_ι`
+- **Model** — `SSet`
+- **Hypotheses** — The shifted horn is the pushout of the point-joined horn and its full base. The two maps compose with the ambient inclusion to the actual join comparison and base coface.
+
+**Point undercategory left fibration (HTT Cor. 2.1.2.2, CIS-1)**
+
+- **Lean 4** — **Proved**: `leftFibrations_joinExtensionsProjection_point`, `quasicategory_joinExtensions_point`
+- **Model** — Quasicategories
+- **Hypotheses** — For a vertex of a quasicategory, its point undercategory projects by a left fibration and is itself a quasicategory. The proof fills the shifted inner horn obtained from the point-join pushout.
+
+**Cofaces in standard-simplex joins (HTT Lem. 2.1.2.3, CIS-1)**
+
+- **Lean 4** — **Proved**: `tensorHomOf_delta_id`, `tensorHomOf_id_delta`
+- **Model** — `AugmentedSimplexCategory`
+- **Hypotheses** — For arbitrary standard factors the left coface keeps its omitted vertex, while the right coface shifts by the number of vertices in the left block.
+
+**Nonempty unions of joined subcomplexes (HTT Lem. 2.1.2.3, CIS-1)**
+
+- **Lean 4** — **Proved**: `simplicialJoin_range_iSup_left`, `simplicialJoin_range_iSup_right`
+- **Model** — `SSet`
+- **Hypotheses** — Joining with any fixed simplicial set distributes over the ambient images of nonempty subcomplex unions in either variable.
+
+**Pushout of joined subcomplexes (HTT Lem. 2.1.2.3, CIS-1)**
+
+- **Lean 4** — **Proved**: `simplicialJoin_range_subcomplex_inf`, `simplicialJoin_subcomplex_isPushout`
+- **Model** — `SSet`
+- **Hypotheses** — For subcomplexes of either factor, the joined images meet in the image of their join. Their ambient union is a pushout along the two actual joined inclusions.
+
+**Monomorphisms from joined pushouts (HTT §2.1.2, CIS-1)**
+
+- **Lean 4** — **Proved**: `simplicialJoin_range_inf`, `mono_of_isPushout_join`
+- **Model** — `SSet`
+- **Hypotheses** — For arbitrary maps the two joined images intersect in the image of the join of the maps. If both maps are monic, the comparison from their actual joined pushout into the ambient join is monic.
+
+**Standard boundary–horn join union (HTT Lem. 2.1.2.3, CIS-1)**
+
+- **Lean 4** — **Proved**: `standardBoundaryHornJoin_range_sup`
+- **Model** — `SSet`
+- **Hypotheses** — For positive-dimensional standard factors, the images of the joined left boundary and right horn unite to the horn with the omitted index shifted by the left vertex count. Both endpoint indices are included.
+
+**Standard boundary–horn join pushout (HTT Lem. 2.1.2.3, CIS-1)**
+
+- **Lean 4** — **Proved**: `standardBoundaryHornJoin_isPushout`, `standardBoundaryHornJoin_innerAnodyne`
+- **Model** — `SSet`
+- **Hypotheses** — The shifted horn is the pushout of the joined boundary and joined horn for positive-dimensional standard factors. Its map into the ambient join is inner anodyne for every left horn index.
+
+**Degree-zero boundary–horn join (HTT Lem. 2.1.2.3, CIS-1)**
+
+- **Lean 4** — **Proved**: `zeroBoundaryHornJoin_isPushout`, `zeroBoundaryHornJoin_innerAnodyne`
+- **Model** — `SSet`
+- **Hypotheses** — The empty boundary of a vertex yields the actual joined span through its canonical right inclusion isomorphisms. Its shifted horn is the pushout, with inner-anodyne induced map for the left horn indices.
+
+</details>
+
+<details>
+<summary>Relative overcategories and anodyne joins</summary>
+
+**Overcategory restriction (HTT Prop. 1.2.9.2, CIS-1)**
+
+- **Lean 4** — **Proved**: `leftJoinExtensionsRestrict`, `leftJoinExtensionsRestrict_projection`, `leftJoinExtensionsRestrict_homEquiv`
+- **Model** — `SSet`
+- **Hypotheses** — Restriction along a map of right-hand diagrams preserves the ambient projection. Under the join–slice adjunction it precomposes by the actual joined map for every free shape.
+
+**Relative overcategory comparison (HTT Prop. 2.1.2.1, CIS-1)**
+
+- **Lean 4** — **Proved**: `leftJoinExtensionsRelativeComparison`, `leftJoinExtensionsRelativeComparison_fst`, `leftJoinExtensionsRelativeComparison_snd`
+- **Model** — `SSet`
+- **Hypotheses** — Restriction of the right-hand fixed diagram commutes with ambient postcomposition. Both projections of the actual pullback comparison are identified on arbitrary diagrams.
+
+**Relative overcategory lifting along left horns (HTT Lem. 2.1.2.3, CIS-1)**
+
+- **Lean 4** — **Proved**: `hasLiftingProperty_leftJoinExtensionsRelativeComparison_of_isPushout`, `rlp_monomorphisms_leftJoinExtensionsRelativeComparison_horn`
+- **Model** — `SSet`
+- **Hypotheses** — The joined pushout lift yields the relative overcategory lift. For a left horn in the fixed right-hand diagram over an inner fibration, the comparison lifts against all monomorphisms.
+
+**Joined monomorphism and left horn (HTT Lem. 2.1.2.3, CIS-1)**
+
+- **Lean 4** — **Proved**: `hasLiftingProperty_of_leftJoinExtensionsRelativeComparison`, `innerAnodyneExtensions_of_isPushout_join_leftHorn`
+- **Model** — `SSet`
+- **Hypotheses** — Relative overcategory lifting for all fixed diagrams recovers the ambient lift on the joined pushout. A monomorphism in the left factor and a left horn in the right factor give an inner-anodyne comparison.
+
+**Inner-anodyne joined pushouts (HTT Lem. 2.1.2.3, CIS-1)**
+
+- **Lean 4** — **Proved**: `innerAnodyneExtensions_of_isPushout_join_of_leftAnodyne`, `innerAnodyneExtensions_of_isPushout_of_rightAnodyne_join`
+- **Model** — `SSet`
+- **Hypotheses** — The actual comparison is inner anodyne for a left-anodyne map in the right factor and a monomorphism in the left factor, or a right-anodyne map in the left factor and a monomorphism in the right factor.
+
+**Left-anodyne joined pushouts (HTT Lem. 2.1.2.4, CIS-1)**
+
+- **Lean 4** — **Proved**: `leftAnodyneExtensions_of_isPushout_join`
+- **Model** — `SSet`
+- **Hypotheses** — The actual joined pushout comparison is left anodyne when its left factor changes by an arbitrary left-anodyne map and its right factor by a monomorphism.
+
+**Anodyne joins of single horns (HTT Lem. 2.1.2.4, CIS-1)**
+
+- **Lean 4** — **Proved**: `rightAnodyneExtensions_of_isPushout_join_horn`, `leftAnodyneExtensions_of_isPushout_horn_join`
+- **Model** — `SSet`
+- **Hypotheses** — A monomorphism joined with a horn on the right gives a right-anodyne pushout comparison. Simplicial opposite transports the actual pushout and gives the left-anodyne comparison for a horn in the left factor.
+
+**Relative overcategory left fibration (HTT Prop. 2.1.2.1, second assertion, CIS-1)**
+
+- **Lean 4** — **Proved**: `leftFibrations_leftJoinExtensionsRelativeComparison`
+- **Model** — `SSet`
+- **Hypotheses** — For a monomorphic restriction of the fixed right-hand diagram and an ambient left fibration, the actual relative overcategory comparison is a left fibration.
+
+**Relative overcategory Kan lifting (HTT §2.1.2, CIS-1)**
+
+- **Lean 4** — **Proved**: `fibration_leftJoinExtensionsRelativeComparison`, `leftAnodyneExtensions_of_isPushout_join_of_anodyne`
+- **Model** — `SSet`
+- **Hypotheses** — Over an ambient left fibration, a monomorphic restriction of the fixed diagram gives relative overcategory lifting against every horn. A Kan-anodyne left factor and monomorphic right factor therefore give a left-anodyne joined comparison.
+
+**Relative overcategory lifting over a trivial Kan fibration (HTT §2.1.2, CIS-1)**
+
+- **Lean 4** — **Proved**: `rlp_monomorphisms_leftJoinExtensionsRelativeComparison_of_rlp_monomorphisms`
+- **Model** — `SSet`
+- **Hypotheses** — For a monomorphic diagram restriction over an ambient map lifting against every simplicial monomorphism, the actual relative overcategory comparison lifts against every simplicial monomorphism.
+
+</details>
+
+<details>
+<summary>Undercategory restriction and relative lifting</summary>
+
+**Undercategory restriction (HTT Rem. 1.2.9.5, CIS-1)**
+
+- **Lean 4** — **Proved**: `joinExtensionsRestrict`, `joinExtensionsRestrict_projection`, `joinExtensionsRestrict_homEquiv`
+- **Model** — `SSet`
+- **Hypotheses** — Restriction along any map of left-hand diagrams preserves the ambient projection. The join–slice adjunction identifies it with precomposition by the joined map for every free shape.
+
+**Relative undercategory comparison (HTT Prop. 2.1.2.1, CIS-1)**
+
+- **Lean 4** — **Proved**: `joinExtensionsRelativeComparison`, `joinExtensionsRelativeComparison_fst`, `joinExtensionsRelativeComparison_snd`
+- **Model** — `SSet`
+- **Hypotheses** — Restriction of the fixed diagram commutes with ambient postcomposition. The actual comparison into the pullback has restriction and postcomposition as its projections.
+
+**Lifting against the relative undercategory comparison (HTT Prop. 2.1.2.1, CIS-1)**
+
+- **Lean 4** — **Proved**: `hasLiftingProperty_joinExtensionsRelativeComparison_of_isPushout`
+- **Model** — `SSet`
+- **Hypotheses** — An inner-anodyne map from the actual joined pushout transfers the ambient inner-fibration lift to the relative undercategory comparison. Both pullback components and the original lifting equations agree.
+
+**Direct lifting transfer to relative undercategories (HTT §2.1.2, CIS-1)**
+
+- **Lean 4** — **Proved**: `hasLiftingProperty_joinExtensionsRelativeComparison_of_isPushout_of_hasLiftingProperty`
+- **Model** — `SSet`
+- **Hypotheses** — A lift against the actual joined-pushout comparison gives a lift against the relative undercategory map. The inner-anodyne transfer follows by specialization.
+
+**Recovering ambient lifts from relative undercategories (HTT §2.1.2, CIS-1)**
+
+- **Lean 4** — **Proved**: `hasLiftingProperty_of_joinExtensionsRelativeComparison`
+- **Model** — `SSet`
+- **Hypotheses** — Lifting against the relative undercategory map for every fixed diagram gives a lift from the actual joined pushout over the ambient map. Both equations follow from the adjunction and the pullback components.
+
+**Relative undercategory left fibration (HTT Prop. 2.1.2.1, first assertion, CIS-1)**
+
+- **Lean 4** — **Proved**: `leftFibrations_joinExtensionsRelativeComparison`
+- **Model** — `SSet`
+- **Hypotheses** — The actual relative comparison is a left fibration for every monomorphic diagram restriction and ambient inner fibration. The proof applies in all dimensions and includes the first outer horn.
+
+**Relative undercategory trivial Kan fibration (HTT Prop. 2.1.2.5, right-anodyne case, CIS-1)**
+
+- **Lean 4** — **Proved**: `rlp_monomorphisms_joinExtensionsRelativeComparison_of_rightAnodyne`
+- **Model** — `SSet`
+- **Hypotheses** — A right-anodyne diagram restriction over an ambient inner fibration gives right lifting against every simplicial monomorphism for the actual relative comparison.
+
+**Relative undercategory trivial lifting over a left fibration (CIS-1)**
+
+- **Lean 4** — **Proved**: `rlp_monomorphisms_joinExtensionsRelativeComparison_of_anodyne`
+- **Model** — `SSet`
+- **Hypotheses** — A Kan-anodyne diagram restriction over a left fibration gives right lifting against every simplicial monomorphism for the actual relative comparison. This is a sufficient variant for the source discrepancy tracked in [#312](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/312).
+
+**Relative undercategory lifting over a trivial Kan fibration (HTT §2.1.2, CIS-1)**
+
+- **Lean 4** — **Proved**: `rlp_monomorphisms_joinExtensionsRelativeComparison_of_rlp_monomorphisms`
+- **Model** — `SSet`
+- **Hypotheses** — If the diagram restriction is monic and the ambient map lifts against every simplicial monomorphism, the actual relative comparison lifts against every simplicial monomorphism.
+
+**Lifting against overcategory restriction (HTT §2.1.2, CIS-1)**
+
+- **Lean 4** — **Proved**: `hasLiftingProperty_leftJoinExtensionsRestrict_of_isPushout`
+- **Model** — `SSet`
+- **Hypotheses** — For a quasicategory target, an inner-anodyne map from the actual joined pushout gives lifting against restriction of overcategories by the join–slice adjunction.
+
+**Overcategory restriction along left horns (HTT §2.1.2, CIS-1)**
+
+- **Lean 4** — **Proved**: `rlp_monomorphisms_leftJoinExtensionsRestrict_horn`
+- **Model** — `SSet`
+- **Hypotheses** — For a diagram on a standard simplex in a quasicategory, the actual restriction to a left horn has the right lifting property against every simplicial monomorphism.
+
+**Arbitrary undercategory projection (HTT Cor. 2.1.2.2, CIS-1)**
+
+- **Lean 4** — **Proved**: `leftFibrations_joinExtensionsProjection`, `quasicategory_joinExtensions`
+- **Model** — Quasicategories
+- **Hypotheses** — For any simplicial diagram in a quasicategory, the actual undercategory projects by a left fibration and its domain is a quasicategory.
+
+</details>
+
+<details>
+<summary>Opposites, join associativity and colimits</summary>
+
+**Augmented ordinal join reversal (HTT §§1.2.1, 1.2.8, CIS-1)**
+
+- **Lean 4** — **Proved**: `revEquivalence`, `revTensorNatIso`, `revTensorIso_inl`, `revTensorIso_inr`
+- **Model** — `AugmentedSimplexCategory`
+- **Hypotheses** — Simplex reversal extends to the empty ordinal and identifies the reversed sum naturally with the sum of the exchanged reversed factors, including both canonical block maps.
+
+**Augmented simplicial join reversal (HTT Def. 1.2.8.1, CIS-1)**
+
+- **Lean 4** — **Proved**: `augmentedJoinReverseIso`, `augmentedJoinReverseIso_app_unit`, `augmentedJoinReverseIso_naturality`
+- **Model** — Augmented simplicial sets
+- **Hypotheses** — Opposite reversal identifies the actual augmented join with the join of the exchanged reversed presheaves. The comparison exchanges the inputs of the defining Kan extension unit and is natural in both presheaves.
+
+**Opposite of the ordinary simplicial join (HTT §§1.2.1, 1.2.8, CIS-1)**
+
+- **Lean 4** — **Proved**: `simplicialJoinOpIso`, `simplicialJoinOpIso_inl`, `simplicialJoinOpIso_inr`, `simplicialJoinOpIso_naturality`
+- **Model** — `SSet`
+- **Hypotheses** — The opposite of the actual join is the join of the exchanged opposite factors, with the two canonical inclusions interchanged naturally.
+
+**Opposite duality for simplicial slices (HTT Prop. 1.2.9.2, CIS-1)**
+
+- **Lean 4** — **Proved**: `leftJoinExtensionsOpIso`, `leftJoinExtensionsOpIso_projection`
+- **Model** — `SSet`
+- **Hypotheses** — The actual opposite of an overcategory is the undercategory of the opposite diagram. The simplicial comparison intertwines the two ambient projections.
+
+**Inner fibrations under opposite (HTT §§1.2.1, 2.0, CIS-1)**
+
+- **Lean 4** — **Proved**: `innerFibrations_iff_op_innerFibrations`, `quasicategory_op`
+- **Model** — `SSet`
+- **Hypotheses** — Reversing simplices exchanges interior horn indices and preserves and reflects the inner fibration lifting property. The opposite of a quasicategory is a quasicategory.
+
+**Arbitrary overcategory projection (dual of HTT Cor. 2.1.2.2, CIS-1)**
+
+- **Lean 4** — **Proved**: `rightFibrations_leftJoinExtensionsProjection`, `quasicategory_leftJoinExtensions`
+- **Model** — Quasicategories
+- **Hypotheses** — The actual overcategory of any diagram in a quasicategory projects by a right fibration. Its domain is a quasicategory, the first assertion of HTT Prop. 1.2.9.3.
+
+**Empty simplicial set as join unit (HTT §1.2.8, CIS-1)**
+
+- **Lean 4** — **Proved**: `isIso_simplicialJoinInl_initial`, `isIso_simplicialJoinInr_initial`
+- **Model** — `SSet`
+- **Hypotheses** — The actual canonical map from a simplicial set into its join with the empty simplicial set is an isomorphism on either side.
+
+**Augmented join associativity (HTT §1.2.8)**
+
+- **Lean 4** — `augmentedJoinAssociator` and `augmentedJoinAssociator_naturality`
+- **Model** — Augmented simplicial sets
+- **Hypotheses** — Day convolution of the ordered sum gives the isomorphism between both bracketings, natural in all three factors.
+
+**Join and terminal augmentation (HTT §1.2.8)**
+
+- **Lean 4** — `augmentedJoinEmptyValueIso`, `terminalAugmentationJoinIso`, and `terminalAugmentationJoinIso_naturality`
+- **Model** — Augmented simplicial sets
+- **Hypotheses** — The join value at the empty ordinal is the product of the two augmented values. For terminal augmentations the comparison with the ordinary join is natural and has identity components in ordinary degrees.
+
+**Ordinary join associativity (HTT Def. 1.2.8.1, Lem. 5.3.1.21)**
+
+- **Lean 4** — **Proved**: `simplicialJoinAssociator`, `simplicialJoinAssociator_naturality`
+- **Model** — `SSet`
+- **Hypotheses** — The actual joins of three ordinary simplicial sets admit canonical reassociation, natural in all three factors.
+
+**Monoidal structure of ordinary join ([HTT Def. 1.2.8.1](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=58))**
+
+- **Rzk** — **Partial** [#819](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/819) proves `iff-endpoint-join-right-unit` and `iff-endpoint-join-left-unit` for Rzk 81c’s endpoint data.
+- **Lean 4** — **Proved** `simplicialJoin_pentagon`, `simplicialJoin_triangle` and `simplicialJoinMonoidalCategory`
+- **Model** — Realised interval in Rzk and shared `SSet`
+- **Hypotheses** — For arbitrary inputs in a common universe, the tensor acts by the existing Kan extension bifunctor. The inverse unitors are the two inclusions with the empty factor. Restricting both pentagon paths to the first factor and the join of the remaining three suffices by rigidity of join endomorphisms. The opt-in `SimplicialJoinMonoidal` scope selects the data and laws together. The cartesian instance remains the default. In Rzk, E is the empty path type from start to end. Let L(t), R(t) be paths to t from the start and end. Under FunExt the right unit law for all inputs is equivalent to (R(t) → E) → L(t) for all t. The left unit law exchanges L and R. Both implications, coherent reassociation and comparison in a sound model remain open. No #31 transfer is claimed. The Book identifies this tensor with its public bifunctor and verifies both unit maps.
+
+**Connected colimits of fixed-factor joins (HTT §§1.2.8–9, CIS-1)**
+
+- **Lean 4** — **Proved**: `simplicialJoinLeft_preservesConnectedColimits`, `simplicialJoinRight_preservesConnectedColimits`
+- **Model** — `SSet`
+- **Hypotheses** — Joining with a fixed simplicial set on either side preserves connected colimits whose diagram objects are small in the simplicial-set universe. This includes pushouts and coequalizers.
+
+**Small colimits in the category under the fixed factor (HTT Rem. 1.2.8.2, CIS-1)**
+
+- **Lean 4** — **Proved**: `simplicialJoinUnderLeft_preservesColimitsOfShape`, `simplicialJoinUnderRight_preservesColimitsOfShape`
+- **Model** — `SSet` / undercategory
+- **Hypotheses** — Both join functors preserve all colimits whose diagram objects are small in the simplicial-set universe when valued in the category under the fixed factor. This includes empty and disconnected diagrams.
+
+</details>
+
+<details>
+<summary>Ordinary and enriched slices</summary>
+
+**Ordinary join with a point ([HTT §1.2.9, p. 42](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=60))**
+
+- **Rzk** — Synthetic slices do not prescribe an equality of ordinary functors.
+- **Lean 4** — [Lean #539](https://github.com/higher-category-formalization/lean-formalizations/pull/539) proves `JoinWithTerminal.fixedEquiv` and strict naturality in both directions.
+- **Model** — Ordinary categories
+- **Hypotheses** — For every J, a thin D with one object gives strict inverse functors between J ⋆ D and `WithTerminal J`. Diagrams with fixed right restriction correspond to diagrams taking the star to the prescribed object.
+
+**Ordinary overcategory ([HTT §1.2.9, p. 42](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=60))**
+
+- **Lean 4** — [Book #111](https://github.com/higher-category-formalization/higher-topos-theory/pull/111) proves `ordinaryOvercategoryHomEquiv` and its strict naturality in both directions.
+- **Model** — Ordinary categories
+- **Hypotheses** — For every J and x from [0] to C, functors from J to C/x(0) correspond bijectively to functors on J ⋆ [0] whose right restriction equals x. The left block forgets the structure arrows and each mixed edge recovers its structure arrow.
+
+**Strict enriched slice ([HTT §1.2.9, p. 42](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=60))**
+
+- **Rzk** — The sHoTT cone totals use function-type arrows. Comparison under [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) remains open.
+- **Lean 4** — [Lean #531](https://github.com/higher-category-formalization/lean-formalizations/pull/531) constructs `EnrichedOver.Fibers.enrichment` and proves `forget_map` and `triangle_tensor`.
+- **Model** — Cartesian monoidal enrichment
+- **Hypotheses** — The ordinary slice acquires the chosen strict hom fibers of postcomposition. Unit points recover exactly commuting triangles. `ofHasPullbacks` supplies the canonical choice. Remark 1.2.9.1 refers to Lemma 6.1.3.13 for bifibrant objects in the induced model slice, including the fibration to the bifibrant base.
+
+**Strict topological slice ([HTT §1.2.9, p. 42](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=60))**
+
+- **Rzk** — The synthetic cone totals do not specify a subspace topology.
+- **Lean 4** — [Book #110](https://github.com/higher-category-formalization/higher-topos-theory/pull/110) proves `StrictOvercategory.forget_isClosedEmbedding`, `mem_range_forget_iff`, `comparison_homEquiv` and `comparison_projection`.
+- **Model** — CG-enriched categories
+- **Hypotheses** — For arbitrary object and space universes, $\operatorname{Map}_{C/X}(a,b)$ is the closed subspace of maps $f$ with $b \circ f=a$. For space universe $u$ and object universe $\max(u,v)$, the enriched cone gives $N(C/X)\to N(C)/X$ over $N(C)$. Restriction to bifibrant objects of the model slice and equivalence remain open.
+
+**Nerve of the strict simplicial slice ([HTT §1.2.9, p. 42](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=60))**
+
+- **Lean 4** — [Lean #534](https://github.com/higher-category-formalization/lean-formalizations/pull/534) constructs `EnrichedOver.simplicialNerveComparison` and proves `nerveComparison_app_right` and `nerveComparison_projection`.
+- **Model** — Simplicial categories
+- **Hypotheses** — For any object $X$, the enriched cone has the structure arrows as mixed maps. Its nerve gives $N(C/X)\to N(C)/X$ by 1.2.9.2. The comparison projects to the nerve of the forgetful functor. Hom simplices lie in universe $v$ and objects in $\max(u,v)$. No fibrancy or equivalence assumption. [Book #110](https://github.com/higher-category-formalization/higher-topos-theory/pull/110) transfers the comparison and the classifying extension and projection equations through `simplicialOvercategoryIsoShared`.
+
+**Simplicial undercategory and projection (HTT §1.2.9, CIS-1)**
+
+- **Lean 4** — **Constructed**: `joinExtensions`, `joinExtensionsSimplexEquiv`, `joinExtensionsProjection`
+- **Model** — `SSet`
+- **Hypotheses** — For any $p:K\to X$, the $n$-simplices are maps $K\star\Delta^n\to X$ extending $p$. The projection restricts to $\Delta^n$. On the walking arrow the source extends to the target, and a reverse extension would violate monotonicity.
+
+**Simplicial overcategory and projection (HTT Prop. 1.2.9.2, CIS-1)**
+
+- **Lean 4** — **Constructed**: `leftJoinExtensions`, `leftJoinExtensionsSimplexEquiv`, `leftJoinExtensionsProjection`
+- **Model** — `SSet`
+- **Hypotheses** — For any $p:K\to X$, the $n$-simplices are maps $\Delta^n\star K\to X$ extending $p$ on the right. The projection restricts to the free left simplex.
+
+**Ambient maps of slices (HTT §1.2.9, CIS-1)**
+
+- **Lean 4** — **Constructed**: `joinExtensionsArrow`, `leftJoinExtensionsArrow`
+- **Model** — `SSet`
+- **Hypotheses** — For either join order, a map of diagrams under $K$ postcomposes each extension and gives a commuting square between the existing projections.
+
+**Slice universal properties (HTT Prop. 1.2.9.2, CIS-1)**
+
+- **Lean 4** — **Proved**: `simplicialJoinUnderLeftAdjunction`, `simplicialJoinUnderRightAdjunction`
+- **Model** — `SSet` / undercategory
+- **Hypotheses** — For every test shape, a map into either slice corresponds naturally to a map from the matching join extending the fixed diagram. The existing slice projections are restrictions to the free right or left factor, respectively. The narrow adjunction and both slice restriction imports check at the foundation Lean 4.35.0 and HTT Book Lean 4.36.0 pins.
+
+</details>
+
+<details>
+<summary>Inner anodyne maps, categorical equivalences and the coherent interval</summary>
+
+**Vertex invariant for inner anodyne extensions (CIS-1)**
+
+- **Lean 4** — **Proved**: `SSet.innerAnodyneExtensions.bijective_app_zero`
+- **Model** — `SSet`
+- **Hypotheses** — An inner anodyne map between arbitrary simplicial sets is bijective in degree zero. This supplies the vertex condition for the comparison with categorical equivalences in [CIS-1](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9).
+
+**Restriction along inner anodyne extensions (CIS-1)**
+
+- **Lean 4** — **Proved**: [`SSet.innerAnodyneExtensions.rlp_pullbackObjObjπ`](https://github.com/higher-category-formalization/lean-formalizations/blob/05af4438e44902ea4240755f8f353ca7c0224e67/LeanFormalizations/Quasicategories/InnerAnodyneRestriction.lean#L29), `rlp_pre`
+- **Model** — `SSet` / quasicategory
+- **Hypotheses** — For inner anodyne $A\to B$ and inner fibration $X\to Y$, the pullback-hom $X^B\to X^A\times_{Y^A}Y^B$ lifts against every monomorphism. At terminal base this gives restriction $Q^B\to Q^A$ for each quasicategory $Q$.
+
+**Isomorphism classes under a trivial fibration (CIS-1)**
+
+- **Lean 4** — **Proved**: `SSet.bijective_hoIsoClasses_of_rlp_monomorphisms`
+- **Model** — `SSet`
+- **Hypotheses** — A simplicial map lifting against every monomorphism induces a bijection on isomorphism classes in homotopy categories. This applies to restriction along an inner anodyne map into a quasicategory.
+
+**Coherent section of a trivial fibration (CIS-1)**
+
+- **Lean 4** — **Proved**: `SSet.exists_coherentSection_of_rlp_monomorphisms`
+- **Model** — `SSet`
+- **Hypotheses** — Any map lifting against all simplicial monomorphisms has a strict section. Its section composite and the identity are joined by a coherent homotopy over the base, with endpoint restrictions given by the walking coherent isomorphism.
+
+**Categorical-equivalence test (CIS-1)**
+
+- **Lean 4** — **Proved**: `SSet.innerAnodyneExtensions.categoricalEquivalence` and the multiplication, two-out-of-three and retract-closure instances for `SSet.categoricalEquivalences`
+- **Model** — `SSet` / quasicategory
+- **Hypotheses** — The test asks for a bijection on homotopy-category isomorphism classes under precomposition into every same-universe quasicategory. The middle horn inclusion in degree two supplies a witness.
+
+**Coherent endpoint in the categorical-equivalence test (CIS-1)**
+
+- **Lean 4** — **Proved**: `categoricalEquivalence_of_rlp_monomorphisms`, `coherentIso.categoricalEquivalence_sourceInclusion`, `coherentIso.not_innerAnodyne_sourceInclusion`
+- **Model** — `SSet`
+- **Hypotheses** — Trivial fibrations pass the test by using their coherent sections. Cancelling the terminal projection shows the endpoint inclusion passes. It fails the inner-anodyne vertex condition because a point cannot cover the two interval vertices.
+
+**Forward Joyal fibration comparison (CIS-1)**
+
+- **Lean 4** — **Proved**: `categoricalFibrations_le_quasicategoryIsofibrations`
+- **Model** — `SSet`
+- **Hypotheses** — Right lifting against all monomorphisms passing the categorical-equivalence test implies right lifting against the inner horns and the coherent source. Both kinds of inclusions belong to the tested class.
+
+**Coherent-isomorphism lifting criterion (CIS-1)**
+
+- **Lean 4** — **Constructed**: `SSet.quasicategoryIsofibrations`; **Proved**: `quasicategoryIsofibrations_iff`, `quasicategoryIsofibrations_terminal_from`
+- **Model** — `SSet` / quasicategory
+- **Hypotheses** — The tests are the inner horns and the source inclusion of the walking coherent isomorphism. The class is stable under composition, pullback and retracts, and contains the terminal projection of every quasicategory.
+
+**Coherent interval over a point (CIS-1)**
+
+- **Lean 4** — **Proved**: `SSet.coherentIso.rlp_terminal_from`
+- **Model** — `SSet`
+- **Hypotheses** — The terminal projection of the walking coherent isomorphism lifts against every simplicial monomorphism. Lifts extend the vertex function and use the codiscrete nerve to determine all simplices.
+
+**Coherent interval cylinder (CIS-1)**
+
+- **Lean 4** — **Proved**: `coherentIso.rlp_cylinder_fst`, `coherentIso.categoricalEquivalence_cylinder_endpoint`, `coherentIso.sourceContraction_equations`
+- **Model** — `SSet`
+- **Hypotheses** — The product projection lifts against all simplicial monos, and both endpoint sections pass the categorical-equivalence test. The interval contraction runs from the constant source to the identity and fixes the source throughout.
+
+**Nondegenerate simplices of the coherent interval (CIS-1)**
+
+- **Lean 4** — **Proved**: `coherentIso.mem_nonDegenerate_iff_adjacent_ne`, `coherentIso.nonDegenerateEquivBool`
+- **Model** — `SSet`
+- **Hypotheses** — The two nondegenerate simplices in each degree are the alternating sequences of vertices. Taking the zeroth face of a positive-dimensional alternating simplex switches its starting vertex.
+
+</details>
+
+<details>
+<summary>Functor categories, homotopy inverses and Kan tests</summary>
+
+**Vertices of simplicial function spaces (HTT §1.2.7, CIS-1)**
+
+- **Lean 4** — **Constructed**: `functionSpaceVertexEquiv`; **Proved**: `functionSpaceVertexEquiv_pre`, `functionSpaceVertexEquiv_post`
+- **Model** — `SSet`
+- **Hypotheses** — For arbitrary simplicial sets, maps correspond to degree-zero simplices of the Cartesian internal hom. Both composition laws use its actual precomposition or postcomposition maps.
+
+**Functor simplicial sets (HTT Notation 1.2.7.2 and Proposition 1.2.7.3(1))**
+
+- **Lean 4** — **Constructed** `functorSimplicialSetSimplexEquiv`. **Proved** `functorSimplicialSetSimplexEquiv_naturality` and `functorSimplicialSet_quasicategory`.
+- **Model** — Book `SSet`
+- **Hypotheses** — In a common simplicial universe, the $n$-simplices of the Cartesian internal hom correspond to maps $K\times\Delta[n]\to C$ and respect every simplex operator. The source $K$ is arbitrary and a quasicategory target $C$ gives a quasicategory of functors.
+
+**Inverse criterion for categorical equivalences (CIS-1)**
+
+- **Lean 4** — **Proved**: `SSet.categoricalEquivalences_iff_exists_inverse`
+- **Model** — Quasicategories
+- **Hypotheses** — A map between quasicategories passes the categorical-equivalence test exactly when it admits a simplicial inverse up to isomorphism in the homotopy categories of both function spaces.
+
+**Coherent homotopy inverses of quasicategories (CIS-1, RV 1.1.23 and 1.2.10)**
+
+- **Lean 4** — **Proved** `coherentIsoEvaluation`, `functionSpaceIsoClass_eq_iff_exists_coherentHomotopy`, `HasCoherentHomotopyInverse`, `categoricalEquivalences_iff_hasCoherentHomotopyInverse`, `QCat.hasCoherentHomotopyInverse_iff_representable`
+- **Model** — Quasicategories
+- **Hypotheses** — A categorical equivalence admits a single inverse with coherent isomorphisms from the identity to gf and from fg to the identity, and conversely. The same condition is detected and preserved by all simplicial representables.
+
+**Equivalence on ordinary homotopy categories (CIS-1, RV 1.1.24, HTT §1.2.5)**
+
+- **Lean 4** — **Proved** `homotopyCategoryFunctionSpaceComparison`, `homotopyCategoryEquivalenceOfCoherentInverse`, `isEquivalence_hoFunctor_map_of_categoricalEquivalences`, `kanComplex_iff_of_categoricalEquivalences`
+- **Model** — Quasicategories
+- **Hypotheses** — The two coherent homotopies give natural isomorphisms on homotopy categories. Thus the induced functor is an equivalence with inverse induced by the chosen inverse map. The source is Kan exactly when the target is Kan.
+
+**Kan target tests and the replacement unit (CIS-1, CIS-4, HTT §1.2.5)**
+
+- **Lean 4** — **Proved** `categoricalEquivalences_iff_hasSimplicialHomotopyInverse_of_kan`, `isIso_toKanHomotopyCategory_map_iff_kanTests`, `categoricalEquivalences_iff_kanComplex_and_isIso`, `categoricalEquivalences_kanReplacementUnit_iff`
+- **Model** — Simplicial sets and the Kan homotopy category
+- **Hypotheses** — Restriction into every Kan complex detects inversion in the Kan homotopy category on arbitrary maps. A map from a quasicategory to a Kan complex is a categorical equivalence exactly when the source is Kan and the map is inverted. The anodyne replacement unit of a quasicategory is therefore a categorical equivalence exactly for Kan sources.
+
+**Gluing at simplex attachments (CIS-4, CIS-2, HTT Proposition 2.2.2.7)**
+
+- **Lean 4** — **Proved** `isIso_toKanHomotopyCategory_map_iff_pre`, `isIso_toKanHomotopyCategory_map_of_isPushout`, `isIso_toKanHomotopyCategory_map_pushout_map`
+- **Model** — Two simplicial pushout squares with the first leg of each span monic
+- **Hypotheses** — Restriction into every Kan complex detects inversion by Kan replacement via simplicial homotopy inverses. A commuting comparison of pushouts is inverted if all three span maps are inverted. The other attaching maps are arbitrary.
+
+**Sequential gluing in the Kan homotopy category (CIS-4, CIS-2, HTT Proposition 2.2.2.7)**
+
+- **Lean 4** — **Proved** `isIso_toKanHomotopyCategory_map_colimMap_of_sequence`, `isIso_toKanHomotopyCategory_map_of_isColimit_sequence`
+- **Model** — A natural transformation of sequences of simplicial sets indexed by ℕ
+- **Hypotheses** — Kan replacement inverts the map of colimits whenever it inverts every component. This holds for any two colimit cocones, with no monicity or fibrancy hypotheses. It gives the step from all skeleta to the whole simplicial set. General filtered diagrams and the geometric comparison remain separate.
+
+**Coproducts in the Kan homotopy comparison (CIS-4, CIS-2, HTT Proposition 2.2.2.7)**
+
+- **Lean 4** — **Proved** `isIso_toKanHomotopyCategory_map_sigmaMap`, `isIso_toKanHomotopyCategory_map_of_isColimit_discrete`
+- **Model** — A small family of simplicial maps in one universe
+- **Hypotheses** — Kan replacement inverts the coproduct map whenever it inverts every member, including for empty and infinite families. This holds for any commuting comparison of discrete colimit cocones. It treats all cells and all boundaries of a given degree at once. The skeletal induction and geometric comparison remain separate.
+
+**Simplex tests for the Kan homotopy comparison (CIS-4, CIS-2, HTT Proposition 2.2.2.7)**
+
+- **Lean 4** — **Proved** `isIso_toKanHomotopyCategory_map_iff_simplex_tests`
+- **Model** — A natural transformation of colimit-preserving endofunctors of simplicial sets, each sending every boundary inclusion to a monomorphism
+- **Hypotheses** — Kan replacement inverts the components on all simplicial sets exactly when it inverts them on each standard simplex. Both boundary hypotheses give the monic arms in the simultaneous skeletal attachment.
+
+</details>
+
+<details>
+<summary>Subdivision, Q-realization and mapping weights</summary>
+
+**Monomorphism preservation on simplicial sets (CIS-1, CIS-2, CIS-4, HTT Proposition 2.2.2.9)**
+
+- **Lean 4** — **Proved** `preservesMonomorphisms_iff_mono_map_boundary_one`, `preservesMonomorphisms_of_projection`
+- **Model** — An adjunction F ⊣ U of simplicial-set endofunctors
+- **Hypotheses** — F preserves monomorphisms exactly when it sends ∂Δ[1] → Δ[1] to a monomorphism. A natural transformation F → Id suffices.
+
+**Last vertices before the Q quotient (CIS-2, CIS-4, HTT §2.2.2)**
+
+- **Lean 4** — **Proved** `subdivisionLastVertex`, `SubdivisionCollapse.map`, `SubdivisionCollapse.lastVertex_eq`
+- **Model** — Mathlib’s subdivision of the standard simplices. One coordinate i belongs to every subset in both chains, with equal membership strictly above i at every vertex
+- **Hypotheses** — Taking largest elements gives a cosimplicial map to the standard simplices, constant on each elementary collapse. Direct images respect the collapse at f(i) for all simplex operators.
+
+**Quotient of subdivision by elementary collapses (CIS-2, CIS-4, HTT §2.2.2)**
+
+- **Lean 4** — **Proved** `SubdivisionCollapse.trans`, `SubdivisionCollapseQuotient.mk_eq_iff`, `subdivisionCollapseQuotientMap_desc`, `subdivisionCollapseQuotientMap_projection`
+- **Model** — Cosimplicial quotient model. Equality of classes requires one coordinate i throughout both chains with equal membership strictly above i
+- **Hypotheses** — The larger of two witnesses gives transitivity. Every compatible cosimplicial map descends uniquely, including the last-vertex map to the standard simplices.
+
+**Deformation and realization of the subdivision quotient (CIS-2, CIS-4, HTT §2.2.2)**
+
+- **Lean 4** — **Proved** `SubdivisionCollapseQuotient.deformationHomotopy`, `SubdivisionCollapseQuotient.isIso_map_projection`, `isIso_map_simplicialWeightRealizationProjection`, `isIso_map_subdivisionQuotientRealizationProjection`
+- **Model** — For each n, a simplicial homotopy from the identity of the quotient Mₙ to projection followed by the initial-segment section. For every simplicial set X, the Kan localization inverts the natural map from realization with M to X
+- **Hypotheses** — The sections need no cosimplicial naturality. The realization argument applies to any projection of weights to the standard simplices inverted componentwise by the Kan localization. The comparison with geometric weak equivalences remains separate.
+
+**Mixed paths modulo precomposition (CIS-2, CIS-4, HTT §2.2.2)**
+
+- **Lean 4** — **Proved** `MixedPathQuotient.precomp_map`, `MixedPathQuotient.existsUnique_degree`, `MixedPathQuotient.existsUnique_desc`, `MixedPathQuotient.toQuotient_naturality`
+- **Model** — Enriched Homs from the initial block to the tip of the simplicial thickening of [n+1]. The target is an arbitrary set in each degree or a simplicial set in the common universe
+- **Hypotheses** — Deleting the tip and taking the class in the subdivision quotient Mₙ is universal for families unchanged by precomposition inside the initial block. The maps commute with arbitrary ordinal operators extended by a final point. The strict category pushout below uses this presentation in each degree.
+
+**Strict category pushout collapsing an initial block (CIS-2, CIS-4, HTT §2.2.2)**
+
+- **Lean 4** — **Proved** `MixedCategoryPushout.Collapses.isPushout`, `MixedCategoryPushout.exists_isPushout`
+- **Model** — Small categories in a common universe. A full block and one extra object partition the objects, with no arrows back into the block and only the identity at the extra object. The maps from mixed arrows to M are invariant under precomposition within the block, jointly surjective and universal for such families of maps to sets
+- **Hypotheses** — Collapsing the block to a one-object, identity-only category gives the strict pushout WalkingParallelFamily M. Each mixed arrow becomes its specified line after endpoint transport.
+
+**Forward Hom in any pushout collapsing a full block (CIS-2, CIS-4, HTT §2.2.2)**
+
+- **Lean 4** — **Proved** `MixedPushoutHom.ofIsPushout`, `MixedPushoutHom.Identification.naturality`
+- **Model** — Strict pushout in Cat of a full block along a map to a point. Small categories in one universe. The only extra object has only its identity and no arrows back. Mixed arrows present M modulo block precomposition. Maps preserve the block, tip, endpoints and classes, and intertwine the cone legs
+- **Hypotheses** — The entire Hom from the image of the point to the image of the tip is equivalent to M. Every mixed arrow goes to its prescribed class after endpoint transport. Naturality allows noninjective maps.
+
+**Realized right mapping weight over the standard-simplex span (CIS-2, CIS-4, HTT §2.2.2)**
+
+- **Lean 4** — **Proved** `RightMappingWeightPushout.isPushout`, `RightMappingWeightPushout.source`, `RightMappingWeightPushout.target`, `RightMappingWeightPushout.coneLeg_naturality`, `RightMappingWeightPushout.pointLeg_naturality`
+- **Model** — A functor R from simplicial sets to any category and a natural isomorphism from stdSimplex ⋙ R to a cosimplicial T. Only the pushout assertion needs R to preserve the defining pushout of Jⁿ
+- **Hypotheses** — R(Jⁿ) is a pushout of T[n+1] and T[0] over T[n] along the initial inclusion and the constant map. The point leg gives the source and the final vertex gives the target. Both legs are natural for all ordinal maps.
+
+**The coherent Hom weight as a quotient of subdivision (CIS-2, CIS-4, HTT §2.2.2)**
+
+- **Lean 4** — **Proved** `rightMappingCoherentWeightIso`, `rightMappingCoherentWeightIso_mixed`
+- **Model** — A functor R into small simplicial categories. Its objects are naturally identified with vertices and its values on standard simplices with ordinal thickenings. In each degree R preserves the defining pushouts of Jⁿ
+- **Hypotheses** — The forward Hom from the collapsed source to the tip in R(Jⁿ) is naturally isomorphic to the subdivision quotient for all simplicial and cosimplicial operators. Each mixed generator maps to its subdivision class after deletion of the tip. Inversion of the weighted comparison to coherent Homs remains separate.
+
+**Maximum projection on Q-realization (CIS-2, CIS-4, HTT 2.2.2.7 and 2.2.2.9)**
+
+- **Lean 4** — **Proved** `rightMappingCoherentWeightProjection_subdivision`, `rightMappingRealizationProjection_generator`, `isIso_map_rightMappingRealizationProjection`, `isIso_map_rightMappingRealization_iff`, `preservesMonomorphisms_rightMappingRealization`
+- **Model** — A realization into small simplicial categories with the natural vertex and ordinal-thickening identifications above, preserving the defining pushouts after degree evaluation. Arbitrary simplicial sets
+- **Hypotheses** — The projection to the identity takes vertexwise maxima and then applies the indexing simplex. Kan replacement inverts every component. Q-realization preserves monomorphisms and preserves and reflects maps inverted by Kan replacement. [Book #157](https://github.com/higher-category-formalization/higher-topos-theory/pull/157) proves that the actual Book projection induces a geometric weak equivalence for every simplicial set. The weight is naturally the subdivision quotient and the original map takes maxima on each generator. The full Quillen equivalence remains open. [HTT 2.2.2.7, pp. 76–77](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=94)
+
+**Q-realization counit on Kan targets (CIS-2, CIS-4, HTT 2.2.2.10)**
+
+- **Lean 4** — **Proved** `isIso_map_projectionMate`, `isIso_map_counit_of_projection`, `isIso_map_rightMappingRealizationCounit`
+- **Model** — An adjunction of simplicial set endofunctors with a projection from the left adjoint to the identity inverted objectwise by Kan replacement. In particular, the Q-adjunction under the hypotheses above. Kan target
+- **Hypotheses** — Kan replacement inverts both the mate of the projection and the counit on every Kan target. [Book #157](https://github.com/higher-category-formalization/higher-topos-theory/pull/157) proves that the actual Book Q-counit is a geometric weak equivalence for every Kan target, with actual evaluation on each indexed weight generator. [Book #158](https://github.com/higher-category-formalization/higher-topos-theory/pull/158) identifies the coherent nerve comparison composite through this actual counit. The full Quillen equivalence remains open. [HTT 2.2.2.10, p. 77](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=95)
+
+**Transpose of the right mapping comparison (CIS-2, CIS-4, HTT 2.2.2.13 and 2.2.4.1)**
+
+- **Lean 4** — **Proved** `rightMappingAdjunction_counit_generator`, `rightMappingRealizationProjection_mate_app`, `rightMappingComparisonTranspose_nerve_app`, `rightMappingComparisonTranspose_counit`, `isIso_map_rightMappingComparisonTranspose_iff`
+- **Model** — A realization with the natural vertex identification, and a right adjoint for the nerve case. The maximum and inversion criterion also use the ordinal and degreewise pushout hypotheses above. Kan target for inversion
+- **Hypotheses** — On a simplicial nerve the transpose after postcomposition by the enriched counit acts on a marked simplex by the forward Hom map of its adjoint. Realizing the transpose and applying the Q-counit recovers the composite. Kan replacement inverts the composite exactly when it inverts the transpose. [Book #158](https://github.com/higher-category-formalization/higher-topos-theory/pull/158) checks this transpose is invertible on the actual strict right mapping spaces of the Book nerve, with the vertex identities at both original objects. The Book proves the right mapping comparison for every quasicategory by the HHR route. [Book #273](https://github.com/higher-category-formalization/higher-topos-theory/pull/273)
+
+</details>
+
+<details>
+<summary>Marked objects and equivalences of quasicategories</summary>
+
+**Marked objects and Homs of the realized cone (CIS-2, CIS-4, HTT 2.2.2.13)**
+
+- **Lean 4** — **Proved** `rightMappingCoherentMarkedShape`, `EnrichedMarkedShape.endo_eq`
+- **Model** — A realization with natural vertex and ordinal identifications preserving the defining pushout in each simplicial degree
+- **Hypotheses** — The two marked vertices are distinct and every object equals one of them. The reverse Hom is empty and each endomorphism simplex is the identity in its degree. Together with the forward Hom weight Q this gives all four cases. Classification of marked enriched functors remains separate.
+
+**Marked enriched functors from realized cones (CIS-2, CIS-4, HTT 2.2.2.13)**
+
+- **Lean 4** — **Proved** `EnrichedMarkedShape.functorEquiv`, `rightMappingCoherentFunctorEquiv`, `rightMappingCoherentFunctorEquiv_apply`
+- **Model** — Two distinct source marks exhausting all objects, only identity endomorphisms and empty reverse Hom. The realized cone uses the preceding vertex, ordinal and pushout hypotheses. Arbitrary target objects, possibly equal
+- **Hypotheses** — Each simplicial map from the forward Hom to the Hom between the prescribed images extends uniquely to a marked enriched functor. For R(Jⁿ) the classifying map is the transported action on Qⁿ. Restriction of the adjunction to marked maps and identification of the counit endpoints remain separate.
+
+**Realization adjunction on marked maps (CIS-2, CIS-4, HTT 2.2.2.13)**
+
+- **Lean 4** — **Proved** `simplicialAdjunctionVertexEquiv`, `simplicialAdjunctionVertexEquiv_naturality`, `simplicialAdjunction_mark_iff`, `markedRealizationAdjunctionEquiv`
+- **Model** — R ⊣ N with the natural object and vertex identification for R and an isomorphism from R(Δ[0]) to the ordinal thickening of a point. Arbitrary marks and target simplicial category
+- **Hypotheses** — Evaluation by the counit identifies vertices of N(C) naturally with objects of C. The adjunction preserves and reflects the two prescribed endpoint conditions, including repeated marks. The simplicial isomorphism of right mapping spaces with Q-singular Homs remains separate.
+
+**Right mapping spaces of simplicial nerves (CIS-2, CIS-4, HTT 2.2.2.13)**
+
+- **Lean 4** — **Proved** `nerveRightMappingSimplexEquiv_apply`, `nerveRightMappingIso`, `nerveRightMappingIso_hom`, `nerveRightMappingIso_naturality`, `nerveRightMappingIsoOfObjects`, `isIso_map_rightMappingComparison_counit`
+- **Model** — R ⊣ N with the natural vertex and ordinal identifications for R and preservation of the cone pushouts degreewise. Any small simplicial category C, including repeated endpoints
+- **Hypotheses** — The transpose of the comparison followed by the enriched counit identifies right mapping spaces of N(C) naturally with Q-singular complexes of the corresponding Homs. For a Kan Hom, Kan replacement inverts the composite. [Book #158](https://github.com/higher-category-formalization/higher-topos-theory/pull/158) adapts the shared proof to the actual strict Book space at any common object and Hom universe and proves the geometric weak equivalence of the composite. The ledger reuses the numbered result. [Book #159](https://github.com/higher-category-formalization/higher-topos-theory/pull/159) proves geometric right cancellation by a weak homotopy equivalence without requiring surjectivity on points. For the actual Book nerve and each pair with Kan Hom, it identifies the two assertions that the strict comparison and the counit Hom are geometric weak equivalences. Establishing the first comparison remains open. [HTT 2.2.2.13, p. 78](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=96)
+
+**Joyal and representable homotopy-category tests (CIS-1, HTT §2.2.5, RV 1.4.7)**
+
+- **Lean 4** — **Proved** `categoricalEquivalences_iff_isEquivalence_hoFunctor_pre`, `categoricalEquivalences_iff_isEquivalence_hoFunctor_ihom`, `QCat.categoricalEquivalences_iff_hoRepresentable`
+- **Model** — Simplicial sets, quasicategories and native QCat representables
+- **Hypotheses** — The project predicate on arbitrary maps agrees with equivalence of ordinary hFun categories by restriction into every quasicategory. Between quasicategories one can instead use postcomposition with all simplicial sources or all native representables. The coherent-realization comparison remains separate.
+
+**Maps into quasicategories after categorical localization (CIS-1, CIS-4, HTT §2.2.5)**
+
+- **Lean 4** — **Proved** `isIso_map_iff_categoricalEquivalences`, `categoricalLocalization_map_eq_iff`, `categoricalLocalization_map_surjective`, `categoricalLocalizationHomEquiv`
+- **Model** — Ordinary localization at the categorical-equivalence predicate
+- **Hypotheses** — For arbitrary X and a quasicategory Q, maps from L(X) to L(Q) correspond naturally to isomorphism classes in hFun(X,Q). Every map has a simplicial representative, with equality detected by its class. For arbitrary simplicial maps, L detects categorical equivalences.
+
+**Ordinary Kan reflection after categorical localization (CIS-1, CIS-4, HTT Remark 1.2.5.6)**
+
+- **Lean 4** — **Proved** `kanReflectionAdjunction`, `isIso_kanReflectionAdjunction_unit_app_iff`, `kanReflection_isLocalization_map`
+- **Model** — Ordinary homotopy categories with the restriction-test predicate
+- **Hypotheses** — The Kan homotopy category embeds fully faithfully into the ordinary categorical localization. The reflector computes Kan replacement. Its unit at any simplicial set is the localized replacement map, invertible at a quasicategory exactly when it is Kan. Geometric and higher comparisons remain open.
+
+**Postcomposition criterion for equivalences (CIS-1)**
+
+- **Lean 4** — **Proved**: `SSet.categoricalEquivalences_iff_postcomposition`
+- **Model** — Quasicategories
+- **Hypotheses** — A map of quasicategories is a categorical equivalence exactly when postcomposition gives a bijection on homotopy-category isomorphism classes from every simplicial test shape.
+
+**Function-space restriction criterion (CIS-1)**
+
+- **Lean 4** — **Proved**: `SSet.categoricalEquivalences_iff_pre`
+- **Model** — `SSet` / quasicategory
+- **Hypotheses** — A map of simplicial sets is a categorical equivalence exactly when restriction into each quasicategory is a categorical equivalence of function quasicategories.
+
+**Functorial quasicategory replacement (CIS-1)**
+
+- **Lean 4** — **Constructed**: `quasicategoryReplacement`; **Proved**: `categoricalEquivalences_quasicategoryReplacement_map_iff`
+- **Model** — `SSet`
+- **Hypotheses** — The inner horn factorization of a terminal map gives a natural inner anodyne map into a quasicategory. Applying this construction to a simplicial map preserves and reflects categorical equivalence.
+
+**Products of categorical equivalences (HTT Cor. 2.2.5.4, CIS-1)**
+
+- **Lean 4** — **Proved**: `categoricalEquivalences.whiskerLeft`, `whiskerRight`, `tensorHom`
+- **Model** — `SSet`
+- **Hypotheses** — Product with any fixed simplicial set on either side preserves categorical equivalences. The product of two categorical equivalences is a categorical equivalence.
+
+**Coherent-source pushout-product (CIS-1, RV-1)**
+
+- **Lean 4** — **Proved**: `categoricalAnodyneExtensions_coherentSource_pushoutProduct`
+- **Model** — `SSet`
+- **Hypotheses** — The pushout-product of any simplicial monomorphism and the coherent source inclusion is a monomorphism and passes the categorical-equivalence test.
+
+</details>
+
+<details>
+<summary>Adjunctions, pointwise limits, cofinality and Kan extensions</summary>
+
+**Postcomposition lifts adjunctions**
+
+- **Rzk** — `is-transposing-adj-postcomp` (`02-adjunctions.rzk.md`)
+- **Lean 4** — **Milestone 2**
+- **Model** — Quasicategory / CSS
+- **Hypotheses** — Rzk: `FunExt`, Segalness; Lean: mapping space adjunction on $B^A$
+
+**Pointwise limits in functor categories**
+
+- **Rzk** — `pointwise-limit`, `is-final-evaluate-pointwise-limit-cone` (`03-pointwise-limits.rzk.md`)
+- **Lean 4** — **Milestone 3**
+- **Model** — Quasicategory / CSS
+- **Hypotheses** — With FunExt, ExtExt, a Segal target and a transposing right adjoint to the fixed-shape diagonal, evaluation yields the counit cone.
+
+**Quillen's Theorem A (cofinality)**
+
+- **Rzk** — `is-weakly-contractible`, `is-initial-functor-point-is-initial`, `is-final-functor-point-is-final` (`05`), `cofinality-of-realised-inner-horn-to-unit` (`81a`), `is-initial-functor-realised-interval-start`, `is-final-functor-realised-interval-end` (`81b`)
+- **Lean 4** — **Proved** [HTT 4.1.3.1 and its dual](https://github.com/higher-category-formalization/lean-formalizations/pull/509) and preservation and reflection of universal cocones and cones along the appropriate cofinal maps (cf. HTT 4.1.1.8).
+- **Model** — Simplicial sets / quasicategories
+- **Hypotheses** — Lean uses a common universe and tests section restriction against right or left fibrations. The comma criteria require only the codomain to be a quasicategory. Weak contractibility uses Kan replacement. Restriction tests a given cocone or cone in a quasicategory without global existence assumptions. Rzk **Conditional**. In 05 the comma tests imply section invariance with FunExt. The converse also uses ExtExt and Segal codomain. The horn and endpoint cases in 81a/b compute section restriction directly. The endpoint join in 99oa uses the converse with its interval data ([#1399](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1399#issuecomment-7701083048)).
+
+**Geometric weak contractibility and Quillen's Theorem A (HTT 4.1.3.1)**
+
+- **Lean 4** — [Book #193](https://github.com/higher-category-formalization/higher-topos-theory/pull/193) reuses the shared criterion through `isCofinal_iff_isWeaklyContractible_pullback` and its left-cofinal dual. `simplicialGeometricWeakEquivalences_of_isCofinal` proves 4.1.1.3(3).
+- **Model** — Arbitrary simplicial maps in one universe. The cofinality criteria assume that the target is a quasicategory.
+- **Hypotheses** — **Source-faithful** for 4.1.3.1. The test quantifies over every vertex using the actual undercategory pullback for right cofinality and the overcategory pullback for left cofinality. Weak contractibility uses geometric realization, with the shared Kan replacement criterion proved equivalent. The geometric weak homotopy equivalence of cofinal maps in 4.1.1.3(3) requires no quasicategory hypothesis. The simplicial form of 4.1.3.3 still needs comparison with the nerve of the strict fiber-product category. [Independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/200#issuecomment-7732190535) · [IAS HTT pp. 236–238](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=254)
+
+**Composition and products of cofinal maps, and right anodyne cancellation (HTT 4.1.1.3, 4.1.1.13, 4.1.2.2)**
+
+- **Lean 4** — **Proved** in the Book. `isCofinal_comp_iff` reuses shared cofinal composition and one-sided cancellation, completing 4.1.1.3 with the isomorphism, geometric weak-equivalence and monomorphism cases. `IsCofinal.whiskerLeft` proves the product corollary. `isRightAnodyne_of_comp` proves the cancellation corollary.
+- **Model** — Simplicial sets in one universe. Composition assumes the first map is cofinal. Right anodyne cancellation assumes the second map is a monomorphism.
+- **Hypotheses** — **Source-faithful**. The product proof takes products of the right anodyne and trivial Kan fibration factors. The cancellation proof applies the relations between cofinality and right anodyne inclusions in 4.1.1.3. The Book tests the two directions of cofinal composition, including failure of the composite after the interval collapse and the initial-vertex inclusion. The product tests include the nonmonic collapse, and the right anodyne test uses the non-invertible interval diagonal. [Book #196](https://github.com/higher-category-formalization/higher-topos-theory/pull/196) · [IAS HTT pp. 223, 228–229](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=241)
+
+**Pointwise Kan extensions, weighted counit & composition coherence**
+
+- **Rzk** — `pointwise-right-kan`, `pointwise-left-kan`, `is-iso-right-kan-composite-comparison`, `right-kan-triple-comparison-coherence`, `equiv-pointwise-left-kan-reflected-comma-pullback`, `equiv-weighted-restriction-counit-of-reflected-values` (`04`, `06`, `08`, `12`, `14`, `99q`–`99s`)
+- **Lean 4** — Planned (HTT §4.3)
+- **Model** — Quasicategory / CSS
+- **Hypotheses** — Rzk **Conditional** on ordinary families of universal cones or cocones. For the restriction counit, 99p–s give stability over discrete bases, representable reflection with chosen lifts, preservation of a given pointwise pullback after specified reflections and a unit-compatible weighted comparison. Identify the localization at the required size and compare the actual counit legs before using Sattler–Wärn Lemma 5.3 ([#1400](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1400#issuecomment-7700221623)).
+
+**Beck–Chevalley & fiberwise base change**
+
+- **Rzk** — `is-iso-right-beck-chevalley`, `is-iso-left-beck-chevalley`, `right-kan-base-change-cartesian-family`, `left-beck-chevalley-horizontal`, `left-beck-chevalley-vertical` (`09`–`11`, `16`)
+- **Lean 4** — Planned
+- **Model** — Quasicategory / CSS
+- **Hypotheses** — Rzk **Conditional**. With chosen comma data 09 constructs the mates and 11 and 16 prove pasting. Invertibility needs internal comma cofinality, obtained in 10 for the indicated family pullbacks with lifts. General smooth or proper base change remains **Unverified** ([#1393](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1393#issuecomment-7699256929)).
+
+**Fubini for Grothendieck constructions & total-type (co)limits**
+
+- **Rzk** — `grothendieck-fubini-limit-comparison`, `grothendieck-fubini-colimit-comparison`, `cocartesian-total-colimit` (`17`, `21`–`22`, `29`–`30`)
+- **Lean 4** — Planned
+- **Model** — Quasicategory / CSS
+- **Hypotheses** — Rzk **Conditional**. The ordinary choices in 17 and 19 must vary over the base. Module 18 uses both directions of Quillen A. Tower coherence in 21 takes comma choices for the composite. Reindexing in 22 compares operations on both total types. In 29 the transitions must preserve the selected cones or cocones. The constant family in 99xc reduces to one fixed shape ([#1394](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1394#issuecomment-7699419659)).
+
+</details>
 
 ## Kan extensions and Quillen A in the synthetic model
 
@@ -1244,4 +1782,4 @@ For a small sifted diagram of simplicial enrichments on a fixed object type, the
 - **Depends on**: [00. Foundations & Models](00-foundations-and-models.md)
 - **Used by**: [02. Fibrations & Straightening](02-fibrations-and-straightening.md), [03. Presentability & HTT](03-presentability-and-htt.md), [04. Higher Algebra](04-higher-algebra.md)
 - **Open-problem intersection**: Universe polymorphism in `is-weakly-contractible` → [Universe Hierarchy & Strict Stability](../open-problems/universe-hierarchy-and-strict-stability.md).
-- **Optional external Lean prior art**: [External Lean 4 $(\infty,1)$-Category & HTT Prior Art](../references/lean-infty-prior-art.md) (`yun2liu3/lean4-simplicial` Quillen Theorem A, `unaoya/SerrePositivity` limits, Mathlib4 internal hom $X^K$).
+- **Optional external Lean prior art**: [External Lean 4 (∞,1)-Category & HTT Prior Art](../references/lean-infty-prior-art.md) (`yun2liu3/lean4-simplicial` Quillen Theorem A, `unaoya/SerrePositivity` limits, Mathlib4 internal hom $X^K$).
