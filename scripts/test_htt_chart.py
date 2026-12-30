@@ -18,9 +18,9 @@ class ChartTests(unittest.TestCase):
 
         rows = htt_chart.revision_counts(git, "new", "ledger")
         midnight = datetime(1970, 1, 2, tzinfo=htt_chart.JST)
-        self.assertEqual(rows, [(midnight - timedelta(seconds=1), 1, 1, 1),
-                                (midnight, 0, 0, 1),
-                                (midnight + timedelta(hours=12), 1, 2, 3)])
+        self.assertEqual(rows, [(midnight - timedelta(seconds=1), 1, 1, 1, 0, 0),
+                                (midnight, 0, 0, 1, 0, 0),
+                                (midnight + timedelta(hours=12), 1, 2, 3, 0, 0)])
         svg = htt_chart.render(rows)
         self.assertIn("440.0,116.0 440.0,336.0 625.0,189.3", svg)
         for label in ("0%", "100%", "66.7%", "33.3%"):
@@ -36,93 +36,51 @@ class ChartTests(unittest.TestCase):
         for a, b in zip(ticks, ticks[1:]):
             self.assertAlmostEqual(b - a, 740 * 3 / 31, delta=0.11)
 
-    def test_refutations_grow_downward_without_proof_credit(self):
-        def git(command, *args):
-            if command == "rev-parse":
-                return "false"
-            if command == "log":
-                return "54000 new\n32400 old"
-            return "status\nproved\n" + ("refuted" if args[0] == "new:ledger" else "planned") + "\n"
-
-        rows = htt_chart.revision_counts(git, "new", "ledger", with_refutations=True)
-        self.assertEqual([row[1:] for row in rows], [(1, 1, 2, 0), (1, 1, 2, 1)])
-        svg = htt_chart.render(rows)
-        edge = ElementTree.fromstring(svg).find(".//{*}polyline")
-        self.assertEqual([p.split(",")[1] for p in edge.get("points").split()], ["116.0", "226.0"])
-        self.assertIn("Refuted 50.0%", svg)
-        self.assertIn("Unresolved gap 0.0%", svg)
-        self.assertNotIn("Refuted", htt_chart.render([r[:4] for r in rows]))
-
-    def test_scope_decisions_grow_downward_below_refutations_without_proof_credit(self):
-        def git(command, *args):
-            if command == "rev-parse":
-                return "false"
-            if command == "log":
-                if args[-2:] == ("--", "scope"):
-                    return "mid\nnew"
-                return "90000 new\n60000 mid\n32400 old"
-            target = args[0]
-            if target == "old:ledger":
-                return "ref,status\n1,proved\n2,planned\n3,planned\n4,planned\n"
-            if target == "mid:ledger":
-                return "ref,status\n1,proved\n2,refuted\n3,planned\n4,planned\n"
-            if target == "new:ledger":
-                return "ref,status\n1,proved\n2,refuted\n3,proved\n4,planned\n"
-            if target == "mid:scope":
-                return ("edition,ref\n"
-                        "April 2017,1\n"
-                        "April 2017,2\n"
-                        "April 2017,3\n"
-                        "April 2017,3\n"
-                        "April 2017,4\n"
-                        "Other,4\n")
-            if target == "new:scope":
-                return "edition,ref\nApril 2017,3\nApril 2017,4\n"
-            raise AssertionError(target)
-
-        rows = htt_chart.revision_counts(
-            git, "new", "ledger", with_refutations=True, scope_decisions="scope")
-        self.assertEqual([r[1:] for r in rows], [
-            (1, 1, 4, 0, 0),
-            (1, 1, 4, 1, 2),
-            (2, 2, 4, 1, 1),
-        ])
-        svg = htt_chart.render(rows)
-        self.assertIn("↓ Refuted 25.0%", svg)
-        self.assertIn("Unassessed with clause decisions 25.0%", svg)
-        self.assertIn("Unassessed without clause decisions 0.0%", svg)
-        self.assertNotIn("Unresolved gap", svg)
-        self.assertIn("without granting proof credit", svg)
+    def test_refutations_are_below_proofs_and_empty_bands_have_no_label(self):
+        day = datetime(2026, 12, 10, tzinfo=htt_chart.JST)
+        rows = [htt_chart.ResolutionPoint(day, 1, 1, 2, 0, 0),
+                htt_chart.ResolutionPoint(day + timedelta(days=1), 1, 1, 2, 1, 0)]
+        svg = htt_chart.render_resolution(rows)
         root = ElementTree.fromstring(svg)
-        fills = [p.get("fill") for p in root.findall(".//{*}polygon")]
-        self.assertEqual(fills, ["#ffdab7", "#e4e4e7", "#e8f1fd"])
-        with self.assertRaises(ValueError):
-            htt_chart.revision_counts(git, "new", "ledger", scope_decisions="scope")
-
-    def test_row_dispositions_do_not_reclassify_historical_clauses(self):
-        def git(command, *args):
-            if command == "rev-parse":
-                return "false"
-            if command == "log":
-                return "old" if args[-2:] == ("--", "scope") else "54000 new\n32400 old"
-            if args[0] == "old:scope":
-                return "edition,ref\n" + "".join(f"April 2017,{n}\n" for n in (1, 3, 4, 4, 5, 6, 7))
-            statuses = ["proved", "reused", "refuted"] + (
-                ["excluded", "deferred", "external", "blocked", "planned"]
-                if args[0] == "new:ledger" else ["planned"] * 5)
-            return "ref,status\n" + "".join(f"{n},{s}\n" for n, s in enumerate(statuses, 1))
-
-        rows = htt_chart.revision_counts(
-            git, "new", "ledger", with_refutations=True, scope_decisions="scope")
-        self.assertEqual([row[1:] for row in rows], [(1, 2, 8, 1, 4)] * 2)
-        svg = htt_chart.render(rows)
-        self.assertIn("Unassessed with clause decisions 50.0%", svg)
-        self.assertIn("Unassessed without clause decisions 12.5%", svg)
+        bands = [p.get("fill") for p in root.findall(".//{*}polygon")]
+        self.assertEqual(bands, ["#ffdab7", "#e8f1fd"])
+        self.assertIn("Refuted 50.0%", svg)
+        self.assertIn("Lean proof coverage 50.0%", svg)
+        self.assertNotIn("Out of scope 0.0%", svg)
 
     def test_incomplete_history(self):
         for result in ("true", ""):
             with self.assertRaises(SystemExit):
                 htt_chart.revision_counts(lambda *args: result, "pin", "ledger")
+
+    def test_resolution_uses_row_outcomes_and_reaches_one_hundred(self):
+        def git(command, *args):
+            if command == "rev-parse":
+                return "false"
+            if command == "log":
+                self.assertEqual(args[-2:], ("--", "ledger"))
+                return "90000 complete\n60000 partial\n32400 start"
+            return {
+                "start:ledger": "status\n" + "planned\n" * 8,
+                "partial:ledger": "status\nproved\nreused\nrefuted\nexcluded\nplanned\nblocked\ndeferred\nexternal\n",
+                "complete:ledger": "status\n" + "proved\n" * 5 + "reused\nrefuted\nexcluded\n",
+            }[args[0]]
+
+        rows = htt_chart.revision_counts(git, "complete", "ledger")
+        self.assertEqual([row.resolved for row in rows], [0, 4, 8])
+        self.assertEqual([row.covered for row in rows], [0, 2, 6])
+        svg = htt_chart.render_resolution(rows)
+        root = ElementTree.fromstring(svg)
+        self.assertEqual([circle.get("cy") for circle in root.findall(".//{*}circle")], ["226.0", "116.0"])
+        self.assertEqual([band.get("fill") for band in root.findall(".//{*}polygon")],
+                         ["#ffdab7", "#e4e4e7", "#e8f1fd"])
+        self.assertEqual(root.findall(".//{*}text")[-1].text, "100%")
+        self.assertIn("Lean proof coverage 75.0%", svg)
+        self.assertIn("Out of scope 12.5%", svg)
+
+    def test_near_completion_cannot_round_to_one_hundred(self):
+        self.assertEqual(htt_chart.resolution_percent(9999, 10000), "99.9%")
+        self.assertEqual(htt_chart.resolution_percent(10000, 10000), "100%")
 
     def test_single_zero_coverage_day(self):
         rows = [(datetime(2026, 12, 10, tzinfo=htt_chart.JST), 0, 0, 1)]

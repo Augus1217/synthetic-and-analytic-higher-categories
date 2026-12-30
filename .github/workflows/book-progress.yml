@@ -1,0 +1,60 @@
+name: Refresh book progress
+
+on:
+  push:
+    branches: ['agent/integrator/**']
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: book-progress-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'higher-category-formalization/synthetic-and-analytic-higher-categories' && startsWith(github.ref, 'refs/heads/agent/integrator/')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+          fetch-depth: 0
+          submodules: true
+      - name: Generate reports from the mounted revisions
+        id: reports
+        run: |
+          git submodule status > "$RUNNER_TEMP/book-mounts"
+          cat "$RUNNER_TEMP/book-mounts"
+          if grep -q '^[+U-]' "$RUNNER_TEMP/book-mounts"; then exit 1; fi
+          python3 scripts/sync_progress.py
+          git add -- README.md okf/generated/progress.md ':(glob)okf/generated/*.svg'
+          if git diff --cached --quiet; then
+            echo 'Book progress is up to date.'
+            exit 0
+          fi
+          git diff --cached --check
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+      - name: Verify and update the integration branch
+        if: steps.reports.outputs.changed == 'true'
+        run: |
+          python3 -m unittest discover -s scripts
+          base=$(git rev-parse HEAD)
+          remote=$(git ls-remote --exit-code origin "$GITHUB_REF" | cut -f1)
+          if [[ "$remote" != "$base" ]]; then
+            echo 'The integration branch moved during regeneration. The next run will use its latest revision.'
+            exit 1
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m 'Regenerate book progress from Hub pins'
+          git push origin "HEAD:$GITHUB_REF"
+      - name: Run Hub checks on the generated commit
+        if: steps.reports.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        # A push using GITHUB_TOKEN does not start another workflow run.
+        run: gh workflow run hub-pilot.yml --ref "$GITHUB_REF_NAME"

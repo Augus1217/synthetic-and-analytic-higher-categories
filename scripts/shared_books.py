@@ -3,7 +3,9 @@ from datetime import datetime, timedelta
 from pathlib import Path
 import subprocess
 
-from htt_chart import JST, revision_counts, render, time_window
+from htt_chart import (
+    JST, ResolutionPoint, render, render_resolution, resolution_percent, revision_counts, time_window,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/higher-category-formalization/lean-formalizations"
@@ -28,7 +30,8 @@ def git(*args):
 
 def history(book, pin):
     title, total, pairs = BASELINE[book]
-    rows = [(START + timedelta(days=i), p, c, total) for i, (p, c) in enumerate(pairs)]
+    rows = [ResolutionPoint(START + timedelta(days=i), p, c, total, 0, 0)
+            for i, (p, c) in enumerate(pairs)]
     ledger = f"docs/ledgers/{book}.csv"
     if not git("ls-tree", pin, "--", ledger).strip():
         # During rollout, never attribute the reconstruction to a later pin.
@@ -42,23 +45,47 @@ def history(book, pin):
 
 
 def coverage_row(title, url, row):
-    _, proved, covered, total = row
+    _, proved, covered, total = row[:4]
     return (f"| [{title}]({url}) | **{covered/total:.1%}** · {covered:,} / {total:,} covered"
             f"<br>{proved:,} proved in Lean · {covered-proved:,} reused |")
 
 
+def resolution_line(row, *, label="Ledger resolution", bar=False):
+    amount = f"**{resolution_percent(row.resolved, row.total)}** · {row.resolved:,} / {row.total:,} items resolved"
+    if not bar:
+        return f"**{label}** — {amount}"
+    filled, remainder = divmod(160 * row.resolved // row.total, 8)
+    partial = "▏▎▍▌▋▊▉"[remainder - 1] if remainder else ""
+    meter = "█" * filled + partial + "░" * (20 - filled - len(partial))
+    return f"**{label}** `{meter}` {amount}"
+
+
 def dashboard(pin, htt_history):
     table = []
+    charts = {}
     books = [history(key, pin) for key in BASELINE]
     window = time_window(htt_history, *(rows for _, rows, _ in books))
+    # Keep the two proof charts comparable as coverage grows.
+    peak = max(row.covered / row.total for _, rows, _ in books for row in rows)
+    ceiling = next(cap for cap in (.15, .25, .5, 1) if peak <= cap)
+    caption = "Ledger revisions by commit time · Reconstructed days shown at noon JST"
     lines = ["## Riehl–Verity and Cisinski in Lean", "",
              "Each numbered item counts once per book. Partial results are excluded. "
              "The initial search may have missed reusable results.", ""]
     for key, (title, rows, ledger) in zip(BASELINE, books):
-        _, proved, covered, total = rows[-1]
+        latest = rows[-1]
+        proved, covered, total = latest.proved, latest.covered, latest.total
         url = f"{REPO}/blob/{pin if ledger else INITIAL_LEDGERS}/docs/ledgers/{key}.csv"
-        table.append(coverage_row(title, url, rows[-1]))
-        lines += [f"![{title} source coverage in Lean]({key}.svg)", ""]
+        table.append(coverage_row(title, url, latest))
+        name = f"{key}.svg"
+        if any(row.refuted or row.excluded for row in rows):
+            lines += [f"### {title}", "", resolution_line(latest, bar=True), "",
+                      f"**Lean proof coverage** — **{covered/total:.1%}** ({covered:,} / {total:,})", "",
+                      f"![{title} ledger resolution over time]({name})", ""]
+            charts[name] = render_resolution(rows, title=f"{title} ledger resolution", window=window, caption=caption)
+        else:
+            lines += [f"![{title} source coverage in Lean]({name})", ""]
+            charts[name] = render(rows, title=f"{title} in Lean", window=window, ceiling=ceiling, caption=caption)
         lines.append(f"[{title}]({url}) — {proved:,} proved · {covered-proved:,} reused / "
                      f"{total:,} ({covered/total:.2%})")
         lines.append("")
@@ -68,12 +95,4 @@ def dashboard(pin, htt_history):
               "Mathlib reuse starts at the dependency pin. Reconstructed days are plotted at noon JST. "
               "Commit times replace these estimates "
               "from the first recorded ledger revision onward.", ""]
-    # Keep the two books comparable as coverage grows.
-    peak = max(c / t for _, rows, _ in books for _, _, c, t in rows)
-    ceiling = next(cap for cap in (.15, .25, .5, 1) if peak <= cap)
-    charts = {
-        f"{key}.svg": render(rows, window=window, title=f"{title} in Lean", ceiling=ceiling,
-                             caption="Ledger revisions by commit time · Reconstructed days shown at noon JST")
-        for key, (title, rows, _) in zip(BASELINE, books)
-    }
     return lines, charts, table, window
