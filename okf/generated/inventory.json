@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1414,
-      "lean_decl_count": 9074,
+      "lean_file_count": 1416,
+      "lean_decl_count": 9083,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1030,6 +1030,10 @@
         },
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I012.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S02/I016.lean",
           "decls": []
         },
         {
@@ -6072,6 +6076,20 @@
             "isExcisive_iff_preservesPushouts",
             "isRightExact_iff_isExcisive_and_initial_to_final",
             "excisiveFunctors_inf_initialToFinal_eq_rightExact"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/StableReducedExcisive.lean",
+          "decls": [
+            "Q",
+            "reducedExcisiveFunctors_eq_fullSubcategory",
+            "isFullyFaithful_reducedExcisiveFunctors_ι",
+            "admitsPullbacks_reducedExcisiveFunctors",
+            "isExcisive_of_forall_isFinal",
+            "range_comp_loopSection_le_reducedExcisive",
+            "exists_isLoopSection_eq",
+            "isStable_reducedExcisiveFunctors_of_pointed",
+            "isStable_reducedExcisiveFunctors"
           ]
         },
         {
