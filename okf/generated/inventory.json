@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1437,
-      "lean_decl_count": 9269,
+      "lean_file_count": 1440,
+      "lean_decl_count": 9282,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5917,6 +5917,14 @@
             "gammaι_map_π",
             "gamma",
             "nonempty_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/AdjointRestriction.lean",
+          "decls": [
+            "exc",
+            "excEq",
+            "rightExc"
           ]
         },
         {
@@ -12003,6 +12011,21 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/AdjointComposition.lean",
+          "decls": [
+            "rightProjection",
+            "rightEquiv",
+            "leftEquiv",
+            "leftMap",
+            "rightMap",
+            "adjunctionVertex",
+            "composePairs",
+            "atVertex",
+            "oppositeVertex",
+            "paired"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategories/ArrowsToFinal.lean",
           "decls": [
             "slice",
@@ -15172,6 +15195,10 @@
             "mem_leftCompletion_truncation",
             "IsTStructure.isTStructure_leftCompletion"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/LeftExactLocalization.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HigherAlgebra/Stable/LimitClosed.lean",
