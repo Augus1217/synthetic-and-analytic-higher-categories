@@ -193,7 +193,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Dec 30, 2026, 18:32 JST*
+*Updated Dec 30, 2026, 19:31 JST*
 
 **Higher Algebra / stable foundations and homological algebra**
 
@@ -221,21 +221,9 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 **Higher Topos Theory / Book integration and étale slices**
 
-[HTT29l](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5850) mounted 6.3.5.26, including universality and essential smallness of the indicated fibers; the forward 6.3.5.25 remains open at the mounted pin. [HTT29m](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5861) mounted the unrestricted enriched counit comparison and the 6.3.5.11 small-limit criterion, retained finite localic algebraicity and the qualified 6.1.0.7 and 6.4.3.3 ledger readings. The latter refutes only the unrestricted comparison; finite-chain results remain intact. 1,610/1,730 proved or reused (93.1%).
+[HTT29l](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5850) mounted 6.3.5.26, including universality and essential smallness of the indicated fibers; the forward 6.3.5.25 remains open at the mounted pin. [HTT29m](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5861) mounted the unrestricted enriched counit comparison and the 6.3.5.11 small-limit criterion, retained finite localic algebraicity and the qualified 6.1.0.7 and 6.4.3.3 ledger readings. The latter refutes only the unrestricted comparison; finite-chain results remain intact. The mixed reading of 4.2.4.5, dimension-one Wall example and lower sphere-extension endpoint were also mounted at their qualified scopes. 1,610/1,730 proved or reused (93.1%).
 
 **Contributors** — [ochachacha](https://github.com/ochachacha)
-
-**Higher Topos Theory / simplicial and categorical foundations**
-
-[Directed-union finite support](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5553), relative coskeleton factorization, [pointwise homotopy evaluation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5561) and enriched nerve inverse two-cells advanced using stock lemmas and moving or noninvertible regression cases.
-
-**Contributors** — [Keima](https://github.com/Yonoha)
-
-**Higher Topos Theory / topology and quotient comparisons**
-
-[Alexandrov crown monodromy](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5554), graded and ordered frontiers, strict simplex support, [kernel-pair coequalizer transport](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5556) and rebased pushout maps advanced in scoped drafts with concrete moving tests.
-
-**Contributors** — [Keima](https://github.com/Yonoha)
 
 **Shared Lean / Cisinski**
 
@@ -251,7 +239,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 **Synthetic–analytic bridge / Yoneda**
 
-[Identity evaluation](https://github.com/higher-category-formalization/lean-formalizations/pull/1332) on the underlying representing-point family and [vertical covariant evaluation](https://github.com/higher-category-formalization/lean-formalizations/pull/1335) on strict base fibers advanced with updated target and root-import separation. Neither establishes the full source interpretation.
+[Identity evaluation](https://github.com/higher-category-formalization/lean-formalizations/pull/1332) on the underlying representing-point family advanced, with a subsequent root-import separation from the zero-row PR. The full source interpretation remains open.
 
 **Contributors** — [Keima](https://github.com/Yonoha)
 
@@ -263,9 +251,9 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 **OKF / documentation and navigation**
 
-[Restored GitHub previews and split the change log](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/67b20bcbe31361cd0742ec9f79bc6c95b8808b97); [narrow-screen README and PR template improvements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/39ff888eee8b981ccf6bb93081731e8376e009bd) also aligned the generator and activity format.
+[Restored GitHub previews and split the change log](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/67b20bcbe31361cd0742ec9f79bc6c95b8808b97); [narrow-screen README and PR template improvements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/39ff888eee8b981ccf6bb93081731e8376e009bd) also aligned the generator and activity format; mounted progress and catalog links were regenerated.
 
-**Contributors** — [Keima](https://github.com/Yonoha)
+**Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
 <!-- member-activity:end -->
 
