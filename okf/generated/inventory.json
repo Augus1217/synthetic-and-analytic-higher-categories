@@ -228291,8 +228291,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 6,
       "rzk_decl_count": 0,
-      "lean_file_count": 554,
-      "lean_decl_count": 14121,
+      "lean_file_count": 556,
+      "lean_decl_count": 14155,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/c1/ChainClient.rzk.md",
@@ -228431,6 +228431,35 @@
             "relativeContraction",
             "hasLiftingProperty_refl",
             "isReedyTrivialFibration_proj"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/BasedTransport.lean",
+          "decls": [
+            "P",
+            "D",
+            "context",
+            "endpoint",
+            "base",
+            "reflexive",
+            "generic",
+            "cylinder",
+            "cylinder_at",
+            "cylinder_terminal",
+            "cylinder_reflexive",
+            "reflexive_endpoint",
+            "motive",
+            "chart",
+            "reflexiveChart",
+            "reflexiveSquare",
+            "method",
+            "chosen",
+            "transported",
+            "transported_at",
+            "transported_reflexive",
+            "exists_cylinder_lift",
+            "compare_sections",
+            "compare_terminal"
           ]
         },
         {
@@ -231761,6 +231790,21 @@
         {
           "path": "external/rzk-lean-core/Bridge/RzkBridge.lean",
           "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/BasedTransport.lean",
+          "decls": [
+            "Pt",
+            "coefficient",
+            "fiberMap",
+            "initial",
+            "assemble",
+            "assemble_fiber",
+            "assemble_over",
+            "assemble_start",
+            "assemble_reflexive",
+            "moving_fiber"
+          ]
         },
         {
           "path": "external/rzk-lean-core/Bridge/tests/BisimplexLiftBound.lean",
