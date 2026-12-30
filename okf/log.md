@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted [Shared #1347](https://github.com/higher-category-formalization/lean-formalizations/pull/1347) at 781354f0. Proved that the actual invertible-diagram subcomplex is full on diagrams taking every edge to an equivalence (Cisinski 3.5.7, final clause) ([#4814](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4814)).
+
 [Earlier entries](#archive) · [Formalization progress](generated/progress.md) · [OKF index](index.md)
 
 - 2026-12-30 - Mounted [Core #290](https://github.com/higher-category-formalization/rzk-lean-core/pull/290) at cabcb2e3. In the selected ordinal Reedy displays, ordinary based transport is joined to the far endpoint of a lift of the specified cylinder by a vertical path over the actual endpoint that is constant on the reflexive locus. [Verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5757#issuecomment-8211709058).
