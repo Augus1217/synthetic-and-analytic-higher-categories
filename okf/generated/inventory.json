@@ -14,7 +14,7 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1450,
+      "lean_file_count": 1456,
       "lean_decl_count": 9668,
       "rzk_files": [],
       "lean_files": [
@@ -3501,6 +3501,30 @@
             "rModACircToCCirc",
             "rightModuleForgetfulRelativeLeftAdjoint"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch05/S02/S01/I001.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch05/S02/S01/I003.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch05/S02/S01/I005.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch05/S02/S01/I008.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch05/S02/S01/I010.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch05/S02/S01/I011.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HASpec.lean",
