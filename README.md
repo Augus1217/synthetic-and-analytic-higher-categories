@@ -193,7 +193,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Dec 30, 2026, 22:34 JST*
+*Updated Dec 30, 2026, 23:33 JST*
 
 **Higher Algebra / stable foundations and homological algebra**
 
@@ -215,7 +215,7 @@ Finite spaces, compact objects and the full Warning 1.4.2.7 statement mounted; W
 
 **Higher Algebra / derived and model comparisons**
 
-[Strict truncation of derived nerves](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5644) and [localized model-category nerves](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5653), bounded injective inclusion, translation contraction, suspension and marked-nerve comparisons mounted at their reviewed scopes.
+[Localized model-category nerves](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5653) and [the differential graded nerve comparison and right Quillen proofs](https://github.com/higher-category-formalization/higher-algebra/pull/297) mounted at their reviewed scopes; translation contraction, suspension and marked localization libraries also advanced.
 
 **Contributors** — [ochachacha](https://github.com/ochachacha)
 
