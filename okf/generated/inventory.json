@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1249,
-      "lean_decl_count": 7796,
+      "lean_file_count": 1259,
+      "lean_decl_count": 7903,
       "rzk_files": [],
       "lean_files": [
         {
@@ -893,6 +893,12 @@
           "path": "external/higher-algebra/HABook/Ch01/S03/S03/I010.lean",
           "decls": [
             "rightExactGeometricRealization"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S03/I011.lean",
+          "decls": [
+            "rightTExactConnectiveRestriction"
           ]
         },
         {
@@ -7494,6 +7500,20 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/LocalizedCones.lean",
+          "decls": [
+            "arrowOf",
+            "arrowVertexEdge_edge",
+            "yonedaEquiv_inr_comp",
+            "isIso_arrowVertexEdge_iff",
+            "isEquivalenceEdge_comp_iff_of_isFullyFaithful",
+            "isEquivalenceEdge_comp_iff_mem_arrowsInvertedBy",
+            "isLocalizationMorphism_of_isColimitDiagram",
+            "isLocalizationMorphism_of_isColimitDiagram_pointwiseEval",
+            "areHomotopic_leftAdjoint_of_mem_arrowsInvertedBy"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Limits/LowDegreeCofinality.lean",
           "decls": [
             "mem_range_terminalAugmentation_id",
@@ -7873,6 +7893,14 @@
             "app_vertex",
             "existsUnique_square_of_compStruct",
             "exists_compStruct_of_square"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/TruncatedRealizations.lean",
+          "decls": [
+            "exists_isNCategory",
+            "hasColimitsOfShape_simplicialObjectShape_of_isHomotopyTruncated",
+            "preservesColimitsOfShape_simplicialObjectShape_of_isHomotopyTruncated"
           ]
         },
         {
@@ -10585,6 +10613,28 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/DecreasingFamilies.lean",
+          "decls": [
+            "pointwiseFullSubcategory",
+            "mem_pointwiseFullSubcategory",
+            "pointwiseEval",
+            "pointwiseEval_ι",
+            "total",
+            "proj",
+            "mem_total",
+            "exists_lift_total",
+            "isCartesianEdge_ι",
+            "comp_evalAtVertex_app",
+            "exists_sectionsIso",
+            "exists_fiberIso",
+            "exists_sectionsIso_eval",
+            "isCartesianFibration_proj",
+            "exists_isInfinityColimit_eval",
+            "exists_isColimitDiagram_pointwiseFullSubcategory",
+            "isColimitDiagram_of_forall_pointwiseEval"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategories/FunctorPowers.lean",
           "decls": [
             "functorPow",
@@ -13061,6 +13111,25 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/LeftCompleteColimits.lean",
+          "decls": [
+            "levelClass",
+            "leftCompletion_le",
+            "mem_leftCompletion",
+            "areHomotopic_comp_pointwiseEval",
+            "exists_isColimitDiagram_of_isLeftComplete",
+            "isColimitDiagram_iff_of_isLeftComplete"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/LeftCompleteRealizations.lean",
+          "decls": [
+            "hasColimitsOfShape_simplicialObjectShape_left",
+            "preservesColimitsOfShape_simplicialObjectShape_of_isRightExact",
+            "isRightExact_iff_of_isLeftComplete"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/LeftCompletion.lean",
           "decls": [
             "HasFiberSequence.exists_homMk_comp_eq",
@@ -13284,6 +13353,22 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/RightTExactRestriction.lean",
+          "decls": [
+            "IsExact.preservesSuspensions",
+            "IsTruncationPair.preservesSuspensions",
+            "IsTStructure.isExact_of_preservesSuspensions",
+            "functorOfObject",
+            "rightTExactFunctors",
+            "rightExactFunctors",
+            "functorOfObject_app",
+            "sliceLeft_comp",
+            "exists_restriction",
+            "categoricalEquivalences_restriction",
+            "IsTStructure.exists_categoricalEquivalences_rightTExactFunctors"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/Rotation.lean",
           "decls": [
             "IsStable.exists_rotation",
@@ -13422,6 +13507,49 @@
             "IsStable.categoricalEquivalences_suspension",
             "isStable_of_categoricalEquivalences_suspension",
             "isStable_iff_categoricalEquivalences_suspension"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/SuspensionExtension.lean",
+          "decls": [
+            "PreservesSuspensions",
+            "Sq",
+            "ev",
+            "Susp",
+            "square",
+            "isSuspension_iff_exists_isSuspensionSquare",
+            "_root_.HigherAlgebra.Pointed.IsSuspensionSection.isSuspension",
+            "exists_isSuspensionSquare_iff",
+            "Susp.congr",
+            "susp_comp_iff",
+            "categoricalEquivalences_suspension",
+            "areHomotopic_suspension",
+            "applyFamily",
+            "applyFamily_ev",
+            "square_applyFamily",
+            "whiskerRight_applyFamily",
+            "whiskerLeft_applyFamily",
+            "applyFamily_map",
+            "sliceLeft_whiskerRight",
+            "Step",
+            "comp_ev",
+            "comp_ev_zero",
+            "susp_square",
+            "g_comp",
+            "comp_g",
+            "r_comp",
+            "preservesSuspensions",
+            "exists_extension",
+            "PreservesSuspensions.isFiberSequence_suspension_comp_iff",
+            "IsSuspension.shift_neg_succ_iff",
+            "square_suspensionSection",
+            "shift_antitone",
+            "exists_range_le_fullSubcategory_shift",
+            "shift_neg_of_isZero",
+            "exists_restrict",
+            "exists_step",
+            "exists_glue",
+            "exists_extension_preservesSuspensions"
           ]
         },
         {
@@ -13673,6 +13801,19 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/TruncatedConnectiveObjects.lean",
+          "decls": [
+            "IsTruncationPair.exists_isLocalizationMorphism_of_left",
+            "IsTStructure.isHomotopyTruncated",
+            "isLocalizationMorphism_of_le",
+            "IsTruncationPair.admitsFiniteColimits_fullSubcategory_inf",
+            "admitsFiniteColimits_fullSubcategory_inf_shift",
+            "isHomotopyTruncated_fullSubcategory",
+            "hasColimitsOfShape_simplicialObjectShape_inf_shift",
+            "preservesColimitsOfShape_simplicialObjectShape_inf_shift"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/TruncatedKanExtension.lean",
           "decls": [
             "isPointwiseLeftKan_iff_isPointwiseRightKan_truncated"
@@ -13697,6 +13838,22 @@
             "shift_right_iff_isHomotopyTruncated",
             "isTruncatedObject_iff",
             "exists_isQuasicategoryLeftAdjoint_truncatedObjects"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/TruncatedRightExact.lean",
+          "decls": [
+            "range_le_of_corners",
+            "IsTruncationPair.left_of_isZero",
+            "IsTStructure.shift_app_of_isRightExact",
+            "exists_isIso_map_of_isFiberSequence",
+            "isIso_map_of_isLocalizationMorphism",
+            "preservesColimitsOfShape_of_areHomotopic",
+            "infLeft",
+            "infRight",
+            "IsTruncationPair.exists_isQuasicategoryLeftAdjoint_infLeft",
+            "IsTStructure.exists_isColimitDiagram_simplicialObjectShape_comp_leftAdjoint",
+            "IsTStructure.preservesColimitsOfShape_simplicialObjectShape_comp_leftAdjoint"
           ]
         },
         {
