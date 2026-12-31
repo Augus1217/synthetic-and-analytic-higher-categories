@@ -72,19 +72,13 @@ SOURCES = [
      "repo": "shared", "repo_name": "lean-formalizations", "ledger": "docs/ledgers/rv.csv",
      "guide": "profile/finding/riehl-verity.md", "ref": r"(?:\d+|[A-F])\.\d+\.(?:\d+|[ivxl]+)"},
 ]
-# Passage reports on sources with no item ledger. Listed, never matched.
-REPORT_ONLY = [
-    ("papers", "Papers and other books (includes Higher Algebra passages)", "profile/finding/papers.md"),
-    ("synthetic-category-theory", "Cisinski, Cnossen and Walde, Synthetic Category Theory",
-     "profile/finding/synthetic-category-theory.md"),
-]
 EXCLUSIONS = [
     ("profile/finding/lean-htt.md", "Implementation findings about the Lean Book, not about a printed source."),
     ("profile/finding/lean-shared.md", "Implementation findings about the shared Lean library."),
     ("profile/finding/lean-rzk-bridge.md", "Implementation findings about the Lean and Rzk bridge."),
     ("profile/finding/rzk-mrsk.md", "Implementation findings about Rzk libraries. Lane A is paused (#30)."),
     ("external/higher-algebra", "The catalog records statement reviews and verified proofs. "
-                                "Higher Algebra passage reports are listed under papers in this snapshot."),
+                                "Passage reports are listed separately from these counts."),
     ("external/rzk-formalizations, external/rzk-shott", "Paused Rzk libraries (#30) carry no source ledger."),
     ("external/directed-type-theory, external/rzk-lean-core", "No printed-source ledger with item verdicts."),
 ]
@@ -198,6 +192,19 @@ def passages(location, ref, known):
                 break
             start, pos = suffix[1], suffix.end()
     return sorted(set(found), key=found.index), sorted(set(unknown), key=unknown.index)
+
+
+def report_only_guides(paths):
+    """Follow the pinned profile's grouping for reports without item verdicts."""
+    ha = "profile/finding/ha.md"
+    if ha in paths:
+        yield "ha", "Lurie, Higher Algebra", ha
+        papers = "Papers and other books"
+    else:
+        papers = "Papers and other books (includes Higher Algebra passages)"
+    yield "papers", papers, "profile/finding/papers.md"
+    yield ("synthetic-category-theory", "Cisinski, Cnossen and Walde, Synthetic Category Theory",
+           "profile/finding/synthetic-category-theory.md")
 
 
 def read_guide(text, path, profile):
@@ -461,7 +468,7 @@ def build(book, shared, profile, evidence_text=None):
             "counts": dict(sorted(Counter(r["status"] for r in rows.values()).items())),
             "reports": len(guide),
         })
-    for slug, title, path in REPORT_ONLY:
+    for slug, title, path in report_only_guides(profile.tree(rev["profile"], "profile/finding")):
         guide = read_guide(profile.text(rev["profile"], path), path, rev["profile"])
         for report in guide:
             report.pop("location")

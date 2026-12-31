@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the hub's formalization dashboard from project priorities and the HTT ledger."""
+"""Render the Hub dashboard from project priorities and the mounted book revisions."""
 
 import argparse
 import csv
@@ -45,15 +45,15 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 - **Evidence** — State the construction, hypotheses and scope of each result
 - **Next steps** — Select work by its independent mathematical purpose
 
+**[Higher Algebra in Lean](#higher-algebra-in-lean)** (#29)
+
+- **Evidence** — [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/{ha}/catalog) · [Track 04 blueprint](../blueprint/04-higher-algebra.md)
+- **Next steps** — Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming.
+
 **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** (#580)
 
 - **Evidence** — Book ledger, {ledger}
-- **Next steps** — Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](https://github.com/higher-category-formalization/lean-formalizations/tree/{lean})
-
-**[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** (#29)
-
-- **Evidence** — [Statement reviews and verified proofs](#higher-algebra-in-lean) · [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/{ha}/catalog)
-- **Next steps** — Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming."""
+- **Next steps** — Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](https://github.com/higher-category-formalization/lean-formalizations/tree/{lean})"""
 
 DTT = "https://github.com/higher-category-formalization/directed-type-theory/tree"
 
@@ -109,9 +109,9 @@ BOOK_ROADMAPS = {
     )),
     "Lurie — Higher Algebra": (6, (
         ("HA-1", "Pointed and stable ∞-categories", "Partial", 4),
-        ("HA-2", "∞-Operads and symmetric monoidal ∞-categories", "Open", None),
-        ("HA-3", "Algebras, modules and monadicity", "Open", None),
-        ("HA-4", "Presentable tensor products and Eₖ-algebras", "Open", None),
+        ("HA-2", "∞-Operads and symmetric monoidal ∞-categories", "Partial", 4),
+        ("HA-3", "Algebras, modules and monadicity", "Partial", 4),
+        ("HA-4", "Presentable tensor products and Eₖ-algebras", "Partial", 4),
     )),
     "Clausen–Scholze — Condensed Mathematics": (7, (
         ("CM-1", "Condensed sets, anima and abelian groups", "Open", None),
@@ -132,7 +132,8 @@ def book_roadmaps():
         "",
         "## Book and source roadmaps",
         "",
-        "Partial stages have checked components or prerequisites. These counts are separate from the HTT ledger.",
+        "Partial stages have checked components or prerequisites. Stage counts are separate from "
+        "[HA catalog progress](#higher-algebra-in-lean) and [HTT ledger progress](#higher-topos-theory-in-lean).",
         "",
     ]
     for title, (issue, stages) in BOOK_ROADMAPS.items():
@@ -254,7 +255,7 @@ def main():
         raise SystemExit("Latest HTT history point differs from pinned ledger.")
     shared_lines, shared_charts, shared_rows, window = shared_books.dashboard(
         pins["lean-formalizations"], history)
-    ha_lines, shared_charts["ha.svg"] = ha_chart.dashboard(pins["higher-algebra"])
+    ha_lines, shared_charts["ha.svg"], ha_headline, ha_row = ha_chart.dashboard(pins["higher-algebra"])
     chart = htt_chart.render_resolution(history, window=window)
     pin = f"at [`{revision[:7]}`]({ledger_url})"
     page = "okf/generated/progress.md"
@@ -278,19 +279,24 @@ def main():
     summary = [
         "",
         "",
+        ha_headline,
+        "",
         headline,
         "",
         "| Book | Lean proof coverage |",
         "| --- | --- |",
+        ha_row,
         shared_books.coverage_row("Higher Topos Theory", ledger_url, latest),
         *shared_rows,
+        "",
+        f"[![{ha_chart.ALT}](okf/generated/ha.svg)]({page}#higher-algebra-in-lean)",
         "",
         f"[![{chart_alt}](okf/generated/htt.svg)]({page}#higher-topos-theory-in-lean)",
         "",
         outcomes,
         "",
         *notes,
-        f"[HTT by chapter]({page}#htt-by-chapter) · "
+        f"[HA by chapter]({page}#ha-by-chapter) · [HTT by chapter]({page}#htt-by-chapter) · "
         f"[Riehl–Verity and Cisinski]({page}#riehlverity-and-cisinski-in-lean)",
         "",
         "<details>",
@@ -298,7 +304,7 @@ def main():
         "",
         f"- [Active priorities]({page}#active-priorities) track machine-checked Lean results, "
         "conditional comparisons and paper-level drafts separately.",
-        f"- Higher Algebra in Lean ({issue_progress.link(29)}) is active. "
+        f"- [Higher Algebra in Lean]({page}#higher-algebra-in-lean) ({issue_progress.link(29)}) is active. "
         f"[New Rzk library work remains paused]({page}#paused-tracks) ({issue_progress.link(30)}).",
         f"- [Work queues]({page}#work-queues) · [Paper tracks]({page}#paper-level-research-tracks) · "
         f"[Rzk evidence]({page}#rzk-verification-evidence) · [Book roadmaps]({page}#book-and-source-roadmaps)",
@@ -310,13 +316,14 @@ def main():
         "---",
         "type: progress-dashboard",
         "title: Formalization Progress",
-        "description: Active priorities, book ledger resolution, Lean proof coverage, project queues and verification evidence.",
+        "description: Statement reviews, book ledger resolution, Lean proof coverage, project queues and verification evidence.",
         "---",
         "",
         "# Formalization Progress",
         "",
         "[Active priorities](#active-priorities) · [Paused tracks](#paused-tracks) · "
-        "[Paper tracks](#paper-level-research-tracks) · [HTT progress](#higher-topos-theory-in-lean) · "
+        "[Paper tracks](#paper-level-research-tracks) · [HA progress](#higher-algebra-in-lean) · "
+        "[HTT progress](#higher-topos-theory-in-lean) · "
         "[Work queues](#work-queues) · [Research notes](#informal-mathematical-research) · "
         "[Rzk evidence](#rzk-verification-evidence) · [Book roadmaps](#book-and-source-roadmaps)",
         "",
@@ -327,6 +334,7 @@ def main():
         "",
         issue_progress.linked(PAPER_TRACKS.format(dtt=DTT)),
         "",
+        *ha_lines,
         "## Higher Topos Theory in Lean",
         "",
         shared_books.resolution_line(latest, label="HTT ledger resolution", bar=True),
@@ -355,7 +363,6 @@ def main():
         *(chapter_row(key, counts) for key, counts in chapters.items()),
     ]
     lines += ["", "</details>", ""]
-    lines += ha_lines
     lines += shared_lines
     lines += issue_progress.render(snapshot)
     lines += rzk_evidence(pins)

@@ -10,7 +10,7 @@ tags:
   - infty-operads
   - symmetric-monoidal
   - monadicity
-updated: "2026-12-30"
+updated: "2026-12-31"
 refs_file: 04-higher-algebra.refs.yml
 ---
 
@@ -47,6 +47,8 @@ The roadmap covers analytic Lean (`higher-algebra` and `lean-formalizations`) an
    - Cotangent complex, Goodwillie calculus (HA Ch. 6)
 
 ## Milestone Staging
+
+The [chapter counts](../generated/progress.md#ha-by-chapter) track individual catalog items. Each stage below has checked components. Examples at HA revision `048b25b` include [zero objects](https://github.com/higher-category-formalization/higher-algebra/blob/048b25b8b61d269b684e38216c5d4cec18d0d315/metadata/1.1.1.1.json) for HA-1, [the symmetric monoidal criterion](https://github.com/higher-category-formalization/higher-algebra/blob/048b25b8b61d269b684e38216c5d4cec18d0d315/metadata/2.1.2.19.json) for HA-2, [relative limits of algebras](https://github.com/higher-category-formalization/higher-algebra/blob/048b25b8b61d269b684e38216c5d4cec18d0d315/metadata/3.2.2.1.json) for HA-3 and [colimit-preserving functors](https://github.com/higher-category-formalization/higher-algebra/blob/048b25b8b61d269b684e38216c5d4cec18d0d315/metadata/4.8.1.1.json) for HA-4.
 
 | Stage | Target theorems and prerequisites |
 |---|---|

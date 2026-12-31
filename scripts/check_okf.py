@@ -9,7 +9,7 @@ Checks:
 5. Lean declaration existence for every `lean_refs` entry (`path::decl`).
 6. Lean Palomar hygiene (`sorry` / custom `axiom`) across any mounted Lean
    submodules under external/ (e.g. external/lean-*, external/rzk-lean-*).
-7. HTT ledger links against the Hub HEAD pin.
+7. HA catalog and HTT ledger links against the Hub HEAD pins.
 """
 
 from __future__ import annotations
@@ -127,7 +127,12 @@ def load_lean_decls(path: pathlib.Path, cache: Dict[pathlib.Path, Set[str]]) -> 
 
 
 def check_dashboard_pins() -> List[str]:
-    pin = sync_progress.hub_pins().get("higher-topos-theory")
+    pins = sync_progress.hub_pins()
+    sources = (
+        ("higher-algebra", sync_progress.ha_chart.CATALOG),
+        ("higher-topos-theory", sync_progress.LEDGER),
+        ("higher-topos-theory", sync_progress.SCOPE),
+    )
     errors = []
     for path in (sync_progress.OUT, sync_progress.README):
         text = path.read_text(encoding="utf-8") if path.is_file() else ""
@@ -137,10 +142,11 @@ def check_dashboard_pins() -> List[str]:
                 text = text.partition(start)[2].partition(end)[0]
             else:
                 text = ""
-        for ledger in (sync_progress.LEDGER, sync_progress.SCOPE):
-            pattern = rf"higher-topos-theory/blob/([^/\s]+)/{re.escape(ledger)}\)"
+        for book, source in sources:
+            pin = pins.get(book)
+            pattern = rf"{book}/blob/([^/\s]+)/{re.escape(source)}\)"
             if not pin or set(re.findall(pattern, text)) != {pin}:
-                errors.append(f"{path.name}: missing or stale HTT {ledger} link for Hub HEAD ({pin}). "
+                errors.append(f"{path.name}: missing or stale {book} {source} link for Hub HEAD ({pin}). "
                               "Run python scripts/sync_progress.py")
     return errors
 

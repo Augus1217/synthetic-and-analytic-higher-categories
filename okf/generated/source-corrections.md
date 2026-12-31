@@ -46,7 +46,7 @@ Work unit [#4981](https://github.com/higher-category-formalization/synthetic-and
 - `profile/finding/lean-shared.md`: Implementation findings about the shared Lean library.
 - `profile/finding/lean-rzk-bridge.md`: Implementation findings about the Lean and Rzk bridge.
 - `profile/finding/rzk-mrsk.md`: Implementation findings about Rzk libraries. Lane A is paused (#30).
-- `external/higher-algebra`: The catalog records statement reviews and verified proofs. Higher Algebra passage reports are listed under papers in this snapshot.
+- `external/higher-algebra`: The catalog records statement reviews and verified proofs. Passage reports are listed separately from these counts.
 - `external/rzk-formalizations, external/rzk-shott`: Paused Rzk libraries (#30) carry no source ledger.
 - `external/directed-type-theory, external/rzk-lean-core`: No printed-source ledger with item verdicts.
 
