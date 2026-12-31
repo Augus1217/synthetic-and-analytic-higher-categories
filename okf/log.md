@@ -9,6 +9,8 @@ updated: "2026-12-31"
 
 # Change Log
 
+- 2026-12-31 - Mounted [HA #728](https://github.com/higher-category-formalization/higher-algebra/pull/728) at 2316033 for the Book README progress and contribution links.
+
 - 2026-12-31 - Mounted HA 4bb62f4, verifying five generalized ∞-operad and family results (2.3.2.1, .2, .5, .10 and .11). [Exact gate and ordinary client](https://github.com/higher-category-formalization/higher-algebra/pull/731#issuecomment-8249069984) · [Independent combined review](https://github.com/higher-category-formalization/higher-algebra/pull/731#pullrequestreview-6572143902)
 
 - 2026-12-31 - Mounted HA cd70781, verifying the relative monoidal envelope, coCartesian horn and cone transport, the derived universal property and relative algebra limits. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/670#issuecomment-8246701625) · [Independent combined review](https://github.com/higher-category-formalization/higher-algebra/pull/670#pullrequestreview-6571256054)
