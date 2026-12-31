@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1541,
-      "lean_decl_count": 10327,
+      "lean_file_count": 1543,
+      "lean_decl_count": 10334,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1109,8 +1109,25 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S04/I002.lean",
+          "decls": [
+            "summand",
+            "contractibleOfShiftTest",
+            "generator",
+            "Conditions",
+            "forward",
+            "colimits"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S04/S04/I004.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S04/I007.lean",
+          "decls": [
+            "HABook.localizationStableIffLeftExact"
+          ]
         },
         {
           "path": "external/higher-algebra/HABook/Ch02/S01/S01/I001.lean",
