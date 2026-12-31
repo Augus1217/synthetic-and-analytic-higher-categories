@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1559,
-      "lean_decl_count": 10782,
+      "lean_file_count": 1564,
+      "lean_decl_count": 10808,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2898,6 +2898,10 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S04/I001.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S04/I002.lean",
           "decls": []
         },
@@ -4514,6 +4518,21 @@
             "exists_negative",
             "nonempty_preadditive",
             "HasComplementsOfSections.exists_splitting"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Additive/CoproductComparison.lean",
+          "decls": [
+            "homCoproductComparison",
+            "homCoproductComparison_of",
+            "projection",
+            "inj_projection",
+            "comparison_projection",
+            "homCoproductComparison_injective",
+            "sum_projections",
+            "exists_homCoproductComparison_eq_iff",
+            "homCoproductComparison_bijective_iff",
+            "preservesColimit_preadditiveCoyoneda_of_finite_factorization"
           ]
         },
         {
@@ -9659,6 +9678,23 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/FiniteSubcoproducts.lean",
+          "decls": [
+            "legEq",
+            "legRestrict",
+            "factorLeg",
+            "finiteChart",
+            "cofanOfLegs",
+            "prefixCofan",
+            "stageCofan",
+            "Factors",
+            "Factors.transfer",
+            "factorAtStage",
+            "stages",
+            "factorsPrefix"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Limits/FullSubcategory.lean",
           "decls": [
             "existsUnique_limitLift",
@@ -9736,6 +9772,10 @@
             "biproductDesc_comp_eq_zero_iff",
             "isCokernel_biproductDesc_iff"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/LiftedCoproducts.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HigherAlgebra/Limits/LocalColimits.lean",
@@ -18295,6 +18335,15 @@
           "decls": [
             "TriangulationAxioms",
             "triangulationAxioms_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Triangulated/ColimitDetection.lean",
+          "decls": [
+            "nonempty_shiftIso_of_one",
+            "jointlyReflectIsomorphisms_shift",
+            "preservesColimitsOfShape_iff_comp_homological",
+            "preservesColimitsOfShape_iff_comp_preadditiveCoyoneda"
           ]
         },
         {
