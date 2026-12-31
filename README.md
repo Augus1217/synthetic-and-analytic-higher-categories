@@ -206,7 +206,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Jan 1, 2027, 02:29 JST*
+*Updated Jan 1, 2027, 04:34 JST*
 
 **Higher Algebra / stable foundations and spectral sequences**
 
@@ -216,31 +216,31 @@ Semisimplicial spectral sequences and realizations (1.2.4.9–11) and [the corre
 
 **Higher Algebra / derived ∞-categories and Dold–Kan**
 
-[Derived recognition and recollement proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6142) include 1.3.3.7; [the bounded-derived embedding and localization batch](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6156) verifies 1.3.5.24 and 1.3.4.4–6. Earlier Dold–Kan and DG t-structure proofs are mounted; the newer reviewed batches also retain 3.2.3.4, .6 and .7 and 3.2.1.9.
+[Derived recognition and recollement proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6142) include 1.3.3.7; [the bounded-derived embedding and localization batch](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6156) verifies 1.3.5.24 and 1.3.4.4–6. Earlier Dold–Kan and DG t-structure proofs are mounted, including 3.2.3.4, .6 and .7 and 3.2.1.9.
 
 **Contributors** — [ochachacha](https://github.com/ochachacha)
 
 **Higher Algebra / ∞-operads and monoidal envelopes**
 
-Generalized operad and family proofs (2.3.2.1, .2, .5, .10, .11), weak Cartesian operad criteria (2.4.1.6–9), norms and left Kan extensions are mounted. [Relative monoidal envelopes](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) (2.2.4.9) are verified, and [five approximation statements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6254) (2.3.3.1, .6, .11, .23, .24) are reviewed, retaining the full arbitrary weak-approximation scope of 2.3.3.23 without proof credit for the general 2.3.3.23 statement; the later [reviewed batch](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6275) verifies 2.3.3.6.
+Generalized operad and family proofs, weak Cartesian operad criteria, norms and left Kan extensions are mounted. [Relative monoidal envelopes](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) (2.2.4.9) are verified; [five approximation statements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6254) retain the full arbitrary weak-approximation scope of 2.3.3.23 without general proof credit. Subsequent batches verify 2.3.3.6, 2.2.6.4, 3.2.1.1 and .7, with 2.3.3.13, 2.4.1.4 and 2.4.3.1 reviewed at statement level.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
 **Higher Algebra / finite spaces, spectra and excision**
 
-[The stable and spectrum batch](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6164) (1.4.4.1 and 1.4.2.22) and [Brown representability, cohomology theories and n-excisive approximation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6207) (1.4.1.2, 1.4.1.6 and 6.1.1.10) are verified; the loop-tower and bounded-injection libraries retain their scoped results. Recent integrations also verify 1.4.2.14, .24, .25 and 1.4.4.8.
+[The stable and spectrum batch](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6164) and the later [reviewed backlog integration](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6291) verify spectrum evaluation and functor comparison results (1.4.4.5–6), the pointed-family suspension comparison (1.4.2.5), alongside earlier excision and Brown representability results. The supplied t-structure's six criteria (1.4.4.13) are now verified.
 
 **Contributors** — [ochachacha](https://github.com/ochachacha)
 
 **Higher Algebra / operadic modules and tensor products**
 
-[Six pointed-module and endomorphism-recognition statements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6195) (4.8.5.1, .5, .6, .8, .11, .13) are reviewed. [The left-module colimit proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) (4.2.3.4 at its accepted corrected replete formulation, and 4.2.3.5) join 4.2.3.1–3, 4.3.2.2 and 4.1.1.6 as verified; the free-module mapping and sifted-transport statements retain separate proof roles.
+[Six pointed-module and endomorphism-recognition statements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6195) are reviewed. The latest [Cut and free left-module batch](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6304) verifies 4.1.2.9 and 4.2.4.1, with 4.2.2.6, .17 and .20, 4.1.1.14 and 4.1.2.11 verified in the preceding backlog; 4.2.2.8 remains a reviewed statement. The corrected replete 4.2.3.4 and adjacent colimit proofs remain verified.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
 **Higher Algebra / presentability, recollements and adjointable squares**
 
-Recollement and right-adjoint presentability proofs (A.8.14, 4.8.1.16), presentable monoidal categories (3.4.4.1) and Brown representability (1.4.1.2) are verified. [Splitness](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6215) (4.7.2.11) is verified. [The marked-fibration presentability and Cartesian-cylinder library](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6254) supplies part 1 of stage 1 for 4.7.4.18; part 2 is now mounted, with the [ambient marked diagram libraries](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6277); the numbered proof remains open.
+Recollement, right-adjoint presentability and presentable monoidal category results remain verified. [The marked diagram nerve comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6291) advances the staged proof of 4.7.4.18, without proving the numbered theorem. [The split-colimit detection criterion](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6304) (4.7.3.7) is reviewed, as is 4.7.3.13; proof obligations remain separate.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
@@ -264,13 +264,19 @@ Twisted-arrow representability and Yoneda classification (5.2.1.10–11) and the
 
 **Higher Algebra / graded algebra and categorical patterns**
 
-[The graded algebra characterization of differential graded algebras](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6210) (7.1.4.1), the fibered-object section criterion (B.0.26) and pattern-anodyne maps (B.1.1) are verified. [The product of categorical patterns](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6254) (B.1.8) is now verified; B.4.2 and [the B.2.9 marked-pullback statement](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6284) remain reviewed statements.
+[The large backlog](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6291) verifies B.0.21 and B.0.28, including the constant-diagram and varying-vertex clients. [The B.2.9 Quillen adjunction](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6304) is now verified; B.1.6 is reviewed, B.1.8 and B.1.1 are verified, and 7.1.1.4 is verified alongside earlier graded algebra results.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
+**Higher Algebra / sheaves and algebraic finiteness**
+
+[The reviewed twelve-input batch](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6298) includes independently reviewed statements of left coherence and finite presentation (7.2.4.13 and .15) and the stalkwise criterion for ∞-connectivity (A.3.9). Proofs remain separate.
+
+**Contributors** — [ochachacha](https://github.com/ochachacha)
+
 **Higher Algebra / contributor verification and integration**
 
-The 20-input protected integration and subsequent batches retain independent reviews, exact combined builds, ordinary clients and serial pins. [Four proof groups](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) added five verified proofs; [the three-input integration](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6254) added B.1.8, five reviewed statements and a scoped library. Subsequent reviewed integrations bring official mounted HA totals to 412 verified proofs and 603 reviewed items, including the verified B.1.8 and the reviewed B.2.9 statement.
+The protected workflow retains independent exact-head and combined review, native builds, ordinary clients and serial pins. [Twelve reviewed inputs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6298) added seven proofs and seven reviewed statements with 19 ordinary replays; [four further inputs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6304) added three proofs and one reviewed statement with five ordinary replays. Mounted HA now counts 431 verified proofs and 613 reviewed items.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
@@ -279,12 +285,6 @@ The 20-input protected integration and subsequent batches retain independent rev
 [The metadata-only history migration and Hub pin refresh](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6071) preserved the Git trees of main and 66 integration branches. Existing source and proof metadata were unchanged; no mathematical coverage was added.
 
 **Contributors** — [Ryoji](https://github.com/kotonagusi)
-
-**Higher Topos Theory / Book integration and ledger resolution**
-
-The mounted ledger baseline remains 1,713/1,730 resolved (99.0%), with 1,620 proved/reused (93.6%). [The Kan core truncation comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/5922) supports the level shift.
-
-**Contributors** — [ochachacha](https://github.com/ochachacha)
 
 **Higher Topos Theory / refactoring and downstream compatibility**
 
