@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1882,
-      "lean_decl_count": 13573,
+      "lean_file_count": 1899,
+      "lean_decl_count": 13683,
       "rzk_files": [],
       "lean_files": [
         {
@@ -963,6 +963,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S03/I008.lean",
+          "decls": [
+            "HABook.connectiveDerivedUniversalProperty"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S03/S03/I009.lean",
           "decls": [
             "rightExactProjectiveRestriction"
@@ -1871,6 +1877,12 @@
           "path": "external/higher-algebra/HABook/Ch04/S08/S01/I001.lean",
           "decls": [
             "colimitPreservingSubcategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch05/S01/S01/I002.lean",
+          "decls": [
+            "configurationSpace"
           ]
         },
         {
@@ -3169,6 +3181,26 @@
         },
         {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I027.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S03/I001.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S03/I004.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S03/I006.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S03/I007.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S03/I009.lean",
           "decls": []
         },
         {
@@ -8487,6 +8519,51 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/ConnectiveDegreeZeroInclusion.lean",
+          "decls": [
+            "isDegreeZeroInclusion_iff",
+            "IsDegreeZeroInclusion.range_le",
+            "IsDegreeZeroInclusion.exists_comp_ι",
+            "existsUnique_isDegreeZeroInclusion_connective"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/ConnectiveRealizations.lean",
+          "decls": [
+            "shapeIso",
+            "coneIso",
+            "inl_coneIso_hom",
+            "inr_coneIso_hom",
+            "isColimitDiagram_coneIso_iff",
+            "eq_or_exists_inl_coneIso_app",
+            "isEmpty_edge_inl_coneIso_app",
+            "underlying",
+            "joinDiagram",
+            "isHomotopyInverse_of_iso",
+            "joinObject",
+            "areHomotopic_joinObject_shiftRight",
+            "isColimitDiagram_joinObject_shiftRight",
+            "isMappingPullback",
+            "isFiberSequence_square",
+            "exists_hasFiberSequence_joinObject",
+            "connective_joinObject",
+            "isZero_of_shift_connective",
+            "isColimitDiagram_joinObject",
+            "nonempty_iso_of_homotopyEquiv",
+            "simplicialDiagram",
+            "areHomotopic_inl_joinObject",
+            "exists_realization_of_connective"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/ConnectiveUniversalProperty.lean",
+          "decls": [
+            "hasColimitsOfShape_connective",
+            "categoricalEquivalences_restrict_degreeZero",
+            "preservesFiniteCoproducts_iff_restrict_degreeZero"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/CubeBoundary.lean",
           "decls": [
             "restrict",
@@ -8569,6 +8646,30 @@
             "IsFunctorial.eq_of_subsetSum_eq",
             "IsFunctorial.sigma_eq_of_toFamily_eq",
             "exists_toFamily_eq"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/DegreeZeroGenerators.lean",
+          "decls": [
+            "nonempty_homotopy_zero",
+            "IsDegreeZeroInclusion.isFullyFaithful",
+            "IsDegreeZeroInclusion.preservesFiniteCoproducts",
+            "subsingleton_hom_of_isZero_homology_zero",
+            "IsDegreeZeroInclusion.subsingleton_hom"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/DegreeZeroInclusion.lean",
+          "decls": [
+            "degreeZeroComplex",
+            "degreeZeroComplexHomologyIso",
+            "IsDegreeZeroInclusion",
+            "existsUnique_isDegreeZeroInclusion",
+            "IsDegreeZeroInclusion.vertex_eq",
+            "IsDegreeZeroInclusion.mk₁_edgeEquivFullChainMap",
+            "IsDegreeZeroInclusion.mapHomotopyCategory_comp_eq",
+            "IsDegreeZeroInclusion.mem_heart",
+            "IsDegreeZeroInclusion.nonempty_homology_iso"
           ]
         },
         {
@@ -8657,6 +8758,19 @@
             "subsingleton_hom_of_isZero_homology",
             "exists_isFiberSequence_of_projective",
             "isTStructure_of_projective"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/DiagramFamilies.lean",
+          "decls": [
+            "edge_ofDiagram_mk₁",
+            "isIso_homMk_of_edge_eq_ofDiagram",
+            "diagramFamily",
+            "diagramFamily_comp_evalAtVertex",
+            "diagramFamily_app_zero",
+            "areHomotopic_ofDiagram",
+            "commSquareDiagram_comp_evaluation",
+            "exists_hasFiberSequence_ofDiagram"
           ]
         },
         {
@@ -9561,6 +9675,36 @@
             "inj_id_comp_δ_zero",
             "mk_inj_id_eq_objX",
             "existsUnique_normalizedMooreComplexΓ₀Iso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DoldKan/JoinComplexes.lean",
+          "decls": [
+            "restrictAlong",
+            "revJoin",
+            "augmentedRevJoin",
+            "collapse",
+            "collapse_val",
+            "collapseZero",
+            "collapseZero_val",
+            "join_δ_val",
+            "join_σ_val",
+            "revJoinAugmented",
+            "extraDegeneracy",
+            "shiftRight",
+            "shiftRightProjection",
+            "exists_section_shiftRightProjection",
+            "restrictAlongIso",
+            "restrictAlongShiftRightIso",
+            "exists_splitting_of_section",
+            "boundedFaceMapComplex",
+            "isZero_X_boundedFaceMapComplex",
+            "isDegreewiseSplit_boundedFaceMapComplex",
+            "extendHomotopyEquiv",
+            "exists_homotopyEquiv_boundedFaceMapComplex",
+            "singleIso",
+            "singleIso_naturality",
+            "exists_natTrans_boundedFaceMapComplex"
           ]
         },
         {
@@ -19710,6 +19854,24 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/SimplexCategory/Join.lean",
+          "decls": [
+            "tensorHomOf_apply_val",
+            "inl'_apply_val",
+            "tensorHomOf_comp",
+            "tensorHomOf_id",
+            "inr'_apply_val",
+            "inr'_comp",
+            "inl'_comp",
+            "joinRight",
+            "augmentedJoinRight",
+            "ordinaryInclusion_map_apply_val",
+            "tensorHomOf_tensorHomOf",
+            "tensorHomOf_inl'",
+            "augmentedJoinRightCompIso"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/SimplexCategory/KanExtensionOnFaces.lean",
           "decls": [
             "augmentedTruncated",
@@ -20830,6 +20992,18 @@
             "IsSuspension.isColimitDiagram_iff",
             "HasFiberSequence.isColimitDiagram_left",
             "HasFiberSequence.isColimitDiagram_middle"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/ColimitConesOfResolutions.lean",
+          "decls": [
+            "subsingleton_hom_of_left",
+            "zeroObjects",
+            "isClosedUnderIsomorphisms_zeroObjects",
+            "isTruncationPair_zero_top",
+            "isTruncationPair_top_zero",
+            "exists_colimit_comparison_of_fullSubcategory",
+            "IsTStructure.isColimitDiagram_of_resolutions"
           ]
         },
         {
@@ -22620,6 +22794,22 @@
             "isCofiberSequence_lift",
             "isStable_ulift_iff",
             "isExact_ulift_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Topology/ConfigurationSpace.lean",
+          "decls": [
+            "ConfigurationSpace",
+            "isOpen_injective",
+            "continuous_precomp",
+            "precompHomeomorph",
+            "precompHomeomorph_coe",
+            "isEmptyHomeomorph",
+            "evalUniqueHomeomorph",
+            "evalUniqueHomeomorph_apply",
+            "fiberHomeomorph",
+            "fiberHomeomorph_apply_coe",
+            "configurationSpace_structural_properties"
           ]
         },
         {
