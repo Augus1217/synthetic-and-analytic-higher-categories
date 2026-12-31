@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2242,
-      "lean_decl_count": 16108,
+      "lean_file_count": 2246,
+      "lean_decl_count": 16119,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2301,6 +2301,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch04/S01/S01/I006.lean",
+          "decls": [
+            "associativeAlgebras"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch04/S02/S03/I001.lean",
           "decls": [
             "leftModuleRelativeLimits"
@@ -2332,6 +2338,24 @@
             "barSectionEquiv_mem",
             "leftModuleOperadStrictFiber",
             "leftModuleOperadConstruction"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch04/S06/S01/I001.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch04/S07/S02/I011.lean",
+          "decls": [
+            "PreservesBot",
+            "PointedSimplex",
+            "extendAtBot",
+            "adjoinBot",
+            "forgetBot",
+            "adjoinBotHomEquiv",
+            "adjoinBotAdjunction",
+            "adjoinBotOp",
+            "adjoinBotOp_cofinal_and_mono"
           ]
         },
         {
@@ -4745,6 +4769,12 @@
           "path": "external/higher-algebra/HASpec/Ch03/S02/S03/I005.lean",
           "decls": [
             "presentableAlgebras"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S02/S03/I006.lean",
+          "decls": [
+            "jointPreservationOfSiftedColimits"
           ]
         },
         {
