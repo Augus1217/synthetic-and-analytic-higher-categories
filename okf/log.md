@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-31 - Mounted HA be1f75a, recording HA 2.2.4.16 (input #596). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/609#issuecomment-8241306611) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5998#issuecomment-8241257609)
+
 - 2026-12-31 - Mounted HA 1838b26, recording HA proofs of 1.3.5.16 and 1.3.5.20 (inputs #582 and #583). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/604#issuecomment-8241151242) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5984#issuecomment-8241075247)
 
 - 2026-12-31 - Mounted HA 903b32c, recording eleven reviewed HA 1.4.2 and 1.4.4 stabilization and sphere statements (inputs #296 and #303). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/602#issuecomment-8240974564) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5662#issuecomment-8240919691)

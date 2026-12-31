@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1540,
-      "lean_decl_count": 10312,
+      "lean_file_count": 1541,
+      "lean_decl_count": 10327,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1640,6 +1640,26 @@
             "mono_proj",
             "range_proj",
             "fiber_iso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S04/I016.lean",
+          "decls": [
+            "isActive",
+            "A",
+            "target",
+            "strong",
+            "inert_lifts",
+            "glue",
+            "segal",
+            "B",
+            "P",
+            "act",
+            "p",
+            "arrowIso",
+            "objects",
+            "restricted",
+            "comparison"
           ]
         },
         {
