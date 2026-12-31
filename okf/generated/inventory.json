@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1482,
-      "lean_decl_count": 9905,
+      "lean_file_count": 1491,
+      "lean_decl_count": 9914,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2528,6 +2528,24 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I008.lean",
+          "decls": [
+            "grothendieckDerivedCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I009.lean",
+          "decls": [
+            "grothendieckDerivedStable"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I010.lean",
+          "decls": [
+            "boundedGrothendieckDerived"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I011.lean",
           "decls": [
             "acyclicMappingComplex"
@@ -2540,15 +2558,51 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I013.lean",
+          "decls": [
+            "grothendieckDerivedLocalization"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I014.lean",
           "decls": [
             "quasiIsoMapping"
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I016.lean",
+          "decls": [
+            "grothendieckDerivedTruncationSubcategories"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I017.lean",
           "decls": [
             "truncatedFibrantModel"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I018.lean",
+          "decls": [
+            "dgNerveChainComplexTStructure"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I020.lean",
+          "decls": [
+            "tStructureCompatibleWithFilteredColimits"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I021.lean",
+          "decls": [
+            "grothendieckDerivedPresentableTStructure"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S05/I024.lean",
+          "decls": [
+            "grothendieckDerivedBoundedEmbedding"
           ]
         },
         {
