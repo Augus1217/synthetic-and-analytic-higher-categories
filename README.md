@@ -76,7 +76,7 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 
 | Book | Lean proof coverage |
 | --- | --- |
-| [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/5c0b910a58d3b959eb06fefd772c463f071b83e7/docs/ledger.csv) | **93.6%** · 1,620 / 1,730 covered<br>1,560 proved in Lean · 60 reused |
+| [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/172a554246dd070391bc174e362a0cbb718f63b1/docs/ledger.csv) | **93.6%** · 1,620 / 1,730 covered<br>1,560 proved in Lean · 60 reused |
 | [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/781354f0849cb8260f88e362ec6ca51b3defd7f0/docs/ledgers/rv.csv) | **23.7%** · 260 / 1,097 covered<br>204 proved in Lean · 56 reused |
 | [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/781354f0849cb8260f88e362ec6ca51b3defd7f0/docs/ledgers/cisinski.csv) | **16.6%** · 141 / 848 covered<br>93 proved in Lean · 48 reused |
 
@@ -91,7 +91,7 @@ Ledger resolution counts proved, reused, refuted and excluded items. An item is 
 
 Out of scope — 27 items.
 
-The [scope register](https://github.com/higher-category-formalization/higher-topos-theory/blob/5c0b910a58d3b959eb06fefd772c463f071b83e7/docs/scope-decisions.csv) lists 17 clause decisions for all 17 open items (2 clause exclusions · 11 deferrals · 4 external inputs). Each decision applies to its specified clause.
+The [scope register](https://github.com/higher-category-formalization/higher-topos-theory/blob/172a554246dd070391bc174e362a0cbb718f63b1/docs/scope-decisions.csv) lists 17 clause decisions for all 17 open items (2 clause exclusions · 11 deferrals · 4 external inputs). Each decision applies to its specified clause.
 
 </details>
 
