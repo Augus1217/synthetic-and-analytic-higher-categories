@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2124,
-      "lean_decl_count": 15230,
+      "lean_file_count": 2134,
+      "lean_decl_count": 15316,
       "rzk_files": [],
       "lean_files": [
         {
@@ -46,6 +46,12 @@
           "path": "external/higher-algebra/HABook/AppA/S08/I013.lean",
           "decls": [
             "recollementExtensionByZero"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/AppA/S08/I014.lean",
+          "decls": [
+            "recollementEquivalence"
           ]
         },
         {
@@ -1324,6 +1330,10 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S02/I022.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I026.lean",
           "decls": []
         },
@@ -1343,6 +1353,10 @@
         },
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S03/I007.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S04/I001.lean",
           "decls": []
         },
         {
@@ -2127,6 +2141,12 @@
           "path": "external/higher-algebra/HABook/Ch04/S08/S01/I001.lean",
           "decls": [
             "colimitPreservingSubcategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch04/S08/S01/I016.lean",
+          "decls": [
+            "presentableRightAdjointsFromOpposite"
           ]
         },
         {
@@ -19504,6 +19524,44 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Presentable/RightAdjointsFromOpposite.lean",
+          "decls": [
+            "funRight_quasicategory",
+            "evalAtVertex_pre",
+            "isEquivalenceEdge_postcomp_iso",
+            "isFullyFaithful_of_isIso",
+            "isLocallySmallQuasicategory_op",
+            "admitsSmallColimits_op",
+            "oppositeFunIso",
+            "oppositeFunIso_vertex",
+            "oppositeFunIso_natural_pre",
+            "exists_leftAdjoint_op_iff",
+            "functorSimplicialSetVertexEquiv_eq_symm",
+            "exists_funLeft_op_iso_funRight",
+            "funLeft_eq_colimitPreservingFunctors",
+            "categoricalEquivalences_funRight_presheavesOp_yoneda",
+            "small_ulift_op",
+            "isPresentableQuasicategory_funRight_presheavesOp",
+            "mem_funRight_presheavesOp_iff",
+            "preservesSmallLimits_funRight_presheavesOp_ι",
+            "preservesSmallLimits_funRight_presheavesOp_pre",
+            "isColimitDiagram_of_fullyFaithful",
+            "simplicialJoinInl_vertex_ne_simplicialJoinInr_vertex",
+            "oppositeCoconeDiagram_app_vertex",
+            "exists_kappa_preserves_filteredColimit_evalAtVertex",
+            "isAccessibleFunctor_funRight_presheavesOp_arrow",
+            "stdSimplex_one_auto_eq_id",
+            "isLimitDiagram_pointCone_iff_isEquivalenceEdge",
+            "small_leftCone_point",
+            "isStronglyReflective_funRight_inverts_edge",
+            "nonempty_iso_funRight_of_areHomotopic",
+            "funRight_precomp_val",
+            "subcomplex_op_iso_val",
+            "exists_funRight_op_precomp_equivalence",
+            "isPresentableQuasicategory_funRight_op"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Presentable/StableEnvelope.lean",
           "decls": [
             "rightAdjointFunctors",
@@ -21674,6 +21732,45 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Recollements/Equivalence.lean",
+          "decls": [
+            "isIso_geometricMap_iff",
+            "hasSimplicialHomotopyInverse_rightMappingSpaceMap_iff_isIso_homotopyHomMap",
+            "hasSimplicialHomotopyInverse_of_comp_left",
+            "hasSimplicialHomotopyInverse_of_comp_right",
+            "hasSimplicialHomotopyInverse_rightMappingSpaceMap_iff_of_commSq",
+            "isIso_pre_app",
+            "hasSimplicialHomotopyInverse_httRightMappingSpaceMap_iff",
+            "categoricalEquivalences_httRightMappingSpaceMap_iff",
+            "rightMappingSpaceMapOfEq_commSq",
+            "rightMappingSpaceMap_mapOfEq_commSq",
+            "rightMappingSpaceMap_commSq_mapOfEq",
+            "SquareOp",
+            "squareToNerveSquareOp",
+            "nerveSquareOpToSquare",
+            "squareIsoNerveSquareOp",
+            "hom_ext_fullSubcategory_singleton",
+            "isPointwiseLeftKan_const_square",
+            "hasSimplicialHomotopyInverse_rightMappingSpaceMap_evalAtVertex_zero_zero_const",
+            "hasSimplicialHomotopyInverse_rightMappingSpaceMap_pre_cospan",
+            "isPullback_ihom_horn22",
+            "const_app_zero",
+            "hasSimplicialHomotopyInverse_ihom_arrow",
+            "hasSimplicialHomotopyInverse_ihom_point",
+            "categoricalEquivalences_rightMappingSpaceMap_of_isPullback",
+            "hasSimplicialHomotopyInverse_ihom_horn22",
+            "hasSimplicialHomotopyInverse_rightMappingSpaceMap_of_isPullbackSquare",
+            "isEquivalenceEdge_of_isFinal",
+            "isLocalizationMorphism_iff_postcompose_op",
+            "isIso_iff_of_commSq",
+            "hasSimplicialHomotopyInverse_of_localizationEdge",
+            "recollement_pullbackSquare",
+            "recollement_preserves_unitLocalizations",
+            "recollement_essSurj",
+            "categoricalEquivalences_of_recollement"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Recollements/ExtensionByZero.lean",
           "decls": [
             "isInitial_of_iso",
@@ -23109,6 +23206,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Spectra/ExcisiveUniversal.lean",
+          "decls": [
+            "exists_categoricalEquivalence_reducedExcisive_spectrumObjects"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Spectra/FunctorCategory.lean",
           "decls": [
             "exists_isFinal_of_finiteLimits",
@@ -23178,6 +23281,19 @@
             "nonempty_iso_cofiber_freePointed",
             "isZero_of_forall_isFinal_spheres",
             "exists_sphere_spectrum_detection"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Spectra/SphereGenerator.lean",
+          "decls": [
+            "Q",
+            "admitsPullbacks_spaces",
+            "ihomOnePointIso",
+            "isFinal_spaces_of_isHomotopyTruncated_cylinder",
+            "isFinal_zero_zero_of_isPullbackSquare",
+            "areHomotopic_evalAtVertex_iso",
+            "isSuspensionFamily_shiftFunctor",
+            "isZero_spectrum_of_isFinal_shiftedOmegaInfinity"
           ]
         },
         {
@@ -23254,6 +23370,16 @@
             "areHomotopic_preFree_comp_evalAtPoint",
             "isStableQuasicategory_iff_isCategoricalEquivalence_omegaInfinity",
             "stabilityBySpectrumEvaluation"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Spectra/StabilizationLift.lean",
+          "decls": [
+            "Sq",
+            "isPushoutSquare_of_all_isFinal",
+            "isZero_right_of_hasFiberSequence_isIso",
+            "nonempty_iso_of_cokernel_binaryCofan",
+            "finalUndercategoryToPointed_arrow"
           ]
         },
         {
@@ -23429,6 +23555,14 @@
             "compactObjects",
             "compactOfClosure",
             "smallPresentation"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/CompactColimits.lean",
+          "decls": [
+            "areHomotopic_suspension_comp_of_isExact",
+            "isColimitDiagram_of_isColimit_cofan",
+            "uliftHomotopyCategoryEquiv"
           ]
         },
         {
