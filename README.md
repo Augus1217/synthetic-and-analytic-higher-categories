@@ -72,13 +72,13 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 
 <!-- formalization-progress:start -->
 
-**HA statement review** — **21.8%** · 624 / 2,866 items reviewed
+**HA statement review** — **21.8%** · 625 / 2,866 items reviewed
 
 **HTT ledger resolution** — **99.0%** · 1,713 / 1,730 items resolved
 
 | Book | Lean proof coverage |
 | --- | --- |
-| [Higher Algebra](https://github.com/higher-category-formalization/higher-algebra/blob/f3b7ade3da8079ecf65e30c16eff8170994c1d9d/catalog/items.csv) | **15.7%** · 450 / 2,866 verified |
+| [Higher Algebra](https://github.com/higher-category-formalization/higher-algebra/blob/72b8a0b6d320d8074fdc0fa3c1bc85a99f726de7/catalog/items.csv) | **15.9%** · 457 / 2,866 verified |
 | [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/172a554246dd070391bc174e362a0cbb718f63b1/docs/ledger.csv) | **93.6%** · 1,620 / 1,730 covered<br>1,560 proved in Lean · 60 reused |
 | [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/781354f0849cb8260f88e362ec6ca51b3defd7f0/docs/ledgers/rv.csv) | **23.7%** · 260 / 1,097 covered<br>204 proved in Lean · 56 reused |
 | [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/781354f0849cb8260f88e362ec6ca51b3defd7f0/docs/ledgers/cisinski.csv) | **16.6%** · 141 / 848 covered<br>93 proved in Lean · 48 reused |
