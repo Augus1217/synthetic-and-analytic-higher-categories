@@ -19,7 +19,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 
 **[Higher Algebra in Lean](#higher-algebra-in-lean)** ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29))
 
-- **Evidence** — [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/ac9fb63a166466906dc77448286da09ba383ca90/catalog) · [Track 04 blueprint](../blueprint/04-higher-algebra.md)
+- **Evidence** — [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/a19efffdfe356713b5625940de2a5454f1808ae0/catalog) · [Track 04 blueprint](../blueprint/04-higher-algebra.md)
 - **Next steps** — Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming.
 
 **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580))
@@ -61,17 +61,17 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 ## Higher Algebra in Lean
 
-**HA statement review** `████▏░░░░░░░░░░░░░░░` **21.0%** · 603 / 2,866 items reviewed
+**HA statement review** `████▏░░░░░░░░░░░░░░░` **21.1%** · 605 / 2,866 items reviewed
 
-**Lean proof coverage** — **14.4%** · 412 / 2,866 verified
+**Lean proof coverage** — **14.7%** · 421 / 2,866 verified
 
 ![Higher Algebra statement reviews and verified Lean proofs over time](ha.svg)
 
-[HA catalog at `ac9fb63`](https://github.com/higher-category-formalization/higher-algebra/blob/ac9fb63a166466906dc77448286da09ba383ca90/catalog/items.csv) · [Item metadata](https://github.com/higher-category-formalization/higher-algebra/tree/ac9fb63a166466906dc77448286da09ba383ca90/metadata) · [Review criteria](https://github.com/higher-category-formalization/higher-algebra/blob/ac9fb63a166466906dc77448286da09ba383ca90/docs/reviews.md)
+[HA catalog at `a19efff`](https://github.com/higher-category-formalization/higher-algebra/blob/a19efffdfe356713b5625940de2a5454f1808ae0/catalog/items.csv) · [Item metadata](https://github.com/higher-category-formalization/higher-algebra/tree/a19efffdfe356713b5625940de2a5454f1808ae0/metadata) · [Review criteria](https://github.com/higher-category-formalization/higher-algebra/blob/a19efffdfe356713b5625940de2a5454f1808ae0/docs/reviews.md)
 
 Reviewed includes `reviewed`, `linked` and `verified`. Only `verified` counts toward proof coverage. Both percentages use the full catalog, including remarks and entries without metadata.
 
-[Change since the previous catalog or metadata revision `5f4481d`](https://github.com/higher-category-formalization/higher-algebra/compare/5f4481d7092f67f047609dd3eff44c2c7186305f...ac9fb63a166466906dc77448286da09ba383ca90) — +1 reviewed
+[Change since the previous catalog or metadata revision `ac9fb63`](https://github.com/higher-category-formalization/higher-algebra/compare/ac9fb63a166466906dc77448286da09ba383ca90...a19efffdfe356713b5625940de2a5454f1808ae0) — +2 reviewed · +9 verified
 
 <a id="ha-by-chapter"></a>
 
@@ -81,15 +81,15 @@ Reviewed includes `reviewed`, `linked` and `verified`. Only `verified` counts to
 | Scope | Progress |
 | --- | --- |
 | Introduction | **0.0% reviewed** · 0 / 3<br>**0.0% verified** · 0 / 3 |
-| Chapter 1 | **80.0% reviewed** · 240 / 300<br>**75.0% verified** · 225 / 300 |
-| Chapter 2 | **49.5% reviewed** · 139 / 281<br>**43.8% verified** · 123 / 281 |
-| Chapter 3 | **33.7% reviewed** · 56 / 166<br>**5.4% verified** · 9 / 166 |
-| Chapter 4 | **16.1% reviewed** · 105 / 652<br>**2.3% verified** · 15 / 652 |
+| Chapter 1 | **80.0% reviewed** · 240 / 300<br>**76.0% verified** · 228 / 300 |
+| Chapter 2 | **49.8% reviewed** · 140 / 281<br>**43.8% verified** · 123 / 281 |
+| Chapter 3 | **33.7% reviewed** · 56 / 166<br>**6.6% verified** · 11 / 166 |
+| Chapter 4 | **16.3% reviewed** · 106 / 652<br>**2.6% verified** · 17 / 652 |
 | Chapter 5 | **3.6% reviewed** · 18 / 500<br>**1.8% verified** · 9 / 500 |
 | Chapter 6 | **2.5% reviewed** · 9 / 356<br>**2.5% verified** · 9 / 356 |
 | Chapter 7 | **4.0% reviewed** · 16 / 405<br>**1.7% verified** · 7 / 405 |
 | Appendix A | **6.7% reviewed** · 9 / 135<br>**6.7% verified** · 9 / 135 |
-| Appendix B | **16.2% reviewed** · 11 / 68<br>**8.8% verified** · 6 / 68 |
+| Appendix B | **16.2% reviewed** · 11 / 68<br>**11.8% verified** · 8 / 68 |
 
 </details>
 
