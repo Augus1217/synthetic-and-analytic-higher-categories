@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-31 - Mounted HA b11f549, verifying monoidal-envelope reflectivity in HA 2.2.4.14 (input #595). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/625#issuecomment-8242761898) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5997#issuecomment-8242746386)
+
 - 2026-12-31 - Mounted HA 91faa66, recording the compactness statement and coproduct library for 1.4.4.1 (inputs #414, #419, #422, #431 and #433). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/623#issuecomment-8242543543) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5798#issuecomment-8242523921)
 
 - 2026-12-31 - Mounted HA a063203, recording the bounded derived inclusion proof for 1.3.5.10 (input #580). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/621#issuecomment-8242376265) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5987#issuecomment-8242353691)
