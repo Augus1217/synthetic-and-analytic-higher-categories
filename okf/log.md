@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-31 - Mounted HA dcdcff2, including the skeletal filtration and latching library (input #484). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/628#issuecomment-8242975469) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5449#issuecomment-8242926514)
+
 - 2026-12-31 - Mounted HA b11f549, verifying monoidal-envelope reflectivity in HA 2.2.4.14 (input #595). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/625#issuecomment-8242761898) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5997#issuecomment-8242746386)
 
 - 2026-12-31 - Mounted HA 91faa66, recording the compactness statement and coproduct library for 1.4.4.1 (inputs #414, #419, #422, #431 and #433). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/623#issuecomment-8242543543) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5798#issuecomment-8242523921)
