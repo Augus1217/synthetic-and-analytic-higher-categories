@@ -9,6 +9,8 @@ updated: "2026-12-31"
 
 # Change Log
 
+- 2026-12-31 - Mounted HA cd70781, verifying the relative monoidal envelope, coCartesian horn and cone transport, the derived universal property and relative algebra limits. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/670#issuecomment-8246701625) · [Independent combined review](https://github.com/higher-category-formalization/higher-algebra/pull/670#pullrequestreview-6571256054)
+
 - 2026-12-31 - Mounted HA c7e547d, verifying the semisimplicial first page and realizations (1.2.4.9–1.2.4.11) and generated t-structures (1.4.4.11). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/666#issuecomment-8246089804) · [Independent combined review](https://github.com/higher-category-formalization/higher-algebra/pull/666#pullrequestreview-6570986499)
 
 - 2026-12-31 - Mounted HA bc145b1, integrating six reviewed submissions and verifying HA 3.2.2.9, 2.2.4.15, A.8.5, A.8.13, A.8.19, A.8.20, 1.4.3.1 and 1.4.3.7. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/660#issuecomment-8245443040) · [Independent combined review](https://github.com/higher-category-formalization/higher-algebra/pull/660#pullrequestreview-6570717118)
