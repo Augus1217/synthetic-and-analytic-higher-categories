@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2538,
-      "lean_decl_count": 19022,
+      "lean_file_count": 2550,
+      "lean_decl_count": 19098,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2166,6 +2166,20 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S04/I012.lean",
+          "decls": [
+            "exists_verticalLocalization",
+            "projection_inverts_of_verticalLocalization",
+            "isPullback_fullSubcategoryMap",
+            "cocartesian_of_equivalence",
+            "localizationMorphism_in_strictFiber",
+            "cocartesianTriangle_last_iff_long",
+            "equivalence_of_verticalCocartesian",
+            "fiberwiseReflection_of_total",
+            "reflectiveSubcategoryFiberwise"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S02/S04/I013.lean",
           "decls": [
             "HABook.innerFibrationReflectivePullback"
@@ -2381,6 +2395,14 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S03/I007.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S03/I010.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S03/S03/I011.lean",
           "decls": []
         },
@@ -2475,6 +2497,16 @@
             "nerveEdgeSatisfies_symm_iff",
             "cartesianSymmetricMonoidalEquivalence"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S04/S02/I001.lean",
+          "decls": [
+            "HABook.operadMonoidCriterion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S04/S02/I005.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HABook/Ch02/S04/S03/I001.lean",
@@ -2660,6 +2692,17 @@
             "activeWeakComparison",
             "cocartesian_of_projected_composites",
             "projected_composite"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch03/S01/S02/I001.lean",
+          "decls": [
+            "operadOfIdentityPullback",
+            "endpointOperad",
+            "productPullback",
+            "productInertLift",
+            "coneLegComparison",
+            "productRelativeLimit"
           ]
         },
         {
@@ -3395,6 +3438,23 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch04/S04/S02/I007.lean",
+          "decls": [
+            "swapTime",
+            "unswapTime",
+            "unswapTime_swapTime",
+            "swapTime_natural",
+            "swapTime_source",
+            "swapTime_vertical",
+            "extendLiftBoundary",
+            "overFamily",
+            "overFamily_comp",
+            "overFamily_vertex",
+            "liftSpace_weaklyContractible",
+            "twoSidedBarConstruction"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch04/S05/S01/I003.lean",
           "decls": [
             "strictPullback_hom_ext",
@@ -3616,6 +3676,36 @@
           "path": "external/higher-algebra/HABook/Ch04/S08/S01/I016.lean",
           "decls": [
             "presentableRightAdjointsFromOpposite"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch04/S08/S02/I008.lean",
+          "decls": [
+            "fiber_isIso_iff_cocartesian",
+            "multiplication_section",
+            "fixedEdge_isClosedUnderIsomorphisms",
+            "homMk_nerve_comp",
+            "edgeMap_nerve",
+            "section_unit_triangle",
+            "fiber_lift_comparison",
+            "compare_projection",
+            "swapTwo",
+            "swapTwo_ρ₀",
+            "swapTwo_ρ₁",
+            "swapTwo_toOne",
+            "transport_comp_areHomotopic",
+            "binary_segal_equivalence",
+            "tensor_swap",
+            "insertOne",
+            "dropOne",
+            "insertOne_fold",
+            "insertOne_ρ₀",
+            "insertOne_ρ₁",
+            "algebraEdge",
+            "algebraEdge_map",
+            "algebraEdge_comp",
+            "algebraEdge_isCocartesianLift",
+            "tensor_map_isIso_iff"
           ]
         },
         {
@@ -6014,6 +6104,10 @@
         },
         {
           "path": "external/higher-algebra/HASpec/Ch02/S04/S02/I005.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S02/I008.lean",
           "decls": []
         },
         {
@@ -14336,6 +14430,13 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/FactorizationSystems/CartesianLift.lean",
+          "decls": [
+            "isOrthogonal_of_isCartesianEdge",
+            "isFactorizationSystem_of_exists_isCartesianEdge"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/FactorizationSystems/CocartesianLift.lean",
           "decls": [
             "edgeSource_comp_eq",
@@ -15728,6 +15829,15 @@
           "decls": [
             "triangleTests",
             "wrongCorner"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FinitePointed/UnaryFiber.lean",
+          "decls": [
+            "eq_of_iso_one",
+            "quasicategoryIsofibrations_one",
+            "categoricalEquivalences_nerveFiberMap_one",
+            "categoricalEquivalences_nerveFiberMap_one_comp_iff"
           ]
         },
         {
@@ -20598,6 +20708,28 @@
             "along",
             "row",
             "column"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Approximation.lean",
+          "decls": [
+            "fib",
+            "we",
+            "trivial",
+            "vertices",
+            "liftEdge",
+            "coOver",
+            "localEdge",
+            "sliceAt",
+            "onSlice",
+            "projections_iff",
+            "cartesianLifts_iff",
+            "factorizationTests",
+            "joinInv",
+            "weak_iff",
+            "sliceTrivial",
+            "factorizationTests_iff",
+            "finalFiber"
           ]
         },
         {
