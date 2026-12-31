@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-31 - Mounted HA ece5534, recording 12 reviewed derived localization proof (inputs #371 and #489). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/616#issuecomment-8241778961) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5994#issuecomment-8241762808)
+
 - 2026-12-31 - Mounted HA d25cb3b, recording 12 reviewed little cubes stabilization and Dunn additivity statements (inputs #371 and #489). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/615#issuecomment-8241636164) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5698#issuecomment-8241604194)
 
 - 2026-12-31 - Mounted HA 33fd1c8, recording HA 1.4.4.7 and 1.4.4.2 (inputs #607 and #608). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/610#issuecomment-8241484204) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6009#issuecomment-8241465641)

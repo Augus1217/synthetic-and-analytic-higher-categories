@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1555,
-      "lean_decl_count": 10770,
+      "lean_file_count": 1557,
+      "lean_decl_count": 10778,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1008,6 +1008,12 @@
           "path": "external/higher-algebra/HABook/Ch01/S03/S05/I012.lean",
           "decls": [
             "trivialCofibrationMapping"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S05/I013.lean",
+          "decls": [
+            "grothendieckDerivedLocalization"
           ]
         },
         {
@@ -8601,6 +8607,18 @@
             "rlp_of_isMappingCone_zero",
             "rlp_of_isMappingCone",
             "quasicategory_and_isStable_of_fibrant"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/GrothendieckAbelian/DerivedLocalization.lean",
+          "decls": [
+            "isWeaklyContractible_of_rlp_I",
+            "isWeaklyContractible_gamma_of_acyclic",
+            "isWeaklyContractible_leftMappingSpace_of_acyclic",
+            "acyclic_of_isDegreewiseSplit_of_quasiIso",
+            "isPushoutSquare_of_isDegreewiseSplit",
+            "mem_arrowsInvertedBy_of_quasiIso",
+            "exists_derivedLocalization"
           ]
         },
         {
