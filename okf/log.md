@@ -9,6 +9,8 @@ updated: "2026-12-31"
 
 # Change Log
 
+- 2026-12-31 - Mounted [HA #761](https://github.com/higher-category-formalization/higher-algebra/pull/761) at `9236727`, integrating 20 reviewed submissions with 13 proof promotions and three newly reviewed statements. [Exact Linux gate and 22 ordinary clients](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6134#issuecomment-8251799842) · [Independent combined review](https://github.com/higher-category-formalization/higher-algebra/pull/761#pullrequestreview-6573269563)
+
 - 2026-12-31 - Mounted [HA #738](https://github.com/higher-category-formalization/higher-algebra/pull/738) at `63a193b`, adding six reviewed statements on pointed module categories and endomorphism algebras in HA §4.8.5. [Exact Linux gate and ordinary client](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5711#issuecomment-8251306039) · [Independent combined review](https://github.com/higher-category-formalization/higher-algebra/pull/738#pullrequestreview-6572423246)
 
 - 2026-12-31 - Mounted [HA #728](https://github.com/higher-category-formalization/higher-algebra/pull/728) at 2316033 for the Book README progress and contribution links.
