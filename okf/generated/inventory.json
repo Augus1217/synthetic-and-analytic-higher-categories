@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1951,
-      "lean_decl_count": 13960,
+      "lean_file_count": 1978,
+      "lean_decl_count": 14102,
       "rzk_files": [],
       "lean_files": [
         {
@@ -692,6 +692,20 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S04/I009.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S04/I010.lean",
+          "decls": [
+            "existsUnique_iso_and"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S04/I011.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S02/S04/I013.lean",
           "decls": [
             "colimitCubeIffLimitCube"
@@ -1276,6 +1290,12 @@
           "path": "external/higher-algebra/HABook/Ch01/S04/S04/I007.lean",
           "decls": [
             "HABook.localizationStableIffLeftExact"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S04/I011.lean",
+          "decls": [
+            "extClosed_iff"
           ]
         },
         {
@@ -10981,6 +11001,16 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/FilteredObjects/FirstPageDifferentials.lean",
+          "decls": [
+            "IsBoundary.exists_map",
+            "IsGapped.factorThruImage_comp_d",
+            "withoutBot",
+            "liftInt",
+            "IsGapped.map_boundary_comp_of_page_d_comp"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/FilteredObjects/GeometricRealization.lean",
           "decls": [
             "skeletalPairsTop",
@@ -11146,6 +11176,30 @@
             "arrowsToStar",
             "exists_isRealization_of_isColimitDiagram",
             "exists_isRealization_of_isLeftComplete"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FilteredObjects/SemisimplicialFirstPage.lean",
+          "decls": [
+            "layer_lower_le_upper",
+            "layer_upper_eq_lower",
+            "isFirstPageRow_of_iso",
+            "isFirstPageRow_of_isFirstPageIso",
+            "comp_eq_of_mono",
+            "map_comp_layer_comp_eq_eqToHom",
+            "isIso_cokernel_desc_congr",
+            "isIso_cokernel_desc_of_stage",
+            "existsUnique_iso_homology_of_stage"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FilteredObjects/SemisimplicialStages.lean",
+          "decls": [
+            "comp_firstStage_comp_leg",
+            "left_fullInclusion",
+            "IsFilteredBy.isExtensionByZero_of_isColimitOf",
+            "IsCompatible.exists_legs",
+            "IsFilteredBy.exists_isValue_firstStage"
           ]
         },
         {
@@ -12373,6 +12427,32 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/ExactFirstPage.lean",
+          "decls": [
+            "exact_of_epi_comp",
+            "exact_comp_mono_iff",
+            "exact_step",
+            "stageMap",
+            "layerMap",
+            "stageMap_comp",
+            "stageMap_layerMap",
+            "δ_layerMap",
+            "IsExactFirstPage",
+            "exists_mono_stage",
+            "epi_and_exact_of_isExactFirstPage"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/FirstPageRows.lean",
+          "decls": [
+            "IsFirstPageRow",
+            "exists_lift",
+            "isExactFirstPage_of_isFirstPageRow",
+            "isIso_cokernel_desc_of_isFirstPageRow",
+            "existsUnique_iso_homology_of_isFirstPageRow"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Homology/FirstQuadrantSpectralObject.lean",
           "decls": [
             "comp_eq_zero_iff_of_mono",
@@ -12813,6 +12893,17 @@
             "full_endofunctorPow",
             "full_endofunctorZPow",
             "map_comp_endofunctorZPowSucc_comp_map"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/SingleRowFirstPage.lean",
+          "decls": [
+            "isZero_stage",
+            "mono_layerMap",
+            "isIso_layerMap_zero",
+            "exact_layerMap_δ",
+            "epi_and_exact_of_isZero_of_ne",
+            "_root_.ChainComplex.existsUnique_iso_homology"
           ]
         },
         {
@@ -15206,6 +15297,26 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Nerve/DiscreteKanExtensions.lean",
+          "decls": [
+            "IsUniversalFamily",
+            "Cone",
+            "leg",
+            "isBase",
+            "subsingleton_hom",
+            "small_ext",
+            "legs",
+            "hasInitialFactorizations_legs",
+            "edge_eq_of_obj",
+            "edge_legs",
+            "coneFunctor",
+            "isLeftKanAt_coneFunctor_iff",
+            "isColimit_of_edges",
+            "IsLeftKanAt.nonempty_isColimit_cofan",
+            "IsUniversalFamily.hasColimitAt"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Nerve/FacePositions.lean",
           "decls": [
             "IsFace",
@@ -15392,6 +15503,16 @@
             "isWeaklyContractible_nerve_structuredArrow_of_isProjectiveObject",
             "isProjectiveObject_iso_app",
             "isProjectiveObject_nerveVertex_of_isInitial"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Nerve/SmallHomotopyDiagrams.lean",
+          "decls": [
+            "homotopyDiagram",
+            "isValue_homotopyDiagram",
+            "homotopyDiagramMap",
+            "homotopyDiagramMap_app",
+            "homotopyDiagram_smallNerveMap"
           ]
         },
         {
@@ -20152,6 +20273,60 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/SemiSimplicial/ColimitCones.lean",
+          "decls": [
+            "notStar",
+            "isFullInclusion_withInitialIncl",
+            "toStar",
+            "toStar_ext",
+            "IsColimitOf",
+            "semiToStar",
+            "hasInitialFactorizations_semiToStar",
+            "semiConeMap",
+            "inl_semiConeMap",
+            "isColimitOf_iff",
+            "exists_isColimitOf_of_cone",
+            "IsColimitOf.comp",
+            "exists_isColimitOf_of_comp",
+            "areHomotopic_of_isColimitOf",
+            "exists_isColimitOf_functor",
+            "isColimitOf_of_fullSubcategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SemiSimplicial/FreeRealization.lean",
+          "decls": [
+            "fullToStar",
+            "exists_factorization",
+            "hasInitialFactorizations_fullToStar",
+            "semiConeObjects",
+            "semiConeInclusion",
+            "isLeftKanAt_star_iff",
+            "isLeftKanAt_of_notStar",
+            "isPointwiseLeftKan_notStar_iff",
+            "exists_isColimitOf_of_isColimitDiagram",
+            "isRealization_of_isColimitOf",
+            "augmentedSemiObjects",
+            "semiConeInclusion_obj_injective",
+            "isFullInclusion_semiConeInclusion",
+            "exists_augmentation"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SemiSimplicial/FreeSimplicialObject.lean",
+          "decls": [
+            "exists_freeSimplicialObject",
+            "nonempty_isColimit_cofan_surjectionArrow",
+            "exists_unit",
+            "exists_splitting",
+            "normalizedComparison",
+            "normalizedComparison_f_zero",
+            "isIso_normalizedComparison_f",
+            "existsUnique_iso",
+            "existsUnique_iso_alternatingFaceMapComplex"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/SemiSimplicial/LeftKanExtension.lean",
           "decls": [
             "indexSet_eq",
@@ -20161,6 +20336,24 @@
             "splitting",
             "isColimitOfSplitting",
             "app_comp_map_comp_map"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SemiSimplicial/MixedSimplexCategory.lean",
+          "decls": [
+            "isMixedArrow",
+            "MixedSimplexCategory",
+            "semiInclusion",
+            "fullInclusion",
+            "mixedArrow",
+            "mixedSimplexCategory_hom_ext",
+            "semiInclusion_obj_injective",
+            "semiObjects",
+            "isFullInclusion_semiInclusion",
+            "unitArrow",
+            "surjectionArrow",
+            "indexSet_eq",
+            "isUniversalFamily_surjectionArrow"
           ]
         },
         {
@@ -21890,6 +22083,62 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/Generation/ArrowFamily.lean",
+          "decls": [
+            "acceptsCone"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/Generation/ArrowLifts.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/Generation/CofiberAction.lean",
+          "decls": [
+            "Ar",
+            "arr",
+            "Computes",
+            "exists_computes",
+            "changeArrow"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/Generation/CompactCofiber.lean",
+          "decls": [
+            "compactZero"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/Generation/CompactExtensions.lean",
+          "decls": [
+            "ExtClosed",
+            "shiftEquivalence",
+            "desuspension",
+            "middle",
+            "closesExtensions"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/Generation/CompactModel.lean",
+          "decls": [
+            "smallPresentation"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/Generation/Presentability.lean",
+          "decls": [
+            "Admissible",
+            "least",
+            "presentable"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/Generation/Recognition.lean",
+          "decls": [
+            "recognitionOfReflection"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/GeneratorDetection.lean",
           "decls": []
         },
@@ -22015,6 +22264,14 @@
         {
           "path": "external/higher-algebra/HigherAlgebra/Stable/HomotopyObjectDetection.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/HomotopyObjectFunctors.lean",
+          "decls": [
+            "homotopyObjectFunctor",
+            "IsDoubleTruncation.isZero_heartFunctor_of_gt",
+            "IsDoubleTruncation.isZero_homotopyObjectFunctor_of_heart"
+          ]
         },
         {
           "path": "external/higher-algebra/HigherAlgebra/Stable/HomotopyObjectVanishing.lean",
@@ -22549,6 +22806,23 @@
             "isClosed_edgeProperty",
             "isClosed_cocartesianOnEdges",
             "isStable_edgeCocartesianSections"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/SemisimplicialColimits.lean",
+          "decls": [
+            "IsTruncationPair.left_of_isColimitOf",
+            "IsTStructure.left_of_isColimitOf",
+            "IsTStructure.exists_isColimitOf",
+            "exists_unit_isIso_normalizedComparison",
+            "isIso_cokernel_desc_of_exactAt"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/SemisimplicialHeartColimits.lean",
+          "decls": [
+            "isZero_layer_of_heart",
+            "existsUnique_iso_homology_of_heart"
           ]
         },
         {
