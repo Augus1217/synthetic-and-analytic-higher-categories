@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1674,
-      "lean_decl_count": 11538,
+      "lean_file_count": 1741,
+      "lean_decl_count": 11654,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1117,6 +1117,12 @@
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I018.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S02/I019.lean",
+          "decls": [
+            "excisionAlongFreePointing"
+          ]
         },
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I020.lean",
@@ -2784,6 +2790,18 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S03/I013.lean",
+          "decls": [
+            "projectiveIndCompletion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S03/I014.lean",
+          "decls": [
+            "connectiveDerivedIndEquivalence"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch01/S03/S03/I016.lean",
           "decls": [
             "derivedLeftComplete"
@@ -2934,6 +2952,22 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S01/I002.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S01/I006.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S01/I009.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S01/I010.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I001.lean",
           "decls": []
         },
@@ -3071,6 +3105,18 @@
         },
         {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S04/I009.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S04/I011.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S04/I012.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S04/I013.lean",
           "decls": []
         },
         {
@@ -3612,6 +3658,36 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S06/I001.lean",
+          "decls": [
+            "operadNorm"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S06/I002.lean",
+          "decls": [
+            "operadNormExists"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S06/I004.lean",
+          "decls": [
+            "operadNormFiber"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S06/I006.lean",
+          "decls": [
+            "operadNormActivePullback"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S06/I011.lean",
+          "decls": [
+            "dayConvolutionMultimorphismSpace"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch02/S03/S01/I001.lean",
           "decls": [
             "unitalInfinityOperad"
@@ -3708,6 +3784,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S01/I001.lean",
+          "decls": [
+            "cartesianStructure"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch02/S04/S01/I002.lean",
           "decls": [
             "pointedSubsetFibration"
@@ -3720,9 +3802,273 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S01/I006.lean",
+          "decls": [
+            "weakCartesianRestriction"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S01/I007.lean",
+          "decls": [
+            "cartesianStructureAlgebras"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S01/I008.lean",
+          "decls": [
+            "cartesianSymmetricMonoidalFunctors"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S01/I009.lean",
+          "decls": [
+            "cartesianSymmetricMonoidalEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S03/I003.lean",
+          "decls": [
+            "coproductOperadIsOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S03/I007.lean",
+          "decls": [
+            "cocartesianOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S03/I008.lean",
+          "decls": [
+            "cocartesianOperadAlgebras"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S03/I009.lean",
+          "decls": [
+            "unitalToCocartesianAlgebras"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S03/I010.lean",
+          "decls": [
+            "cocartesianCommutativeAlgebras"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S03/I016.lean",
+          "decls": [
+            "unitalGeneralizedOperadAlgebras"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S04/I001.lean",
+          "decls": [
+            "wreathProductConstruction"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S04/I003.lean",
+          "decls": [
+            "wreathProductWeakEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S04/I004.lean",
+          "decls": [
+            "cocartesianConeRestriction"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S04/I006.lean",
+          "decls": [
+            "innerHornPreimageEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S01/I002.lean",
+          "decls": [
+            "operadicColimitDiagram"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S01/I007.lean",
+          "decls": [
+            "weakOperadicColimitLifting"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S01/I008.lean",
+          "decls": [
+            "operadicColimitConcatenation"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S01/I010.lean",
+          "decls": [
+            "operadicColimitContractibleRelative"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S01/I015.lean",
+          "decls": [
+            "operadicColimitCocartesianInvariance"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S01/I016.lean",
+          "decls": [
+            "operadicColimitFiberCriterion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S02/I001.lean",
+          "decls": [
+            "operadCorrespondence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S02/I002.lean",
+          "decls": [
+            "operadicLeftKanExtension"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S02/I003.lean",
+          "decls": [
+            "operadicLeftKanExistence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S02/I004.lean",
+          "decls": [
+            "horn32Extension"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S02/I005.lean",
+          "decls": [
+            "simplexSliceJoinTrivialCofibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S03/I001.lean",
+          "decls": [
+            "freeAlgebra"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S03/I002.lean",
+          "decls": [
+            "freeAlgebraUniversalProperty"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S03/I003.lean",
+          "decls": [
+            "freeAlgebraExistence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S03/I004.lean",
+          "decls": [
+            "freeAlgebraLeftAdjoint"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S03/I005.lean",
+          "decls": [
+            "freeAlgebraCompatibleColimits"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S02/S01/I001.lean",
+          "decls": [
+            "operadicUnitObject"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S02/S01/I007.lean",
+          "decls": [
+            "trivialAlgebraObject"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S02/S01/I008.lean",
+          "decls": [
+            "trivialAlgebraInitial"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S02/S01/I009.lean",
+          "decls": [
+            "commutativeAlgebraInitial"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S02/S02/I001.lean",
+          "decls": [
+            "algebraRelativeLimits"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S02/S02/I003.lean",
+          "decls": [
+            "relativeAlgebraRelativeLimits"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S02/S02/I004.lean",
+          "decls": [
+            "relativeAlgebraDiagramLimits"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S02/S02/I005.lean",
+          "decls": [
+            "relativeAlgebraLimits"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch03/S02/S02/I009.lean",
           "decls": [
             "relativeLimitsInFunctorCategories"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S02/S03/I001.lean",
+          "decls": [
+            "siftedColimitsOfAlgebras"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S02/S03/I002.lean",
+          "decls": [
+            "siftedColimitsOfCommutativeAlgebras"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S02/S03/I003.lean",
+          "decls": [
+            "kappaSmallColimitsOfAlgebras"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S02/S03/I004.lean",
+          "decls": [
+            "accessibleOperadFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S02/S03/I005.lean",
+          "decls": [
+            "presentableAlgebras"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S02/S03/I008.lean",
+          "decls": [
+            "weaklyContractibleColimitsOfE0Algebras"
           ]
         },
         {
@@ -3795,6 +4141,36 @@
           "path": "external/higher-algebra/HASpec/Ch03/S04/S03/I006.lean",
           "decls": [
             "monoidalModuleFiberLimits"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S01/S01/I003.lean",
+          "decls": [
+            "associativeOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S01/S01/I006.lean",
+          "decls": [
+            "associativeAlgebras"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S01/S01/I010.lean",
+          "decls": [
+            "monoidalCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S01/S01/I014.lean",
+          "decls": [
+            "symmetricMonoidalOfPullbackToAssoc"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S01/S01/I015.lean",
+          "decls": [
+            "closedMonoidalCategory"
           ]
         },
         {
@@ -8008,6 +8384,61 @@
             "isSmallKappaContinuous_reducedExcisiveFunctors_ι",
             "isSmallKappaContinuous_eval_reducedExcisiveFunctors",
             "isCompactObject_leftAdjoint_eval_reducedExcisiveFunctors"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/FreePointingEquivalence.lean",
+          "decls": [
+            "mkHomotopy",
+            "ι₀_whiskerRight",
+            "ι₁_whiskerRight",
+            "compStructOfFaces",
+            "homMk_square_comm",
+            "isEquivalenceEdge_of_isFinal",
+            "evalFamily",
+            "evalFamily_app",
+            "evalFamily_comp_pre",
+            "evalFamily_comp_ihom_pre",
+            "evalFamily_comp_ihom_evalAtVertex",
+            "evalFamily_comp_pre_left",
+            "areHomotopic_evalFamily",
+            "exists_vertical_pushout_paste",
+            "exists_horizontal_pushout_paste",
+            "hom_ext_of_isPushoutSquare_initial",
+            "triTop",
+            "triBot",
+            "exists_pointed_iso_of_zero_edge",
+            "areHomotopic_zeroSection_comp_target",
+            "arrowEndpoint_app_eq_symm_app",
+            "horn20_inl_top",
+            "horn20_vertex_00",
+            "horn20_vertex_10",
+            "horn20_vertex_01",
+            "horn20_vertex_11",
+            "map_pointedObjectsTarget_of_isFinal_eq_source",
+            "hom_stdSimplex_one_square_ext",
+            "undercategoryToFixedSource_square_edges",
+            "undercategory_edge_comm",
+            "homMk_eq_of_edge_eq",
+            "undercategory_change_triangle",
+            "isPushoutSquare_unit_naturality_initial",
+            "isPushoutSquare_unit_naturality_edge",
+            "right_triangle_component",
+            "isPushoutSquare_counit_naturality_edge",
+            "inf_fullSubcategory_eq_fullSubcategory",
+            "counitSquareFamily",
+            "counitSquareFamily_top",
+            "counitSquareFamily_11",
+            "counitSquareFamily_app_symm",
+            "direction1_areHomotopic",
+            "squareRightEdgeMap",
+            "pre_comp_evalAtVertex",
+            "squareRightEdgeMap_arrowEndpoint_zero",
+            "squareRightEdgeMap_arrowEndpoint_one",
+            "direction2_component_isIso",
+            "eval_uncurry_uncurry",
+            "direction2_areHomotopic",
+            "excisionAlongFreePointing"
           ]
         },
         {
@@ -14275,6 +14706,19 @@
           "path": "external/higher-algebra/HigherAlgebra/Pointed/FinalCylinder.lean",
           "decls": [
             "initial_of_section"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/FiniteColimitInduction.lean",
+          "decls": [
+            "corner",
+            "CofiberTriple",
+            "commonCofiber",
+            "nextCofiber",
+            "cofiberMiddle",
+            "cofiberLast",
+            "pushoutInduction",
+            "spanInduction"
           ]
         },
         {
