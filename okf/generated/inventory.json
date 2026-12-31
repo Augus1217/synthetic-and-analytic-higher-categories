@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2246,
-      "lean_decl_count": 16119,
+      "lean_file_count": 2274,
+      "lean_decl_count": 16312,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2189,6 +2189,27 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch02/S04/S01/I007.lean",
+          "decls": [
+            "cartesianStructureAlgebras"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S04/S01/I008.lean",
+          "decls": [
+            "cartesianSymmetricMonoidalFunctors"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S04/S01/I009.lean",
+          "decls": [
+            "eq_underlyingMap",
+            "exists_restriction",
+            "nerveEdgeSatisfies_symm_iff",
+            "cartesianSymmetricMonoidalEquivalence"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S04/S03/I003.lean",
           "decls": [
             "coproductOperadIsOperad"
@@ -2635,6 +2656,12 @@
           "path": "external/higher-algebra/HASpec/AppB/S01/I001.lean",
           "decls": [
             "categoricalPatternAnodyne"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/AppB/S01/I008.lean",
+          "decls": [
+            "categoricalPatternProduct"
           ]
         },
         {
@@ -4169,6 +4196,12 @@
           "path": "external/higher-algebra/HASpec/Ch02/S01/S04/I010.lean",
           "decls": [
             "operadicSliceModelStructure"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S01/S04/I011.lean",
+          "decls": [
+            "trivialOperadEmbedding"
           ]
         },
         {
@@ -12962,6 +12995,29 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/FinitePointed/InverseImageMaps.lean",
+          "decls": [
+            "IsActive",
+            "IsInverseImageMap",
+            "isInverseImageMap_lift",
+            "IsInverseImageMap.induction",
+            "comp_toFun_eq_some_iff",
+            "IsInverseImageMap.comp",
+            "IsInverseImageMap.of_comp",
+            "IsInverseImageMap.of_inert_comp",
+            "isInverseImageMap_allInputs_iff",
+            "exists_isInverseImageMap_allInputs",
+            "existsUnique_factorization_aux",
+            "IsInverseImageMap.existsUnique_factorization",
+            "IsInverseImageMap.isLeftAnodyneFamily",
+            "IsInverseImageMap.exists_equiv",
+            "toSingleton",
+            "ρ_some_eq_some_iff",
+            "ofSingleton",
+            "isInverseImageMap_ofSingleton"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/FinitePointed/OrthogonalFactorization.lean",
           "decls": [
             "active",
@@ -13065,6 +13121,14 @@
             "wrongCornerSquare_10",
             "wrongCornerSquare_01",
             "wrongCornerSquare_11"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FinitePointed/SubsetReflection.lean",
+          "decls": [
+            "exists_isInert_inverseImage",
+            "existsUnique_lift_comp",
+            "allInputs_obj_injective"
           ]
         },
         {
@@ -15227,6 +15291,19 @@
             "transpose_evalAtVertex",
             "functionSpaceVertexEquiv_symm_transpose_app",
             "isColimitConeAt_sliceLeft"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/ProductDiagramsOnSubsets.lean",
+          "decls": [
+            "singletonArrow",
+            "HasProductValues",
+            "singletonFunctor",
+            "isSingleton",
+            "isFullInclusion_singletonFunctor",
+            "isPointwiseRightKan_iff",
+            "hasLimitAt",
+            "trivialKanFibrations_restrictFunctors_singletonFunctor"
           ]
         },
         {
@@ -17588,6 +17665,24 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Cartesian/Algebras.lean",
+          "decls": [
+            "allInputsSection_comp_subsetPairsMap",
+            "subsetPairsMap_congr",
+            "exists_iso_pullback_tensor",
+            "allInputsSection_whiskerRight_comp",
+            "lift_const_comp",
+            "whiskerLeft_comp_iso",
+            "IsSubsetDiagramObject.exists_trivialKanFibrations",
+            "IsSubsetDiagramObject.isOperadMap_iff",
+            "IsSubsetDiagramObject.preserves_isCocartesianEdge_iff",
+            "isProductFamily_of_eq",
+            "isOperadMap_iff_and",
+            "IsSubsetDiagramObject.exists_trivialKanFibrations_isOperadMap",
+            "IsSubsetDiagramObject.exists_trivialKanFibrations_symmetricMonoidal"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/Cartesian/CanonicalStructure.lean",
           "decls": [
             "IsTotalTensorProduct.isStronglyCocartesian_homMk",
@@ -17599,6 +17694,23 @@
             "map_app_eq",
             "IsTotalTensorProduct.exhibitsProduct_two",
             "IsTotalTensorProduct.isWeakCartesianStructure"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Cartesian/CartesianCategories.lean",
+          "decls": [
+            "IsCartesian",
+            "PreservesCocartesianEdges",
+            "PreservesFiniteProducts",
+            "homVertexEquiv_eq",
+            "exists_weakEquivalence_restrict",
+            "exists_edge_of_areHomotopic",
+            "vertex_id",
+            "vertex_comp",
+            "preservesCocartesianEdges_iff",
+            "preservesFiniteProductDiagrams_of_categoricalEquivalences",
+            "exists_inverse_vertices",
+            "exists_categoricalEquivalences_isCartesian"
           ]
         },
         {
@@ -17614,12 +17726,155 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Cartesian/CartesianMonoidalCriterion.lean",
+          "decls": [
+            "exhibitsProduct_map_iff",
+            "ExhibitsProduct.isIso_of_isFinal",
+            "IsWeakCartesianStructure.isCartesianMonoidal"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/Cartesian/FinalUnit.lean",
           "decls": [
             "HasFinalUnit",
             "HasFinalUnit.isMappingSpaceProduct",
             "HasFinalUnit.isFinalOverOne",
             "HasFinalUnit.exists_isCartesianEdge_adjoinLastToId"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Cartesian/FiniteProducts.lean",
+          "decls": [
+            "IsCartesianMonoidal.admitsFiniteProducts"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Cartesian/ProductObjects.lean",
+          "decls": [
+            "_root_.HigherAlgebra.Quasicategory.EdgeOver.map_of_comp_eq",
+            "productObjects",
+            "subsetPairsMap_app_pullbackVertex",
+            "symm_pullbackEdge_comp_subsetPairsMap",
+            "isIso_pullbackArrow_subsetPairsMap_iff",
+            "isProductAt_subsetPairsMap_iff",
+            "isProductFamily_subsetPairsMap_iff",
+            "const_comp_eq_nerveEdge_toSingleton",
+            "productObjects_iff",
+            "IsSubsetDiagramObject.productObjects_of_isCocartesianEdge",
+            "IsSubsetDiagramObject.isCocartesianFibration_productObjects",
+            "IsSubsetDiagramObject.quasicategory",
+            "IsSubsetDiagramObject.isCocartesianEdge_productObjects_iff",
+            "IsSubsetDiagramObject.invertsOver_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Cartesian/ProductOperad.lean",
+          "decls": [
+            "IsSubsetDiagramObject.isIso_pullbackArrow",
+            "areHomotopic_transport_comp_valueAt",
+            "IsSubsetDiagramObject.categoricalEquivalences_valueAt_univ",
+            "IsSubsetDiagramObject.isInfinityOperad_productObjects"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Cartesian/ProductOperadCartesian.lean",
+          "decls": [
+            "IsSubsetDiagramObject.categoricalEquivalences_nerveFiberι_comp",
+            "IsSubsetDiagramObject.isCartesianMonoidal_productObjects"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Cartesian/SubsetDiagramFibers.lean",
+          "decls": [
+            "nerveFiberι_comp",
+            "nerveFiberι_comp_eq",
+            "valueAt",
+            "valueAt_eq",
+            "valueAt_univ",
+            "fiberPairs",
+            "fiberDiagram",
+            "fiberDiagram_comp_evalAtVertex",
+            "isPullback_pairs",
+            "uncurry_comp_fiberDiagram",
+            "IsSubsetDiagramObject.isIso_fiberDiagram",
+            "fiberDiagram_vertex",
+            "comp_lift_const_fiberPairs",
+            "hasProductValues_iff",
+            "IsSubsetDiagramObject.categoricalEquivalences_piLift_valueAt"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Cartesian/SubsetDiagramObjects.lean",
+          "decls": [
+            "subsetPairsMap",
+            "subsetPairsMap_comp",
+            "lift_comp_subsetPairsMap",
+            "subsetPairsMap_id",
+            "IsSubsetDiagramObject",
+            "subsetPairsMap_comp_diagramEquiv",
+            "isSubsetDiagramObject_classifier",
+            "IsSubsetDiagramObject.exists_iso",
+            "isCocartesianEdge_iso_iff",
+            "IsSubsetDiagramObject.isCocartesianFibration",
+            "isCocartesianEdge_classifier_iff",
+            "IsSubsetDiagramObject.isCocartesianEdge_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Cartesian/SubsetFamilies.lean",
+          "decls": [
+            "InvertsOver",
+            "IsProductAt",
+            "IsProductFamily",
+            "allInputsSection",
+            "allInputsSection_app",
+            "symm_edge_comp_allInputsSection",
+            "isEquivalenceEdge_pullbackEdge_iff",
+            "isOperadMonoid_allInputsSection_iff",
+            "IsProductFamily.isOperadMonoid",
+            "InvertsReflections",
+            "invertsReflections_of_exists",
+            "InvertsReflections.invertsOver",
+            "InvertsReflections.isProductFamily",
+            "toFiber",
+            "exhibitsProduct_toFiber",
+            "pullbackArrow_toFiber_comp",
+            "isProductAt_target",
+            "IsProductFamily.invertsOver"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Cartesian/SubsetFamilyExtension.lean",
+          "decls": [
+            "allPairs",
+            "exists_eq_pullbackVertex",
+            "snd_pullbackVertex",
+            "fst_pullbackVertex",
+            "quasicategory_pullback",
+            "allPairs_iff",
+            "exists_iso_allPairs",
+            "exists_reflection",
+            "vertexAt_zero",
+            "exists_extension_invertsReflections"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Cartesian/SymmetricMonoidalFunctors.lean",
+          "decls": [
+            "_root_.HigherAlgebra.Quasicategory.preservesFiniteProductDiagrams_of_areHomotopic",
+            "restrictSymmetricMonoidal",
+            "IsSubsetDiagramObject.exists_categoricalEquivalences_symmetricMonoidal",
+            "IsSubsetDiagramObject.isFullyFaithful_restrictSymmetricMonoidal",
+            "IsSubsetDiagramObject.essImage_restrictSymmetricMonoidal_iff",
+            "IsSubsetDiagramObject.exists_symmetricMonoidal_equivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Cartesian/SymmetricMonoidalRestriction.lean",
+          "decls": [
+            "IsSymmetricMonoidalFunctor",
+            "exists_restrict",
+            "IsCartesianMonoidal.exists_categoricalEquivalences_restrict"
           ]
         },
         {
@@ -21711,6 +21966,19 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/CocartesianReflection.lean",
+          "decls": [
+            "isInitial_of_leftAnodyneExtensions_point",
+            "exists_lift_fullSubcategory",
+            "prop_fullSubcategory",
+            "exists_commaMap",
+            "isInitial_of_isCocartesianEdge",
+            "isIso_discreteVertex_unit",
+            "edgeCone_joinStdIso_inv_comp",
+            "IsLeftAnodyneFamily.of_comp_of_isCocartesianEdge"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/CocartesianTransport.lean",
           "decls": [
             "isCocartesianFibration_pullback_snd",
@@ -21969,6 +22237,13 @@
             "comp_join_cases",
             "comp_join_map_σ_δ",
             "first_comp_join"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/DiscreteFunctionSpaces.lean",
+          "decls": [
+            "eq_const",
+            "isIso_piLift_evalAtVertex_discrete"
           ]
         },
         {
@@ -22417,6 +22692,15 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/MapsOverPostcomposition.lean",
+          "decls": [
+            "quasicategoryIsofibrations_ihom_map",
+            "exists_categoricalEquivalences_overMappingSpace_comp",
+            "overMappingSpaceVertexEquiv_left",
+            "exists_categoricalEquivalences_mapsOverSubcomplex_comp"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/MapsOverRestrictionTests.lean",
           "decls": [
             "functorSwapHom_precomp",
@@ -22522,6 +22806,24 @@
             "isDiscrete_pi",
             "isMappingSpaceProduct_of_existsUnique",
             "isMappingSpaceProduct_nerveMap"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/NervePullback.lean",
+          "decls": [
+            "pullbackVertex",
+            "yonedaEquiv_symm_pullbackVertex",
+            "EdgeOver.symm_edge_comp",
+            "pullbackEdge",
+            "yonedaEquiv_symm_pullbackEdge",
+            "pullbackEdge_id",
+            "nonempty_compStruct_pullbackEdge",
+            "isCocartesianEdge_pullbackEdge",
+            "pullbackValue",
+            "pullbackArrow",
+            "pullbackArrow_id",
+            "pullbackArrow_comp",
+            "isIso_pullbackArrow"
           ]
         },
         {
@@ -22631,6 +22933,16 @@
             "isPullback_prod",
             "isCocartesianEdge_snd_iff",
             "isRelativeLimitDiagram_snd_of_isEquivalenceEdge"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/ReflectionExtension.lean",
+          "decls": [
+            "quasicategory_terminal",
+            "eq_vertex_terminal",
+            "isCocartesianEdge_terminal_iff",
+            "computesRightKanExtensions_of_reflections",
+            "exists_extension_of_reflections"
           ]
         },
         {
@@ -22918,10 +23230,31 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/SimplicialSubcategoryEquivalence.lean",
+          "decls": [
+            "range_vertexSpannedSubcomplex_ι_comp_map_le",
+            "restrictSimplicialFunctor",
+            "restrictSimplicialFunctor_comp_inclusion",
+            "mk_eq_mk_of_edge",
+            "exists_categoricalEquivalences_nerveSubcategory"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/SourceTransport.lean",
           "decls": [
             "exists_source_transport",
             "exists_source_transport_prod"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/SpannedCores.lean",
+          "decls": [
+            "exists_iso_of_range_eq",
+            "mem_equivalenceCore_fullSubcategory_iff",
+            "mono_uliftFunctor_map",
+            "exists_iso_equivalenceCore_fullSubcategory",
+            "of_isIso",
+            "exists_weakEquivalence_vertexSpannedSubcomplex"
           ]
         },
         {
