@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1558,
-      "lean_decl_count": 10779,
+      "lean_file_count": 1559,
+      "lean_decl_count": 10782,
       "rzk_files": [],
       "lean_files": [
         {
@@ -996,6 +996,14 @@
           "path": "external/higher-algebra/HABook/Ch01/S03/S05/I009.lean",
           "decls": [
             "HABook.grothendieckDerivedStable"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S05/I010.lean",
+          "decls": [
+            "isZero_iff_isZero_obj",
+            "isFullyFaithful_of_range_eq_fullVertexImage",
+            "HABook.boundedGrothendieckDerived"
           ]
         },
         {
