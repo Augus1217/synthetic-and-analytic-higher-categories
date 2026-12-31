@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-31 - Mounted HA b7d7a12 ([HA #574](https://github.com/higher-category-formalization/higher-algebra/pull/574), input #551), verifying the excision criterion via suspension squares in 1.4.2.13. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/574#issuecomment-8239297349) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5950#issuecomment-8239232066)
+
 - 2026-12-31 - Mounted HA bfe177a ([HA #573](https://github.com/higher-category-formalization/higher-algebra/pull/573), input #569), verifying the unital operad localization of 2.3.1.8. The ordinary client uses the localization in the 2.3.1.9 essential-image criterion. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/573#issuecomment-8239113955) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5941#issuecomment-8239057805)
 
 - 2026-12-31 - Mounted HA 2b8f661 ([HA #571](https://github.com/higher-category-formalization/higher-algebra/pull/571), inputs #291 and #300), recording nine reviewed statements on derived localization and bounded embedding. The conditional client applies the 1.3.5.13 reflector to 1.3.5.24. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/571#issuecomment-8238953924) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5571#issuecomment-8238868544)
