@@ -2,7 +2,7 @@
 
 This repository coordinates research and development across the [Higher Category Formalization Project](https://github.com/higher-category-formalization).
 
-**This README is primarily for AI agents and contributors working across repositories.** The [organization profile](https://github.com/higher-category-formalization#research-overview) introduces our research on *Higher Topos Theory* in Lean and synthetic proof transfer.
+**This README is primarily for AI agents and contributors working across repositories.** The [organization profile](https://github.com/higher-category-formalization#research-overview) introduces our work on *Higher Algebra* and *Higher Topos Theory* in Lean and on synthetic proof transfer.
 
 <a id="mathematical-blueprint"></a>
 
@@ -72,13 +72,18 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 
 <!-- formalization-progress:start -->
 
+**HA statement review** — **19.9%** · 570 / 2,866 items reviewed
+
 **HTT ledger resolution** — **99.0%** · 1,713 / 1,730 items resolved
 
 | Book | Lean proof coverage |
 | --- | --- |
+| [Higher Algebra](https://github.com/higher-category-formalization/higher-algebra/blob/231603318d94efa98d90e08811fe5f34bcbf18ec/catalog/items.csv) | **12.9%** · 371 / 2,866 verified |
 | [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/172a554246dd070391bc174e362a0cbb718f63b1/docs/ledger.csv) | **93.6%** · 1,620 / 1,730 covered<br>1,560 proved in Lean · 60 reused |
 | [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/781354f0849cb8260f88e362ec6ca51b3defd7f0/docs/ledgers/rv.csv) | **23.7%** · 260 / 1,097 covered<br>204 proved in Lean · 56 reused |
 | [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/781354f0849cb8260f88e362ec6ca51b3defd7f0/docs/ledgers/cisinski.csv) | **16.6%** · 141 / 848 covered<br>93 proved in Lean · 48 reused |
+
+[![Higher Algebra statement reviews and verified Lean proofs over time](okf/generated/ha.svg)](okf/generated/progress.md#higher-algebra-in-lean)
 
 [![HTT ledger resolution over time with separate bands for Lean proof coverage and other resolved items](okf/generated/htt.svg)](okf/generated/progress.md#higher-topos-theory-in-lean)
 
@@ -95,13 +100,13 @@ The [scope register](https://github.com/higher-category-formalization/higher-top
 
 </details>
 
-[HTT by chapter](okf/generated/progress.md#htt-by-chapter) · [Riehl–Verity and Cisinski](okf/generated/progress.md#riehlverity-and-cisinski-in-lean)
+[HA by chapter](okf/generated/progress.md#ha-by-chapter) · [HTT by chapter](okf/generated/progress.md#htt-by-chapter) · [Riehl–Verity and Cisinski](okf/generated/progress.md#riehlverity-and-cisinski-in-lean)
 
 <details>
 <summary>Priorities and work queues</summary>
 
 - [Active priorities](okf/generated/progress.md#active-priorities) track machine-checked Lean results, conditional comparisons and paper-level drafts separately.
-- Higher Algebra in Lean ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29)) is active. [New Rzk library work remains paused](okf/generated/progress.md#paused-tracks) ([#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30)).
+- [Higher Algebra in Lean](okf/generated/progress.md#higher-algebra-in-lean) ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29)) is active. [New Rzk library work remains paused](okf/generated/progress.md#paused-tracks) ([#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30)).
 - [Work queues](okf/generated/progress.md#work-queues) · [Paper tracks](okf/generated/progress.md#paper-level-research-tracks) · [Rzk evidence](okf/generated/progress.md#rzk-verification-evidence) · [Book roadmaps](okf/generated/progress.md#book-and-source-roadmaps)
 
 </details>
@@ -123,7 +128,7 @@ The [knowledge hub](okf/index.md) contains the blueprint, inventories and coordi
 | --- | --- |
 | Synthetic foundations and proofs | [rzk-shott](https://github.com/higher-category-formalization/rzk-shott) · [rzk-formalizations](https://github.com/higher-category-formalization/rzk-formalizations) |
 | Concrete models and Higher Topos Theory | [lean-formalizations](https://github.com/higher-category-formalization/lean-formalizations) · [higher-topos-theory](https://github.com/higher-category-formalization/higher-topos-theory) |
-| Higher Algebra (Lean) | [higher-algebra](https://github.com/higher-category-formalization/higher-algebra) · [source catalog](https://github.com/higher-category-formalization/higher-algebra/tree/main/catalog) |
+| Higher Algebra (Lean) | [higher-algebra](https://github.com/higher-category-formalization/higher-algebra) · [source catalog](https://github.com/higher-category-formalization/higher-algebra/tree/main/catalog) · [Track 04 blueprint](okf/blueprint/04-higher-algebra.md) |
 | Existing checking, semantics and transport components | [rzk-lean-core](https://github.com/higher-category-formalization/rzk-lean-core) |
 
 <details>
@@ -148,7 +153,7 @@ Start with the [knowledge hub](okf/index.md). We use AI agents for formalization
 
 ## Research and Development
 
-[Related formalizations](okf/references/lean-infty-prior-art.md) · [Mathematical sources](REFERENCES.bib) · [Open problems](okf/open-problems/index.md) · [HTT by chapter](okf/generated/progress.md#htt-by-chapter) · [Lean prerequisite searches](okf/references/lean-prerequisites.md)
+[Related formalizations](okf/references/lean-infty-prior-art.md) · [Mathematical sources](REFERENCES.bib) · [Open problems](okf/open-problems/index.md) · [HA by chapter](okf/generated/progress.md#ha-by-chapter) · [HTT by chapter](okf/generated/progress.md#htt-by-chapter) · [Lean prerequisite searches](okf/references/lean-prerequisites.md)
 
 - **[Riehl–Verity](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8)** · Partial Lean coverage
 
@@ -169,10 +174,6 @@ Start with the [knowledge hub](okf/index.md). We use AI agents for formalization
 - **[Former C1 pipeline](okf/blueprint/05-rzk-core-and-cctt-semantics.md)** · Archive
 
   Checked examples and implementation history
-
-- **[Higher Algebra](okf/blueprint/04-higher-algebra.md)** · Active in Lean
-
-  The [book roadmap](okf/generated/progress.md#lurie--higher-algebra) records partial work on pointed and stable ∞-categories.
 
 [Directed type theory](https://github.com/higher-category-formalization/directed-type-theory) asks how a proof preserves its specified maps across models. [Phase III](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/08-synthesis/synthesis.md) develops checking, proof extraction and an internal language. The [archived formalization map](okf/blueprint/directed-type-theory/index.md) separates the agent-reviewed paper claims from Lean evidence.
 

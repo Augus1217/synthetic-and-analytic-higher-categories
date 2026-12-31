@@ -186,5 +186,6 @@ def render(rows, *, window=None, title="Higher Topos Theory in Lean", ceiling=1,
         value = latest[index] / latest[3]
         upper_label = min(y(latest[2] / latest[3]), 314)
         level = upper_label if index == 2 else max(y(value), upper_label + 20)
-        svg.append(f'<text x="822" y="{level+5:.1f}" fill="{color}" font-weight="bold">{value:.1%}</text>')
+        percent = resolution_percent(latest[index], latest[3]) if highlight_lower else f"{value:.1%}"
+        svg.append(f'<text x="822" y="{level+5:.1f}" fill="{color}" font-weight="bold">{percent}</text>')
     return "\n".join(svg + ["</g></svg>", ""])

@@ -35,6 +35,14 @@ class Passages(unittest.TestCase):
 
 
 class Markdown(unittest.TestCase):
+    def test_higher_algebra_follows_the_profile_revision(self):
+        old = list(sc.report_only_guides({"profile/finding/papers.md"}))
+        self.assertEqual([row[0] for row in old], ["papers", "synthetic-category-theory"])
+        self.assertIn("Higher Algebra", old[0][1])
+        current = list(sc.report_only_guides({"profile/finding/ha.md", "profile/finding/papers.md"}))
+        self.assertEqual([row[0] for row in current], ["ha", "papers", "synthetic-category-theory"])
+        self.assertNotIn("Higher Algebra", current[1][1])
+
     def test_htt_history_separates_row_dispositions(self):
         statuses = ("proved", "reused", "refuted", "blocked", "blocked", "excluded", "deferred", "external")
         header = ",".join(sc.FIELDS) + "\n"

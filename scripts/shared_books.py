@@ -50,14 +50,18 @@ def coverage_row(title, url, row):
             f"<br>{proved:,} proved in Lean · {covered-proved:,} reused |")
 
 
-def resolution_line(row, *, label="Ledger resolution", bar=False):
-    amount = f"**{resolution_percent(row.resolved, row.total)}** · {row.resolved:,} / {row.total:,} items resolved"
+def progress_line(label, count, total, unit, *, bar=False):
+    amount = f"**{resolution_percent(count, total)}** · {count:,} / {total:,} {unit}"
     if not bar:
         return f"**{label}** — {amount}"
-    filled, remainder = divmod(160 * row.resolved // row.total, 8)
+    filled, remainder = divmod(160 * count // total, 8)
     partial = "▏▎▍▌▋▊▉"[remainder - 1] if remainder else ""
     meter = "█" * filled + partial + "░" * (20 - filled - len(partial))
     return f"**{label}** `{meter}` {amount}"
+
+
+def resolution_line(row, *, label="Ledger resolution", bar=False):
+    return progress_line(label, row.resolved, row.total, "items resolved", bar=bar)
 
 
 def dashboard(pin, htt_history):

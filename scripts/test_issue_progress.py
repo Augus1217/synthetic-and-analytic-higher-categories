@@ -272,12 +272,17 @@ class QueueTest(unittest.TestCase):
                 self.assertIn("| Book | Lean proof coverage |", summary)
                 headline = "**HTT ledger resolution**"
                 self.assertLess(summary.index(headline), summary.index("| Book | Lean proof coverage |"))
-                self.assertLess(page.index(headline), page.index("**Lean proof coverage**"))
+                self.assertLess(summary.index("**HA statement review**"), summary.index(headline))
+                self.assertLess(summary.index("| [Higher Algebra]("), summary.index("| [Higher Topos Theory]("))
+                self.assertLess(summary.index("okf/generated/ha.svg"), summary.index("okf/generated/htt.svg"))
+                self.assertIn("okf/generated/progress.md#ha-by-chapter", summary)
+                self.assertIn('<a id="ha-by-chapter"></a>', page)
+                self.assertIn("[HA progress](#higher-algebra-in-lean)", page)
                 self.assertIn("okf/generated/htt.svg", summary)
                 self.assertIn("okf/generated/progress.md#htt-by-chapter", summary)
                 self.assertIn('<a id="htt-by-chapter"></a>', page)
                 self.assertNotIn("entries have a proof, reuse, refutation or", summary)
-                for book in ("Higher Topos Theory", "Riehl–Verity", "Cisinski"):
+                for book in ("Higher Algebra", "Higher Topos Theory", "Riehl–Verity", "Cisinski"):
                     self.assertEqual(summary.count(f"| [{book}]("), 1)
                 self.assertIn("okf/generated/progress.md#paused-tracks", summary)
                 self.assertIn("Higher Algebra in Lean", summary)
@@ -289,11 +294,13 @@ class QueueTest(unittest.TestCase):
                 self.assertIn("Synthetic Rzk", paused)
                 self.assertNotIn("Organization roadmap", page + summary)
                 headings = re.findall(r"^## (.+)$", page, re.MULTILINE)
-                for title in ("Active priorities", "Paused tracks", "Higher Topos Theory in Lean",
+                self.assertLess(headings.index("Higher Algebra in Lean"), headings.index("Higher Topos Theory in Lean"))
+                for title in ("Active priorities", "Paused tracks", "Higher Algebra in Lean", "Higher Topos Theory in Lean",
                               "Paper-level research tracks"):
                     self.assertEqual(headings.count(title), 1)
 
                 htt = page.split("## Higher Topos Theory in Lean\n", 1)[1].split("\n## ", 1)[0]
+                self.assertLess(htt.index(headline), htt.index("**Lean proof coverage**"))
                 self.assertIn("**HTT ledger resolution** `", htt)
                 self.assertNotIn("**Lean proof coverage** `", htt)
                 # Match the two fields consumed by the published interactive reader.
@@ -307,9 +314,10 @@ class QueueTest(unittest.TestCase):
 
                 self.assertEqual(check_okf.check_dashboard_pins(), [])
                 for path, original in ((out, page), (readme, summary)):
-                    for ledger in (report.LEDGER, report.SCOPE):
+                    for book_pin, ledger in ((pin, report.LEDGER), (pin, report.SCOPE),
+                                             (report.hub_pins()["higher-algebra"], report.ha_chart.CATALOG)):
                         with self.subTest(path=path, ledger=ledger):
-                            link = f"{pin}/{ledger}"
+                            link = f"{book_pin}/{ledger}"
                             before, found, after = original.rpartition(link)
                             self.assertEqual(found, link)
                             stale = before + "0" * 40 + "/" + ledger + after
