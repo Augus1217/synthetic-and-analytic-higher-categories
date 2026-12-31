@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1538,
-      "lean_decl_count": 10310,
+      "lean_file_count": 1540,
+      "lean_decl_count": 10312,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1017,9 +1017,21 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S05/I016.lean",
+          "decls": [
+            "HABook.grothendieckDerivedTruncationSubcategories"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S03/S05/I017.lean",
           "decls": [
             "truncatedFibrantModel"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S05/I020.lean",
+          "decls": [
+            "tStructureCompatibleWithFilteredColimits"
           ]
         },
         {
