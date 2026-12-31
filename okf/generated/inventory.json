@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1919,
-      "lean_decl_count": 13835,
+      "lean_file_count": 1931,
+      "lean_decl_count": 13883,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1000,9 +1000,33 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S03/I012.lean",
+          "decls": [
+            "HABook.rightTExactProjectiveRestriction"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S03/S03/I016.lean",
           "decls": [
             "HABook.derivedLeftComplete"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S04/I001.lean",
+          "decls": [
+            "invertingMorphisms"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S04/I002.lean",
+          "decls": [
+            "existsInvertingMorphisms"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S04/I003.lean",
+          "decls": [
+            "localizationInvertsMorphisms"
           ]
         },
         {
@@ -1089,6 +1113,12 @@
           "path": "external/higher-algebra/HABook/Ch01/S03/S05/I017.lean",
           "decls": [
             "truncatedFibrantModel"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S05/I018.lean",
+          "decls": [
+            "HABook.dgNerveChainComplexTStructure"
           ]
         },
         {
@@ -1185,6 +1215,10 @@
         },
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I026.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S02/I027.lean",
           "decls": []
         },
         {
@@ -3777,6 +3811,12 @@
           "path": "external/higher-algebra/HASpec/Ch02/S02/S04/I011.lean",
           "decls": [
             "reflectiveSubcategoryCocartesian"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S02/S04/I012.lean",
+          "decls": [
+            "reflectiveSubcategoryFiberwise"
           ]
         },
         {
@@ -9135,6 +9175,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/RestrictionToProjectives.lean",
+          "decls": [
+            "IsDegreeZeroInclusion.exists_categoricalEquivalences_rightTExactFunctors"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/RightQuillen.lean",
           "decls": [
             "nonempty_invStruct_iff",
@@ -11978,6 +12024,35 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/GrothendieckAbelian/ChainComplexTStructure.lean",
+          "decls": [
+            "isFibrant",
+            "isFibrant_zero",
+            "connectiveChain",
+            "coconnectiveFibrant",
+            "quasicategory_and_isStable_of_allChainComplexes",
+            "connectiveChain_mk_iff",
+            "nonempty_homology_iso_all",
+            "nonempty_iso_of_homotopyEquiv",
+            "subsingleton_hom_of_homotopy_zero",
+            "isZero_homology_of_isZero_vertex_all",
+            "exists_homology_exact_all",
+            "nonempty_homology_iso_of_isSuspension_all",
+            "isClosedUnderIsomorphisms_connectiveChain",
+            "isClosedUnderIsomorphisms_coconnectiveFibrant",
+            "isSuspension_of_isMappingCone_zero",
+            "exists_isSuspension_fibrant",
+            "exists_isSuspension_left_fibrant",
+            "shift_coconnectiveFibrant_iff",
+            "subsingleton_hom_of_connective_coconnective",
+            "shortExact_of_isDegreewiseSplit",
+            "isFiberSequence_square_of_isDegreewiseSplit",
+            "exists_isFiberSequence_of_enoughInjectives",
+            "isTStructure_of_chainComplexes",
+            "quasicategory_and_isStable_and_isTStructure_of_chainComplexes"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/GrothendieckAbelian/DerivedCategoryStable.lean",
           "decls": [
             "rlp_zero_iff",
@@ -14036,6 +14111,18 @@
             "invertedEdges_eq_arrowsInvertedBy",
             "isQuasisaturated_invertedEdges",
             "tfae_essentialImageProperty"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Localization/InvertingEdgeClasses.lean",
+          "decls": [
+            "isEquivalenceEdge_yonedaEquiv_symm_comp_iff",
+            "invertsMorphisms_mem_iff",
+            "isLocalizationAt_mem_iff",
+            "areHomotopic_of_isLocalizationAt",
+            "categoricalEquivalences_of_isLocalizationAt",
+            "isLocalizationAt_comp_of_categoricalEquivalences",
+            "isLocalizationAt_of_isCartesianFibrant"
           ]
         },
         {
@@ -22002,6 +22089,17 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/LoopEquivalence.lean",
+          "decls": [
+            "IsStable.categoricalEquivalences_loopFunctor",
+            "isStable_of_categoricalEquivalences_loopFunctor",
+            "isStable_iff_categoricalEquivalences_loopFunctor",
+            "isStable_iff_admitsFiniteColimits_and_categoricalEquivalences_suspension",
+            "isStable_iff_admitsFiniteLimits_and_categoricalEquivalences_loopFunctor",
+            "isStable_tfae_suspension_loop"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/LoopObjects.lean",
           "decls": [
             "IsFiberSequence.nonempty_loops_iso",
@@ -22167,6 +22265,15 @@
           "decls": [
             "reflectedDiagramIso",
             "towerValue_reflectedDiagramIso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/RestrictionToGenerators.lean",
+          "decls": [
+            "coproductPreservingFunctors",
+            "exists_categoricalEquivalences_fullSubcategory",
+            "isClosedUnderIsomorphisms_coproducts",
+            "IsTStructure.exists_categoricalEquivalences_coproductPreservingFunctors"
           ]
         },
         {
