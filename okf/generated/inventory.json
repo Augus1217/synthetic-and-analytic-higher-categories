@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2412,
-      "lean_decl_count": 17613,
+      "lean_file_count": 2413,
+      "lean_decl_count": 17614,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2908,6 +2908,12 @@
           "path": "external/higher-algebra/HASpec/AppB/S01/I008.lean",
           "decls": [
             "categoricalPatternProduct"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/AppB/S02/I009.lean",
+          "decls": [
+            "categoricalPatternPushforwardLeftQuillen"
           ]
         },
         {
