@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2413,
-      "lean_decl_count": 17614,
+      "lean_file_count": 2426,
+      "lean_decl_count": 17677,
       "rzk_files": [],
       "lean_files": [
         {
@@ -79,6 +79,22 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/AppB/S00/I021.lean",
+          "decls": [
+            "allEdges",
+            "canonicalMarking_iff",
+            "canonicalMarking_iff_opposite_lifts",
+            "leftHomotopyRel_of_same_cofibrations",
+            "weakEquivalences_le_of_same_cofibrations_fibrant",
+            "modelCategory_eq_of_cofibrations_fibrant",
+            "const_mem_allEdges",
+            "allMarkedOver",
+            "exists_canonicalSimplicialModel",
+            "exists_transportedCocartesianModel",
+            "canonicalCategoricalPattern"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/AppB/S00/I024.lean",
           "decls": [
             "constantWeaklyContractibleDiagrams"
@@ -122,6 +138,13 @@
           "path": "external/higher-algebra/HABook/AppB/S00/I027.lean",
           "decls": [
             "inducedCategoricalPattern"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/AppB/S00/I028.lean",
+          "decls": [
+            "emptyDiagrams",
+            "patternOfConstantDiagrams"
           ]
         },
         {
@@ -1324,6 +1347,13 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S02/I005.lean",
+          "decls": [
+            "PointedSpaces",
+            "finite_suspension"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I006.lean",
           "decls": [
             "finiteSpacesUniversalProperty"
@@ -1459,6 +1489,18 @@
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S04/I004.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S04/I005.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S04/I006.lean",
+          "decls": [
+            "isIso_evalAtVertex_of_isTerminal",
+            "areHomotopic_evalAtVertex_of_iso",
+            "categoricalEquivalences_evalAtFinal_spaces"
+          ]
         },
         {
           "path": "external/higher-algebra/HABook/Ch01/S04/S04/I007.lean",
@@ -2359,6 +2401,37 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch03/S02/S01/I001.lean",
+          "decls": [
+            "unary_degenerate_inert_test",
+            "typedEdge",
+            "typedEdge_map",
+            "triangleVertex",
+            "triangleEdge",
+            "triangleEdge_map",
+            "triangleComp",
+            "typedEdge_eq_triangleEdge",
+            "arrow_equivalence_components",
+            "baseObject",
+            "baseObject_eq_mk₀",
+            "exists_iso_over",
+            "baseObject_eq_of_iso",
+            "over_of_equivalent_vertex",
+            "transport_inert_triangle",
+            "inert_endomorphism_eq_id",
+            "areHomotopic_of_unary_inert_triangle",
+            "postcompose_projection_square"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch03/S02/S01/I007.lean",
+          "decls": [
+            "exists_edge_from_zero",
+            "edgeWithEndpoints",
+            "areHomotopic_edges_from_zero"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch03/S02/S01/I009.lean",
           "decls": [
             "commutativeAlgebraInitial"
@@ -2434,6 +2507,30 @@
           "path": "external/higher-algebra/HABook/Ch04/S01/S01/I006.lean",
           "decls": [
             "associativeAlgebras"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch04/S02/S02/I006.lean",
+          "decls": [
+            "lowerSet_eq_Iic",
+            "lcutFun_of_image",
+            "leftCut",
+            "leftCutConstruction"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch04/S02/S02/I017.lean",
+          "decls": [
+            "moduleFamilyOfMap",
+            "toMap_comp",
+            "toMap_of_over",
+            "toMap_ext",
+            "comparisonExists",
+            "uniqueComparison",
+            "intervalIso",
+            "ordinalVertex",
+            "gammaOverOrdinal",
+            "verticesOver"
           ]
         },
         {
@@ -4803,6 +4900,10 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I013.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I023.lean",
           "decls": [
             "weakApproximationAlgebraEquivalence"
@@ -5362,6 +5463,10 @@
         },
         {
           "path": "external/higher-algebra/HASpec/Ch04/S02/S02/I006.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S02/S02/I008.lean",
           "decls": []
         },
         {
@@ -8679,6 +8784,17 @@
             "ofMap_eq",
             "categoricalFibrations_fiberι",
             "fiberInclusion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/MarkedDiagramNerves.lean",
+          "decls": [
+            "liftedPresheaves",
+            "onBifibrantDiagrams",
+            "markedDiagramComparisonNerve",
+            "markedDiagramComparisonNerve_vertex",
+            "essentiallySurjective_onBifibrantDiagrams",
+            "markedDiagramComparisonNerve_categoricalEquivalence"
           ]
         },
         {
@@ -14085,6 +14201,15 @@
             "modelMap",
             "finiteSpan",
             "modelEx"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FiniteSpaces/PointedInclusion.lean",
+          "decls": [
+            "isFiniteSpace_of_isFinal",
+            "isFinal_finiteSpaces_ι",
+            "range_le_pointedObjects",
+            "liftArrowFamily"
           ]
         },
         {
