@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2150,
-      "lean_decl_count": 15455,
+      "lean_file_count": 2156,
+      "lean_decl_count": 15461,
       "rzk_files": [],
       "lean_files": [
         {
@@ -6484,6 +6484,42 @@
             "rModACircForgetAmbient",
             "rModACircToCCirc",
             "rightModuleForgetfulRelativeLeftAdjoint"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S08/S05/I001.lean",
+          "decls": [
+            "moduleCategoryFunctorCocartesian"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S08/S05/I005.lean",
+          "decls": [
+            "pointedModuleCategoryEmbeddingFullyFaithful"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S08/S05/I006.lean",
+          "decls": [
+            "algebraMapToBimoduleEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S08/S05/I008.lean",
+          "decls": [
+            "rightModulesRecognition"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S08/S05/I011.lean",
+          "decls": [
+            "presentableModuleCategoryEmbeddingRightAdjoint"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S08/S05/I013.lean",
+          "decls": [
+            "rightModulesPreservesWeaklyContractibleColimits"
           ]
         },
         {
