@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2274,
-      "lean_decl_count": 16312,
+      "lean_file_count": 2273,
+      "lean_decl_count": 16297,
       "rzk_files": [],
       "lean_files": [
         {
@@ -13275,26 +13275,6 @@
             "isFreeCocompletion_finiteSpaces",
             "isKappaClosed_finiteSpaces",
             "isCategoricalEquivalence_evalAtPoint_rightExact"
-          ]
-        },
-        {
-          "path": "external/higher-algebra/HigherAlgebra/Gap/Complex.lean",
-          "decls": [
-            "Pairs",
-            "corners",
-            "square",
-            "IsComplex",
-            "along",
-            "corner",
-            "isComplex_iff_cofiber",
-            "constantSide",
-            "repeatedLeft",
-            "repeatedRight",
-            "isComplex_iff_strict",
-            "isComplex_iff_pullback",
-            "IsComplex.of_areHomotopic",
-            "square_along",
-            "IsComplex.reindex"
           ]
         },
         {
