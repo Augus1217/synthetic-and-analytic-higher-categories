@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1480,
-      "lean_decl_count": 9886,
+      "lean_file_count": 1482,
+      "lean_decl_count": 9905,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1648,6 +1648,12 @@
           "path": "external/higher-algebra/HABook/Ch05/S02/S01/I005.lean",
           "decls": [
             "pairingOfCategories"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch05/S02/S01/I008.lean",
+          "decls": [
+            "universalObjectsOfPairings"
           ]
         },
         {
@@ -13629,6 +13635,29 @@
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/FiberEquivalences.lean",
           "decls": [
             "isIso_homMk_of_isPullback_point"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/FiberFinalObjects.lean",
+          "decls": [
+            "IsFiberFinal",
+            "fiberFinalSubcomplex",
+            "IsFiberRepresentable",
+            "isPullback_prod_terminal",
+            "innerFibrations_prod_fst",
+            "innerFibrations_prod_snd",
+            "quasicategory_pullback_const",
+            "mono_pullback_fst_const",
+            "pullback_fst_const_app_zero_injective",
+            "fiber_app_fst_comp",
+            "exists_pullback_const_vertex",
+            "isFiberFinal_iff_exists_boundary_extension",
+            "homotopyCategory_mk_injective",
+            "mem_fiberFinalSubcomplex_iff",
+            "quasicategory_fiberFinalSubcomplex",
+            "isFiberRepresentable_iff_forall_exists_isFinal",
+            "innerFibration_fiberFinal_properties",
+            "pairing_universalObjects_properties"
           ]
         },
         {
