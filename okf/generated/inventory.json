@@ -14,10 +14,16 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1878,
-      "lean_decl_count": 13517,
+      "lean_file_count": 1882,
+      "lean_decl_count": 13573,
       "rzk_files": [],
       "lean_files": [
+        {
+          "path": "external/higher-algebra/HABook/AppA/S08/I001.lean",
+          "decls": [
+            "recollement"
+          ]
+        },
         {
           "path": "external/higher-algebra/HABook/AppB/S00/I019.lean",
           "decls": [
@@ -1716,6 +1722,10 @@
             "range_proj",
             "fiber_iso"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S04/I005.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HABook/Ch02/S02/S04/I011.lean",
@@ -15456,6 +15466,53 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/MonoidalEnvelope.lean",
+          "decls": [
+            "activeArrowsSubcomplex",
+            "monoidalEnvelope",
+            "monoidalEnvelopeProj",
+            "B",
+            "isActive",
+            "ActiveArrow",
+            "activeSource",
+            "activeTarget",
+            "isStronglyCocartesian_activeTarget",
+            "glue",
+            "hasSegalMappingSpaces_activeTarget",
+            "exists_inertFactorPartitionEquiv",
+            "activeProp",
+            "arrowIso",
+            "activeProp_objects",
+            "exists_iso_activeArrowsSubcomplex_aux",
+            "exists_iso_activeArrowsSubcomplex",
+            "Env'",
+            "π₁",
+            "π₂",
+            "q'",
+            "innerFibration_π₂",
+            "quasicategory_env'",
+            "activeVertex",
+            "mkVertex",
+            "mkVertex_fst",
+            "mkVertex_snd",
+            "mkVertex_proj",
+            "mkEdge",
+            "mkEdge_fst",
+            "mkEdge_snd",
+            "mkEdge_proj",
+            "mkEdge_isCocartesian",
+            "exists_lift_of_activeMorph",
+            "isCocartesianFibration_q'",
+            "hasSegalMappingSpaces_q'",
+            "sigma_eq_of_eqRec",
+            "mk₁_comp_eqToHom",
+            "active_square_to_one",
+            "hasSegalObjects_q'",
+            "exists_iso_env",
+            "isInfinityOperad_of_iso"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/MonoidalFunctorEquivalence.lean",
           "decls": [
             "IsInfinityOperad.categoricalEquivalences_baseChangeMap",
@@ -19427,6 +19484,24 @@
             "map_lift",
             "vertexEquiv_lift",
             "uliftCatInfinityToLarge_mem_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Recollements/Basic.lean",
+          "decls": [
+            "PreservesFiniteLimitDiagrams",
+            "IsRecollementWitness",
+            "IsRecollement",
+            "IsComplementaryLocalization",
+            "preservesFiniteLimitDiagrams_iff_isLeftExact",
+            "range_le_fullSubcategory_of_isLimitDiagram_of_reflective",
+            "admitsFiniteLimits_fullSubcategory_of_reflective",
+            "isEquivalenceEdge_comp_iff_of_isFullyFaithful",
+            "isRecollementWitness_of_areHomotopic",
+            "IsRecollement.witness",
+            "preservesFiniteLimitDiagrams_comp_ι_iff_of_reflective",
+            "isClosedUnderIsomorphisms_essentialImageProperty",
+            "isRecollement_essentialImage_iff"
           ]
         },
         {
