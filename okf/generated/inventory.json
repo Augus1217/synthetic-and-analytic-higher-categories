@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1491,
-      "lean_decl_count": 9914,
+      "lean_file_count": 1495,
+      "lean_decl_count": 10010,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1618,6 +1618,10 @@
         },
         {
           "path": "external/higher-algebra/HABook/Ch02/S03/S01/I007.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S01/I008.lean",
           "decls": []
         },
         {
@@ -9918,6 +9922,57 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/DerivedLocalization.lean",
+          "decls": [
+            "B",
+            "Op",
+            "locQ",
+            "kan_bifibrant",
+            "uliftPoint",
+            "uliftPoint_whiskerRight",
+            "uliftPoint_whiskerLeft",
+            "I",
+            "eId_comp_eId_comp",
+            "constObj_map_id",
+            "constObj_map_comp",
+            "constObj",
+            "constObj_comp",
+            "constInterval",
+            "isInitial_tensor_right",
+            "isInitial_tensor_left",
+            "intervalInclusion",
+            "stdSimplex_const_comp_intervalInclusion",
+            "G_B",
+            "m_B",
+            "m_B_natural",
+            "eComp_comp_eHomWhiskerLeft",
+            "eComp_comp_eHomWhiskerRight",
+            "mateObj",
+            "mateCylinderFunctor",
+            "mateCylinder",
+            "thickening_diag_hom_ext",
+            "const_coherentNerveVertex_eq_map_constInterval",
+            "ι₀_comp_mateCylinder",
+            "ι₁_comp_mateCylinder",
+            "mateHomotopy",
+            "eId_comp_eHomWhiskerLeft",
+            "map_eqToHom_comp_eqToHom",
+            "mateHomotopy_edge",
+            "mateCylinder_pair_map_01",
+            "bifibrantNerveToLocalization_map_mateHomotopy",
+            "exists_comp_homotopy",
+            "essSurj_bifibrantNerveToLocalization",
+            "isEquivalence_bifibrantNerveToLocalization",
+            "rightDerivedNatIso",
+            "homotopy_naturality_homotopyCategory",
+            "homotopyAdjunctionOfIsUnit",
+            "homotopyAdjunctionOfIsUnit_unit_app",
+            "derivedLeftIso",
+            "derivedLeftIso_unit_compat",
+            "localization_unit_whiskering_eq"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/ModelCategory/HomotopyPullbackSymmetry.lean",
           "decls": [
             "isHomotopyPullback_of_flip",
@@ -11667,6 +11722,54 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/SmashWeakEquivalences.lean",
+          "decls": [
+            "swapBase",
+            "mem_productEdges_swap",
+            "swapProdOp",
+            "productCone_swap",
+            "testObject_swap",
+            "boxSwapEquiv",
+            "boxSwapEquiv_natural",
+            "boxLeftFunctor",
+            "isLeftAdjoint_boxLeftFunctor",
+            "boxMate",
+            "boxMate_symm_comp",
+            "hasLiftingProperty_boxMate_of",
+            "cases_cofibrationGenerators",
+            "exists_extension_boxMap_of_generators",
+            "coneObj",
+            "discreteObj",
+            "coneIncl",
+            "isInitial_tensor_right",
+            "exists_extension_boxMap_coneIncl_flat_zero",
+            "exists_extension_boxMap_coneIncl_flat_pos",
+            "exists_extension_boxMap_coneIncl_edge",
+            "exists_extension_boxMap_coneIncl",
+            "boundaryTipMap",
+            "boundaryTipMap_comp_ι",
+            "joinBoundaryObj",
+            "joinFullObj",
+            "joinBoundaryIncl",
+            "joinBoundary_surjective_zero",
+            "boundary_last_vertex",
+            "exists_joinBoundary_flat_zero_lift",
+            "exists_extension_boxMap_joinBoundaryIncl_flat_zero",
+            "exists_extension_boxMap_joinBoundaryIncl_flat_pos",
+            "exists_extension_boxMap_joinBoundaryIncl_edge",
+            "exists_extension_boxMap_joinBoundaryIncl",
+            "joinSuccIso",
+            "atTip_comp_joinSuccIso_hom",
+            "exists_joinBoundary_pushout",
+            "hasMarkedLimits_of_joinBoundaryExt",
+            "prodPullEquiv",
+            "prodPullEquiv_natural",
+            "isMarkedOperad_of_extensions",
+            "precomp_weakEquivalence_of_enrichedAdj",
+            "mono_tensorHom_id_right"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/StableTensorFunctor.lean",
           "decls": [
             "IsTensorFunctor.nonempty_iso_app",
@@ -11997,6 +12100,18 @@
             "retract_of_rightAdjoint_mem_essentialImage",
             "exists_strict_retraction_of_localization_retraction",
             "unital_iff_essentialImage_pointedLocalization"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/UnitalOperadLocalization.lean",
+          "decls": [
+            "action_smashFunctor",
+            "isTerminal_flatZero",
+            "unitToFlatZero",
+            "smashRightUnitIso",
+            "smashAssocIso",
+            "pointedRightFunctor",
+            "pointedUnitNatTrans"
           ]
         },
         {
