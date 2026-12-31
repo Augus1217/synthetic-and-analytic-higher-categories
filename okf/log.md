@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-31 - Mounted HA ce257be, verifying the comparison of stable envelopes over a point in HA 7.3.1.1 (input #563). The ordinary client checks the strict fiber and the postcomposition universal property. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/586#issuecomment-8240115859) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5959#issuecomment-8240088742)
+
 - 2026-12-31 - Mounted HA 7378448, verifying the monoidal model category of preoperads in HA 2.2.5.7 (input #559). The ordinary client checks the pushout-product property and its tensor comparison over smash. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/584#issuecomment-8239959799) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5934#issuecomment-8239877846)
 
 - 2026-12-31 - Mounted HA f52818f, reviewing the twelve HA 2.2.4 monoidal-envelope construction and universal-property statements from #293 and #299. The client checks conditional self-restriction with both reviewed statements as hypotheses. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/578#issuecomment-8239765236) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5572#issuecomment-8239728799)

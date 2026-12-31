@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1516,
-      "lean_decl_count": 10187,
+      "lean_file_count": 1518,
+      "lean_decl_count": 10204,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1674,6 +1674,12 @@
           "path": "external/higher-algebra/HABook/Ch05/S02/S01/I008.lean",
           "decls": [
             "universalObjectsOfPairings"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch07/S03/S01/I001.lean",
+          "decls": [
+            "stableEnvelope"
           ]
         },
         {
@@ -13161,6 +13167,27 @@
             "exists_finiteLimitDiagram",
             "isLimitDiagram_pullback_of_vertices",
             "exists_leftAdjoint_of_isPullbackSquare"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Presentable/StableEnvelope.lean",
+          "decls": [
+            "rightAdjointFunctors",
+            "IsStableEnvelope",
+            "IsStableEnvelopeOfFibration",
+            "strictFiberToPointIso",
+            "strictFiberToPointIso_hom",
+            "isCategoricalFibration_of_arrowIso",
+            "isStableQuasicategory_iff_of_categoricalEquivalences",
+            "exists_leftAdjoint_of_arrowIso",
+            "mem_rightAdjointFunctors_post",
+            "rightAdjointFunctorsMapIso",
+            "rightAdjointFunctorsMapIso_hom_ι",
+            "rightAdjointFunctorsMapIso_inv_ι",
+            "isStableEnvelope_of_arrowIso",
+            "isStableEnvelope_iff_of_arrowIso",
+            "isCartesianEdge_comp_toPoint",
+            "isStableEnvelope_iff_isStableEnvelopeOfFibration_toPoint"
           ]
         },
         {
