@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2370,
-      "lean_decl_count": 17204,
+      "lean_file_count": 2380,
+      "lean_decl_count": 17349,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1358,6 +1358,18 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S02/I014.lean",
+          "decls": [
+            "isPullbackSquare_iff_isPushoutSquare_of_stable",
+            "yonedaEquiv_symm_vertex",
+            "exists_suspensionSquare_of_stable",
+            "exists_colimit_span_of_stable",
+            "exists_limit_cospan_of_stable",
+            "isReduced_of_preservesZero",
+            "exact_imp_suspensionComparison"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I015.lean",
           "decls": [
             "loopedExcisionComparison"
@@ -2193,6 +2205,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S03/I001.lean",
+          "decls": [
+            "operadAssembly"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S04/S01/I002.lean",
           "decls": [
             "pointedSubsetFibration"
@@ -2338,6 +2356,49 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch03/S02/S03/I004.lean",
+          "decls": [
+            "accessibleFiberOfUnary",
+            "induced",
+            "tensor",
+            "unarySlice",
+            "compatibleAt",
+            "transportsAccessible",
+            "eventuallyCompatible",
+            "induced_iff",
+            "compatibleAt_of_preservesTransport",
+            "exists_uniformTransportBound"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch03/S02/S03/I006.lean",
+          "decls": [
+            "Admits",
+            "Preserves",
+            "Joint",
+            "colimitOfEq",
+            "cancelSplit",
+            "jointEmpty",
+            "jointReindex",
+            "admitsPi",
+            "splitProduct",
+            "point_comp"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch03/S02/S03/I007.lean",
+          "decls": [
+            "colimit_iff_projections",
+            "colimit_of_tensor",
+            "preserve_slice_of_total",
+            "sum_equivalence",
+            "colimit_projection",
+            "colimit_inert",
+            "colimit_after_inert",
+            "colimit_of_folds"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch03/S04/S04/I001.lean",
           "decls": [
             "presentableOMonoidal"
@@ -2396,6 +2457,51 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch04/S05/S01/I003.lean",
+          "decls": [
+            "strictPullback_hom_ext",
+            "fixedFiber",
+            "fixedFiberMap",
+            "fixedFiberComparison",
+            "fixedFiberChart",
+            "fixedFiberProjection_isPullback",
+            "commModuleBase",
+            "commModuleRestriction",
+            "commModulesToCAlg_fibration_of_fixed",
+            "fixedShape",
+            "fixedSimplex_base",
+            "fixedFamilyJoin",
+            "fixedFamilySplit",
+            "fixedFamilyIso",
+            "fixedSectionApp",
+            "yoneda_reindex",
+            "fixedSectionMap",
+            "fixedSectionMap_isIso",
+            "fixedShapeMap",
+            "fixedShapeMap_mono",
+            "fixedRawRestriction",
+            "fixedRawRestriction_fibration",
+            "fixedFiberMap_mono",
+            "fixedFullCondition",
+            "fixedFullIso",
+            "fixedFullInclusion_fibration",
+            "strictPullbackCongrLeft",
+            "fixedVertex_base",
+            "fixedSectionApp_vertex",
+            "inertSectionEdge_iff_of_iso",
+            "markedPushforwardCondition",
+            "fixedMarkedCondition_iff",
+            "fixedMarkedInclusion_fibration",
+            "fixedSubcomplexRestriction_fibration",
+            "commModuleRestriction_fibration",
+            "assocModules_quasicategory",
+            "precomp_eq_sectionSpaceRestrictTo",
+            "aInfLeftModules_inclusion_fibration",
+            "lmodAInfToAlgAInf_fibration",
+            "commModuleToAInfLeftModule"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch04/S06/S01/I001.lean",
           "decls": []
         },
@@ -2423,6 +2529,68 @@
           "path": "external/higher-algebra/HABook/Ch04/S07/S04/I014.lean",
           "decls": [
             "leftRightAdjointable"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch04/S07/S04/I016.lean",
+          "decls": [
+            "map_map_apply",
+            "map_id_apply",
+            "intervalEndomorphismCases",
+            "edgeSubcomplex",
+            "existsUnique_edgeSubcategory",
+            "functionSpace_face",
+            "functionSpace_degeneracy",
+            "functionSpace_edge_faces",
+            "existsUnique_diagramSubcategory",
+            "Triangle",
+            "Represents",
+            "AdjointableEdge",
+            "AdjointableSquare",
+            "adjointableDiagrams_of_squareClosure",
+            "triangle_exists_homotopy",
+            "triangle_degenerate_class",
+            "adjointableSquare_identity",
+            "triangle_class_unique",
+            "productEdge",
+            "gridObj",
+            "gridEdge",
+            "gridFunctor",
+            "gridFunctor_edge",
+            "square_exists_comparison",
+            "eq_gridEndpoints",
+            "eq_gridFunctors",
+            "represents_adjointable_congr",
+            "mateEquiv_conj_vertical",
+            "adjointable_conj_paste",
+            "PrismComparison",
+            "adjointableSquare_iff",
+            "prism_vertical_triangle",
+            "prism_square_exists_comparison",
+            "PrismEquation",
+            "prismComparison_of_equation",
+            "triangle_face_readback",
+            "homMk_square_transport",
+            "down_square",
+            "prism_side_classes",
+            "prism_short_edge",
+            "prism_triangle_classes",
+            "smallRead",
+            "read_comp",
+            "read_comp_path",
+            "read_id_path",
+            "read_pre_path",
+            "read_post_path",
+            "prism_tetrahedron_classes",
+            "prism_vertex_pair",
+            "prismTri",
+            "prism_faces",
+            "prism_middle_triangles",
+            "prism_face_equation",
+            "triangle_iso",
+            "prism_cancel",
+            "prism_equation_of_faces",
+            "prism_equation"
           ]
         },
         {
@@ -5817,6 +5985,12 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch04/S06/S02/I007.lean",
+          "decls": [
+            "linearFunctorsCategory"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch04/S07/S02/I002.lean",
           "decls": [
             "splitSimplicialObject"
@@ -7898,6 +8072,10 @@
           "decls": [
             "tangentBundleLimitsColimits"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch07/S03/S01/I014.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HASpec/Ch07/S03/S02/I001.lean",
@@ -18427,6 +18605,22 @@
             "along",
             "row",
             "column"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Assembly.lean",
+          "decls": [
+            "incl",
+            "IsomorphicAlgebras",
+            "IsomorphicAlgebras.trans",
+            "IsomorphicAlgebras.homotopic",
+            "IsomorphicAlgebras.post",
+            "RestrictionEquivalence",
+            "exists_vertex_of_equivalence",
+            "restriction_vertex",
+            "lift_algebra",
+            "cancel_restriction",
+            "inverse_law"
           ]
         },
         {
