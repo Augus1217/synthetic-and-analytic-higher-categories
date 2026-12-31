@@ -14,14 +14,38 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1931,
-      "lean_decl_count": 13883,
+      "lean_file_count": 1951,
+      "lean_decl_count": 13960,
       "rzk_files": [],
       "lean_files": [
         {
           "path": "external/higher-algebra/HABook/AppA/S08/I001.lean",
           "decls": [
             "recollement"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/AppA/S08/I005.lean",
+          "decls": [
+            "recollementSubcategories"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/AppA/S08/I013.lean",
+          "decls": [
+            "recollementExtensionByZero"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/AppA/S08/I019.lean",
+          "decls": [
+            "stableRecollementAdjoints"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/AppA/S08/I020.lean",
+          "decls": [
+            "stableRecollementCriterion"
           ]
         },
         {
@@ -1222,6 +1246,14 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S03/I001.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S03/I007.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S04/S04/I002.lean",
           "decls": [
             "summand",
@@ -1799,6 +1831,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S04/I015.lean",
+          "decls": [
+            "reflectiveTransport"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S02/S04/I016.lean",
           "decls": [
             "isActive",
@@ -1906,6 +1944,14 @@
           "path": "external/higher-algebra/HABook/Ch02/S04/S01/I003.lean",
           "decls": [
             "pointedSubsetSection"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch03/S02/S02/I009.lean",
+          "decls": [
+            "extendLimits",
+            "relativeLimit_of_homotopic",
+            "relativeLimits_areHomotopic"
           ]
         },
         {
@@ -14199,6 +14245,17 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Localization/ReflectiveSubcategory.lean",
+          "decls": [
+            "isEquivalenceEdge_comp_of_isFinal",
+            "nonempty_iso_of_isQuasicategoryLeftAdjoint",
+            "isEquivalenceEdge_homEdge_comp_of_isUnit",
+            "isStableUnderFiniteLimits_of_isQuasicategoryLeftAdjoint",
+            "exists_isQuasicategoryLeftAdjoint_oppositeObjectProperty",
+            "isStableUnderFiniteLimits_oppositeObjectProperty"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Localization/RelativeReflection.lean",
           "decls": [
             "exists_triangle_over",
@@ -15811,6 +15868,10 @@
             "isRelativeLimitDiagram_of_isInertEdge",
             "IsOperadFibration.isRelativeLimitDiagram_of_isInertEdge"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/InertLimitInterchange.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HigherAlgebra/Operad/InfinityOperad.lean",
@@ -18774,6 +18835,13 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/AdjunctionContractibility.lean",
+          "decls": [
+            "isWeaklyContractible_rightMappingSpace_op_iff",
+            "isWeaklyContractible_rightMappingSpace_iff_of_isQuasicategoryLeftAdjoint"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/ArrowAdjunctionUnit.lean",
           "decls": [
             "yonedaEquiv_symm_opEdge",
@@ -19014,6 +19082,26 @@
           "decls": [
             "IsColocalizing.exists_isIso_strictFiber",
             "IsColocalizing.exists_edge_fullSubcategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/ColocalizingEdgeOpposite.lean",
+          "decls": [
+            "isIso_map_postcompose_iff_homotopyHomPostcompose",
+            "isColocalizing_iff_isIso_homotopyHomPostcompose",
+            "IsColocalizing.isIso_homotopyHomPostcompose",
+            "isColocalizing_iff_opEdge_mem_arrowsInvertedBy"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/ColocalizingSquare.lean",
+          "decls": [
+            "yonedaEquiv_symm_opEdge",
+            "isColocalizing_of_isWeaklyContractible",
+            "_root_.HigherToposTheory.IsPullbackSquare.isColocalizing",
+            "IsColocalizing.exists_isPullbackSquare",
+            "exists_rightAdjoint_of_isPullbackSquare",
+            "IsColocalizing.isIso_homMk_map"
           ]
         },
         {
@@ -19749,6 +19837,10 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/RelativeLimitProductCones.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/RelativeNerveCylinder.lean",
           "decls": [
             "valueMap",
@@ -19926,6 +20018,80 @@
             "preservesFiniteLimitDiagrams_comp_ι_iff_of_reflective",
             "isClosedUnderIsomorphisms_essentialImageProperty",
             "isRecollement_essentialImage_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Recollements/Coreflection.lean",
+          "decls": [
+            "isWeaklyContractible_rightMappingSpace",
+            "prop_left_of_isFiberSequence",
+            "exists_rightAdjoint"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Recollements/ExtensionByZero.lean",
+          "decls": [
+            "isInitial_of_iso",
+            "areHomotopic_comp",
+            "isQuasicategoryLeftAdjoint_ι_comp",
+            "Q",
+            "isWeaklyContractible_of_isInitial",
+            "Q_of_iso",
+            "isIso_homMk_map_of_isEquivalenceEdge",
+            "exists_isPullbackSquare",
+            "prop_vertex_of_squareRightEdge_eq",
+            "exists_coreflection",
+            "isIso_homMk_unit_map",
+            "isIso_homMk_map_of_isPullbackSquare",
+            "IsRecollementWith.exists_isZero",
+            "IsRecollementWith.exists_leftAdjoint_isPullbackSquare",
+            "IsRecollementWith.exists_leftAdjoint_and_isFullyFaithful",
+            "IsRecollementWith.exists_leftAdjoint_isFiberSequence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Recollements/FractureSquare.lean",
+          "decls": [
+            "IsRecollementWith.isPullbackSquare_of_comp",
+            "fractureSquare",
+            "squareTopEdge_fractureSquare",
+            "squareLeftEdge_fractureSquare",
+            "squareRightEdge_fractureSquare",
+            "squareBottomEdge_fractureSquare",
+            "IsRecollementWith.isPullbackSquare_fractureSquare"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Recollements/Reflections.lean",
+          "decls": [
+            "IsRecollementWith",
+            "IsRecollementWitness.isRecollementWith",
+            "IsRecollement.exists_isRecollementWith",
+            "admitsFiniteLimits",
+            "isClosedUnderIsomorphisms_left",
+            "isClosedUnderIsomorphisms_right",
+            "isRecollementWitness",
+            "preservesFiniteLimits_left",
+            "preservesFiniteLimits_right",
+            "isFinal_of_prop",
+            "isEquivalenceEdge_of_comp",
+            "admitsPullbacks",
+            "isPullbackSquare_comp_left",
+            "isPullbackSquare_comp_right",
+            "isEquivalenceEdge_homEdge_of_isFinal",
+            "prop_left_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Recollements/Stable.lean",
+          "decls": [
+            "isTruncationPair_of_rightAdjoint",
+            "preservesFiniteLimits_of_isClosedUnderFiberSequences",
+            "subsingleton_hom_iff",
+            "isZero_app_of_isEquivalenceEdge",
+            "_root_.HigherAlgebra.Stable.IsTruncationPair.isRecollementWith",
+            "exists_isRecollement_iff",
+            "IsRecollement.prop_right_iff"
           ]
         },
         {
@@ -21589,6 +21755,13 @@
           "decls": [
             "sides",
             "closedUnderExtensions_iff_distinguished"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/FiberSequenceClosure.lean",
+          "decls": [
+            "isClosedUnderFiberSequences_of_isQuasicategoryLeftAdjoint",
+            "IsTruncationPair.isClosedUnderFiberSequences_right"
           ]
         },
         {
