@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-31 - Mounted HA e82ac1b, verifying the monoidal envelope construction, its active-arrow coordinates and its unary fiber in HA 2.2.4.1–3 (inputs #590, #589 and #591). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/598#issuecomment-8240790008) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5990#issuecomment-8240714889)
+
 - 2026-12-31 - Mounted HA 96358a4, verifying representability and Yoneda classification of the same twisted-arrow projection in HA 5.2.1.10 and 5.2.1.11 (inputs #572 and #579). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/594#issuecomment-8240592720) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5966#issuecomment-8240552840)
 
 - 2026-12-31 - Mounted HA ded9e3dc, verifying the DG nerve of fibrant complexes and stability of its derived category in HA 1.3.5.8 and 1.3.5.9 (inputs #581 and #585). The ordinary client applies both results to the same model and obtains fibers and cofibers on each edge. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/588#issuecomment-8240355417) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5983#issuecomment-8240332549)

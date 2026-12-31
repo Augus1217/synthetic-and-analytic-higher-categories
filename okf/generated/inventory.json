@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1524,
-      "lean_decl_count": 10267,
+      "lean_file_count": 1527,
+      "lean_decl_count": 10310,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1570,6 +1570,64 @@
           "path": "external/higher-algebra/HABook/Ch02/S02/S01/I011.lean",
           "decls": [
             "localizationCocartesianFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S04/I001.lean",
+          "decls": [
+            "HABook.monoidalEnvelope"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S04/I002.lean",
+          "decls": [
+            "interval",
+            "pairs",
+            "pairs_ext",
+            "vertexPairs",
+            "monoidalEnvelopeObjects"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S04/I003.lean",
+          "decls": [
+            "B",
+            "one",
+            "point",
+            "active",
+            "activeEdge",
+            "active_iff",
+            "acts",
+            "wide_mem",
+            "acts_eq",
+            "fold",
+            "fold_active",
+            "fold_unique",
+            "active_cylinder",
+            "triangle",
+            "intervalEdge",
+            "interval_src",
+            "interval_tgt",
+            "cylinder_active",
+            "fold_ext",
+            "cylinder_unique",
+            "vertex",
+            "arrows",
+            "ev",
+            "cylinder",
+            "cylinder_ends",
+            "cylinder_vertical",
+            "arrows_ext",
+            "lift_arrows",
+            "target",
+            "fiber",
+            "proj",
+            "family",
+            "source_eq",
+            "target_eq",
+            "mono_proj",
+            "range_proj",
+            "fiber_iso"
           ]
         },
         {
