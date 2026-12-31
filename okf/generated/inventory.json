@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1899,
-      "lean_decl_count": 13683,
+      "lean_file_count": 1919,
+      "lean_decl_count": 13835,
       "rzk_files": [],
       "lean_files": [
         {
@@ -638,6 +638,19 @@
           "path": "external/higher-algebra/HABook/Ch01/S02/S04/I003.lean",
           "decls": [
             "doldKanChainComplexes"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S04/I004.lean",
+          "decls": [
+            "comp_eq_comp_iff",
+            "comp_trans_inv",
+            "exists_hasExactColimitsOfShape_nat",
+            "IsBoundary.restrict",
+            "factorThruImage_comp_d",
+            "existsUnique_of_iso",
+            "existsUnique_identification",
+            "simplicialObjectSpectralSequence"
           ]
         },
         {
@@ -1886,6 +1899,33 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch05/S01/S01/I003.lean",
+          "decls": [
+            "rectilinearEvaluationHomotopyEquiv"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch05/S01/S02/I001.lean",
+          "decls": [
+            "pairFunctor",
+            "pairFunctor_comp_tProj₁",
+            "pairFunctor_comp_tProj₂",
+            "tEProd_hom_ext",
+            "smashFin_nerveMap_prod'",
+            "rho_comm_base",
+            "IsInertMap",
+            "inert_smashMap",
+            "lift_rho_proj_eq_nerveEdge",
+            "projCoord",
+            "continuous_projCoord",
+            "inertPreimage",
+            "inert_fiber_subsingleton",
+            "idInertRect",
+            "isDegreewiseCocartesian_idInertRect",
+            "exists_path_to_idInertRect"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch05/S02/S01/I001.lean",
           "decls": []
         },
@@ -2559,6 +2599,22 @@
         },
         {
           "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I008.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I009.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I010.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I011.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S02/S04/I012.lean",
           "decls": []
         },
         {
@@ -9843,6 +9899,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DoldKan/NormalizationFunctors.lean",
+          "decls": [
+            "exists_map_functor"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DoldKan/NormalizedFamilies.lean",
           "decls": [
             "normalizedFamilies_hom_ext",
@@ -10794,6 +10856,39 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/FilteredObjects/ExtensionByZeroExistence.lean",
+          "decls": [
+            "IsZeroOnNegatives",
+            "toInt",
+            "nonneg",
+            "isFullInclusion_toInt",
+            "hasInitialFactorizations_empty",
+            "isInitialNerveEmpty",
+            "isPointwiseLeftKan_iff",
+            "trivialKanFibrations_restrict",
+            "trivialKanFibrations_sequenceToInt",
+            "exists_isExtensionByZero"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FilteredObjects/FirstPage.lean",
+          "decls": [
+            "IsFilteredBy.exists_represents",
+            "IsFirstPageIso",
+            "isIso_eqToHom_app",
+            "hom_eq_of_comp_eq",
+            "hom_eq_of_comp_d",
+            "isIso_of_isBoundary",
+            "eq_of_isFirstPageIso",
+            "isIso_valueHom_of_isZero",
+            "isIso_valueHom_of_eq",
+            "IsFilteredBy.isIso_valueHom_stagePair",
+            "comp_eq_comp_of_mono",
+            "exists_isFirstPageIso",
+            "existsUnique_isFirstPageIso"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/FilteredObjects/GeometricRealization.lean",
           "decls": [
             "skeletalPairsTop",
@@ -10824,6 +10919,15 @@
             "isLeftKanAt_conePoint_iff",
             "IsCompatible.isRealization_iff",
             "IsAssociated.exists_isRealization_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FilteredObjects/HomotopyObjectsOfColimits.lean",
+          "decls": [
+            "isCofinal_sequenceShape_smallNerve",
+            "joinConeLeg_costructuredCone_comp",
+            "preservesColimitsOfShape_smallNerve",
+            "exists_isColimit_column_of_sequence"
           ]
         },
         {
@@ -10902,6 +11006,46 @@
             "isPushoutSquare_gapSquare_refl",
             "exists_isGappedSequence",
             "exists_layerComplex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FilteredObjects/LayerIsolation.lean",
+          "decls": [
+            "simplexPair",
+            "map_edge_eq",
+            "exists_natTrans_of_pairs",
+            "IsAssociated.exists_natTrans",
+            "exists_isAssociated_areHomotopic",
+            "exists_extension_isIso",
+            "exists_isolated_layer"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FilteredObjects/LayerMaps.lean",
+          "decls": [
+            "IsFilteredBy",
+            "layerPair",
+            "layerPair_succ",
+            "stageIndex",
+            "stagePairs",
+            "stagePair",
+            "stagePair_le",
+            "isGappedSequence_stagePairs",
+            "succFunctor_firstRow_stagePairs",
+            "IsFilteredBy.exists_isStrictlyAssociated",
+            "ofSplitting_r_f",
+            "represents_natTransComponent",
+            "additive_functorPower",
+            "comp_map_eq_smul",
+            "valueHom_comp_boundary",
+            "ι₀_stageSquare",
+            "isValue_comp_of_subsingleton",
+            "comp_eq_of_isCubeComparison",
+            "IsLayerMap",
+            "exists_splitting",
+            "IsLayerMap.comp_eq_comp",
+            "IsFilteredBy.exists_isLayerMap",
+            "IsLayerMap.comp_comp_eq_id"
           ]
         },
         {
@@ -11209,6 +11353,18 @@
             "nonempty_iso_skeletonLayer",
             "connective_of_isSkeletalFiltration",
             "shift_skeletonLayer"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/FilteredObjects/StrictPairGluing.lean",
+          "decls": [
+            "strictRow_injective",
+            "exists_strictRow_obj_eq",
+            "exists_shiftPairs_or_strictRow",
+            "isPushout_strictRow_shiftPairs",
+            "exists_homotopy_strictPairs",
+            "IsAssociated.isStrictlyAssociated",
+            "IsAssociated.exists_isStrictlyAssociated"
           ]
         },
         {
@@ -11686,6 +11842,19 @@
             "restriction",
             "trivialKanFibrations_restriction_firstColumn",
             "exists_family_isGappedSequence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/GappedObjects/Fibers.lean",
+          "decls": [
+            "isEquivalenceEdge_iff_isIso",
+            "isEquivalenceEdge_squareTopEdge",
+            "isZero_of_isFiberSequence",
+            "isZero_of_isEquivalenceEdge_squareRightEdge",
+            "isPushoutSquare_first",
+            "isGapped_of_isCofiberSequence",
+            "IsGapped.exists_fiber",
+            "IsGapped.exists_fiber_map"
           ]
         },
         {
@@ -12622,6 +12791,16 @@
             "extendRestrictionIso",
             "nonempty_iso_extend_restriction",
             "isEquivalence_restrictionFunctor"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/SuspendedNormalization.lean",
+          "decls": [
+            "desuspension",
+            "iteratedDesuspension",
+            "exists_iso_hom_eq_smul",
+            "sign_succ",
+            "exists_iso_normalizedMooreComplex"
           ]
         },
         {
@@ -13671,6 +13850,13 @@
             "points",
             "comparisons",
             "lift_head"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/TransformationLifting.lean",
+          "decls": [
+            "mem_iff",
+            "exists_homotopy_whiskerRight_eq"
           ]
         },
         {
@@ -18108,6 +18294,13 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/HomotopyComponents.lean",
+          "decls": [
+            "isIso_natTransComponent_natTransHom_iff",
+            "isIso_natTransHom_iff"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategories/HomotopyExtension.lean",
           "decls": [
             "areHomotopic_iff_exists_cylinder",
@@ -20252,6 +20445,37 @@
             "mem_nonDegenerate_iff_strictMono_pathSets",
             "flag_mem",
             "existsUnique_flagSimplices"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/TopologicalNerve.lean",
+          "decls": [
+            "isIso_topologicalNerve_prodComparison",
+            "simplexBasepoint",
+            "simplexZero_eq_basepoint",
+            "singEval",
+            "singMk",
+            "singEval_singMk",
+            "singEval_continuous",
+            "singEval_ext",
+            "singEval_map",
+            "singEval_simplicialMap",
+            "singEval_constSimplex",
+            "singEval_discrete_const",
+            "singEval_μ",
+            "singEval_comp",
+            "singEval_id",
+            "discObj",
+            "discreteSingularComparisonHomIso",
+            "comp_inv_hom",
+            "comp_inv_hom_assoc",
+            "singularToDiscrete",
+            "singularToDiscrete_obj",
+            "singularToDiscrete_comp_discreteSingularComparison",
+            "singEval_discreteSingularComparison",
+            "singularToDiscrete_baseMap_apply",
+            "topologicalToNerve_eq_toNerve",
+            "isCocartesianEdge_topologicalNerve_of_path"
           ]
         },
         {
@@ -22810,6 +23034,30 @@
             "fiberHomeomorph",
             "fiberHomeomorph_apply_coe",
             "configurationSpace_structural_properties"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Topology/RectilinearEmbeddings.lean",
+          "decls": [
+            "OpenCube",
+            "RectilinearEmbedding",
+            "rectilinearEval",
+            "openCubeOrigin",
+            "rectilinearCoveringSet",
+            "rectilinearOriginEval",
+            "convex_pos",
+            "convex_lt",
+            "lt_convex",
+            "continuous_finset_inf'",
+            "continuous_finset_sup'",
+            "exists_rectilinearEval_eq_iff",
+            "rectilinearEmbeddingOfSubbox",
+            "continuous_rectCoord_fst",
+            "continuous_rectCoord_snd",
+            "isOpen_rectilinearCoveringSet",
+            "continuous_rectilinearOriginEval",
+            "rectilinearOriginEval_homotopyEquiv",
+            "rectilinearEvaluation_homotopyEquiv"
           ]
         },
         {
