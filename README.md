@@ -205,29 +205,29 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Dec 31, 2026, 15:33 JST*
+*Updated Dec 31, 2026, 16:31 JST*
 
 **Higher Algebra / stable foundations and spectral sequences**
 
-[The spectral-sequence batch](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6059) verified 1.2.4.4. [Semisimplicial spectral sequences and realizations](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6072) (1.2.4.9–11) are now verified; the corrected all-integer realization statement 1.2.4.12 is reviewed, with proof pending.
+[Semisimplicial spectral sequences and realizations](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6072) (1.2.4.9–11) and [the corrected all-integer realization corollary](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6116) (1.2.4.12) are verified, including the negative-degree ordinary client.
 
 **Contributors** — [ochachacha](https://github.com/ochachacha)
 
 **Higher Algebra / derived ∞-categories and Dold–Kan**
 
-Derived localization, bounded-injective inclusion and filtered-colimit compatibility advanced. [The connective derived universal property](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6056) (1.3.3.8) and [inverting morphisms, right t-exact functors and the DG t-structure](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6063) (1.3.4.1–3, 1.3.3.12, 1.3.5.18) are verified.
+Derived localization and DG t-structure comparisons advanced. [Inverting morphisms and right t-exact functors](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6063) and [the derived universal-property proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6093) (1.3.3.2–4) are verified.
 
 **Contributors** — [ochachacha](https://github.com/ochachacha)
 
 **Higher Algebra / ∞-operads and monoidal envelopes**
 
-[Relative limits and the coCartesian envelope criterion](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6067) (3.2.2.9 and 2.2.4.15) are verified. [The strict-fiber reflection correction](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6063) (2.2.4.12) is reviewed with repleteness only in the converse; the proof remains separate.
+[Relative limits and the coCartesian envelope criterion](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6067) (3.2.2.9 and 2.2.4.15) and [envelope, horn, cone and relative-limit proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6093) (2.2.4.4, 2.4.4.4/.6, 3.1.2.4 and 3.2.2.1) are verified. The strict-fiber reflection correction (2.2.4.12) remains statement-only.
 
 **Contributors** — [ochachacha](https://github.com/ochachacha)
 
 **Higher Algebra / finite spaces, spectra and excision**
 
-[The suspension-loop stability criterion](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6063) (1.4.2.27) and [the comparison of spectra models and compact generation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6067) (1.4.3.1 and 1.4.3.7) are verified, alongside earlier excision results.
+[The comparison of spectra models and compact generation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6067) (1.4.3.1 and 1.4.3.7) and [the accessible spectrum t-structure](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6116) (1.4.3.4) are verified, alongside earlier excision results.
 
 **Contributors** — [ochachacha](https://github.com/ochachacha)
 
@@ -239,7 +239,7 @@ Derived localization, bounded-injective inclusion and filtered-colimit compatibi
 
 **Higher Algebra / presentability, recollements and adjointable squares**
 
-[Recollement adjoints and the stable criterion](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6067) (A.8.5, A.8.13 and A.8.19–20) and [recognition and generation of t-structures](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6072) (1.4.4.11) are verified, alongside earlier adjointable-square and presentability results.
+[Recollement adjoints and the stable criterion](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6067) (A.8.5, A.8.13 and A.8.19–20) are verified. [The accessible t-structure generation batch](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6116) proves shift invariance and minimality (1.4.4.12) and integrates seven reviewed presentable-tensor statements; their proof roles remain separate.
 
 **Contributors** — [ochachacha](https://github.com/ochachacha)
 
@@ -284,6 +284,12 @@ The étale colimit chain, specified-band gerbe section criterion and Wall finite
 The binary index, presheaf enrichment and stock paths retain downstream compatibility. [Reedy lifting](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5422) and [marked-cofan relabeling](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5491) were revised in quality branches without claiming integration.
 
 **Contributors** — [Keima](https://github.com/Yonoha)
+
+**Higher Topos Theory / maintainer licensing and distribution**
+
+[The maintainer-owned HTT license grant](https://github.com/higher-category-formalization/higher-topos-theory/pull/2749) and [Hub pin refresh](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6124) offer MIT OR Apache-2.0 for the covered original work, retaining other contributors’ rights and existing attribution obligations. No Lean or ledger change.
+
+**Contributors** — [Ryoji](https://github.com/kotonagusi), [ochachacha](https://github.com/ochachacha)
 
 **Shared Lean / Cisinski**
 
