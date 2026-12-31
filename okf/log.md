@@ -9,6 +9,8 @@ updated: "2026-12-31"
 
 # Change Log
 
+- 2026-12-31 - Mounted [HA #884](https://github.com/higher-category-formalization/higher-algebra/pull/884) at `5c75dcd` with eight verified proofs, the reviewed statement of 2.4.2.8, and two library contributions. [Exact gate and 14 client replays](https://github.com/higher-category-formalization/higher-algebra/pull/884#issuecomment-8267026540) · [Independent combined review](https://github.com/higher-category-formalization/higher-algebra/pull/884#pullrequestreview-6579295289)
+
 - 2026-12-31 - Mounted HA 72b8a0b, integrating fourteen reviewed inputs, verifying HA 4.1.1.3, 4.1.2.5, 4.3.2.1, A.3.9, 7.3.1.14, 2.4.1.4 and 2.4.3.1, and reviewing the Cut statement. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/861#issuecomment-8265468731) · [Independent combined review](https://github.com/higher-category-formalization/higher-algebra/pull/861#pullrequestreview-6578676348)
 
 - 2026-12-31 - Mounted [HA #805](https://github.com/higher-category-formalization/higher-algebra/pull/805) at `9c2f076` with seven verified proofs and two reviewed statements. The verified proofs cover 3.2.3.6, 3.2.3.7, 3.2.3.4, 1.4.2.14, 4.7.4.16, 4.5.1.3 and 2.3.3.1. [Independent review and exact verification](https://github.com/higher-category-formalization/higher-algebra/pull/805#pullrequestreview-6576001043)
