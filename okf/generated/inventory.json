@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2426,
-      "lean_decl_count": 17677,
+      "lean_file_count": 2442,
+      "lean_decl_count": 17871,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1525,6 +1525,18 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S04/I013.lean",
+          "decls": [
+            "accessible_iff_presentable_left",
+            "accessible_iff_presentable_right",
+            "accessible_reflection_iff",
+            "isZero_coreflection_iff",
+            "stableUnderColimitsOfShape_of_coreflection",
+            "accessible_truncations_iff",
+            "presentable_connective_of_continuous_reflection"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S01/S01/I001.lean",
           "decls": [
             "coloredOperad"
@@ -2195,6 +2207,27 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S06/I004.lean",
+          "decls": [
+            "Triv",
+            "one",
+            "exists_trivialOperadMap",
+            "point",
+            "forget",
+            "trivEquiv",
+            "range_trivial",
+            "absoluteRestriction",
+            "allMaps",
+            "allMapsIso",
+            "allMapsIso_hom_forget",
+            "relativeRestriction",
+            "isPullback_unaryFiber",
+            "isPullback_fiberProjection",
+            "unaryBaseChange",
+            "uncurry_forget"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S03/S01/I001.lean",
           "decls": []
         },
@@ -2510,6 +2543,80 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch04/S01/S01/I014.lean",
+          "decls": [
+            "cocartesianFibration_of_orderedLifts",
+            "liftNerveChain",
+            "firstEdge_nerve",
+            "exists_nerveMap_lift_edge",
+            "exists_nerveMap_lift_first",
+            "infinityOperad_comp_iso",
+            "isIso_nerveMap_of_isIso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch04/S01/S02/I011.lean",
+          "decls": [
+            "Replacement",
+            "replacementInclusion",
+            "replacementProjection",
+            "replacementInclusion_comp_projection",
+            "replacementForget",
+            "replacementEquivalence",
+            "replacementInclusion_nerveEquivalence",
+            "replacementIso",
+            "replacementProjection_iso",
+            "nerveEdge_invStruct_iff",
+            "replacementProjection_nerveFibration",
+            "nerveLocallyCocartesian_of_unique",
+            "standardSimplex",
+            "standardSimplex_eq",
+            "labeledProjection",
+            "oneCut",
+            "pointedIsoAsEquiv",
+            "pointedIso_arity",
+            "assocIso_one",
+            "labeledProjection_one",
+            "adjacent",
+            "cutAdjacent",
+            "eq_adjacent_of_cut_eq",
+            "labeledProjection_map_to_one",
+            "unique_labeledAdjacent",
+            "rhoOne",
+            "labeledInertLift",
+            "cumulative",
+            "cumulative_mono",
+            "cumulative_le_iff",
+            "blockMap",
+            "blockMap_zero",
+            "blockMap_last",
+            "cutBlockMap",
+            "assocIsoOfEquiv",
+            "ordinalOperators",
+            "cutOperator",
+            "FiberInput",
+            "inputEquiv",
+            "fiberOrder",
+            "orderedActive",
+            "cutSupport",
+            "cutIndices_mono",
+            "sameCut_start_inj",
+            "prefixBoundary",
+            "prefixBoundary_le",
+            "lt_prefixBoundary_iff",
+            "boundary_ext",
+            "cutOperator_comp",
+            "composedFiberOrder",
+            "factorThroughActiveCut",
+            "assocProjection",
+            "labeledActiveLift",
+            "nerveComposition",
+            "nerveIsoOfInverse",
+            "active_of_same_nerve_edge",
+            "domainCategory"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch04/S02/S02/I006.lean",
           "decls": [
             "lowerSet_eq_Iic",
@@ -2531,6 +2638,35 @@
             "ordinalVertex",
             "gammaOverOrdinal",
             "verticesOver"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch04/S02/S02/I020.lean",
+          "decls": [
+            "weakOrder",
+            "fiberOrder",
+            "weakOrder_comp",
+            "colored",
+            "coloredMap",
+            "coloredAssoc",
+            "lmComparison",
+            "strictMap",
+            "strict_colored",
+            "colored_strict",
+            "lmComparisonIso",
+            "lmComparison_over",
+            "lmOperad",
+            "inertOperator",
+            "intervalNaturality",
+            "intervalEdge",
+            "inertIff",
+            "representingIso",
+            "localOfPullback",
+            "rightSquare",
+            "assembleFamily",
+            "verticalProjection",
+            "thetaUnderlying",
+            "thetaTransport"
           ]
         },
         {
@@ -2627,6 +2763,21 @@
         {
           "path": "external/higher-algebra/HABook/Ch04/S06/S01/I001.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch04/S06/S02/I007.lean",
+          "decls": [
+            "vertex",
+            "underlying",
+            "underlying_vertex",
+            "linear",
+            "restrict_vertex",
+            "linear_vertices",
+            "whisker_vertex",
+            "lift_restriction",
+            "rectify",
+            "linearFunctorsCategory"
+          ]
         },
         {
           "path": "external/higher-algebra/HABook/Ch04/S07/S02/I011.lean",
@@ -2853,6 +3004,72 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch07/S01/S01/I004.lean",
+          "decls": [
+            "LMObj",
+            "Pair",
+            "Valid",
+            "LMHom",
+            "obj",
+            "pairOf",
+            "valid_pairOf",
+            "asOperator",
+            "pairOf_asOperator",
+            "asOperator_injective",
+            "pairOf_injective",
+            "idPair",
+            "compPair",
+            "pairOf_id",
+            "pairOf_comp",
+            "lmId",
+            "lmComp",
+            "asOperator_id",
+            "asOperator_comp",
+            "lmProj",
+            "LMNerve",
+            "lmMap",
+            "comparison",
+            "bijective_obj",
+            "lmIso",
+            "lmIso_comp",
+            "objA",
+            "objM",
+            "objAM",
+            "objAM_eq",
+            "lmIso_a",
+            "lmIso_m",
+            "lmIso_am",
+            "AssocNerve",
+            "vertexAInAssoc",
+            "incObj",
+            "incMap",
+            "map_incMap",
+            "inclusion",
+            "inclusion_comp",
+            "inclusion_image",
+            "exists_assocIso",
+            "assocIso",
+            "assocIso_comp",
+            "assocIso_vertex",
+            "actionLeg",
+            "actionLeg_map",
+            "actionLeg_edge",
+            "lmIso_action",
+            "operadMapOfIso",
+            "relativePrecomp",
+            "exists_relativeIso",
+            "relativeIso_restrict",
+            "relativeIso_eval",
+            "relativeAlgebra_eval_vertex",
+            "compareModuleFiber",
+            "operadMapViaIso",
+            "existsFamilyMaps",
+            "stableTransfer",
+            "changeTransport",
+            "actionTransfer"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch07/S01/S04/I001.lean",
           "decls": []
         },
@@ -2915,6 +3132,10 @@
         },
         {
           "path": "external/higher-algebra/HACheck.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/AppA/S03/I009.lean",
           "decls": []
         },
         {
@@ -2999,6 +3220,12 @@
           "path": "external/higher-algebra/HASpec/AppB/S01/I001.lean",
           "decls": [
             "categoricalPatternAnodyne"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/AppB/S01/I006.lean",
+          "decls": [
+            "categoricalPatternLifting"
           ]
         },
         {
@@ -4934,6 +5161,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S01/I004.lean",
+          "decls": [
+            "cartesianSubsetDiagramConstruction"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch02/S04/S01/I006.lean",
           "decls": [
             "weakCartesianRestriction"
@@ -4955,6 +5188,12 @@
           "path": "external/higher-algebra/HASpec/Ch02/S04/S01/I009.lean",
           "decls": [
             "cartesianSymmetricMonoidalEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S03/I001.lean",
+          "decls": [
+            "coproductDiagramConstruction"
           ]
         },
         {
@@ -6342,6 +6581,12 @@
             "restrictToAlg",
             "forgetToFiber",
             "barrBeckLurie"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S07/S03/I013.lean",
+          "decls": [
+            "monadicComparisonHasFullyFaithfulLeftAdjoint"
           ]
         },
         {
@@ -8230,6 +8475,14 @@
         },
         {
           "path": "external/higher-algebra/HASpec/Ch07/S01/S04/I001.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch07/S02/S04/I013.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch07/S02/S04/I015.lean",
           "decls": []
         },
         {
@@ -12808,6 +13061,15 @@
             "exists_nerveEdge_iff",
             "isFactorizationSystem_nerve",
             "isFactorizationSystem_over_nerve"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Fibrations/ArrowTargetTransport.lean",
+          "decls": [
+            "endpoints",
+            "fiberSource",
+            "sectionTransport",
+            "fiberProduct"
           ]
         },
         {
@@ -24575,6 +24837,15 @@
             "injective_nerveMap_forget",
             "exists_forget_eq",
             "exists_iso_mapsOverSubcomplex"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/OverMappingRestriction.lean",
+          "decls": [
+            "overMappingRestriction",
+            "restriction_eq",
+            "overMappingRestriction_vertex",
+            "categoricalFibrations_overMappingRestriction"
           ]
         },
         {
