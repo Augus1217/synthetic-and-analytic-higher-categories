@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-31 - Mounted HA 1838b26, recording HA proofs of 1.3.5.16 and 1.3.5.20 (inputs #582 and #583). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/604#issuecomment-8241151242) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5984#issuecomment-8241075247)
+
 - 2026-12-31 - Mounted HA 903b32c, recording eleven reviewed HA 1.4.2 and 1.4.4 stabilization and sphere statements (inputs #296 and #303). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/602#issuecomment-8240974564) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5662#issuecomment-8240919691)
 
 - 2026-12-31 - Mounted HA e82ac1b, verifying the monoidal envelope construction, its active-arrow coordinates and its unary fiber in HA 2.2.4.1–3 (inputs #590, #589 and #591). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/598#issuecomment-8240790008) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5990#issuecomment-8240714889)
