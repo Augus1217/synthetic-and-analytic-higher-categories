@@ -14,7 +14,7 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1527,
+      "lean_file_count": 1538,
       "lean_decl_count": 10310,
       "rzk_files": [],
       "lean_files": [
@@ -2749,6 +2749,10 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I008.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I009.lean",
           "decls": []
         },
@@ -2801,6 +2805,18 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I022.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I023.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I024.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I025.lean",
           "decls": []
         },
@@ -2809,11 +2825,39 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I027.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S04/I002.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S04/I003.lean",
           "decls": []
         },
         {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S04/I004.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S04/I005.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S04/I006.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S04/I007.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S04/I008.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S04/I009.lean",
           "decls": []
         },
         {

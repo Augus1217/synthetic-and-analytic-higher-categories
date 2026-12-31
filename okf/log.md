@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-31 - Mounted HA 903b32c, recording eleven reviewed HA 1.4.2 and 1.4.4 stabilization and sphere statements (inputs #296 and #303). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/602#issuecomment-8240974564) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5662#issuecomment-8240919691)
+
 - 2026-12-31 - Mounted HA e82ac1b, verifying the monoidal envelope construction, its active-arrow coordinates and its unary fiber in HA 2.2.4.1–3 (inputs #590, #589 and #591). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/598#issuecomment-8240790008) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5990#issuecomment-8240714889)
 
 - 2026-12-31 - Mounted HA 96358a4, verifying representability and Yoneda classification of the same twisted-arrow projection in HA 5.2.1.10 and 5.2.1.11 (inputs #572 and #579). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/594#issuecomment-8240592720) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5966#issuecomment-8240552840)
