@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-31 - Mounted HA 690ea3d ([HA #570](https://github.com/higher-category-formalization/higher-algebra/pull/570), input #566), verifying 5.2.1.8. The ordinary client uses the canonical twisted-arrow right fibration and checks both fiber-finality criteria. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/570#issuecomment-8238754909) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5964#issuecomment-8238714321)
+
 - 2026-12-30 - Mounted HA cd72614 ([HA #568](https://github.com/higher-category-formalization/higher-algebra/pull/568), input #549), verifying 2.3.1.9 with the fixed supplied localization data. The ordinary client checks the actual naturally marked bifibrant vertex and all nullary spaces. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/568#issuecomment-8238557130) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5924#issuecomment-8238534675)
 
 - 2026-12-30 - Mounted HA 89a9a1d ([HA #567](https://github.com/higher-category-formalization/higher-algebra/pull/567), inputs #564, #557 and #562), verifying 5.2.1.1, 5.2.1.3 and 5.2.1.5. The ordinary client checks the actual twisted-arrow pairing and both product projection equations of the horn filler. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/567#issuecomment-8238370811) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5960#issuecomment-8238339709)
