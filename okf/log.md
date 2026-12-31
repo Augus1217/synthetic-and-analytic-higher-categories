@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-31 - Mounted HA 7a475d8, verifying the relative left-adjoint criterion (7.3.2.6). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/634#issuecomment-8243439146) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5967#issuecomment-8243366794)
+
 - 2026-12-31 - Mounted HA b423aed, integrating 18 reviewed inputs across 14 groups and verifying HA 1.4.2.8 and 1.4.2.21. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/631#issuecomment-8243212076) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5615#issuecomment-8243193421)
 
 - 2026-12-31 - Mounted HA dcdcff2, including the skeletal filtration and latching library (input #484). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/628#issuecomment-8242975469) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5449#issuecomment-8242926514)

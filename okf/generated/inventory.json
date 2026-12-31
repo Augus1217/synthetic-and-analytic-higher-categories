@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1626,
-      "lean_decl_count": 11242,
+      "lean_file_count": 1628,
+      "lean_decl_count": 11294,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1858,6 +1858,12 @@
           "path": "external/higher-algebra/HABook/Ch07/S03/S02/I001.lean",
           "decls": [
             "relativeAdjointEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch07/S03/S02/I006.lean",
+          "decls": [
+            "relativeLeftAdjointCriterion"
           ]
         },
         {
@@ -4832,6 +4838,62 @@
             "mul_comm_of_comp",
             "nonempty_preadditive_of_groups",
             "mul_eq_add_of_comp"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Adjunction/RelativeLeftAdjoint.lean",
+          "decls": [
+            "innerFibration_op",
+            "categoricalFibrations_of_isCategoricalFibration",
+            "isIso_geometricMap_iff",
+            "isIso_toKanHomotopyCategory_of_simplicialGeometricWeakEquivalences",
+            "rightMappingSpaceMap_eq_id_of_eq",
+            "rightMappingSpaceIsoOfIso",
+            "hasSimplicialHomotopyInverse_vertexFiberMap_of_fibration",
+            "hasSimplicialHomotopyInverse_of_fibration_vertexFibers",
+            "hasSimplicialHomotopyInverse_baseChange_of_fibration",
+            "simplicialOvercategoryFiberHomEquiv_comp_congr_hom",
+            "simplicialOvercategoryFiberHomEquiv_self_congr_hom",
+            "simplicialOvercategoryFiberHomEquiv_self_change",
+            "simplicialOvercategoryFiberHomEquiv_self_restrict",
+            "simplicialJoinBifunctor_map_id_id",
+            "simplicialJoinBifunctor_map_id_id_comp",
+            "simplicialOvercategoryFiberHomEquiv_rightMappingSpaceMap",
+            "simplicialOvercategoryFiberHomEquiv_self_rightMappingSpaceMap",
+            "simplicialOvercategoryFiberHomEquiv_comp_rightMappingSpaceMap_congr",
+            "simplicialOvercategoryFiberHomEquiv_rightMappingSpaceMap_congr",
+            "simplicialOvercategoryFiberHomEquiv_comp_restrict",
+            "isPullback_simplicialOvercategoryFiber_of_isPullback",
+            "isPullback_opFunctor",
+            "opFunctor_const",
+            "opConstEq",
+            "yonedaEquiv_const_one",
+            "opEdge_comp_opFunctor_eq_σ",
+            "tgt_eq_of_degenerate",
+            "p_d_eq_of_degenerate",
+            "δ₁_opEdge",
+            "δ₀_opEdge",
+            "δ₁_opEdge_q",
+            "δ₀_opEdge_q",
+            "toKanHomotopyCategory_map_section_comp_target",
+            "isPullback_opRightMappingSpace_of_isPullback",
+            "strictVerticalComparison_baseChange_lift",
+            "app_comp_zero",
+            "strictVerticalComparison_baseChange",
+            "exists_strictVerticalComparison",
+            "universalMappingMap_postcompose_square",
+            "isIso_universalMappingMap_iff_geometric_enriched",
+            "isIso_rightMappingSpacePostcompose_iff_geometric",
+            "isIso_postcompose_iff_of_universalMappingMap",
+            "isIso_universalMappingMap_iff_of_postcompose",
+            "relativeLeftAdjoint_imp_conditions",
+            "isTerminal_rightMappingSpace_op_interval_one_zero",
+            "isTerminal_rightMappingSpace_op_interval_zero_zero",
+            "isTerminal_rightMappingSpace_op_point",
+            "congr_comp_rightMappingSpaceIso",
+            "exists_edge_for_opRightMappingSpace_vertex",
+            "isIso_universalMappingMap_over_interval_zero",
+            "exists_vertical_universalArrow"
           ]
         },
         {
