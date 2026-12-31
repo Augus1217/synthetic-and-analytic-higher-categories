@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1498,
-      "lean_decl_count": 10073,
+      "lean_file_count": 1500,
+      "lean_decl_count": 10085,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1642,6 +1642,12 @@
           "path": "external/higher-algebra/HABook/Ch02/S04/S01/I003.lean",
           "decls": [
             "pointedSubsetSection"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch04/S08/S01/I001.lean",
+          "decls": [
+            "colimitPreservingSubcategory"
           ]
         },
         {
@@ -13696,6 +13702,22 @@
           "decls": [
             "isCocartesianFibration_pullback_snd",
             "exists_fiber_transport"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/ColimitPreservingSubcategory.lean",
+          "decls": [
+            "colimitPreservingSubcategory",
+            "colimitPreservingSubcategory_data",
+            "colimitPreservingHom_eq_vertexSpannedSubcomplex",
+            "eqToIso_hom_ι",
+            "eqToIso_inv_ι",
+            "catInfinityColimitSimplicialIso",
+            "catInfinityColimitSimplicialIso_hom_comp",
+            "catInfinityColimitIsoSubcategory",
+            "catInfinityColimitIsoSubcategory_hom_ι",
+            "quasicategory_colimitPreservingSubcategory",
+            "exists_iso_catInfinityColimit_colimitPreservingSubcategory"
           ]
         },
         {

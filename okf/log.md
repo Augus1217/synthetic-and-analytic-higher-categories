@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-31 - Mounted HA 2dabfde, verifying the colimit-preserving subcategory of Cat∞ in HA 4.8.1.1 (input #555). The ordinary client checks the empty-shape edge criterion. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/576#issuecomment-8239612394) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5954#issuecomment-8239555536)
+
 - 2026-12-31 - Mounted HA 23ef0d2, verifying the relative adjunction unit strictification of HA 7.3.2.1 (input #558). The ordinary client retains both categorical fibrations and the triangle over the base. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/575#issuecomment-8239439706) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5958#issuecomment-8239386195)
 
 - 2026-12-31 - Mounted HA b7d7a12 ([HA #574](https://github.com/higher-category-formalization/higher-algebra/pull/574), input #551), verifying the excision criterion via suspension squares in 1.4.2.13. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/574#issuecomment-8239297349) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5950#issuecomment-8239232066)
