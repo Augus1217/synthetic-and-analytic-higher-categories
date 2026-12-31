@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2408,
-      "lean_decl_count": 17600,
+      "lean_file_count": 2412,
+      "lean_decl_count": 17613,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3940,6 +3940,10 @@
         },
         {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I004.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S02/I005.lean",
           "decls": []
         },
         {
@@ -8694,6 +8698,27 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/MarkedProjectiveComparison.lean",
+          "decls": [
+            "markedBifibrantNerveIso",
+            "markedProjectiveComparison",
+            "markedProjectiveComparison_categoricalEquivalence",
+            "exists_markedProjectiveComparison"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/MarkedUnstraightening.lean",
+          "decls": [
+            "exists_markedUnstraighteningNerveEquivalence",
+            "markedDiagramComparison",
+            "markedDiagramComparison_obj",
+            "isIso_markedDiagramComparison_map",
+            "fibrations_markedDiagramComparison",
+            "weakEquivalences_markedDiagramComparison",
+            "bifibrant_markedDiagramComparison_iff"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/PresentableDiagrams.lean",
           "decls": [
             "IsPresentableReflective",
@@ -11250,6 +11275,13 @@
             "isCoherent_familyLift_iff",
             "pullback_familyLift",
             "NerveModel.ulift"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Differentiation/Defs.lean",
+          "decls": [
+            "ExhibitsDerivative",
+            "ExhibitsUnaryDerivative"
           ]
         },
         {
