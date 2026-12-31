@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-31 - Mounted HA 7378448, verifying the monoidal model category of preoperads in HA 2.2.5.7 (input #559). The ordinary client checks the pushout-product property and its tensor comparison over smash. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/584#issuecomment-8239959799) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5934#issuecomment-8239877846)
+
 - 2026-12-31 - Mounted HA f52818f, reviewing the twelve HA 2.2.4 monoidal-envelope construction and universal-property statements from #293 and #299. The client checks conditional self-restriction with both reviewed statements as hypotheses. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/578#issuecomment-8239765236) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5572#issuecomment-8239728799)
 
 - 2026-12-31 - Mounted HA 2dabfde, verifying the colimit-preserving subcategory of Cat∞ in HA 4.8.1.1 (input #555). The ordinary client checks the empty-shape edge criterion. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/576#issuecomment-8239612394) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5954#issuecomment-8239555536)

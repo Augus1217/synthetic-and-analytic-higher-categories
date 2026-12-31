@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1512,
-      "lean_decl_count": 10097,
+      "lean_file_count": 1516,
+      "lean_decl_count": 10187,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1594,6 +1594,12 @@
           "path": "external/higher-algebra/HABook/Ch02/S02/S05/I006.lean",
           "decls": [
             "existsOperadTensorProduct"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S05/I007.lean",
+          "decls": [
+            "preoperadMonoidalModelCategory"
           ]
         },
         {
@@ -11732,6 +11738,78 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/PreoperadMonoidal.lean",
+          "decls": [
+            "smashAction",
+            "smashInert",
+            "unitPt",
+            "baseMap_app",
+            "baseMap_assoc",
+            "baseMap_leftUnitor",
+            "baseMap_rightUnitor",
+            "preoperadUnit",
+            "preoperadMonoidalCategory",
+            "forgetBaseCoreMonoidal",
+            "pushFunctor",
+            "pullFunctor",
+            "pushPullAdjunction",
+            "boxFunctor",
+            "inertBase",
+            "prodBase",
+            "toInertBase",
+            "toProdBase",
+            "boxRightHomObj",
+            "boxRightHomEquiv",
+            "boxRightHomEquiv_natural",
+            "boxRightAdj",
+            "boxLeftAdjunction",
+            "boxRightHomEquiv_symm_comp",
+            "boxRightHomEquiv_symm_map",
+            "boxMap_comm",
+            "boxRightHom",
+            "boxRightParamAdj",
+            "swapFunctor",
+            "swapInvolutive",
+            "swapEquiv",
+            "swapBoxIso",
+            "swapBoxIso_naturality",
+            "TestObject.swap",
+            "swapFam",
+            "swapMapping",
+            "comp_swapMapping",
+            "isIso_swapMapping",
+            "swapMapping_natural",
+            "productEquivalence_of_swap",
+            "boxFlipIso",
+            "boxFunctor_flip_isLeftAdjoint",
+            "preoperad_tensor_isLeftAdjoint"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/PreoperadMonoidalModel.lean",
+          "decls": [
+            "productEquivalence_iff_isIso",
+            "productEquivalence_id",
+            "productEquivalence_comp",
+            "productEquivalence_of_precomp",
+            "productEquivalence_of_postcomp",
+            "productEquivalence_of_isIso",
+            "productEquivalence_arrow_mk_iso_iff",
+            "productEquivalence_of_isPushout",
+            "toKanHomotopyCategory_precomp_eq_of_homotopy",
+            "boxTensorLeftIso",
+            "boxMap_id_right_comp",
+            "boxMap_id_id",
+            "toKanHomotopyCategory_precomp_boxMap_eq_of_homotopy",
+            "mono_endpoints",
+            "productEquivalence_boxMap_of_fibrant",
+            "productEquivalence_boxMap_left",
+            "pushoutProductModelAxiom_preoperad",
+            "isMonoidalModelCategory_preoperad",
+            "exists_preoperad_monoidalModelCategory"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/PreoperadNotRightProper.lean",
           "decls": [
             "exists_const_eq",
@@ -11874,6 +11952,38 @@
             "productEdges",
             "productEdges_const",
             "productEdges_map"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/SmashPushoutProduct.lean",
+          "decls": [
+            "operadicConeFamily",
+            "isSmall_sup",
+            "operadicConeFamily_le_cofibrations",
+            "iSup_operadicConeFamily_rlp_iff",
+            "isLocal_operadicGenerators_iff",
+            "boxPushoutProduct",
+            "cofibrations_boxPushoutProduct",
+            "hasLiftingProperty_boxPushoutProduct_terminal_iff",
+            "hasLift_box_leftMarkedAnodyne",
+            "flatBoundary_iso",
+            "edgeMarking_isIso_hom",
+            "hasLift_box_cone_isIso_hom",
+            "joinPushout_surjective_zero",
+            "hasLift_box_limit_isIso_hom",
+            "flat_boundary_marked_lift",
+            "hasLift_box_cone_flatBoundary",
+            "joinPushout_iso",
+            "hasLift_box_limit_flatBoundary",
+            "hasLift_boxPushoutProduct_of_generator",
+            "boxTensorRightIso",
+            "boxTensorRightIso_nat_u",
+            "boxTensorRightIso_nat_j",
+            "boxTensorRightIso_nat_k",
+            "hasLift_pushoutTensor_boxPushoutProduct",
+            "productEquivalence_iff_pushoutTensor",
+            "productEquivalence_boxPushoutProduct_of_weakSaturation",
+            "productEquivalence_boxMap_left_of_weakSaturation"
           ]
         },
         {
