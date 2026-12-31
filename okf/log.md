@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-31 - Mounted HA e03105e, recording the reflective pullback proof for 2.2.4.13 (input #587). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/619#issuecomment-8242211628) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5989#issuecomment-8242154711)
+
 - 2026-12-31 - Mounted HA baac201, recording the exact-head contributor Structure workflow correction (input #612). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/617#issuecomment-8241996256) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6016#issuecomment-8241950141)
 
 - 2026-12-31 - Mounted HA ece5534, recording the verified HA 1.3.5.13 derived localization proof from input #597 via HA #616. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/616#issuecomment-8241778961) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5994#issuecomment-8241762808)
