@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1518,
-      "lean_decl_count": 10204,
+      "lean_file_count": 1521,
+      "lean_decl_count": 10225,
       "rzk_files": [],
       "lean_files": [
         {
@@ -984,6 +984,18 @@
           "path": "external/higher-algebra/HABook/Ch01/S03/S05/I007.lean",
           "decls": [
             "enoughInjectives"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S05/I008.lean",
+          "decls": [
+            "HABook.grothendieckDerivedCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S05/I009.lean",
+          "decls": [
+            "HABook.grothendieckDerivedStable"
           ]
         },
         {
@@ -7901,6 +7913,30 @@
             "differential_family",
             "composition_family",
             "identity_family"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/GrothendieckAbelian/DerivedCategoryStable.lean",
+          "decls": [
+            "rlp_zero_iff",
+            "rlp_of_iso",
+            "shiftUp",
+            "shiftUpMap",
+            "shiftDown",
+            "shiftDownMap",
+            "mono_shiftUpMap",
+            "mono_shiftDownMap",
+            "negIso",
+            "quasiIso_shiftUpMap",
+            "quasiIso_shiftDownMap",
+            "shiftDownUpIso",
+            "shiftUpDownIso",
+            "rlp_shiftUp",
+            "rlp_of_shiftUp",
+            "isZero_homology_of_isMappingCone_of_quasiIso",
+            "rlp_of_isMappingCone_zero",
+            "rlp_of_isMappingCone",
+            "quasicategory_and_isStable_of_fibrant"
           ]
         },
         {

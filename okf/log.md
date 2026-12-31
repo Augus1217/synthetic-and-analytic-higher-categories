@@ -889,3 +889,5 @@ Open a volume or expand a date to jump to an individual entry.
 ### [2026-12-10 — Pure OKF Hub (Option A), Organization Creation & HTT/HA Mathematical Taxonomy](log/2026-12-10-11.md#2026-12-10--pure-okf-hub-option-a-organization-creation--httha-mathematical-taxonomy)
 
 </details>
+
+- 2026-12-31 - Mounted HA ded9e3dc, verifying the DG nerve of fibrant complexes and stability of its derived category in HA 1.3.5.8 and 1.3.5.9 (inputs #581 and #585). The ordinary client applies both results to the same model and obtains fibers and cofibers on each edge. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/588#issuecomment-8240355417) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5983#issuecomment-8240332549)
