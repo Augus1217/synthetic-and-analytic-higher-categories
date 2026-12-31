@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2319,
-      "lean_decl_count": 16715,
+      "lean_file_count": 2342,
+      "lean_decl_count": 16965,
       "rzk_files": [],
       "lean_files": [
         {
@@ -128,6 +128,12 @@
           "path": "external/higher-algebra/HABook/AppB/S01/I001.lean",
           "decls": [
             "categoricalPatternAnodyne"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/AppB/S01/I008.lean",
+          "decls": [
+            "categoricalPatternProduct"
           ]
         },
         {
@@ -4551,6 +4557,36 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I001.lean",
+          "decls": [
+            "operadAssembly"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I006.lean",
+          "decls": [
+            "operadApproximation"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I011.lean",
+          "decls": [
+            "weakApproximationCriterion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I023.lean",
+          "decls": [
+            "weakApproximationAlgebraEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I024.lean",
+          "decls": [
+            "weakApproximationOperadEquivalence"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch02/S04/S01/I001.lean",
           "decls": [
             "cartesianStructure"
@@ -8037,6 +8073,112 @@
             "mul_comm_of_comp",
             "nonempty_preadditive_of_groups",
             "mul_eq_add_of_comp"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/CartesianCylinder.lean",
+          "decls": [
+            "one",
+            "exists_iso",
+            "cylinder",
+            "projection",
+            "toBase",
+            "toLabel",
+            "toLabel_comp",
+            "fiberMap",
+            "label_eq",
+            "hom_ext",
+            "exists_hom",
+            "isPullback_fiber",
+            "prod_hom_ext",
+            "exists_prod_hom"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/CylinderFunctor.lean",
+          "decls": [
+            "L",
+            "functorHom_injective",
+            "toFunctor",
+            "functorHom_toFunctor",
+            "toFunctor_eq",
+            "cylinderObj",
+            "fiberOne",
+            "totalObj",
+            "fiberOneι",
+            "cylinderCounit",
+            "cylinderCounit_src",
+            "cylinderCounit_tgt",
+            "isPullback_lift",
+            "kanComplex_of_iso",
+            "lift_postcomp",
+            "comparison_homSrc",
+            "comparison_homTgt",
+            "isIso_comparison",
+            "cylinderFunctor",
+            "exists_isQuasicategoryLeftAdjoint_cylinderFunctor"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/CylinderMappingSpaces.lean",
+          "decls": [
+            "markedCylinder",
+            "edge_mem_equivalenceCore",
+            "mem_marked_of_mem_equivalenceCore",
+            "kanComplex_tensor",
+            "exists_of_kanComplex",
+            "isPullback_aux",
+            "isPullback_mappingSpace_cylinder"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/IntervalFibrations.lean",
+          "decls": [
+            "degenerateEdges",
+            "const_mem_degenerateEdges",
+            "const_mem_univ",
+            "innerFibration_interval",
+            "cocartesianMarking",
+            "ofMap",
+            "ofCocartesianFibration",
+            "isCocartesianFibration",
+            "restrictObj_ofCocartesianFibration",
+            "ofMap_eq",
+            "categoricalFibrations_fiberι",
+            "fiberInclusion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/MarkedEdgeRange.lean",
+          "decls": [
+            "mappingSpace",
+            "vertexHomEquiv",
+            "vertexMap",
+            "homInclusion_app_down",
+            "vertexMap_injective",
+            "vertexMap_comp",
+            "comp_vertexMap_mem",
+            "exists_vertexMap_eq",
+            "vertexMap_restrict",
+            "mem_range_of_arrow",
+            "forgetCocartesian",
+            "IsCocartesianMap",
+            "isCocartesianMap_vertexMap",
+            "exists_restrictObj_eq",
+            "exists_of_isCocartesianMap",
+            "edgeMap",
+            "mem_range_forgetCocartesian_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/SubobjectArrows.lean",
+          "decls": [
+            "L",
+            "fibrantArrow",
+            "aux",
+            "comp_aux",
+            "map_eHomWhiskerLeft",
+            "arrowFunctor"
           ]
         },
         {
@@ -16546,6 +16688,60 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/MarkedEdgeExtension.lean",
+          "decls": [
+            "L",
+            "liftPoint",
+            "eHomWhiskerRight_liftPoint",
+            "precomp_aux",
+            "exists_isQuasicategoryLeftAdjoint_restrict"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/MarkedEdgeRestriction.lean",
+          "decls": [
+            "extendEdges",
+            "restrictEdges",
+            "exists_hom",
+            "extendRestrictIso",
+            "extendRestrictIso_hom_comp",
+            "extendRestrictHom",
+            "extendRestrictHom_hom",
+            "pre_id_app",
+            "restrictMap",
+            "restrictMap_comp_homInclusion",
+            "eId_comp_restrictMap",
+            "eComp_comp_restrictMap",
+            "fibration_restrictMap",
+            "isMarkedFibration_restrictEdges",
+            "restrictObj",
+            "restrictEnriched",
+            "restrict",
+            "ext",
+            "injective_nerve_restrict",
+            "innerFibration_nerve_restrict"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/MarkedFibrations.lean",
+          "decls": [
+            "isLocal_iff",
+            "localizationData",
+            "IsMarkedFibration",
+            "isMarkedFibration_univ_iff",
+            "isMarkedFibration_iff_isLocal",
+            "hasTerminal_markedOver",
+            "exists_modelCategory",
+            "exists_replacement",
+            "MarkedFibration",
+            "simplicialCategory",
+            "kanComplex_hom_markedOver",
+            "kanComplex_hom",
+            "quasicategory_nerve",
+            "isPresentableQuasicategory_nerve"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/NaturalMarking.lean",
           "decls": [
             "marked_eq_cocartesian",
@@ -16575,6 +16771,18 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/ProductPattern.lean",
+          "decls": [
+            "prodSimplices",
+            "prodPatternShape",
+            "prodPatternDiagram",
+            "mem_prodSimplices_of_degenerate",
+            "comp_lift_mem_prodSimplices_iff",
+            "yonedaEquiv_const_mem_degenerate",
+            "IsCategoricalPattern.prod"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/RestrictedMarking.lean",
           "decls": [
             "markedEdgesIn",
@@ -16593,6 +16801,25 @@
             "toMarkedOver",
             "toMarkedOver_obj_bijective",
             "toMarkedOver_isEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/SubobjectFunctors.lean",
+          "decls": [
+            "L",
+            "SubobjectFamily",
+            "homIso_inv_comp_homInclusion",
+            "map_comp_homIso_inv_comp_homInclusion",
+            "map",
+            "exists_map_eq",
+            "map_comp_homInclusion",
+            "eId_comp_map",
+            "eComp_comp_map",
+            "functor",
+            "quasicategory_total",
+            "total",
+            "quasicategory_fiber",
+            "fiber"
           ]
         },
         {
@@ -21253,6 +21480,16 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Presentable/CatInfinityPresentable.lean",
+          "decls": [
+            "liftObjectsIso",
+            "bifibrantNerveIso",
+            "isPresentableQuasicategory_of_iso",
+            "isPresentableQuasicategory_nerve_bifibrantSimplicialCategory",
+            "isPresentableQuasicategory_catInfinity"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Presentable/CompactGeneration.lean",
           "decls": [
             "bijective_postcomp_iff",
@@ -21515,6 +21752,14 @@
             "leftAdjointable_iff",
             "rightAdjointable_iff",
             "leftAdjointable_iff_rightAdjointable_symm"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/ArrowMappingSpaces.lean",
+          "decls": [
+            "lastInclusion",
+            "equivalence_eval_point",
+            "hasSimplicialHomotopyInverse_evalAtVertex_one"
           ]
         },
         {
@@ -24613,11 +24858,65 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/CatInfinityFunctorComposition.lean",
+          "decls": [
+            "L",
+            "quasicategoryObj",
+            "functorHom",
+            "eHomEquiv_functorHom",
+            "functorHom_comp",
+            "functorHom_surjective",
+            "eHomWhiskerLeft_functorHom_homInclusion",
+            "eHomWhiskerRight_functorHom_homInclusion",
+            "eq_of_inclusions",
+            "fibration_of_iso",
+            "eHomWhiskerLeft_functorHom_eq",
+            "eHomWhiskerRight_functorHom_eq",
+            "fibration_eHomWhiskerLeft_functorHom"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/Cotensor.lean",
           "decls": [
             "eComp_whiskerLeft",
             "isIso_cotensorComparison",
             "_root_.HigherToposTheory.SimplicialTensorCotensor.ofAdjunctions"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/FibrantArrows.lean",
+          "decls": [
+            "id_comp_aux",
+            "comp_id_aux",
+            "assoc_aux",
+            "FibrantArrow",
+            "Hom",
+            "homSrc",
+            "homTgt",
+            "hom_w",
+            "comp_w",
+            "id_w",
+            "category",
+            "homMk",
+            "eHomEquiv_homMk",
+            "comp_aux",
+            "homMk_comp_homMk",
+            "whiskerRight_aux",
+            "eHomWhiskerRight_homSrc",
+            "eHomWhiskerRight_homTgt",
+            "srcFunctor",
+            "tgtFunctor",
+            "srcFunctor_forget_map_homMk",
+            "tgtFunctor_forget_map_homMk",
+            "transformation",
+            "cylinder",
+            "toArrows",
+            "cylinder_zero",
+            "cylinder_one",
+            "toArrows_evalAtVertex_zero",
+            "toArrows_evalAtVertex_one",
+            "vertex",
+            "toArrows_vertex"
           ]
         },
         {
@@ -24837,6 +25136,72 @@
             "homObjEquiv",
             "ι_homObjEquiv",
             "exists_isSimplicialTensor"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/SimplicialRightAdjoints.lean",
+          "decls": [
+            "eHomWhiskerLeft_map",
+            "eHomWhiskerRight_map",
+            "comparison",
+            "eHomWhiskerRight_comparison",
+            "eComp_comparison",
+            "eId_comparison",
+            "rightAdjointMap",
+            "rightAdjointMap_comp_comparison",
+            "rightAdjoint",
+            "exists_unit",
+            "exists_isQuasicategoryLeftAdjoint"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/StrictArrowsComparison.lean",
+          "decls": [
+            "equivalence_of_comp",
+            "kanComplex_hom",
+            "idArrow",
+            "isIso_homSrc",
+            "initArrow",
+            "isIso_homTgt",
+            "equivalence_nerve_map",
+            "quasicategory_nerve",
+            "isInitial_coherentNerve",
+            "equivalence_idArrow",
+            "equivalence_initArrow",
+            "isPullback_id_left",
+            "isPullback_id_right",
+            "isIso_whiskerRight_id",
+            "comp_whiskerRight_id",
+            "fibration_of_isIso",
+            "fibration_of_comp_isIso",
+            "fibration_of_isTerminal",
+            "isPullback_of_isIso",
+            "under",
+            "ordinaryToSimplicialNerve_map",
+            "nerve_comp_map",
+            "apex_square",
+            "nerve_vertex",
+            "under_src_homMk",
+            "under_tgt_homMk",
+            "isPushoutSquare_of_isPullback",
+            "obj₀",
+            "obj₁",
+            "obj₂",
+            "obj₃",
+            "fst'",
+            "snd'",
+            "left'",
+            "right'",
+            "square_w",
+            "square",
+            "square_isPullback",
+            "square_fibration",
+            "isPushoutSquare_square",
+            "square_src",
+            "square_tgt",
+            "isPushoutSquare_arrows",
+            "equivalence_toArrows",
+            "categoricalEquivalences_toArrows"
           ]
         },
         {
