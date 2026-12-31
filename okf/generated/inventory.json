@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1521,
-      "lean_decl_count": 10225,
+      "lean_file_count": 1524,
+      "lean_decl_count": 10267,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1686,6 +1686,23 @@
           "path": "external/higher-algebra/HABook/Ch05/S02/S01/I008.lean",
           "decls": [
             "universalObjectsOfPairings"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch05/S02/S01/I010.lean",
+          "decls": [
+            "twistedArrowsRepresentable"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch05/S02/S01/I011.lean",
+          "decls": [
+            "L",
+            "oppositeBaseIso",
+            "oppositeBaseIso_hom",
+            "liftedOppositeBaseIso",
+            "liftedOppositeBaseIso_hom_μ",
+            "twistedArrowsYoneda"
           ]
         },
         {
@@ -13771,6 +13788,46 @@
             "bijective_twistedArrow_edge",
             "twistedArrowOrdinal_map_const",
             "twistedArrow_map_const"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/TwistedArrowRepresentability.lean",
+          "decls": [
+            "pullback_fst_const_injective",
+            "isFiberFinal_iff_of_vertex",
+            "isFiberFinal_iff_of_eq",
+            "isFiberFinal_iff_of_arrowIso",
+            "quasicategory_of_rightFibrations",
+            "exists_edge_homMk_eq",
+            "isIso_homMk_of_edge_eq",
+            "exists_leftInverse_of_rightFibrations",
+            "isIso_homMk_of_rightFibrations",
+            "pointOvercategoryEdgeVertex",
+            "pointOvercategoryEdgeVertex_right",
+            "leftJoinExtensionsProjection_app_edgeVertex",
+            "pointOvercategoryEdgeVertex_eq_rightMappingSpace",
+            "pointOvercategoryToTwistedArrow_app_edgeVertex",
+            "isHFinal_pointOvercategoryEdgeVertex_iff",
+            "targetFiber",
+            "targetFiberProj",
+            "isPullback_targetFiber",
+            "rightFibrations_targetFiberProj",
+            "pointOvercategoryToTargetFiber",
+            "pointOvercategoryToTargetFiber_comp",
+            "targetFiberVertexIso",
+            "isCategoricalEquivalence_pointOvercategoryToTargetFiber",
+            "isFiberFinal_twistedArrowProjection_snd_iff",
+            "isFiberRepresentable_twistedArrowProjection_snd",
+            "opEdge_id_eq",
+            "isIso_homMk_opEdge_iff",
+            "rev_inl_self",
+            "rev_inr_self",
+            "rev_twistedArrowOrdinal_map",
+            "twistedArrowOpIso",
+            "twistedArrowOpIso_target",
+            "isFiberFinal_twistedArrowProjection_fst_iff",
+            "isFiberRepresentable_twistedArrowProjection_fst",
+            "twistedArrowRepresentability"
           ]
         },
         {

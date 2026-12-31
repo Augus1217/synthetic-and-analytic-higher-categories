@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-31 - Mounted HA 96358a4, verifying representability and Yoneda classification of the same twisted-arrow projection in HA 5.2.1.10 and 5.2.1.11 (inputs #572 and #579). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/594#issuecomment-8240592720) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5966#issuecomment-8240552840)
+
 - 2026-12-31 - Mounted HA ded9e3dc, verifying the DG nerve of fibrant complexes and stability of its derived category in HA 1.3.5.8 and 1.3.5.9 (inputs #581 and #585). The ordinary client applies both results to the same model and obtains fibers and cofibers on each edge. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/588#issuecomment-8240355417) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5983#issuecomment-8240332549)
 
 - 2026-12-31 - Mounted HA ce257be, verifying the comparison of stable envelopes over a point in HA 7.3.1.1 (input #563). The ordinary client checks the strict fiber and the postcomposition universal property. [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/586#issuecomment-8240115859) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5959#issuecomment-8240088742)
