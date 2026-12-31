@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2442,
-      "lean_decl_count": 17871,
+      "lean_file_count": 2448,
+      "lean_decl_count": 17926,
       "rzk_files": [],
       "lean_files": [
         {
@@ -158,6 +158,10 @@
           "decls": [
             "categoricalPatternProduct"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/AppB/S02/I009.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HABook/Ch01/S01/S01/I001.lean",
@@ -2555,6 +2559,18 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch04/S01/S02/I009.lean",
+          "decls": [
+            "cutTargetCategory",
+            "IsConvexCut",
+            "boundaryCut",
+            "boundaryCut_separates",
+            "boundaryCut_surjective",
+            "boundaryCut_injective",
+            "boundaryCut_pullback"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch04/S01/S02/I011.lean",
           "decls": [
             "Replacement",
@@ -2697,6 +2713,49 @@
           "path": "external/higher-algebra/HABook/Ch04/S02/S03/I005.lean",
           "decls": [
             "leftModuleColimits"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch04/S02/S04/I001.lean",
+          "decls": [
+            "edgeOver_of_comp_eq",
+            "exists_actionTriangle",
+            "isCocartesianEdge_action_iff_isEquivalenceEdge",
+            "actionTriangle_of_algebraProjection",
+            "exists_actionFactorization",
+            "isCocartesianEdge_projection_iff",
+            "moduleSection_isOperadMap",
+            "moduleSection_cocartesian_projection",
+            "isCocartesianEdge_action_congr",
+            "forgetToFiberM_vertex",
+            "two",
+            "vertexPair",
+            "edgePair",
+            "exists_actionPair",
+            "moduleFiber_edgeOver",
+            "replace_moduleFiber_face",
+            "freeLeftModule_homotopy_invariant",
+            "edgeOver_comp_lmMap",
+            "lmMor_eq_of_singletonFibers",
+            "edgeOver_lm_of_edgeOver_forget",
+            "forget_lm_projA",
+            "forget_lm_projM",
+            "section_edgeOver",
+            "moduleEdge",
+            "exists_actionTuple_of_projections",
+            "lm_source_of_projections",
+            "exists_actionTuple",
+            "faceOfTriangle",
+            "map_faceOfTriangle",
+            "edgeMap_faceOfTriangle",
+            "ActionView",
+            "exists_actionView",
+            "actionView_component_classes",
+            "freeLeftModule_of_projections",
+            "projection_fiber",
+            "strong_projection",
+            "strong_ρA",
+            "strong_ρM"
           ]
         },
         {
@@ -6581,6 +6640,12 @@
             "restrictToAlg",
             "forgetToFiber",
             "barrBeckLurie"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S07/S03/I007.lean",
+          "decls": [
+            "barrBeckSplitColimitCriterion"
           ]
         },
         {
@@ -17768,6 +17833,19 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/PatternBaseChange.lean",
+          "decls": [
+            "restrictIso",
+            "restrictSquare",
+            "edgeOver",
+            "classified",
+            "sections",
+            "overEquiv",
+            "marking",
+            "trivialFibrations_iff"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/ProductPattern.lean",
           "decls": [
             "prodSimplices",
@@ -17978,6 +18056,12 @@
             "TargetReplacement.map_weak",
             "restrict",
             "compare"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/QuillenFibrantTest.lean",
+          "decls": [
+            "map_eq_of_agree"
           ]
         },
         {
