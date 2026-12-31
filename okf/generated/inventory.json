@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2512,
-      "lean_decl_count": 18858,
+      "lean_file_count": 2522,
+      "lean_decl_count": 18883,
       "rzk_files": [],
       "lean_files": [
         {
@@ -165,6 +165,10 @@
         },
         {
           "path": "external/higher-algebra/HABook/AppB/S02/I009.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/AppB/S02/I011.lean",
           "decls": []
         },
         {
@@ -2739,6 +2743,28 @@
             "isOperadMap_at",
             "evaluation_eq",
             "exists_pointwise_extension"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch03/S02/S02/I003.lean",
+          "decls": [
+            "relativeColimitDiagram_iff_isRelativeColimit",
+            "isRelativeLimitDiagram_strictFiber_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch03/S02/S02/I004.lean",
+          "decls": [
+            "algebraOver",
+            "algebraInclusion",
+            "strictFiber",
+            "evaluation_comp",
+            "algebraEvaluation",
+            "algebraEvaluation_fst",
+            "algebraEvaluation_unique",
+            "isTerminal_algebraOver_id",
+            "isTerminal_strictFiber_id",
+            "relativeLimit_iff_of_isTerminal"
           ]
         },
         {
@@ -5729,6 +5755,18 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I007.lean",
+          "decls": [
+            "approximationConditions",
+            "isApproximation",
+            "approximationFactorizationIndependence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I010.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I011.lean",
           "decls": [
             "weakApproximationCriterion"
@@ -5817,6 +5855,14 @@
           "decls": [
             "cartesianSymmetricMonoidalEquivalence"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S02/I001.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S02/I005.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HASpec/Ch02/S04/S03/I001.lean",
@@ -18899,6 +18945,13 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/PatternEquivalences.lean",
+          "decls": [
+            "mem_iff_isEquivalenceEdge_of_image",
+            "mem_iff_isEquivalenceEdge"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/ProductPattern.lean",
           "decls": [
             "prodSimplices",
@@ -19088,6 +19141,16 @@
             "derivedLeftIso",
             "derivedLeftIso_unit_compat",
             "localization_unit_whiskering_eq"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/FibrantComparisons.lean",
+          "decls": [
+            "exists_common_fibration_factorization",
+            "iff_of_fibration_factorizations",
+            "iff_postcomp_of_weakEquivalence",
+            "iff_precomp_of_weakEquivalence",
+            "iff_of_weakEquivalence_square"
           ]
         },
         {
@@ -20464,6 +20527,14 @@
             "IsOperadBifunctor.existsUnique_precomp",
             "ExhibitsOperadTensorProduct",
             "IsOperadBifunctor.exhibitsOperadTensorProduct_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Cartesian/AlgebraComparison.lean",
+          "decls": [
+            "exists_equivalence_productObjects",
+            "exists_equivalence_algebras",
+            "exists_categoricalEquivalences_operadMonoids"
           ]
         },
         {
