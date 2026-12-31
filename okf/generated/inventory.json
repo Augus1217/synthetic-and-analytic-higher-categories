@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2342,
-      "lean_decl_count": 16965,
+      "lean_file_count": 2370,
+      "lean_decl_count": 17204,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1853,6 +1853,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch02/S01/S04/I011.lean",
+          "decls": [
+            "trivialOperadEmbedding"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S01/S04/I012.lean",
           "decls": [
             "trivialOperadQuillenEquivalence"
@@ -2569,6 +2575,12 @@
           "path": "external/higher-algebra/HABook/Ch07/S03/S01/I007.lean",
           "decls": [
             "stableEnvelopeExistence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch07/S03/S01/I012.lean",
+          "decls": [
+            "tangentBundleLimitsColimits"
           ]
         },
         {
@@ -3582,6 +3594,12 @@
           "path": "external/higher-algebra/HASpec/Ch01/S03/S04/I006.lean",
           "decls": [
             "derivedRightAdjoint"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S04/I024.lean",
+          "decls": [
+            "modelHomotopyColimitRecognition"
           ]
         },
         {
@@ -4704,6 +4722,12 @@
           "path": "external/higher-algebra/HASpec/Ch03/S01/S01/I008.lean",
           "decls": [
             "operadicColimitConcatenation"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S01/I009.lean",
+          "decls": [
+            "weakOperadicColimitRelativeComparison"
           ]
         },
         {
@@ -5955,6 +5979,24 @@
             "restrictToAlg",
             "forgetToFiber",
             "barrBeckLurie"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S07/S03/I014.lean",
+          "decls": [
+            "splitFreeResolutionExistence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S07/S03/I016.lean",
+          "decls": [
+            "monadicComparisonFullyFaithful"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S07/S03/I017.lean",
+          "decls": [
+            "monadicComparisonWeakerCondition"
           ]
         },
         {
@@ -8076,6 +8118,49 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/AdjointableArrows.lean",
+          "decls": [
+            "square",
+            "Represents.condition_iff",
+            "categoricalEquivalences_of_isIso",
+            "yonedaEquiv_symm_map",
+            "square_map",
+            "ι_square_map_const",
+            "hom_eq_or_const",
+            "Represents.mem_admissibleArrows_iff",
+            "quasicategory_and_categoricalFibrations_admissibleArrows",
+            "adjoints_of_leftAdjointable",
+            "adjoints_of_rightAdjointable",
+            "Represents.mem_leftAdjointableArrows_iff",
+            "Represents.mem_rightAdjointableArrows_iff",
+            "quasicategory_and_categoricalFibrations_leftAdjointableArrows",
+            "quasicategory_and_categoricalFibrations_rightAdjointableArrows"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/AdjointableArrowsPresentable.lean",
+          "decls": [
+            "leftAdjoint_transfer",
+            "presentable_of_preimage",
+            "preimage_leftAdjointable",
+            "isPresentableQuasicategory_leftAdjointableArrows"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/AdjointableDiagramsPresentable.lean",
+          "decls": [
+            "mem_of_areHomotopic",
+            "leftArrows",
+            "rightArrows",
+            "oppositeArrows",
+            "mem_rightArrows_iff",
+            "rightArrows_eq_preimage",
+            "isPresentableQuasicategory_rightAdjointableArrows",
+            "isPresentableReflective_leftAdjointableDiagrams",
+            "isPresentableReflective_rightAdjointableDiagrams"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/CartesianCylinder.lean",
           "decls": [
             "one",
@@ -8092,6 +8177,177 @@
             "isPullback_fiber",
             "prod_hom_ext",
             "exists_prod_hom"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/CatInfinityArrows.lean",
+          "decls": [
+            "exists_factorization",
+            "areHomotopic_of_triangle",
+            "emptyQuasicategory",
+            "categoricalFibrations_empty",
+            "fibration_empty",
+            "isTerminal_empty",
+            "exists_fibrantArrow",
+            "categoricalEquivalences_toArrows_catInfinity"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/CatInfinityOppositeSquares.lean",
+          "decls": [
+            "N₁",
+            "N₂",
+            "triangle_unit_opposite",
+            "exists_strict_triangle",
+            "exists_opposite_square"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/CatInfinityPrisms.lean",
+          "decls": [
+            "actMap",
+            "act",
+            "map_act",
+            "act_eComp",
+            "act_vertex",
+            "edgeEquiv_symm_injective",
+            "trianglePath_eq",
+            "twoSimplexEquiv_edge_heq_filler",
+            "act_of_homInclusion_eq",
+            "act_eq_homEdge",
+            "heq_arrow_of_edgeEquiv_symm",
+            "IsTriangle.exists_filler",
+            "Th",
+            "nd",
+            "map_comp_app",
+            "val",
+            "map_val",
+            "val_comp",
+            "detour₁",
+            "detour₂",
+            "homMk_comp_eq",
+            "val_const",
+            "nerve_ext",
+            "val_comp_left",
+            "val_comp_right",
+            "IsTriangle.homMk_comp_eq_of_tetrahedron",
+            "exists_edge_functor",
+            "uncurry_symm_app",
+            "map_app_up",
+            "exists_isTriangle",
+            "IsTriangle.sigma_eq",
+            "act_map_const",
+            "isIso_homMk_act",
+            "IsTriangle.isIso_homMk_homEdge",
+            "IsTriangle.isIso_natTransHom",
+            "exists_represents",
+            "Represents.sigma_eq",
+            "IsTriangle.edges",
+            "δ_comp_eq",
+            "exists_tetrahedron",
+            "cell",
+            "map_cell",
+            "cell_whiskerLeft",
+            "face_eq",
+            "square_eq",
+            "homMk_comp_natTransComponent",
+            "comp_eq_of_tetrahedra",
+            "const_eq_map",
+            "Represents.edges",
+            "exists_prism"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/CatInfinityStrictSquares.lean",
+          "decls": [
+            "functionSpaceVertexEquiv_eq",
+            "σ_functionSpaceVertexEquiv",
+            "homInclusion_vertex",
+            "eq_of_homInclusion_σ",
+            "yonedaEquiv_symm_eq_edgeEquiv_symm",
+            "natTransHom_eq_id",
+            "exists_isTriangle_of_isStrictTriangle",
+            "squareSource",
+            "squareTarget",
+            "squareSrc",
+            "squareTgt",
+            "exists_homotopy_of_eq",
+            "exists_represents_eqToIso",
+            "toFunctor_edge",
+            "functionSpaceVertexEquiv_symm_toArrows",
+            "ι_comp_uncurry_toArrows",
+            "lift_comp_uncurry_toArrows",
+            "isStrictTriangle_toArrows",
+            "eq_of_edge",
+            "represents_toArrows"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/CocartesianSubcategory.lean",
+          "decls": [
+            "categoricalEquivalences_edgeMap",
+            "isCocartesianMap_of_categoricalEquivalences",
+            "mono_nerve_forgetCocartesian",
+            "categoricalFibrations_nerve_forgetCocartesian"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/CylinderCocartesianEdges.lean",
+          "decls": [
+            "label",
+            "fiber_fst",
+            "label_comp",
+            "hom_ext_label",
+            "exists_hom_label",
+            "comp_label",
+            "hom_ext_zero",
+            "isPullback_const",
+            "isPullback_id",
+            "isPullback_σ",
+            "IsCrossEdge",
+            "exists_isCrossEdge",
+            "exists_isCrossEdge_of_over",
+            "IsCrossEdge.eq",
+            "IsCrossEdge.source_eq",
+            "δ_σ₂",
+            "δ_σ₁",
+            "exists_edge_of_triangle",
+            "exists_triangle_of_edge",
+            "exists_triangle_of_isCocartesianEdge",
+            "isIso_of_isUniversal",
+            "exists_fiberInclusion",
+            "label_comp_eq",
+            "label_comp_fiber",
+            "fiber_comp_eq",
+            "target_eq",
+            "const_of_δ",
+            "nonempty_compStruct",
+            "IsUniversalEdge",
+            "isUniversalEdge_iff_of_eq",
+            "isUniversalEdge_iff",
+            "nonempty_compStruct_cylinder",
+            "IsCrossEdge.isUniversalEdge",
+            "IsCrossEdge.isCocartesianEdge",
+            "isCocartesianFibration_projection_iff",
+            "IsCrossEdge.comp",
+            "leftAdjointable_iff_of_comp_eq"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/CylinderEdges.lean",
+          "decls": [
+            "L",
+            "SubobjectFamily.homVertexEquiv_map",
+            "rightAdjoint_map_comp",
+            "whiskerLeft_app",
+            "whiskerRight_app",
+            "comp_eq_comp",
+            "cylinderMap",
+            "cylinderMap_projection",
+            "cylinderMap_toBase",
+            "fiberMap_cylinderMap",
+            "isCocartesianMap_cylinderMap_iff",
+            "map_cylinderFunctor_mem_range_iff"
           ]
         },
         {
@@ -8132,6 +8388,21 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/DiagramSubcategories.lean",
+          "decls": [
+            "quasicategory_coe",
+            "IsTriangle",
+            "Represents",
+            "SquareCondition",
+            "IsAdmissible",
+            "admissibleDiagrams",
+            "admissibleArrows",
+            "admissibleDiagrams_eq_iInf",
+            "leftAdjointableDiagrams",
+            "rightAdjointableDiagrams"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/IntervalFibrations.lean",
           "decls": [
             "degenerateEdges",
@@ -8168,6 +8439,14 @@
             "exists_of_isCocartesianMap",
             "edgeMap",
             "mem_range_forgetCocartesian_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/AdjointableDiagrams/PresentableDiagrams.lean",
+          "decls": [
+            "IsPresentableReflective",
+            "IsPresentableReflective.of_leftAdjoint",
+            "isPresentableReflective_admissibleDiagrams"
           ]
         },
         {
@@ -8361,6 +8640,19 @@
           "path": "external/higher-algebra/HigherAlgebra/CategoryTheory/UniqueUpToIso.lean",
           "decls": [
             "existsUnique_iso_of_iso_comp"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/CategoryTheory/UniversalArrows.lean",
+          "decls": [
+            "isUniversal_iff_isIso",
+            "isUniversal_iff_isIso'",
+            "nonempty_isUniversal_mk_iff_bijective",
+            "nonempty_isUniversal_mk_iff_bijective'",
+            "isUniversal_of_iso",
+            "isUniversal_of_iso'",
+            "isLeftAdjointable_iff_isUniversal",
+            "isIso_mateEquiv_iff_isUniversal"
           ]
         },
         {
@@ -21536,6 +21828,23 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Presentable/PresentableIntersections.lean",
+          "decls": [
+            "exists_leftAdjoint_of_forall_comp_π",
+            "exists_leftAdjoint_π",
+            "isPresentableQuasicategory_and_rightAdjoint_iInf_preimage"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Presentable/PresentablePullbacks.lean",
+          "decls": [
+            "mem_prR",
+            "of_mem_prR",
+            "pullback_mem_prR",
+            "isPresentableQuasicategory_and_rightAdjoints_of_isPullback"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Presentable/PullbackRightAdjoints.lean",
           "decls": [
             "isFinal_functionSpace_of_all_isFinal",
@@ -21698,6 +22007,18 @@
             "atVertex",
             "oppositeVertex",
             "paired"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/AdjointableSquareInvariance.lean",
+          "decls": [
+            "comp_inv_eq",
+            "componentIso",
+            "LeftAdjointable.of_vertical_iso",
+            "RightAdjointable.of_vertical_iso",
+            "exists_adjoints_of_square",
+            "leftAdjointable_of_categoricalEquivalences",
+            "rightAdjointable_of_categoricalEquivalences"
           ]
         },
         {
@@ -21876,6 +22197,19 @@
           "path": "external/higher-algebra/HigherAlgebra/Quasicategories/DirectedUnions.lean",
           "decls": [
             "exists_categoricalEquivalences_directedUnion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/EdgeDeterminedSubcomplexes.lean",
+          "decls": [
+            "isEdgeDeterminedSubcomplex_iff",
+            "innerFibration_ι_of_edges",
+            "quasicategory_and_categoricalFibrations_ι_of_edges",
+            "mem_of_δ_mem",
+            "isEdgeDeterminedSubcomplex_of_innerFibration",
+            "categoricalFibrations_ι_of_innerFibration",
+            "innerFibration_range_ι",
+            "categoricalFibrations_of_mono"
           ]
         },
         {
@@ -22110,6 +22444,16 @@
           "decls": [
             "nerveHomotopyCategoryFunctor",
             "nerveHomotopyCategoryFunctor_map"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/OppositeAdjointableSquares.lean",
+          "decls": [
+            "isUniversal_iff_of_op",
+            "opHomotopyIso",
+            "isUniversal_iff_edgeOpFlip",
+            "exists_edge_eqToHom'",
+            "rightAdjointable_iff_leftAdjointable_opFunctor"
           ]
         },
         {
@@ -22389,6 +22733,14 @@
             "isFiberFinal_twistedArrowProjection_fst_iff",
             "isFiberRepresentable_twistedArrowProjection_fst",
             "twistedArrowRepresentability"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/UniversalArrows.lean",
+          "decls": [
+            "leftAdjointable_iff_isUniversal",
+            "rightAdjointable_iff_isUniversal",
+            "exists_edge_eqToHom"
           ]
         },
         {
@@ -24884,6 +25236,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/CylinderTriangles.lean",
+          "decls": [
+            "isStrictTriangle_cylinder"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/FibrantArrows.lean",
           "decls": [
             "id_comp_aux",
@@ -25202,6 +25560,27 @@
             "isPushoutSquare_arrows",
             "equivalence_toArrows",
             "categoricalEquivalences_toArrows"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/StrictTriangles.lean",
+          "decls": [
+            "detour",
+            "filler_map",
+            "arrow_map",
+            "IsStrictTriangle",
+            "isStrictTriangle_iff_exists_ordinaryChainSimplex",
+            "mk₁_detour_eq",
+            "isStrictTriangle_map",
+            "eq_σ_δ",
+            "map",
+            "of_map",
+            "filler_eq",
+            "comp_heq",
+            "heq_arrow_of_eq",
+            "ext",
+            "exists_eq_σ_of_heq",
+            "exists_isStrictTriangle"
           ]
         },
         {
