@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1557,
-      "lean_decl_count": 10778,
+      "lean_file_count": 1558,
+      "lean_decl_count": 10779,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1663,6 +1663,12 @@
             "mono_proj",
             "range_proj",
             "fiber_iso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S02/S04/I013.lean",
+          "decls": [
+            "HABook.innerFibrationReflectivePullback"
           ]
         },
         {
