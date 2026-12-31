@@ -9,6 +9,8 @@ updated: "2026-12-31"
 
 # Change Log
 
+- 2026-12-31 - Mounted [HA #770](https://github.com/higher-category-formalization/higher-algebra/pull/770) at `9427d65` through [Hub #6215](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6215), adding three verified proofs and one reviewed statement. [Exact native gate and seven ordinary clients](https://github.com/higher-category-formalization/higher-algebra/pull/770#issuecomment-8253238539) · [Independent combined review](https://github.com/higher-category-formalization/higher-algebra/pull/770#pullrequestreview-6573831905)
+
 - 2026-12-31 - Mounted [HA #766](https://github.com/higher-category-formalization/higher-algebra/pull/766) at `57c7528`, integrating four submissions and verifying HA 7.1.4.1 with two newly reviewed statements. [Exact native gate and six ordinary clients](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6120#issuecomment-8252320304) · [Independent combined review](https://github.com/higher-category-formalization/higher-algebra/pull/766#pullrequestreview-6573465758)
 
 - 2026-12-31 - Mounted [HA #761](https://github.com/higher-category-formalization/higher-algebra/pull/761) at `9236727`, integrating 20 reviewed submissions with 13 proof promotions and three newly reviewed statements. [Exact Linux gate and 22 ordinary clients](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6134#issuecomment-8251799842) · [Independent combined review](https://github.com/higher-category-formalization/higher-algebra/pull/761#pullrequestreview-6573269563)
