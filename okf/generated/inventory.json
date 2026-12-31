@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2025,
-      "lean_decl_count": 14360,
+      "lean_file_count": 2044,
+      "lean_decl_count": 14466,
       "rzk_files": [],
       "lean_files": [
         {
@@ -706,6 +706,12 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S04/I012.lean",
+          "decls": [
+            "isRightComplete_of"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S02/S04/I013.lean",
           "decls": [
             "colimitCubeIffLimitCube"
@@ -1282,6 +1288,12 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S03/I004.lean",
+          "decls": [
+            "detectFinal"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S04/S03/I007.lean",
           "decls": []
         },
@@ -1315,6 +1327,10 @@
           "decls": [
             "extClosed_iff"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S04/I012.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HABook/Ch02/S01/S01/I001.lean",
@@ -5787,8 +5803,118 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch04/S08/S01/I003.lean",
+          "decls": [
+            "Obj",
+            "Fiber",
+            "markedProd",
+            "prodSharp",
+            "prodMarked",
+            "reindex",
+            "homSpace",
+            "idMap",
+            "compMap",
+            "enrichedCat",
+            "catOpSimp",
+            "forget",
+            "catOp",
+            "piCat",
+            "sliceIncl",
+            "sliceFunctor",
+            "colimitCategoriesCocartesianFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S08/S01/I004.lean",
+          "decls": [
+            "Obj",
+            "Fiber",
+            "markedProd",
+            "prodSharp",
+            "prodMarked",
+            "reindex",
+            "homSpace",
+            "idMap",
+            "compMap",
+            "enrichedCat",
+            "catOpSimp",
+            "forget",
+            "catOp",
+            "piCat",
+            "sliceIncl",
+            "sliceFunctor",
+            "colimitCategoriesSymmetricMonoidal"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S08/S01/I010.lean",
+          "decls": [
+            "operadCocompletionMonoidal"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S08/S01/I012.lean",
+          "decls": [
+            "presheafSymmetricMonoidal"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S08/S01/I014.lean",
+          "decls": [
+            "indSymmetricMonoidal"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S08/S01/I015.lean",
+          "decls": [
+            "Obj",
+            "Fiber",
+            "markedProd",
+            "prodSharp",
+            "prodMarked",
+            "reindex",
+            "homSpace",
+            "idMap",
+            "compMap",
+            "enrichedCat",
+            "catHatSimp",
+            "forget",
+            "catHatOp",
+            "piCat",
+            "sliceIncl",
+            "sliceFunctor",
+            "presentableTensorSymmetricMonoidal"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch04/S08/S01/I016.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S08/S01/I017.lean",
+          "decls": [
+            "Obj",
+            "Fiber",
+            "markedProd",
+            "prodSharp",
+            "prodMarked",
+            "reindex",
+            "homSpace",
+            "idMap",
+            "compMap",
+            "enrichedCat",
+            "catHatSimp",
+            "forget",
+            "catHatOp",
+            "piCat",
+            "sliceIncl",
+            "sliceFunctor",
+            "pairObj",
+            "singleObj",
+            "bifunctorIncl",
+            "bifunctorOf",
+            "presentableTensorRightAdjoints"
+          ]
         },
         {
           "path": "external/higher-algebra/HASpec/Ch04/S08/S02/I004.lean",
@@ -18918,6 +19044,13 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategories/EvaluationHomotopies.lean",
+          "decls": [
+            "const_app_zero",
+            "exists_homotopy_evalAtVertex_of_uncurry"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategories/ExtensionAlongEquivalence.lean",
           "decls": [
             "exists_extension_along_categoricalEquivalence",
@@ -20697,6 +20830,20 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/SemiSimplicial/CokernelAugmentations.lean",
+          "decls": [
+            "IsCokernelAugmentation",
+            "desc_comp",
+            "IsCokernelAugmentation.isIso_app_star",
+            "IsCokernelAugmentation.of_isIso",
+            "exactAt_alternatingFaceMapComplex_of_iso",
+            "exactAt_alternatingFaceMapComplex_of_isZero",
+            "isCokernelAugmentation_iff_aux",
+            "isCokernelAugmentation_iff",
+            "IsCokernelAugmentation.of_comp"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/SemiSimplicial/ColimitCones.lean",
           "decls": [
             "notStar",
@@ -22027,6 +22174,13 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/BoundedBelowSemisimplicialColimits.lean",
+          "decls": [
+            "IsTStructure.exists_isColimitOf_of_shift",
+            "isCokernelAugmentation_of_exactAt"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/BoundedCompleteComparison.lean",
           "decls": [
             "categoricalEquivalences_of_comp_comp",
@@ -22190,6 +22344,17 @@
             "homMk_colimitConeLeg_comp_comparison",
             "exists_natural_homEquiv_spectrumLift",
             "exists_shifted_addEquiv_spectrumLift"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/CompleteSemisimplicialColimits.lean",
+          "decls": [
+            "vertexDiagram",
+            "isCotower_app",
+            "exists_natTrans_towerEdge",
+            "exists_isColimitOf_of_isCotower",
+            "isIso_homotopyDiagramMap_app",
+            "exists_isColimitOf_and_isCokernelAugmentation"
           ]
         },
         {
@@ -22579,6 +22744,10 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/Generation/OrthogonalPair.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/Generation/Presentability.lean",
           "decls": [
             "Admissible",
@@ -22591,6 +22760,10 @@
           "decls": [
             "recognitionOfReflection"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/Generation/ShiftPresentability.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HigherAlgebra/Stable/GeneratorDetection.lean",
@@ -22728,11 +22901,36 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/HomotopyObjectTruncations.lean",
+          "decls": [
+            "opEdgeMap_edge",
+            "IsLeftComplete.isZero_of_forall_shift",
+            "IsRightComplete.isZero_of_forall_shift",
+            "IsDoubleTruncation.isIso_of_isIso_homotopyObjectFunctor_map",
+            "IsDoubleTruncation.isIso_homotopyObjectFunctor_map_of_isLocalizationMorphism_op",
+            "IsDoubleTruncation.isLocalizationMorphism_op_of_isIso"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/HomotopyObjectVanishing.lean",
           "decls": [
             "shift_one_of_isZero_doubleTruncation",
             "shift_succ_of_isZero_homotopyObject",
             "isZero_of_isZero_homotopyObjects"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/HomotopyObjectsOfFiberSequences.lean",
+          "decls": [
+            "HasFiberSequence.isIso_homotopyObjectFunctor_map_left"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/HomotopyObjectsOfShifts.lean",
+          "decls": [
+            "IsStable.categoricalEquivalences_shiftFunctor",
+            "IsStable.nonempty_shiftFunctor_comp_homotopyObjectFunctor_iso",
+            "IsDoubleTruncation.exists_isHomotopyObjectFunctor_iso"
           ]
         },
         {
