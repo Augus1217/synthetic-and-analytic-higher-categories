@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2134,
-      "lean_decl_count": 15316,
+      "lean_file_count": 2150,
+      "lean_decl_count": 15455,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2053,6 +2053,36 @@
         {
           "path": "external/higher-algebra/HABook/Ch02/S03/S01/I009.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S02/I001.lean",
+          "decls": [
+            "generalizedInfinityOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S02/I002.lean",
+          "decls": [
+            "generalizedOperadMap"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S02/I005.lean",
+          "decls": [
+            "operadIffGeneralizedContractibleZero"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S02/I010.lean",
+          "decls": [
+            "familyOfInfinityOperads"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S02/I011.lean",
+          "decls": [
+            "familyOfOperadsIffFibration"
+          ]
         },
         {
           "path": "external/higher-algebra/HABook/Ch02/S04/S01/I002.lean",
@@ -17099,6 +17129,195 @@
             "strictFiber_vertex_ext",
             "isLocalObject_fullSubcategory_iff",
             "exists_isPullback_directSums"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/Basic.lean",
+          "decls": [
+            "FinitePointed.IsInertPushoutSquare",
+            "IsClassifiedByPullbackSquare",
+            "isClassifiedByPullbackSquare_of_isIso",
+            "IsSquareOf",
+            "HasPullbackFibers",
+            "HasRelativeLimitSquares",
+            "IsGeneralizedOperad",
+            "isGeneralizedOperad_id",
+            "IsGeneralizedOperad.isCategoricalFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/ContractibleZero.lean",
+          "decls": [
+            "isInertProduct_zero_iff",
+            "HasInertSquareExtensions.hasInertGluing",
+            "isInfinityOperad_iff_isGeneralizedOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/Criterion.lean",
+          "decls": [
+            "HasInertGluing",
+            "hasInertProducts_iff_hasSegalMappingSpaces",
+            "isInfinityOperad_of_hasInertGluing"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/Families.lean",
+          "decls": [
+            "IsInfinityOperad.of_isIso",
+            "IsFamilyInertEdge",
+            "HasFiberwiseInertLifts",
+            "HasInertRelativeProducts",
+            "familyFiber",
+            "familyFiberMap",
+            "HasOperadFibers",
+            "IsOperadFamily",
+            "hasInertRelativeProducts_iff",
+            "isCocartesianEdge_id",
+            "isOperadFamily_id",
+            "quasicategory_prod",
+            "quasicategory_of_isCategoricalFibration_prod",
+            "IsOperadFamily.quasicategory",
+            "IsOperadFamily.isFamilyInertEdge_const"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/FamilyCriterion.lean",
+          "decls": [
+            "isPullback_zero",
+            "isOperadFamily_iff_isGeneralizedOperad"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/FamilyEdges.lean",
+          "decls": [
+            "isInertEdge_snd_iff",
+            "IsFamilyInertEdge.isInertEdge",
+            "isFamilyInertEdge_iff",
+            "exists_edge_eq",
+            "HasFiberwiseInertLifts.exists_edge",
+            "hasFiberwiseInertLifts_iff",
+            "hasInertRelativeProducts_iff_hasInertProducts",
+            "isRelativeLimitDiagram_iff_of_isInert",
+            "hasRelativeLimitSquares_iff_of_isOperadMap"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/FamilyFibers.lean",
+          "decls": [
+            "fiberι",
+            "fiberι_comp_fst",
+            "isPullback_familyFiber",
+            "fiberι_over",
+            "exists_fiber_vertex",
+            "exists_familyFiber_vertex_iff",
+            "exists_fiber_edge",
+            "quasicategory_familyFiber",
+            "isCocartesianLift_fiber",
+            "exists_fiber_lift",
+            "HasFiberwiseInertLifts.hasInertLifts_familyFiberMap",
+            "isCocartesianLift_map_fiberι",
+            "HasInertProducts.familyFiberMap",
+            "symm_edge_comp_eq_const_iff",
+            "map_fiberι_edge",
+            "exists_inverse_edge",
+            "exists_common_inverse_edge",
+            "isIso_map_fst",
+            "HasInertSquareExtensions.hasInertGluing_familyFiberMap",
+            "HasOperadFibers.hasInertSquareExtensions"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/InertProducts.lean",
+          "decls": [
+            "IsInertPartition",
+            "IsInertPartition.exists_equiv",
+            "IsInert.comp",
+            "ρ_ne_none_iff",
+            "inertComplementObj",
+            "inertComplement",
+            "isInertPartition_inertComplement",
+            "inertSquarePartition",
+            "IsInertPushoutSquare.isInertPartition",
+            "IsInertProduct",
+            "isRelativeProduct_iff_of_isCocartesianLift",
+            "isRelativeProduct_iff_isInertProduct",
+            "ρ_one",
+            "isInertProduct_one",
+            "isRelativeLimitDiagram_square_iff_isInertProduct",
+            "exists_isCocartesianSquare",
+            "isSquareOf_comp_iff",
+            "HasInertProducts",
+            "HasInertProducts.hasRelativeLimitSquares",
+            "dropLast",
+            "toZero",
+            "isInert_toZero",
+            "last",
+            "dropLast_toFun_eq_some_iff",
+            "isInert_dropLast",
+            "isInertPushoutSquare_dropLast",
+            "HasRelativeLimitSquares.hasInertProducts"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/ObjectsOverZero.lean",
+          "decls": [
+            "Quasicategory.kanComplex_and_isWeaklyContractible_iff",
+            "toZeroNatTrans",
+            "zeroHomotopy",
+            "ι₀_zeroHomotopy",
+            "ι₁_zeroHomotopy",
+            "lift_zeroHomotopy",
+            "lift_const_snd_zeroHomotopy",
+            "HasInertLifts.isRelativelyFinal",
+            "isRelativelyFinal_of_isPullback_prod"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/PullbackFibers.lean",
+          "decls": [
+            "horn_comp_uliftSquareIso",
+            "coneLift",
+            "inr_coneLift",
+            "cone_comp_uliftSquareIso",
+            "isPullbackSquare_uliftSquareIso_iff",
+            "coneIso",
+            "hornCone",
+            "hornCone_coneIso",
+            "bookCospanInSquare_coneIso",
+            "isPullback_cone",
+            "isPullback_cone'",
+            "isCocartesianEdge_cone_iff",
+            "isSection_of_cone",
+            "isPullbackSquare_iff_categoricalEquivalences",
+            "isClassifiedByPullbackSquare_of_sections",
+            "IsClassifiedByPullbackSquare.exists_section",
+            "HasInertSquareExtensions",
+            "IsSquareOf.diagonal_eq",
+            "IsSquareOf.exists_isInert",
+            "IsSquareOf.eq",
+            "exists_isSquareOf",
+            "isCocartesianEdge_const",
+            "isCocartesianEdge_square",
+            "isCocartesianEdge_pullbackSnd_iff",
+            "isCocartesianFibration_snd",
+            "exists_hornMap",
+            "ι₀₂_app_one",
+            "hasPullbackFibers_of_extensions",
+            "edgeOver_id_of_const",
+            "exists_isSquareWithSides_of_opposite",
+            "exists_homotopy_edges",
+            "exists_extension_of_homotopy",
+            "extensions_of_hasPullbackFibers",
+            "hasPullbackFibers_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/SquareExtensions.lean",
+          "decls": [
+            "IsCocartesianLift.comp",
+            "exists_isCocartesianLift",
+            "IsInfinityOperad.hasInertSquareExtensions"
           ]
         },
         {

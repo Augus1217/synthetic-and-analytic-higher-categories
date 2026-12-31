@@ -1,12 +1,12 @@
 ---
 type: progress-dashboard
 title: Formalization Progress
-description: Statement reviews, book ledger resolution, Lean proof coverage, project queues and verification evidence.
+description: Active priorities, book ledger resolution, Lean proof coverage, project queues and verification evidence.
 ---
 
 # Formalization Progress
 
-[Active priorities](#active-priorities) · [Paused tracks](#paused-tracks) · [Paper tracks](#paper-level-research-tracks) · [HA progress](#higher-algebra-in-lean) · [HTT progress](#higher-topos-theory-in-lean) · [Work queues](#work-queues) · [Research notes](#informal-mathematical-research) · [Rzk evidence](#rzk-verification-evidence) · [Book roadmaps](#book-and-source-roadmaps)
+[Active priorities](#active-priorities) · [Paused tracks](#paused-tracks) · [Paper tracks](#paper-level-research-tracks) · [HTT progress](#higher-topos-theory-in-lean) · [Work queues](#work-queues) · [Research notes](#informal-mathematical-research) · [Rzk evidence](#rzk-verification-evidence) · [Book roadmaps](#book-and-source-roadmaps)
 
 ## Active priorities
 
@@ -17,15 +17,15 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 - **Evidence** — State the construction, hypotheses and scope of each result
 - **Next steps** — Select work by its independent mathematical purpose
 
-**[Higher Algebra in Lean](#higher-algebra-in-lean)** ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29))
-
-- **Evidence** — [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/226dfbedfbf1229eb06c912a96f4ddbbad7b238b/catalog) · [Track 04 blueprint](../blueprint/04-higher-algebra.md)
-- **Next steps** — Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming.
-
 **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580))
 
 - **Evidence** — Book ledger, 1,713 / 1,730 resolved · 1,620 covered in Lean at [`172a554`](https://github.com/higher-category-formalization/higher-topos-theory/blob/172a554246dd070391bc174e362a0cbb718f63b1/docs/ledger.csv)
 - **Next steps** — Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](https://github.com/higher-category-formalization/lean-formalizations/tree/781354f0849cb8260f88e362ec6ca51b3defd7f0)
+
+**[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29))
+
+- **Evidence** — [Statement reviews and verified proofs](#higher-algebra-in-lean) · [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/4bb62f4190c94a5e5ba93b406c18b8d10c28d3a1/catalog)
+- **Next steps** — Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming.
 
 ## Paused tracks
 
@@ -58,40 +58,6 @@ These drafts are paper-only. Lean verification of their full claims remains open
 **[`okf/cat-universe/`](https://github.com/higher-category-formalization/directed-type-theory/tree/1aad1b5e5a3e143eae257990fb7673c70acecc49/okf/cat-universe)** · Revision `1aad1b5` · Specification `d0a4379b7c9c3d7f`
 
 - Audit [#1884](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1884) → [#1888](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1888), [#1889](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1889), [#1890](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1890)
-
-## Higher Algebra in Lean
-
-**HA statement review** `███▉░░░░░░░░░░░░░░░░` **19.9%** · 570 / 2,866 items reviewed
-
-**Lean proof coverage** — **12.8%** · 366 / 2,866 verified
-
-![Higher Algebra statement reviews and verified Lean proofs over time](ha.svg)
-
-[HA catalog at `226dfbe`](https://github.com/higher-category-formalization/higher-algebra/blob/226dfbedfbf1229eb06c912a96f4ddbbad7b238b/catalog/items.csv) · [Item metadata](https://github.com/higher-category-formalization/higher-algebra/tree/226dfbedfbf1229eb06c912a96f4ddbbad7b238b/metadata) · [Review criteria](https://github.com/higher-category-formalization/higher-algebra/blob/226dfbedfbf1229eb06c912a96f4ddbbad7b238b/docs/reviews.md)
-
-Reviewed includes `reviewed`, `linked` and `verified`. Only `verified` counts toward proof coverage. Both percentages use the full catalog, including remarks and entries without metadata.
-
-[Change since the previous catalog or metadata revision `048b25b`](https://github.com/higher-category-formalization/higher-algebra/compare/048b25b8b61d269b684e38216c5d4cec18d0d315...226dfbedfbf1229eb06c912a96f4ddbbad7b238b) — +4 verified
-
-<a id="ha-by-chapter"></a>
-
-<details>
-<summary>HA progress by chapter and appendix</summary>
-
-| Scope | Progress |
-| --- | --- |
-| Introduction | **0.0% reviewed** · 0 / 3<br>**0.0% verified** · 0 / 3 |
-| Chapter 1 | **79.3% reviewed** · 238 / 300<br>**73.0% verified** · 219 / 300 |
-| Chapter 2 | **47.3% reviewed** · 133 / 281<br>**38.4% verified** · 108 / 281 |
-| Chapter 3 | **31.9% reviewed** · 53 / 166<br>**1.8% verified** · 3 / 166 |
-| Chapter 4 | **13.7% reviewed** · 89 / 652<br>**0.6% verified** · 4 / 652 |
-| Chapter 5 | **3.6% reviewed** · 18 / 500<br>**1.8% verified** · 9 / 500 |
-| Chapter 6 | **2.5% reviewed** · 9 / 356<br>**2.2% verified** · 8 / 356 |
-| Chapter 7 | **3.5% reviewed** · 14 / 405<br>**0.7% verified** · 3 / 405 |
-| Appendix A | **6.7% reviewed** · 9 / 135<br>**6.7% verified** · 9 / 135 |
-| Appendix B | **10.3% reviewed** · 7 / 68<br>**4.4% verified** · 3 / 68 |
-
-</details>
 
 ## Higher Topos Theory in Lean
 
@@ -135,6 +101,14 @@ Refuted items have a counterexample to at least one printed claim. Track work on
 | Appendix A | **100% resolved** · 226 / 226<br>**90.7% Lean proof coverage** · 205 / 226 |
 
 </details>
+
+## Higher Algebra in Lean
+
+![Higher Algebra statement reviews and verified proofs over time](ha.svg)
+
+Of [2,866 catalog items](https://github.com/higher-category-formalization/higher-algebra/tree/4bb62f4190c94a5e5ba93b406c18b8d10c28d3a1/catalog/items.csv), **570** (19.89%) have reviewed statements, including **371** (12.94%) with verified proofs.
+
+[Item metadata at `4bb62f4`](https://github.com/higher-category-formalization/higher-algebra/tree/4bb62f4190c94a5e5ba93b406c18b8d10c28d3a1/metadata) · Reviewed includes `reviewed`, `linked` and `verified`. Only `verified` counts toward proof coverage.
 
 ## Riehl–Verity and Cisinski in Lean
 
@@ -258,11 +232,11 @@ The [recorded optimized postfix comparison](https://github.com/higher-category-f
 
 ## Book and source roadmaps
 
-Partial stages have checked components or prerequisites. Stage counts are separate from [HA catalog progress](#higher-algebra-in-lean) and [HTT ledger progress](#higher-topos-theory-in-lean).
+Partial stages have checked components or prerequisites. These counts are separate from the HTT ledger.
 
 - [Cisinski — Higher Categories and Homotopical Algebra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9) · 0/4 complete · 3 partial
 - [Riehl–Verity — Elements of ∞-Category Theory](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8) · 0/4 complete · 3 partial
-- [Lurie — Higher Algebra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6) · 0/4 complete · 4 partial
+- [Lurie — Higher Algebra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6) · 0/4 complete · 1 partial
 - [Clausen–Scholze — Condensed Mathematics](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/7) · 0/3 complete · 0 partial
 - [Martini–Wolf and Weinberger — Internal and Synthetic Higher Categories](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/10) · 0/4 complete · 2 partial
 
@@ -286,9 +260,9 @@ Partial stages have checked components or prerequisites. Stage counts are separa
 ### Lurie — Higher Algebra
 
 - **HA-1** · Pointed and stable ∞-categories · **Partial** · [Track 04](../blueprint/04-higher-algebra.md)
-- **HA-2** · ∞-Operads and symmetric monoidal ∞-categories · **Partial** · [Track 04](../blueprint/04-higher-algebra.md)
-- **HA-3** · Algebras, modules and monadicity · **Partial** · [Track 04](../blueprint/04-higher-algebra.md)
-- **HA-4** · Presentable tensor products and Eₖ-algebras · **Partial** · [Track 04](../blueprint/04-higher-algebra.md)
+- **HA-2** · ∞-Operads and symmetric monoidal ∞-categories · **Open**
+- **HA-3** · Algebras, modules and monadicity · **Open**
+- **HA-4** · Presentable tensor products and Eₖ-algebras · **Open**
 
 ### Clausen–Scholze — Condensed Mathematics
 
