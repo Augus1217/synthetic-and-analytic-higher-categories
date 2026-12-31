@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-31 - Mounted HA a063203, recording the bounded derived inclusion proof for 1.3.5.10 (input #580). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/621#issuecomment-8242376265) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5987#issuecomment-8242353691)
+
 - 2026-12-31 - Mounted HA e03105e, recording the reflective pullback proof for 2.2.4.13 (input #587). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/619#issuecomment-8242211628) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5989#issuecomment-8242154711)
 
 - 2026-12-31 - Mounted HA baac201, recording the exact-head contributor Structure workflow correction (input #612). [Exact gate](https://github.com/higher-category-formalization/higher-algebra/pull/617#issuecomment-8241996256) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6016#issuecomment-8241950141)
