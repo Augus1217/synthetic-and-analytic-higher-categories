@@ -206,7 +206,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Jan 1, 2027, 14:33 JST*
+*Updated Jan 1, 2027, 15:30 JST*
 
 **Higher Algebra / stable foundations and gapped objects**
 
@@ -246,39 +246,15 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 **Higher Algebra / contributor verification and integration**
 
-[Five verified proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) were mounted after exact combined review and build. The project's subsequent [latest mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6548) brings the total to 505 verified proofs and 648 reviewed items, adding spectra t-structure, cohomology representability, approximation cancellation and detection, and the family free-algebra criterion. The new 3.1.3.15 entry is a reviewed statement, not a proof.
+[Five verified proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) were mounted after exact combined review and build. The project's subsequent [latest mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6577) brings the total to 510 verified proofs and 654 reviewed items, adding five proofs and six statement-only reviews; the latter remain distinct from verified proofs.
 
 **Contributors** — [Keima](https://github.com/Yonoha)
-
-**Higher Algebra / repository history maintenance**
-
-[The metadata-only history migration and Hub pin refresh](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6071) preserved the Git trees of main and 66 integration branches; no mathematical coverage was added.
-
-**Contributors** — [Ryoji](https://github.com/kotonagusi)
-
-**Higher Topos Theory / refactoring and downstream compatibility**
-
-[The fixed seven-PR cleanup candidate](https://github.com/higher-category-formalization/higher-topos-theory/pull/2761) adds a combined-tree name-qualification fix and preserves the mathematical statements. Native verification and integration remain pending.
-
-**Contributors** — [Ryoji](https://github.com/kotonagusi)
-
-**Higher Topos Theory / maintainer licensing and distribution**
-
-[The maintainer-owned HTT license grant](https://github.com/higher-category-formalization/higher-topos-theory/pull/2749) offers MIT OR Apache-2.0 for covered original work, retaining other contributors' rights and attribution obligations.
-
-**Contributors** — [Ryoji](https://github.com/kotonagusi)
 
 **OKF / documentation and navigation**
 
 [HA progress and chapter totals](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6150) distinguish reviewed statements and verified proofs, alongside HTT ledger resolution and coverage. [HA README source-check guidance](https://github.com/higher-category-formalization/higher-algebra/pull/728) links the chart, review guide and worked example.
 
 **Contributors** — [Keima](https://github.com/Yonoha)
-
-**OKF / mathematical scope and source corrections**
-
-[The maintainer workflow for dependencies on refuted statements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6111) requires bounded examination, independent challenge and a human scope decision; no proof credit or ledger status follows from the report.
-
-**Contributors** — [Ryoji](https://github.com/kotonagusi)
 
 <!-- member-activity:end -->
 
