@@ -206,7 +206,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Jan 1, 2027, 08:31 JST*
+*Updated Jan 1, 2027, 09:28 JST*
 
 **Higher Algebra / stable foundations and spectral sequences**
 
@@ -222,7 +222,7 @@ Semisimplicial spectral sequences and realizations (1.2.4.9–11) and [the corre
 
 **Higher Algebra / ∞-operads and monoidal envelopes**
 
-[Relative monoidal envelopes](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) (2.2.4.9) and active concatenation, wreath products and operadic colimit comparisons are verified. [The latest ten-input batch](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6366) verifies 2.2.4.12, 2.3.3.7 and .10, and 2.4.2.1 and .5; 2.4.2.8 is a reviewed statement. Earlier subset and chosen-input diagram proofs include empty arity. The 2.3.3.14 and .16 approximation statements remain reviewed separately from their general proofs.
+[Relative monoidal envelopes](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) (2.2.4.9) and active concatenation, wreath products and operadic colimit comparisons are verified. [The ten-input batch](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6366) verified 2.2.4.12, 2.3.3.7 and .10, and 2.4.2.1 and .5. [Six new assembly and generalized-operad statements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6396) were reviewed, including the corrected weak-approximation conclusion of 2.3.4.8(2), with the conditional Kan upgrade and separate counterexample. These are statement reviews, not proofs.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
@@ -276,7 +276,7 @@ Twisted-arrow representability and Yoneda classification (5.2.1.10–11) are ver
 
 **Higher Algebra / contributor verification and integration**
 
-Independent exact-head and combined review, native builds, ordinary clients and serial pins remain in place. The eight-input mount and [fifteen-input mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6358) added nine verified proofs and eight reviewed statements with 11 and 17 client checks. [Ten further inputs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6366) added eight verified proofs, one reviewed statement and two library contributions with 14 ordinary replays. Mounted HA counts 474 verified proofs and 634 reviewed items.
+Independent exact-head and combined review, native builds, ordinary clients and serial pins remain in place. The eight-input mount and [fifteen-input mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6358) added nine verified proofs and eight reviewed statements with 11 and 17 client checks. [Ten further inputs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6366) added eight verified proofs, one reviewed statement and two library contributions with 14 ordinary replays. The latest mount adds six reviewed assembled-operad statements with exact verification and independent combined review; mounted HA counts 474 verified proofs and 640 reviewed items.
 
 **Contributors** — [Keima](https://github.com/Yonoha), [ochachacha](https://github.com/ochachacha)
 
