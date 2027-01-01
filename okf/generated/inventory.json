@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2556,
-      "lean_decl_count": 19104,
+      "lean_file_count": 2625,
+      "lean_decl_count": 19600,
       "rzk_files": [],
       "lean_files": [
         {
@@ -155,6 +155,12 @@
           "path": "external/higher-algebra/HABook/AppB/S01/I001.lean",
           "decls": [
             "categoricalPatternAnodyne"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/AppB/S01/I006.lean",
+          "decls": [
+            "categoricalPatternLifting"
           ]
         },
         {
@@ -1236,6 +1242,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S04/I024.lean",
+          "decls": [
+            "modelHomotopyColimitRecognition"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S03/S05/I001.lean",
           "decls": [
             "grothendieckAbelian"
@@ -1307,6 +1319,12 @@
           "path": "external/higher-algebra/HABook/Ch01/S03/S05/I014.lean",
           "decls": [
             "quasiIsoMapping"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S05/I015.lean",
+          "decls": [
+            "grothendieckOrdinaryNerveLocalization"
           ]
         },
         {
@@ -2411,6 +2429,31 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S03/I014.lean",
+          "decls": [
+            "tupleCriterionOfFibration",
+            "factorForTupleTest"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S03/I015.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S03/I016.lean",
+          "decls": [
+            "compatibleLifts"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S04/I001.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S04/I002.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S04/S01/I001.lean",
           "decls": [
             "fiberPoint",
@@ -2506,6 +2549,10 @@
         },
         {
           "path": "external/higher-algebra/HABook/Ch02/S04/S02/I005.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S04/S02/I008.lean",
           "decls": []
         },
         {
@@ -2656,6 +2703,88 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch03/S01/S01/I007.lean",
+          "decls": [
+            "joinLeft",
+            "JoinedBoundary",
+            "joinedBoundary",
+            "UnderFiber",
+            "underJoin",
+            "fiberJoin",
+            "underJoin_inl",
+            "fiberJoin_inr",
+            "fiberJoin_comp",
+            "fiberJoin_injective",
+            "toUnderFiber",
+            "fiberJoin_toUnderFiber",
+            "restrictFiber",
+            "postFiber",
+            "fiberJoin_restrict",
+            "fiberJoin_post",
+            "fiberComparison",
+            "lastVertex",
+            "boundaryLastVertex",
+            "comparison_of_joinedLifts",
+            "joinedLift_of_fiberFace",
+            "fiberPoint",
+            "lastVertex_coface",
+            "JoinedLifting",
+            "firstHorn_le_boundary",
+            "fromFirstHorn",
+            "firstHornVertex",
+            "firstHornVertex_ι",
+            "firstHornBoundaryPushout",
+            "underJoin_comp",
+            "postUnder",
+            "underJoin_post",
+            "fill_firstPrismCell",
+            "initialPrism_innerStages",
+            "zeroPrismAttachingMap_ι",
+            "initialPrism_horn_base",
+            "initialPrism_horn_vertex",
+            "fill_missingFacePrism",
+            "simplexOpp",
+            "prismOpp",
+            "prismOpp_fst",
+            "prismOpp_snd",
+            "prismOpp_whisker",
+            "prismOpp_top",
+            "prismOpp_const",
+            "opBoundaryIso_last",
+            "initialPrism_edge_in_side",
+            "op_const_edge",
+            "extend_terminalPrism",
+            "terminalClamp",
+            "terminalClampHorn",
+            "hornLastPoint",
+            "clampOnHorn",
+            "clampOnHorn_ι",
+            "terminalClamp_upper",
+            "terminalClamp_vertical",
+            "clampOnHorn_lower",
+            "clampOnHorn_upper",
+            "clampOnHorn_vertical",
+            "lift_through_terminalPrism",
+            "activePointed",
+            "activeNerve",
+            "mem_activeNerve",
+            "innerFibration_activeNerve",
+            "active_eq_preimage",
+            "innerFibration_activeRestriction",
+            "activeQuasicategory",
+            "activeRestriction_inner",
+            "boundaryLastVertex_const",
+            "joinedLifting_of_comparison"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch03/S01/S01/I009.lean",
+          "decls": [
+            "piFinTwoIso",
+            "innerFibration_of_preimage"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch03/S01/S01/I015.lean",
           "decls": [
             "isEquivalenceEdge_of_cocartesian",
@@ -2789,6 +2918,34 @@
             "sliceDegreeStage_zero",
             "categoricalEquivalences_sliceDegreeStage_succ",
             "iSup_sliceDegreeStage"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch03/S01/S03/I001.lean",
+          "decls": [
+            "isOperadMap_relative_restriction",
+            "activeSubcomplex",
+            "activeSubcomplex_preimage",
+            "isPullback_activeSubcomplex",
+            "exists_coneLift",
+            "exists_activeConeLift",
+            "freeAlgebraRestriction_terminal",
+            "activePointed",
+            "activeNerve_eq_range",
+            "quasicategory_activeSubcomplex",
+            "coherentEndpoint",
+            "exists_coherentInitialLiftFamily",
+            "exists_coherentConeFamily_of_lifts",
+            "restrictMap",
+            "restrictMap_ι",
+            "isPullback_restrictMap",
+            "trivialKanFibrations_pullback_of_square",
+            "targetProjection",
+            "restrictedComparison_of_rightAnodyne_square",
+            "fullSubcategory_preimage_of_vertices",
+            "restrictedColimit",
+            "restrictedColimit_iff_of_coherentConeFamily",
+            "restrictedColimit_iff_of_coneLifts"
           ]
         },
         {
@@ -2969,6 +3126,12 @@
             "evaluateFamily_injective",
             "vertexEdge_whiskerRight",
             "algebraOperadConstruction"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch03/S02/S04/I003.lean",
+          "decls": [
+            "algebraOperadFibration"
           ]
         },
         {
@@ -3831,6 +3994,10 @@
           "decls": [
             "excisiveOpposite"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch06/S02/S01/I004.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HABook/Ch07/S01/S01/I004.lean",
@@ -5999,6 +6166,10 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I008.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I010.lean",
           "decls": []
         },
@@ -6007,6 +6178,10 @@
           "decls": [
             "weakApproximationCriterion"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I012.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I013.lean",
@@ -6036,6 +6211,18 @@
         },
         {
           "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I016.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I017.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I018.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S03/I019.lean",
           "decls": []
         },
         {
@@ -6208,6 +6395,12 @@
           "path": "external/higher-algebra/HASpec/Ch02/S04/S04/I004.lean",
           "decls": [
             "cocartesianConeRestriction"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S04/S04/I005.lean",
+          "decls": [
+            "cocartesianBoundaryRestriction"
           ]
         },
         {
@@ -7762,6 +7955,10 @@
           "decls": [
             "splitSimplicialObject"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S07/S02/I004.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HASpec/Ch04/S07/S02/I011.lean",
@@ -13045,6 +13242,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Differentiation/LeftExact.lean",
+          "decls": [
+            "universal_of_eq"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Differentiation/UnaryComparison.lean",
           "decls": [
             "mapClass",
@@ -14666,6 +14869,19 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Fibrations/CocartesianTwoOfSix.lean",
+          "decls": [
+            "edge_apply",
+            "nonempty_compStruct_stdSimplex",
+            "compStruct_simplex",
+            "exists_homMk_eq",
+            "epi_homMk_of_isCocartesianEdge",
+            "exists_homMk_comp_eq",
+            "isCocartesianEdge_of_comp_of_comp",
+            "isCocartesianEdge_last_of_long_of_long"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Fibrations/ConeRestriction.lean",
           "decls": [
             "exists_trivialKanFibrations_restriction",
@@ -14849,6 +15065,19 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Fibrations/OuterHornFace.lean",
+          "decls": [
+            "exists_firstOuterHorn_pushout",
+            "hasLift_of_isCocartesianEdge",
+            "hasLift_of_isCocartesianEdgeOver",
+            "exists_lastVertex_contraction",
+            "hasLift_of_isCocartesianEdgeOver_lastVertex",
+            "exists_lift_horn_aux",
+            "exists_lift_horn_aux'",
+            "exists_lift_horn_of_isCocartesianEdgeOver"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Fibrations/Pairing.lean",
           "decls": [
             "quasicategory_prod",
@@ -14911,6 +15140,28 @@
             "trivialKanFibrations_fiberChange_of_isRelativeInitialVertex",
             "isIso_of_trivialKan",
             "hasSimplicialHomotopyInverse_fiberSquareTop_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Fibrations/RightFibrationCriteria.lean",
+          "decls": [
+            "HasContractibleKanFibers",
+            "trivialKanFibrations_iff_pullback_snd",
+            "HasContractibleKanFibers.baseChange",
+            "HasContractibleKanFibers.precomp",
+            "kanPoint",
+            "cancelPoint",
+            "ofCover",
+            "trivialKanFibrations_of_contractibleKanFibers",
+            "HasContractibleLiftSpaces",
+            "HasContractibleLiftSpaces.change",
+            "HasContractibleLiftSpaces.triangles",
+            "HasContractibleLiftSpaces.cartesian",
+            "HasContractibleLiftSpaces.exists_lift",
+            "isRightFibration_iff_hasContractibleLiftSpaces",
+            "interval",
+            "endpoint",
+            "trivialKanFibrations_of_finalFibers"
           ]
         },
         {
@@ -16383,6 +16634,22 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/GrothendieckAbelian/OrdinaryNerveLocalization.lean",
+          "decls": [
+            "exists_functor_homotopyCategory",
+            "isIso_homMk_map_iff_quasiIso",
+            "isLocalizationAt_quasiIso_of_leftAdjoint",
+            "isLocalizationAt_quasiIso_nerve_comp_leftAdjoint"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/GrothendieckAbelian/QuasiIsoLocality.lean",
+          "decls": [
+            "exists_quasiIso_rlp",
+            "isLocal_quotient_map_iff_quasiIso"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/GrothendieckAbelian/QuasiIsoPushout.lean",
           "decls": [
             "quasiIso_biprod_map_id",
@@ -16748,6 +17015,12 @@
             "isKInjective_cochainComplex_of_rlp",
             "isKProjective_cochainComplex_of_projective",
             "exists_homotopyEquiv_of_rlp"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/KInjectivePrecomposition.lean",
+          "decls": [
+            "bijective_quotient_map_comp_of_isKInjective"
           ]
         },
         {
@@ -18227,6 +18500,16 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/SplitSimplicialColimits.lean",
+          "decls": [
+            "reversal",
+            "reversal_involutive",
+            "cofinal_reversal",
+            "endpointMap",
+            "endpointMap_base"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Limits/SquareCancellation.lean",
           "decls": [
             "exists_isSquareWithSides_of_paste"
@@ -18538,6 +18821,12 @@
             "isCocartesianFibration_fullSubcategory",
             "isEquivalenceEdge_comp_iff",
             "isCocartesianFibration_essentialImage"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Localization/ColimitDiagrams.lean",
+          "decls": [
+            "isColimitDiagram_comp_iff_of_isLocalizationAt"
           ]
         },
         {
@@ -18855,6 +19144,27 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Localization/SimplexFibers.lean",
+          "decls": [
+            "simplexFiber",
+            "simplexFiberMap",
+            "weakEquivalence_cofan",
+            "Pair",
+            "hom_app_left",
+            "left_app_congr",
+            "twist",
+            "twistMap",
+            "twistFst",
+            "twistSnd",
+            "isPullback_twist",
+            "twistCofan",
+            "inj_app_eq",
+            "Pair.index",
+            "isColimitTwistCofan",
+            "isEquivalenceAfterInverting_diagonalOverMap_of_simplexFibers"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Localization/SplitUnit.lean",
           "decls": []
         },
@@ -18873,6 +19183,30 @@
             "intervalEdge_sweep_zero",
             "intervalEdge_sweep_one",
             "areHomotopic_whiskerRight_comp_unit"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Localization/UniverseLift.lean",
+          "decls": [
+            "Lift",
+            "up",
+            "up_bijective",
+            "up_comp",
+            "up_const",
+            "liftMarked",
+            "marked_of_isColimit",
+            "isoOfMarked",
+            "comp_mem_range_const",
+            "up_mem_range_const",
+            "up_mem_image_iff",
+            "liftIso",
+            "flat_marked_iff",
+            "up_finalEdge",
+            "finalEdge_marked_iff",
+            "markedAnodyne_liftMarked_generators",
+            "markedAnodyne_liftMarked",
+            "natural_marked_iff",
+            "isLocalizationAt_uliftFunctor_map"
           ]
         },
         {
@@ -19283,6 +19617,48 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/PatternLifting.lean",
+          "decls": [
+            "boundaryCone",
+            "boundaryCone_map_ι",
+            "HasPatternLifts",
+            "hasLiftingProperty_cell_iff",
+            "exists_eq_edge",
+            "edge_self",
+            "edge_cases",
+            "exists_horn_initialEdge",
+            "horn_edge_cases",
+            "comp_mem_of_comap",
+            "isLocal_patternAnodyne_iff_hasPatternLifts",
+            "comp_mem_of_mem",
+            "comp_mem_of_edge",
+            "isLocallyCocartesianEdge_triangle_iff",
+            "marked_last_iff_long",
+            "marked_of_sides",
+            "forall_marked_iff",
+            "exists_tetrahedron",
+            "toCollapsed",
+            "exists_comp_toCollapsed",
+            "edge_toCollapsed",
+            "edge₃",
+            "δ_comp_δ_eq_edge₃",
+            "marked_edge₂₃",
+            "stdSimplex_comp_eq",
+            "stdSimplex_comp_eq_id",
+            "exists_triangle",
+            "marked_first_of_long",
+            "marked_collapsedTetrahedron",
+            "ExtendsSections",
+            "hasPatternLifts_of_hasCocartesianMarking",
+            "isCocartesianEdgeOver",
+            "isLocallyCocartesianEdge",
+            "exists_collapsedTetrahedron",
+            "mem_marked_of_comp_eq",
+            "hasCocartesianMarking",
+            "isLocal_patternAnodyne_iff_hasCocartesianMarking"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/MarkedSimplicialSet/ProductPattern.lean",
           "decls": [
             "prodSimplices",
@@ -19475,6 +19851,13 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/EquivalenceHomotopyColimits.lean",
+          "decls": [
+            "isProjectivelyCofibrant_comp",
+            "isHomotopyColimit_mapCocone_iff_of_isEquivalence"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/ModelCategory/FibrantComparisons.lean",
           "decls": [
             "exists_common_fibration_factorization",
@@ -19485,11 +19868,33 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/HomotopyColimitRecognition.lean",
+          "decls": [
+            "isHomotopyLimit_mapCone_iff",
+            "isHomotopyColimit_iff_isColimitDiagram_small",
+            "smallInclusion",
+            "isLocalizationAt_small",
+            "isHomotopyColimit_iff_isColimitDiagram"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/ModelCategory/HomotopyPullbackSymmetry.lean",
           "decls": [
             "isHomotopyPullback_of_flip",
             "isHomotopyPullback_flip_iff",
             "isHomotopyPullback_of_isPullback_of_fibration_right"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/MappingDiagramFibrancy.lean",
+          "decls": [
+            "maps",
+            "ι_free_map",
+            "ι_app",
+            "hasLiftingProperty_free",
+            "mapsFunctor",
+            "injectiveFibrations_mapsTo",
+            "isInjectivelyFibrant_mapsTo"
           ]
         },
         {
@@ -19545,6 +19950,71 @@
             "compareFibrant",
             "replacementQuasicategory",
             "replaceMap"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/SimplicialResolutionDetection.lean",
+          "decls": [
+            "exists_edge_of_homotopy",
+            "toHo",
+            "map_eq_of_edge",
+            "SimplicialResolution.weakEquivalence_of_mapsTo"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/SimplicialResolutionFibrations.lean",
+          "decls": [
+            "fibrations_mapsTo_map_of_hasLimits",
+            "kanFibrations_uliftFunctor_map_iff",
+            "mapsToIso",
+            "mapsToIso_hom_naturality",
+            "kanFibrations_mapsTo_map",
+            "kanComplex_mapsTo_obj",
+            "homToMapsTo",
+            "trivialKanFibrations_homToMapsTo_app",
+            "simplicialGeometricWeakEquivalences_homToMapsTo_app",
+            "kanComplex_hom"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/SimplicialResolutionHomotopyColimits.lean",
+          "decls": [
+            "isCofibrant_obj_of_isProjectivelyCofibrant",
+            "isHomotopyLimit_iff_comparison",
+            "replacement",
+            "isHomotopyLimit_mapCone_iff",
+            "isHomotopyColimit_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/SimplicialResolutionLocalization.lean",
+          "decls": [
+            "ResolutionCategory",
+            "toResolutionCategory",
+            "toResolutionCategory_obj_surjective",
+            "edge_comp_toSimplicialNerve",
+            "mapsToCorepresentableBy",
+            "isLocalizationAt_toSimplicialNerve"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/SimplicialResolutionMaps.lean",
+          "decls": [
+            "mapsTo",
+            "trivialCofibrations_corner",
+            "exists_homObj_of_isInjectivelyFibrant",
+            "mapsToOfHom",
+            "trivialKanFibrations_mapsToOfHom",
+            "trivialKanFibrations_mapsTo_map",
+            "simplicialGeometricWeakEquivalences_mapsTo_map"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/ModelCategory/SimplicialResolutions.lean",
+          "decls": [
+            "isInjectivelyFibrant_iff_exists_comp_eq",
+            "SimplicialResolution",
+            "nonempty_simplicialResolution"
           ]
         },
         {
@@ -20747,6 +21217,28 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/AlgebraOperadFibration.lean",
+          "decls": [
+            "IsUniversalAlgebraFamily",
+            "hom_ext",
+            "markedFamily",
+            "markedFamilyMap",
+            "markedFamilyEval",
+            "isMarkedOperad_and_isCategoricalFibration",
+            "exists_isOperadFibration",
+            "isInertEdge_iff_forall_isInertEdge",
+            "isOperadBifunctor",
+            "lift_comp_eq",
+            "isInertEdge_iff",
+            "exists_horn_extension",
+            "isCocartesianEdge_of_forall",
+            "exists_eq_δ",
+            "exists_lift",
+            "isCocartesianFibration",
+            "isCocartesianEdge_iff"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/Approximation.lean",
           "decls": [
             "fib",
@@ -20766,6 +21258,17 @@
             "sliceTrivial",
             "factorizationTests_iff",
             "finalFiber"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/ApproximationCofinality.lean",
+          "decls": [
+            "inertCommaSubcomplex",
+            "transpose_induction",
+            "overcategoryMap_change",
+            "contractible_restriction",
+            "comma_slice_comparison",
+            "isLeftCofinal_inertCommaInclusion"
           ]
         },
         {
@@ -20893,6 +21396,15 @@
             "IsOperadBifunctor.existsUnique_precomp",
             "ExhibitsOperadTensorProduct",
             "IsOperadBifunctor.exhibitsOperadTensorProduct_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/BifunctorEdges.lean",
+          "decls": [
+            "smashFunctor_map_ρ",
+            "isInertEdge_const",
+            "edgeOver_tensor_map",
+            "IsOperadBifunctor.isCocartesianEdge_of_forall_one"
           ]
         },
         {
@@ -21740,6 +22252,17 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/Overcategories.lean",
+          "decls": [
+            "hom_ext_of_zero",
+            "kanComplex_and_isWeaklyContractible_nerveFiber_zero",
+            "isIso_projection",
+            "isCocartesianEdge_projection",
+            "IsGeneralizedOperad.overcategory",
+            "isInfinityOperad_overcategory"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/PullbackFibers.lean",
           "decls": [
             "horn_comp_uliftSquareIso",
@@ -21776,6 +22299,41 @@
             "exists_extension_of_homotopy",
             "extensions_of_hasPullbackFibers",
             "hasPullbackFibers_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/ReducedOperads.lean",
+          "decls": [
+            "IsReducedGeneralized",
+            "isReduced_iff_isReducedGeneralized",
+            "categoricalEquivalences_of_trivialKanFibrations",
+            "isReduced_iff_of_postcomp",
+            "isReduced_overcategory_of_isIso",
+            "isReducedGeneralized_iff_of_categoricalEquivalences",
+            "isGeneralizedOperad_snd",
+            "isReducedGeneralized_snd"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/RightFibrations.lean",
+          "decls": [
+            "Quasicategory.isRelativeLimitDiagram_of_isRightFibration",
+            "exists_edge_lift",
+            "IsOperadMap.isCocartesianLift",
+            "IsGeneralizedOperad.comp_of_isRightFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/SectionRestriction.lean",
+          "decls": [
+            "cocartesianMapsOver",
+            "cocartesianMapsOverInclusion",
+            "isCocartesianEdge_comp_square",
+            "HasSquareRestrictionEquivalences",
+            "HasInertSquareExtensions.exists_extension",
+            "HasSquareRestrictionEquivalences.hasInertSquareExtensions",
+            "hasPullbackFibers_iff_restriction",
+            "isGeneralizedOperad_iff_restriction"
           ]
         },
         {
@@ -22668,6 +23226,16 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/ReducedOperads.lean",
+          "decls": [
+            "Pointed.isPointed_iff_of_categoricalEquivalences",
+            "IsReduced",
+            "isReduced_iff_isPointed",
+            "isReduced_iff_of_categoricalEquivalences",
+            "isReduced_id"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/RelativeAlgebraDiagrams.lean",
           "decls": [
             "curry_section_iff",
@@ -22693,6 +23261,13 @@
             "subsingleton_relativeAlgebraSubcomplex_id_id",
             "not_exists_categoricalEquivalence_algebraSubcomplex",
             "not_exists_categoricalEquivalence_marked"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/RelativeCocartesianEdge.lean",
+          "decls": [
+            "IsOperadFibration.isCocartesianEdge_iff_forall_ρ",
+            "IsOperadFibration.exists_isCocartesianEdge_of_isInertEdge"
           ]
         },
         {
@@ -23197,6 +23772,64 @@
             "isLocalizationEndofunctor_of_truncation",
             "exists_section",
             "isCompatibleFamily_of_truncation"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/TupleCounterexample.lean",
+          "decls": [
+            "kanRetract",
+            "zeroMap",
+            "constVertex",
+            "idEdge",
+            "lifts",
+            "sameImage",
+            "imageActive",
+            "tip",
+            "source"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/TupleFibers.lean",
+          "decls": [
+            "vertexSquare",
+            "contractibleFiber",
+            "atAllTuples",
+            "fibers"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/TupleReplacement.lean",
+          "decls": [
+            "fibrant",
+            "domainQuasicategory",
+            "categoricalEquivalence",
+            "rlp",
+            "surjective",
+            "preservesCocartesian",
+            "liftTest",
+            "liftTest_iff",
+            "liftTest_postcomp",
+            "liftTest_precomp",
+            "comparison_precomp",
+            "comparison_postcomp",
+            "tupleTest",
+            "tupleTest_precomp",
+            "tupleTest_postcomp"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Tuples.lean",
+          "decls": [
+            "sliceAt",
+            "onSlice",
+            "isActiveVertex",
+            "tuples",
+            "tupleInclusion",
+            "comparison",
+            "IsTupleEquivalence",
+            "kanComplex",
+            "atSpecifiedDiagram",
+            "kanComplex_target"
           ]
         },
         {
@@ -25649,6 +26282,13 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/ContractibleKanComplexes.lean",
+          "decls": [
+            "kanComplex_and_isWeaklyContractible_iff_categoricalEquivalences",
+            "kanComplex_and_isWeaklyContractible_iff_rightMappingSpace"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/CorrespondenceSections.lean",
           "decls": [
             "runcurry_comp_fst",
@@ -26342,6 +26982,15 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/MapsOverConeRestriction.lean",
+          "decls": [
+            "exists_family_extension",
+            "trivialKanFibrations_mapsOver_of_isRelativeLimitDiagram",
+            "exists_extension_of_trivialKanFibrations_mapsOver",
+            "trivialKanFibrations_mapsOver_of_categoricalEquivalences"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/MapsOverFamilies.lean",
           "decls": [
             "curry_comp_ihom_map_eq_iff",
@@ -26580,6 +27229,14 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/OverMappingPrecomposition.lean",
+          "decls": [
+            "overMappingSpaceHomEquiv_val",
+            "overMappingSpaceHomEquiv_symm_whiskerRight_fst",
+            "comp_mapsOverInclusion_iff"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/OverMappingRestriction.lean",
           "decls": [
             "overMappingRestriction",
@@ -26627,6 +27284,13 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/OvercategoryPullback.lean",
+          "decls": [
+            "overcategoryMap_extension",
+            "isPullback_overcategoryMap"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/PointConeLimits.lean",
           "decls": [
             "isRelativeLimitDiagram_iff_isCartesianEdge",
@@ -26652,6 +27316,14 @@
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/PrecompositionHomotopies.lean",
           "decls": [
             "areHomotopic_comp_pre_of_isIso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/ProductEdges.lean",
+          "decls": [
+            "symm_tensor_map",
+            "isCocartesianEdge_const_lift_iff",
+            "isCocartesianEdge_lift_const_iff"
           ]
         },
         {
@@ -26739,6 +27411,12 @@
             "exists_iso_nerve",
             "isRelativeLimitDiagram_pullback_snd_of_iso",
             "isRelativeLimitDiagram_iff_forall_nerve"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/RelativeLimitBoundary.lean",
+          "decls": [
+            "isRelativeLimitDiagram_iff_boundary_join"
           ]
         },
         {
@@ -27453,6 +28131,58 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/RelativeSlices/UndercategoryAlong.lean",
+          "decls": [
+            "underAlong",
+            "underAlongRestrict",
+            "underAlongPostcomp",
+            "underAlongJoin",
+            "simplicialJoinInl_underAlongJoin",
+            "simplicialJoinInr_underAlongJoin",
+            "exists_underAlong",
+            "underAlong_hom_ext",
+            "underAlongJoin_precomp",
+            "underAlongJoin_restrict",
+            "underAlongJoin_postcomp",
+            "underAlongRestrict_postcomp",
+            "underAlongComparison",
+            "ExtendsJoins",
+            "hasLiftingProperty_underAlongComparison_iff",
+            "trivialKanFibrations_underAlongComparison_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/RelativeSlices/UndercategoryComparisonFamilies.lean",
+          "decls": [
+            "LiftsOver",
+            "LiftsOver.of_hasLiftingProperty",
+            "LiftsOver.comp",
+            "LiftsOver.of_isPushout",
+            "curryRight",
+            "curryRight_precomp",
+            "curryRight_postcomp",
+            "curryRight_whisker",
+            "liftsOver_whiskerLeft_of_cells",
+            "liftsOver_relativeComparison_iff",
+            "extendsJoins_iff_liftsOver",
+            "ExtendsBoundaries",
+            "ExtendsBoundaries.comp",
+            "ExtendsBoundaries.of_isPushout",
+            "ExtendsBoundaries.of_isRightAnodyne",
+            "ExtendsBoundaries.whiskerLeft_of_cells",
+            "extendsJoins_of_isLeftAnodyne",
+            "underAlongRestrict_comp",
+            "ExtendsBoundaries.of_comp",
+            "atVertex",
+            "isIso_lift_terminal",
+            "extendsBoundaries_point",
+            "isRightAnodyne_lastVertex_pushoutProduct",
+            "extendsBoundaries_stdSimplex",
+            "extendsBoundaries_boundary",
+            "trivialKanFibrations_underAlongComparison_of_vertices"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/SemiSimplicial/AlternatingFaceMapComplex.lean",
           "decls": [
             "alternatingSum_comp_alternatingSum",
@@ -27994,6 +28724,23 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/NerveCoconeColimits.lean",
+          "decls": [
+            "selfLiftIso",
+            "comp_five",
+            "map_liftedRightConeIso_inv",
+            "map_strictCoconeNerve",
+            "isColimitDiagram_comp_ordinaryToSimplicialNerve_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/NerveEquivalences.lean",
+          "decls": [
+            "bijective_precomp",
+            "isEquivalenceEdge_simplicialNerveEdge"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/NerveInjective.lean",
           "decls": [
             "map_app_heq",
@@ -28001,6 +28748,34 @@
             "map_app_heq_of_eq",
             "injective_map_app",
             "exists_map_app_eq"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/NerveLocalization.lean",
+          "decls": [
+            "toSimplicialNerve",
+            "mapPresheaf",
+            "base",
+            "vertexAt",
+            "vertexAt_eq",
+            "overAt",
+            "Elt",
+            "coneOf",
+            "exists_toSimplex_eq",
+            "coneOf_map",
+            "toOver",
+            "toSimplex_toOver",
+            "toOver_projection",
+            "comparison",
+            "fiberInclusion",
+            "isPullback_fiberInclusion",
+            "toFiber",
+            "weakEquivalence_toFiber",
+            "isEquivalenceAfterInverting_comparison",
+            "unitMap",
+            "toDiagonalOver_comparison",
+            "isEquivalenceAfterInverting_toOvercategoryBaseChange",
+            "isLocalizationAt_toSimplicialNerve"
           ]
         },
         {
@@ -28085,6 +28860,41 @@
             "rightMappingSpaceVertexEquiv_homToMappingSpace",
             "coherentNerveEdgePoint_eq",
             "exists_coherentNerveEdgeEquiv_eq"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialCategory/NerveStrictCones.lean",
+          "decls": [
+            "bundled",
+            "coneChain",
+            "represented",
+            "mixed",
+            "whiskerRight_comp_of_eq",
+            "comp_eq_of_eq",
+            "precomp_lastVertex",
+            "coneMixed",
+            "whiskerRight_eq",
+            "mixed_action",
+            "coneFunctor",
+            "coneFunctor_old",
+            "coneFunctor_tip",
+            "coneFunctor_pt",
+            "coneFunctor_mixed",
+            "ordinaryChain_restrict",
+            "thickeningMap_coneFunctor",
+            "stdSimplex_map_yonedaEquiv_symm",
+            "strictCone",
+            "strictCone_map",
+            "δ_last_strictCone",
+            "last_strictCone",
+            "toSimplex_eq_overcategory",
+            "constChain",
+            "homMap_strictCone",
+            "isIso_map_of_comp_iso",
+            "weakEquivalence_of_strictCone_aux",
+            "comp_yonedaEquiv_symm_eHomVertexEquiv",
+            "strictCone_eHomVertexEquiv_id",
+            "weakEquivalence_of_strictCone"
           ]
         },
         {
@@ -28276,6 +29086,13 @@
             "singularToDiscrete_baseMap_apply",
             "topologicalToNerve_eq_toNerve",
             "isCocartesianEdge_topologicalNerve_of_path"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialSet/CellLifting.lean",
+          "decls": [
+            "hasLiftingProperty_bot_ι_of_cells",
+            "dim_cell_boundary_lt"
           ]
         },
         {
@@ -28660,6 +29477,19 @@
             "isEquivalenceAfterInverting_vertexOver",
             "elementsOver",
             "rightFibrations_elementsOver_hom"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplicialSet/PresheafElementsEquivalences.lean",
+          "decls": [
+            "elementsOverMap",
+            "chain_injective",
+            "exists_chain_eq",
+            "chain_mapElements",
+            "simplexFiberIso",
+            "isEquivalenceAfterInverting_diagonalOverMap_elementsOverMap",
+            "isEquivalenceAfterInverting_homMk_iff",
+            "PresheafElements.isEquivalenceAfterInverting_vertexOver_of_hom"
           ]
         },
         {
