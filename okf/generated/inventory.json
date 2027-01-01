@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2767,
-      "lean_decl_count": 21535,
+      "lean_file_count": 2780,
+      "lean_decl_count": 21605,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3733,6 +3733,48 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch04/S01/S02/I010.lean",
+          "decls": [
+            "Ar",
+            "pt",
+            "allProducts",
+            "leg",
+            "Tests",
+            "Product",
+            "product_iff",
+            "Projections",
+            "Projections.edge_eq",
+            "Projections.tests",
+            "one",
+            "Projections.unary",
+            "Tagged",
+            "tag",
+            "untag",
+            "forgetTag",
+            "t",
+            "tagIso",
+            "ordinary",
+            "ordinaryIso",
+            "taggedProjections",
+            "Δo",
+            "d",
+            "inc",
+            "changeSize",
+            "cut",
+            "F",
+            "baseCut",
+            "deltaProjections",
+            "incl",
+            "proj",
+            "localInc",
+            "factorCut",
+            "inclEquiv",
+            "projFib",
+            "unaryCut",
+            "inertTagged"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch04/S01/S02/I011.lean",
           "decls": [
             "Replacement",
@@ -4920,6 +4962,10 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HASpec/AppA/S09/I003.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HASpec/AppB/S00/I019.lean",
           "decls": [
             "categoricalPatterns"
@@ -5016,6 +5062,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/AppB/S02/I004.lean",
+          "decls": [
+            "PatternEquivalenceHomotopyInverse"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/AppB/S02/I005.lean",
           "decls": [
             "categoricalPatternProductLeftQuillen"
@@ -5040,6 +5092,24 @@
             "OverPattern",
             "IsFibered",
             "patternFiberedEquivalenceMarking"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/AppB/S03/I001.lean",
+          "decls": [
+            "FlatOverTwoSimplexCriterion"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/AppB/S03/I015.lean",
+          "decls": [
+            "PullbackEquivalenceAlongFlatCategoricalFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/AppB/S03/I016.lean",
+          "decls": [
+            "FlatCategoricalFibrationComp"
           ]
         },
         {
@@ -5929,6 +5999,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S04/I015.lean",
+          "decls": [
+            "UnderlyingInfinityCategoryFromCofibrantLocalization"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch01/S03/S04/I021.lean",
           "decls": [
             "leftQuillenEquivalenceCofibrantMarkedNerve"
@@ -6072,6 +6148,10 @@
         },
         {
           "path": "external/higher-algebra/HASpec/Ch01/S04/S01/I006.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S04/S01/I008.lean",
           "decls": []
         },
         {
@@ -7219,6 +7299,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S01/I004.lean",
+          "decls": [
+            "weakOperadicColimitOfCofinal"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch03/S01/S01/I006.lean",
           "decls": [
             "operadicColimitPointCone"
@@ -7402,6 +7488,12 @@
           "path": "external/higher-algebra/HASpec/Ch03/S02/S02/I005.lean",
           "decls": [
             "relativeAlgebraLimits"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S02/S02/I006.lean",
+          "decls": [
+            "relativeAlgebraEquivalenceIffUnary"
           ]
         },
         {
@@ -7725,6 +7817,12 @@
         {
           "path": "external/higher-algebra/HASpec/Ch04/S02/S02/I008.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch04/S02/S02/I010.lean",
+          "decls": [
+            "AInfLeftModulesOverWeakEnrichment"
+          ]
         },
         {
           "path": "external/higher-algebra/HASpec/Ch04/S02/S02/I012.lean",
@@ -10936,6 +11034,12 @@
           "path": "external/higher-algebra/HASpec/Ch07/S03/S02/I001.lean",
           "decls": [
             "relativeAdjointEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch07/S03/S02/I002.lean",
+          "decls": [
+            "RelativeLeftAdjointCriterion"
           ]
         },
         {
@@ -21727,6 +21831,35 @@
             "isLimitDiagram_leftModulesOver_iff",
             "areHomotopic_comp_underlyingModuleOver",
             "isLimitDiagram_comp_of_isCartesianEdge"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Module/FreeLeftModuleActiveSlices.lean",
+          "decls": [
+            "active",
+            "active₀",
+            "activeInclusion",
+            "FreeModuleSlice",
+            "sliceObject",
+            "terminalOfFactorization",
+            "marking_eq_empty",
+            "algebraIdentityTerminal",
+            "toPoint",
+            "markedLast",
+            "binaryAction",
+            "binaryAction_active",
+            "actionDiagram",
+            "wide_iff",
+            "actionInputs",
+            "actionOrder",
+            "factor_ext",
+            "existsUnique_actionFactor",
+            "binaryOrder",
+            "eq_binaryAction",
+            "binaryAction_not_active₀",
+            "binaryActionTerminal",
+            "isFinal_algebraIdentity",
+            "isFinal_binaryAction"
           ]
         },
         {
