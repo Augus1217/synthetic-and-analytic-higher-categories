@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2678,
-      "lean_decl_count": 20160,
+      "lean_file_count": 2688,
+      "lean_decl_count": 20391,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1387,6 +1387,13 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S01/I010.lean",
+          "decls": [
+            "exactOnCofiber_of_edges",
+            "cohomologyTheoryRepresentable"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S04/S02/I001.lean",
           "decls": []
         },
@@ -1525,6 +1532,80 @@
           "path": "external/higher-algebra/HABook/Ch01/S04/S03/I004.lean",
           "decls": [
             "detectFinal"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S03/I006.lean",
+          "decls": [
+            "Sp",
+            "finitePoint",
+            "IsFreeZeroSphere",
+            "belowNegOne",
+            "spectraTStructureSetup",
+            "isZeroSphere_of_isFreeZeroSphere",
+            "shiftedSphereHomEquiv",
+            "spectraRightSeparated",
+            "belowNegOne_iff_shiftedSphereHom",
+            "connective_iff_negativeHom",
+            "leftCompleteFromNegativeHom",
+            "subsingleton_points",
+            "spectraLeftComplete_of_connected",
+            "connected_of_orthogonal_projection",
+            "PtSpc",
+            "exists_final_level",
+            "successor_connected_of_tower_map",
+            "components_of_truncation",
+            "final_of_pointed_truncation",
+            "assemble_truncation",
+            "pointed_truncation",
+            "transport_along_comparison",
+            "localization_comparison",
+            "point_endpoint",
+            "point_lift",
+            "point_comparison",
+            "truncation_comparison",
+            "loop_unit_square",
+            "loop_truncation",
+            "successor_connected",
+            "level_lex",
+            "level_loop_iso",
+            "map_loops",
+            "connected_shift_one",
+            "spectraLeftComplete_of_tower",
+            "discrete_evaluation",
+            "discrete_loop_final",
+            "coconnective_iff_discrete",
+            "level_shift_iso",
+            "connective_of_successor_connected",
+            "em_succ",
+            "heart_levels",
+            "heart_iff_levels",
+            "restrict_path",
+            "extend_levels",
+            "towerClass",
+            "tail_projection",
+            "em_transition_equivalence",
+            "EM",
+            "em_transition",
+            "emTail",
+            "em_tail_projection",
+            "em_predecessor",
+            "heart_level_two",
+            "tower_loop_homotopy",
+            "two_loops",
+            "spectraRightComplete",
+            "discreteComponentMap",
+            "discreteGroupNerveComparison",
+            "degreeTwoEilenbergMacLaneComparison",
+            "nerve_unit_eq",
+            "discrete_components",
+            "nerve_comp_id",
+            "nerve_section_of_iso",
+            "discrete_section",
+            "discrete_counit",
+            "em_underlying",
+            "heart_comparison",
+            "spectraTStructure_of_tower"
           ]
         },
         {
@@ -2514,11 +2595,34 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S03/I018.lean",
+          "decls": [
+            "hasInertLifts_of_operadMap",
+            "isOperadMap_comp",
+            "weakApproximationCancellation",
+            "factorCategoricalFibration"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S03/I019.lean",
+          "decls": [
+            "liftFinalEdge",
+            "projectCartesian",
+            "replacementTest",
+            "coverBySlices",
+            "sliceTest"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S03/S04/I001.lean",
           "decls": []
         },
         {
           "path": "external/higher-algebra/HABook/Ch02/S03/S04/I002.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S04/I009.lean",
           "decls": []
         },
         {
@@ -6788,6 +6892,12 @@
           "path": "external/higher-algebra/HASpec/Ch03/S01/S03/I005.lean",
           "decls": [
             "freeAlgebraCompatibleColimits"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S03/I015.lean",
+          "decls": [
+            "GenerationAndOperadicLeftKanExtension"
           ]
         },
         {
@@ -11246,6 +11356,55 @@
             "cotensorObj",
             "cotensorObjAdjunction",
             "tensorCotensor"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/BrownRepresentability/CohomologyRepresentability.lean",
+          "decls": [
+            "IsZeroElement",
+            "ExactOnCofiber",
+            "BinCoprodData",
+            "binCoprodData_eq_symm",
+            "mapSusp",
+            "mapSusp_comp",
+            "isSuspensionSquare_suspension",
+            "hasSquareMap_suspension",
+            "suspensionEquiv",
+            "suspensionEquiv_naturality",
+            "RawGroup",
+            "group_chase",
+            "suspensionInv",
+            "representsCofiberSequence_comp_factors_zero",
+            "squareTopEdge_braiding",
+            "squareLeftEdge_braiding",
+            "squareRightEdge_braiding",
+            "squareBottomEdge_braiding",
+            "one_factors_zero",
+            "exists_rotated_cofiberSequence",
+            "exists_pasted_cofiberSequences",
+            "mapCoproduct_bijective",
+            "coproductHom_bijective",
+            "exists_coproduct_and_bijective",
+            "exists_binarySelfCoproduct",
+            "exists_ternarySelfCoproduct",
+            "existsUnique_of_isZero",
+            "isZeroElement_iff_forall",
+            "existsUnique_isZeroElement",
+            "zeroElem",
+            "isZeroElement_iff_eq_zeroElem",
+            "map_eq_zeroElem_of_factors_zero",
+            "chosenBinCoprod",
+            "suspensionMul",
+            "suspensionMul_assoc",
+            "suspensionMul_one_mul",
+            "suspensionMul_mul_one",
+            "suspensionMul_inv_mul",
+            "suspensionRawGroup",
+            "suspensionMul_map",
+            "suspensionEquiv_zeroElem",
+            "cohomology_lift_from_bottom",
+            "cohomology_lift_kernel_element",
+            "cohomology_chase_step"
           ]
         },
         {
@@ -21894,6 +22053,31 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/ApproximationCancellation.lean",
+          "decls": [
+            "kanComplex_overcategoryPullback_of_kanArityFibers",
+            "trivialKanFibrations_of_kan_categoricalFibration_weakEquiv",
+            "rightEndpoint",
+            "leftEndpoint",
+            "joinStdIso_inv_eq",
+            "edgeToOverVertex",
+            "IsActiveEdge",
+            "exists_active_lift",
+            "activeEdgeOfMk",
+            "activeTriangle",
+            "joinFaceRight",
+            "joinRightEdge",
+            "overVertexEdge_restrict",
+            "isActiveEdge_restrict_zero",
+            "isInertEdge_const",
+            "isInertEdge_precomp_interval",
+            "trivialKanFibrations_active_sliceFiber",
+            "trivialKanFibrations_active_postcomp_edge",
+            "exists_inert_move",
+            "isCartesianEdge_of_active"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/ApproximationCofinality.lean",
           "decls": [
             "inertCommaSubcomplex",
@@ -22822,6 +23006,85 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/FamilyAlgebraFibrations.lean",
+          "decls": [
+            "sectionSpacePostcompose_fst",
+            "sectionSpaceHomEquiv_postcompose",
+            "sectionSpaceConstIsoFiber",
+            "sectionSpaceConstIsoFiber_naturality",
+            "oneObj",
+            "fiberOne",
+            "forgetOne",
+            "pBase",
+            "pOperad",
+            "pOne",
+            "incFiber",
+            "incFiberOne",
+            "fiberOnePullbackIso",
+            "isPullback_pOne",
+            "isPullback_prod_fst",
+            "isCategoricalFibration_pBase",
+            "isCartesianFibration_pBase",
+            "isCategoricalFibration_pOne",
+            "isCartesianFibration_pOne",
+            "quasicategory_fiberOne",
+            "familyFunObj",
+            "familyFunProj",
+            "isCocartesianFibration_familyFunProj",
+            "isCategoricalFibration_familyFunProj",
+            "familyFunGlobalSectionsHomEquiv",
+            "familyFunGlobalSectionsHomEquiv_natural",
+            "familyFunGlobalSectionsIso",
+            "isPullback_fiberOne_const",
+            "familyFunPointSectionsHomEquiv",
+            "familyFunPointSectionsHomEquiv_natural",
+            "familyFunPointSectionsIso",
+            "familyFunRestriction_comp_iso",
+            "operadBaseSectionOver",
+            "operadBaseSection",
+            "operadBaseSection_hom",
+            "familyMaps",
+            "familyMapsProj",
+            "isCocartesianFibration_familyMapsProj",
+            "isCategoricalFibration_familyMapsProj",
+            "familyMapsLift_cond",
+            "familyMapsHomEquiv",
+            "familyMapsHomEquiv_precomp",
+            "familyMapsGlobalSectionsHomEquiv",
+            "familyMapsGlobalSectionsHomEquiv_natural",
+            "familyMapsGlobalSectionsIso",
+            "isPullback_familyFiber_const",
+            "familyMapsPointSectionsHomEquiv",
+            "familyMapsPointSectionsHomEquiv_natural",
+            "familyMapsPointSectionsIso",
+            "resAll",
+            "familyMapsRestriction_comp_iso",
+            "familyMapsVertexMap",
+            "familyMapsVertexMap_comp",
+            "familyAlgProperty",
+            "familyAlg",
+            "familyAlgProj",
+            "isClosedUnderIsomorphisms_familyAlgProperty",
+            "isCategoricalFibration_familyAlgProj",
+            "familyAlgSectionIncl",
+            "mono_familyAlgSectionIncl",
+            "exists_lift_familyAlgSection",
+            "familyMapsVertexMap_ndrec",
+            "familyMapsVertexMap_of_pointSection",
+            "familyAlgPointSectionsIso",
+            "familyAlgPointSectionsIso_hom_ι",
+            "familyAlgGlobalSectionsIso",
+            "familyAlgGlobalSectionsIso_hom_ι",
+            "familyAlgRestriction_comp_iso",
+            "familyMapsForgetOneOver",
+            "familyForgetOne",
+            "familyForgetOne_comp",
+            "familyForgetOne_globalSections",
+            "familyForgetOne_pointSections",
+            "familyForgetOne_fiber"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/FamilyAlgebras.lean",
           "decls": [
             "restriction_vertex",
@@ -22874,6 +23137,23 @@
             "isIso_map_fst",
             "HasInertSquareExtensions.hasInertGluing_familyFiberMap",
             "HasOperadFibers.hasInertSquareExtensions"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/Generalized/FamilyFreeAlgebras.lean",
+          "decls": [
+            "conjugateUnit",
+            "conjugateUnit_h",
+            "conjugateUnit_isUnit",
+            "exists_leftAdjoint_of_iso",
+            "sectionSpaceRestriction_evalAtVertex",
+            "isEquivalenceEdge_comp_of_isEquivalenceEdge",
+            "isEquivalenceEdge_sectionSpace_of_forall_restrict",
+            "sectionSpacePostcompose_comp_restriction",
+            "exists_adjointEdge_of_isUnit",
+            "edge_ndrec_edge",
+            "isUniversalArrow_congr",
+            "isEquivalenceEdge_iff_forall_restrict_of_compatibleUnits"
           ]
         },
         {
