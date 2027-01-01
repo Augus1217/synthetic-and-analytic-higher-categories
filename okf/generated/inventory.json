@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2688,
-      "lean_decl_count": 20391,
+      "lean_file_count": 2703,
+      "lean_decl_count": 20583,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1660,6 +1660,20 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S04/S04/I009.lean",
+          "decls": [
+            "IsAccessibleLeftExactLocalization",
+            "spectralPresheaves",
+            "spectralPresheaves_presentable_stable",
+            "spectralLocalization_to_localization",
+            "localization_to_presentableStable",
+            "presentableStableCharacterization_of_implication",
+            "IsPushoutZeroSphere",
+            "exists_pushoutZeroSphere",
+            "presentableStable_to_spectralLocalization"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S04/S04/I011.lean",
           "decls": [
             "extClosed_iff"
@@ -2767,6 +2781,83 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch02/S04/S03/I016.lean",
+          "decls": [
+            "UnaryComparison",
+            "unaryComparison_of_diagrams",
+            "coneLeg",
+            "InvertsInert",
+            "evaluation_inverts",
+            "operadMap_iff_invertsInert",
+            "InertRestriction",
+            "unaryComparison_of_inertRestriction",
+            "ChosenSections",
+            "inert_comp",
+            "inverts_iff",
+            "restriction_of_sections",
+            "projection_isofibration",
+            "chosenInput_equivalence",
+            "section_of_colocalizing",
+            "HasUnaryProjections",
+            "UnaryMapping",
+            "sections_of_unaryMapping",
+            "reflect_projection",
+            "unary_iso",
+            "unary_lift",
+            "unary_projections",
+            "ProjectionComparison",
+            "unaryMapping_of_projectionComparison",
+            "IntervalArity",
+            "intervalNerve",
+            "alongEdge",
+            "intervalMap",
+            "intervalSquare",
+            "intervalInitial",
+            "forgetInterval",
+            "timeMap",
+            "intervalVertex",
+            "intervalMappingFiber",
+            "intervalLift",
+            "across",
+            "intervalProduct",
+            "startZero",
+            "startInitial",
+            "intervalNullary",
+            "intervalOffIndex",
+            "intervalComparison",
+            "baseFibration",
+            "forgetComponent",
+            "collapseCone",
+            "coneEnd",
+            "verticalCone",
+            "probe",
+            "side",
+            "coneComposite",
+            "probe_map",
+            "probe_transport",
+            "probe_ext",
+            "coneOverBase",
+            "probe_pre",
+            "cone_pre",
+            "probe_left",
+            "probe_right",
+            "pullCone",
+            "pulledTarget",
+            "intervalComponentSquare",
+            "componentFiber",
+            "fiberComparison",
+            "timeConstant",
+            "basePoint",
+            "coneId",
+            "liftedComparison",
+            "selectedFiber",
+            "globalFromFixed",
+            "RelativeProjection",
+            "relativeProjection",
+            "comparison_of_relativeProjection"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S04/S04/I001.lean",
           "decls": [
             "Input",
@@ -2866,6 +2957,99 @@
           "path": "external/higher-algebra/HABook/Ch02/S04/S04/I004.lean",
           "decls": [
             "cocartesianConeRestriction"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S04/S04/I005.lean",
+          "decls": [
+            "globalLimitTest",
+            "limitOfLastCylinders",
+            "computesLast",
+            "ChainLeaves",
+            "lastObj",
+            "leaf",
+            "legArrow",
+            "afterLast",
+            "afterLeaf",
+            "fromZero",
+            "coneArrow",
+            "uniqueLeaf",
+            "away",
+            "lastFamily",
+            "constAt",
+            "categoricalOverChain",
+            "LastLift",
+            "lastRestriction",
+            "transportLast",
+            "disc",
+            "base",
+            "chainIso",
+            "leftImage",
+            "rightImage",
+            "coneIn",
+            "coneBase",
+            "conePointImage",
+            "coneLeafImage",
+            "coneCases",
+            "coneRetract",
+            "coneClosed",
+            "coneCocartesian",
+            "coneLeg",
+            "liftLast",
+            "overIdentity",
+            "testLast",
+            "Keeps",
+            "coneSquare",
+            "keepsIff",
+            "ProductAt",
+            "Earlier",
+            "Preserves",
+            "projectedRestriction",
+            "oppositeRestriction",
+            "restrict",
+            "restrictComp",
+            "glue",
+            "cancelTriv",
+            "toCone",
+            "zone",
+            "zoneEq",
+            "markedSquare",
+            "Good",
+            "firstUnion",
+            "attachUnion",
+            "Covers",
+            "ExtendsOn",
+            "faceDist",
+            "faceInduction",
+            "cutSquare",
+            "markedPreimage",
+            "changeDomain",
+            "meetIso",
+            "restrictTest",
+            "restrictMeet",
+            "faceStep",
+            "faceFamily",
+            "bd",
+            "misses",
+            "faceBlock",
+            "bdFace",
+            "leftMiss",
+            "bdMiss",
+            "omitMap",
+            "missBd",
+            "bdUnion",
+            "containsLast",
+            "boundaryStep",
+            "markedPB",
+            "compCut",
+            "cancelBoundary",
+            "compareTest",
+            "pasting",
+            "boundaryKeeps",
+            "sourceEq",
+            "coneBoundary",
+            "ambientBoundary",
+            "liftCone"
           ]
         },
         {
@@ -3216,6 +3400,10 @@
             "projectionCone",
             "allFibers"
           ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch03/S02/S03/I002.lean",
+          "decls": []
         },
         {
           "path": "external/higher-algebra/HABook/Ch03/S02/S03/I004.lean",
@@ -4246,6 +4434,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch04/S08/S03/I001.lean",
+          "decls": [
+            "fiberProjection_isPullback"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch05/S01/S01/I002.lean",
           "decls": [
             "configurationSpace"
@@ -4625,6 +4819,12 @@
           "path": "external/higher-algebra/HASpec/AppB/S01/I008.lean",
           "decls": [
             "categoricalPatternProduct"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/AppB/S01/I009.lean",
+          "decls": [
+            "PatternPushoutProductAnodyne"
           ]
         },
         {
@@ -5544,6 +5744,12 @@
           "path": "external/higher-algebra/HASpec/Ch01/S03/S04/I024.lean",
           "decls": [
             "modelHomotopyColimitRecognition"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch01/S03/S04/I025.lean",
+          "decls": [
+            "strictModelDiagramLocalization"
           ]
         },
         {
@@ -6645,6 +6851,14 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S04/I006.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch02/S03/S04/I007.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch02/S03/S04/I008.lean",
           "decls": [
             "freeAlgebraApproximationCriterion"
@@ -6799,6 +7013,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S01/I006.lean",
+          "decls": [
+            "operadicColimitPointCone"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HASpec/Ch03/S01/S01/I007.lean",
           "decls": [
             "weakOperadicColimitLifting"
@@ -6820,6 +7040,12 @@
           "path": "external/higher-algebra/HASpec/Ch03/S01/S01/I010.lean",
           "decls": [
             "operadicColimitContractibleRelative"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HASpec/Ch03/S01/S01/I012.lean",
+          "decls": [
+            "relativeOperadicColimitUnaryDetection"
           ]
         },
         {
@@ -21900,6 +22126,15 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/ActiveNullaryProjectionCylinder.lean",
+          "decls": [
+            "isEquivalenceEdge_of_cocartesian",
+            "nerveEdge_equiv_of_iso",
+            "nullaryBlockIso",
+            "projectionSlice"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/AlgebraCategory.lean",
           "decls": [
             "operadMapProperty",
@@ -23701,6 +23936,17 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/OrderedBinaryBlockComparison.lean",
+          "decls": [
+            "finSigmaFinEquiv_left",
+            "finSigmaFinEquiv_right",
+            "eqToHom_finObj_some",
+            "orderedEval",
+            "orderedEval_obj_eq",
+            "orderedEval_cylinder"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Operad/PointedOperadAlgebras.lean",
           "decls": [
             "PointedArity",
@@ -24626,6 +24872,14 @@
             "areHomotopic_piLift",
             "IsInfinityOperad.exists_isTensorFunctor",
             "IsInfinityOperad.areHomotopic_of_isTensorFunctor"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/TensorFunctorAssociativity.lean",
+          "decls": [
+            "forgetFirst",
+            "firstOrRest",
+            "IsTensorFunctor.areHomotopic_assoc"
           ]
         },
         {
@@ -27537,6 +27791,16 @@
           "decls": [
             "isEdgeTransport_id",
             "isEdgeTransport_edgeMk_id"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/EnrichedCocartesianPrecomposition.lean",
+          "decls": [
+            "collapse",
+            "isStronglyCocartesian_collapse",
+            "postcompose_map",
+            "precompose_map",
+            "exists_cocartesianPrecomposition"
           ]
         },
         {
