@@ -206,7 +206,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Jan 1, 2027, 13:29 JST*
+*Updated Jan 1, 2027, 14:33 JST*
 
 **Higher Algebra / stable foundations and gapped objects**
 
@@ -246,7 +246,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 **Higher Algebra / contributor verification and integration**
 
-[Five verified proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) were mounted after exact combined review and build. The project's subsequent [latest mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6513) brings the total to 500 verified proofs and 647 reviewed items, including split simplicial realizations (4.7.2.4) and the active right-fibration criterion (2.3.3.17).
+[Five verified proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) were mounted after exact combined review and build. The project's subsequent [latest mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6548) brings the total to 505 verified proofs and 648 reviewed items, adding spectra t-structure, cohomology representability, approximation cancellation and detection, and the family free-algebra criterion. The new 3.1.3.15 entry is a reviewed statement, not a proof.
 
 **Contributors** — [Keima](https://github.com/Yonoha)
 
