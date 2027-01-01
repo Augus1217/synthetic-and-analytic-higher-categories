@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2676,
-      "lean_decl_count": 20116,
+      "lean_file_count": 2678,
+      "lean_decl_count": 20160,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2467,6 +2467,53 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S03/I017.lean",
+          "decls": [
+            "overActive",
+            "activity",
+            "determined",
+            "ofPreimage",
+            "activeSquare",
+            "activeFibration",
+            "right_iff",
+            "right_of_factorization",
+            "edge",
+            "inclusion",
+            "activeEquivalence",
+            "replacement",
+            "trivialOfKan",
+            "arityKan",
+            "restrictedKan",
+            "trivialActiveFiber",
+            "restrictPoint",
+            "activeEdge",
+            "activePoint",
+            "liftSpacesOfSlices",
+            "rightOfTrivial",
+            "compatible",
+            "onReplacement",
+            "incoming",
+            "side",
+            "Active",
+            "long",
+            "moveInSlice",
+            "move",
+            "sliceTrivial",
+            "asActive",
+            "ofActive",
+            "family",
+            "change_eq",
+            "leg",
+            "sideFiber",
+            "triangleFiber",
+            "coTransfer",
+            "coSide",
+            "cartesian",
+            "lift",
+            "strongOnReplacement"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S03/S04/I001.lean",
           "decls": []
         },
@@ -3798,6 +3845,13 @@
           "decls": [
             "mono_op_nerve",
             "splitSimplicialObject"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch04/S07/S02/I004.lean",
+          "decls": [
+            "changeEndpoint",
+            "reversedInclusion"
           ]
         },
         {
