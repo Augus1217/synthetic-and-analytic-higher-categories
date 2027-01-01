@@ -19,7 +19,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 
 **[Higher Algebra in Lean](#higher-algebra-in-lean)** ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29))
 
-- **Evidence** — [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/aa6bef48863f576214dd1e843682ac3d776c3ed9/catalog) · [Track 04 blueprint](../blueprint/04-higher-algebra.md)
+- **Evidence** — [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/cd77285dec13c7b021a9b20066688e253e9cc2ec/catalog) · [Track 04 blueprint](../blueprint/04-higher-algebra.md)
 - **Next steps** — Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming.
 
 **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580))
@@ -63,15 +63,15 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 **HA statement review** `████▌░░░░░░░░░░░░░░░` **22.6%** · 647 / 2,866 items reviewed
 
-**Lean proof coverage** — **17.2%** · 492 / 2,866 verified
+**Lean proof coverage** — **17.4%** · 498 / 2,866 verified
 
 ![Higher Algebra statement reviews and verified Lean proofs over time](ha.svg)
 
-[HA catalog at `aa6bef4`](https://github.com/higher-category-formalization/higher-algebra/blob/aa6bef48863f576214dd1e843682ac3d776c3ed9/catalog/items.csv) · [Item metadata](https://github.com/higher-category-formalization/higher-algebra/tree/aa6bef48863f576214dd1e843682ac3d776c3ed9/metadata) · [Review criteria](https://github.com/higher-category-formalization/higher-algebra/blob/aa6bef48863f576214dd1e843682ac3d776c3ed9/docs/reviews.md)
+[HA catalog at `cd77285`](https://github.com/higher-category-formalization/higher-algebra/blob/cd77285dec13c7b021a9b20066688e253e9cc2ec/catalog/items.csv) · [Item metadata](https://github.com/higher-category-formalization/higher-algebra/tree/cd77285dec13c7b021a9b20066688e253e9cc2ec/metadata) · [Review criteria](https://github.com/higher-category-formalization/higher-algebra/blob/cd77285dec13c7b021a9b20066688e253e9cc2ec/docs/reviews.md)
 
 Reviewed includes `reviewed`, `linked` and `verified`. Only `verified` counts toward proof coverage. Both percentages use the full catalog, including remarks and entries without metadata.
 
-[Change since the previous catalog or metadata revision `549d9ed`](https://github.com/higher-category-formalization/higher-algebra/compare/549d9ed7d3a82460486c5d58279bee9f5d5a50a3...aa6bef48863f576214dd1e843682ac3d776c3ed9) — +4 verified
+[Change since the previous catalog or metadata revision `aa6bef4`](https://github.com/higher-category-formalization/higher-algebra/compare/aa6bef48863f576214dd1e843682ac3d776c3ed9...cd77285dec13c7b021a9b20066688e253e9cc2ec) — +6 verified
 
 <a id="ha-by-chapter"></a>
 
@@ -82,9 +82,9 @@ Reviewed includes `reviewed`, `linked` and `verified`. Only `verified` counts to
 | --- | --- |
 | Introduction | **0.0% reviewed** · 0 / 3<br>**0.0% verified** · 0 / 3 |
 | Chapter 1 | **80.7% reviewed** · 242 / 300<br>**78.0% verified** · 234 / 300 |
-| Chapter 2 | **58.0% reviewed** · 163 / 281<br>**50.5% verified** · 142 / 281 |
-| Chapter 3 | **33.7% reviewed** · 56 / 166<br>**13.9% verified** · 23 / 166 |
-| Chapter 4 | **17.8% reviewed** · 116 / 652<br>**6.1% verified** · 40 / 652 |
+| Chapter 2 | **58.0% reviewed** · 163 / 281<br>**51.2% verified** · 144 / 281 |
+| Chapter 3 | **33.7% reviewed** · 56 / 166<br>**14.5% verified** · 24 / 166 |
+| Chapter 4 | **17.8% reviewed** · 116 / 652<br>**6.6% verified** · 43 / 652 |
 | Chapter 5 | **3.6% reviewed** · 18 / 500<br>**1.8% verified** · 9 / 500 |
 | Chapter 6 | **2.8% reviewed** · 10 / 356<br>**2.8% verified** · 10 / 356 |
 | Chapter 7 | **4.4% reviewed** · 18 / 405<br>**3.0% verified** · 12 / 405 |
